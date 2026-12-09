@@ -1,0 +1,35 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_customer)\n"
+
+#. module: website_customer
+#: model:ir.model.fields,field_description:website_customer.field_res_partner__display_name model:ir.model.fields,field_description:website_customer.field_res_partner_tag__display_name model:ir.model.fields,field_description:website_customer.field_website__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: website_customer
+#: model:ir.model.fields,field_description:website_customer.field_res_partner__id model:ir.model.fields,field_description:website_customer.field_res_partner_tag__id model:ir.model.fields,field_description:website_customer.field_website__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_customer
+#: model:ir.model.fields,field_description:website_customer.field_res_partner_tag__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: website_customer
+#: model:ir.model.fields,field_description:website_customer.field_res_partner_tag__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: website_customer
+#: model_terms:ir.ui.view,arch_db:website_customer.index
+msgid "Search"
+msgstr "Rechercher"

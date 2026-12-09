@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module delivery_shiprocket)\n"
+
+#. module: delivery_shiprocket
+#: model_terms:ir.ui.view,arch_db:delivery_shiprocket.view_delivery_carrier_form_inherit_delivery_shiprocket
+msgid "<b>Copy your API User's Email and Password and paste into Delivery method's configuration.</b>"
+msgstr "<b>Copiez le courriel et le mot de passe de l’utilisateur API et collez-les dans la configuration du mode de livraison.</b>"
+
+#. module: delivery_shiprocket
+#: model:ir.model.fields,help:delivery_shiprocket.field_delivery_carrier__shiprocket_manifests_generate
+msgid "A manifest is a document that is required by some carriers to streamline the pickup process.particularly when shipping out a high-volume of ecommerce orders."
+msgstr "Le manifeste est un document exigé par certains transporteurs pour rationaliser le processus d'enlèvement, en particulier lors de l'expédition d'un grand nombre de commandes de commerce électronique."
+
+#. module: delivery_shiprocket
+#. odoo-python
+#: code:addons/delivery_shiprocket/models/shiprocket_request.py:0
+msgid "Email is required!"
+msgstr "Le courriel est requis !"
+
+#. module: delivery_shiprocket
+#: model:ir.model.fields,field_description:delivery_shiprocket.field_delivery_carrier__shiprocket_email model:ir.model.fields,field_description:delivery_shiprocket.field_shiprocket_channel__shiprocket_email model:ir.model.fields,field_description:delivery_shiprocket.field_shiprocket_courier__shiprocket_email
+msgid "Shiprocket Email"
+msgstr "Courriel Shiprocket"
+
+#. module: delivery_shiprocket
+#: model:ir.model,name:delivery_shiprocket.model_stock_package_type
+msgid "Stock package type"
+msgstr "Type de colis d'inventaire"

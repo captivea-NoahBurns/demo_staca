@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Canadian work entry and time off types. Only "Work" counts in the basic salary: the
+         other paid types are paid by their own salary rule (cap_ca_pay_code). -->
+    <record id="work_entry_type_attendance" model="hr.work.entry.type">
+        <field name="name">Work</field>
+        <field name="display_code">A</field>
+        <field name="code">002.00</field>
+        <field name="count_as">working_time</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.BASIC')])]"/>
+    </record>
+    <record id="work_entry_type_overtime" model="hr.work.entry.type">
+        <field name="name">Overtime (1.5x)</field>
+        <field name="display_code">OT</field>
+        <field name="code">CAOT150</field>
+        <field name="color" eval="4"/>
+        <field name="amount_rate" eval="1.5"/>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">OT</field>
+        <field name="time_off_selectable" eval="False"/>
+    </record>
+    <record id="work_entry_type_public_holiday" model="hr.work.entry.type">
+        <field name="name">Public Holiday</field>
+        <field name="display_code">PH</field>
+        <field name="code">006.00</field>
+        <field name="color" eval="3"/>
+        <field name="count_as">absence</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">HOL</field>
+        <field name="time_off_selectable" eval="False"/>
+    </record>
+    <record id="work_entry_type_vacation" model="hr.work.entry.type">
+        <field name="name">Vacation</field>
+        <field name="display_code">VAC</field>
+        <field name="code">016.00</field>
+        <field name="color" eval="5"/>
+        <field name="count_as">absence</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">VAC</field>
+        <field name="requires_allocation" eval="True"/>
+        <field name="employee_requests" eval="True"/>
+    </record>
+    <record id="work_entry_type_sick" model="hr.work.entry.type">
+        <field name="name">Sick Leave</field>
+        <field name="display_code">SIC</field>
+        <field name="code">013.00</field>
+        <field name="color" eval="2"/>
+        <field name="count_as">absence</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">SICK</field>
+        <field name="requires_allocation" eval="False"/>
+        <field name="employee_requests" eval="True"/>
+    </record>
+    <record id="work_entry_type_unpaid" model="hr.work.entry.type">
+        <field name="name">Unpaid Leave</field>
+        <field name="display_code">UN</field>
+        <field name="code">158.00</field>
+        <field name="color" eval="6"/>
+        <field name="count_as">absence</field>
+        <field name="amount_rate" eval="0.0"/>
+        <field name="unpaid" eval="True"/>
+        <field name="country_id" ref="base.ca"/>
+        <field name="requires_allocation" eval="False"/>
+        <field name="employee_requests" eval="True"/>
+    </record>
+    <record id="work_entry_type_overtime_banked" model="hr.work.entry.type">
+        <field name="name">Overtime Banked</field>
+        <field name="display_code">OTB</field>
+        <field name="code">CAOTBANK</field>
+        <field name="color" eval="4"/>
+        <field name="amount_rate" eval="0.0"/>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">BANKED</field>
+        <field name="time_off_selectable" eval="False"/>
+    </record>
+    <record id="work_entry_type_hour_bank" model="hr.work.entry.type">
+        <field name="name">Hour Bank</field>
+        <field name="display_code">HB</field>
+        <field name="code">CABANK</field>
+        <field name="color" eval="7"/>
+        <field name="count_as">absence</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_ca_pay_code">BANK</field>
+        <field name="requires_allocation" eval="True"/>
+        <field name="employee_requests" eval="True"/>
+        <field name="request_unit">hour</field>
+        <field name="unit_of_measure">hour</field>
+    </record>
+</odoo>

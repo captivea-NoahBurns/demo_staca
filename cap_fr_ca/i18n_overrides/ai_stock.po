@@ -1,0 +1,33 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_stock)\n"
+
+#. module: ai_stock
+#: model:ir.module.module,shortdesc:base.module_ai_stock
+msgid "AI Stock"
+msgstr "Inventaire IA"
+
+#. module: ai_stock
+#: model:ir.module.module,summary:base.module_ai_stock
+msgid "Augment Stock with AI Agents."
+msgstr "Augmenter l'inventaire avec des agents IA."
+
+#. module: ai_stock
+#: model_terms:ai.prompt.button,prompt:ai_stock.ai_prompt_stock_move
+msgid ""
+"Search the Stock Moves (model_name: stock.move), and find the most common move (the one with the highest count).\n"
+"The result should include the name of the product moved (field_name: product_id), the From location (field_name: location_id), the To location (field_name: location_dest_id),\n"
+"and the forecasted location if any (field_name: forecasted_location_id) of this move, the sum of the quantity moved (field_name: product_qty) and the total number of moves (count).\n"
+"If no forecasted location, don' t add it to the result. Don't mention model_name, field_name or any records ids in the response."
+msgstr ""
+"Recherchez les mouvements d'inventaire (model_name : stock.move) et trouvez le mouvement le plus courant (celui avec le nombre le plus élevé).\n"
+"Le résultat doit inclure le nom du produit déplacé (field_name : product_id), l’emplacement d’origine (field_name : location_id), l’emplacement de destination (field_name : location_dest_id),\n"
+"et l’emplacement prévisionnel, le cas échéant (field_name : forecasted_location_id), de ce mouvement, la somme de la quantité déplacée (field_name : product_qty) et le nombre total de mouvements (count).\n"
+"S’il n’y a pas d’emplacement prévisionnel, ne l’ajoutez pas au résultat. Ne mentionnez pas model_name, field_name ni les ids d’enregistrements dans la réponse."

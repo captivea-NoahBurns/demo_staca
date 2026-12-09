@@ -1,0 +1,59 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_sale_planning)\n"
+
+#. module: pos_sale_planning
+#. odoo-javascript
+#: code:addons/pos_sale_planning/static/src/app/components/planning_slot_selection_popup/planning_slot_selection_popup.xml:0
+msgid "Choose a slot"
+msgstr "Choisir un créneau"
+
+#. module: pos_sale_planning
+#: model:ir.module.module,summary:base.module_pos_sale_planning
+msgid "Link between PoS and Sale Planning."
+msgstr "Liaison entre le PdV et la planification des ventes."
+
+#. module: pos_sale_planning
+#. odoo-javascript
+#: code:addons/pos_sale_planning/static/src/app/components/planning_slot_selection_popup/planning_slot_selection_popup.xml:0
+msgid "No open slot found."
+msgstr "Aucun créneau libre trouvé."
+
+#. module: pos_sale_planning
+#: model:ir.model,name:pos_sale_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de la planification"
+
+#. module: pos_sale_planning
+#: model:ir.model,name:pos_sale_planning.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuration du point de vente"
+
+#. module: pos_sale_planning
+#: model:ir.module.module,shortdesc:base.module_pos_sale_planning
+msgid "Point of Sale Sale Planning"
+msgstr "Planification des ventes du point de vente"
+
+#. module: pos_sale_planning
+#. odoo-javascript
+#: code:addons/pos_sale_planning/static/src/app/components/planning_slot_selection_popup/planning_slot_selection_popup.xml:0
+msgid "Search Slot..."
+msgstr "Rechercher un créneau..."
+
+#. module: pos_sale_planning
+#: model:ir.model.fields,help:pos_sale_planning.field_pos_payment_method__resource_ids
+msgid "The planning resources linked to this payment method. If there are several, the user will be able to choose on the POS which one to use when validating an order with this payment method."
+msgstr "Les ressources de planification liées à ce mode de paiement. S’il y en a plusieurs, l’utilisateur pourra choisir dans le PDV laquelle utiliser lors de la validation d’une commande avec ce mode de paiement."
+
+#. module: pos_sale_planning
+#. odoo-python
+#: code:addons/pos_sale_planning/models/pos_payment_method.py:0
+msgid "Transfer to Room"
+msgstr "Transférer à la chambre"

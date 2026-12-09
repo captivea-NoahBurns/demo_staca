@@ -1,0 +1,51 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module web_gantt)\n"
+
+#. module: web_gantt
+#. odoo-python
+#: code:addons/web_gantt/models/ir_ui_view.py:0
+msgid "Gantt child can only be field or popover, got %s"
+msgstr "L'enfant d'une vue Gantt ne peut être qu'un field ou un popover, reçu : %s"
+
+#. module: web_gantt
+#. odoo-python
+#: code:addons/web_gantt/models/ir_ui_view.py:0
+msgid "Gantt popover can contain only one templates tag"
+msgstr "Le popover d'une vue Gantt ne peut contenir qu'une seule balise templates"
+
+#. module: web_gantt
+#. odoo-python
+#: code:addons/web_gantt/models/ir_ui_view.py:0
+msgid "Gantt popover child can only be field or template, got %s"
+msgstr "L'enfant du popover d'une vue Gantt ne peut être qu'un field ou un template, reçu : %s"
+
+#. module: web_gantt
+#. odoo-python
+#: code:addons/web_gantt/models/ir_ui_view.py:0
+msgid "Gantt view can contain only one popover tag"
+msgstr "La vue Gantt ne peut contenir qu'une seule balise popover"
+
+#. module: web_gantt
+#. odoo-python
+#: code:addons/web_gantt/models/ir_ui_view.py:0
+msgid "Invalid attributes (%(invalid_attributes)s) in gantt popover. Attributes must be in (%(valid_attributes)s)"
+msgstr "Attributs non valides (%(invalid_attributes)s) dans le popover Gantt. Les attributs doivent faire partie de (%(valid_attributes)s)"
+
+#. module: web_gantt
+#. odoo-javascript
+#: code:addons/web_gantt/static/src/gantt_renderer_controls.xml:0
+msgid "Toggle Side Panel"
+msgstr "Afficher/masquer le panneau latéral"
+
+#. module: web_gantt
+#: model:ir.module.module,shortdesc:base.module_web_gantt
+msgid "Web Gantt"
+msgstr "Web Gantt"

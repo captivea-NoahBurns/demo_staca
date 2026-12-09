@@ -1,0 +1,37 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_project)\n"
+
+#. module: website_project
+#: model:website.page,url:website_project.task_submitted_page
+msgid "/your-task-has-been-submitted"
+msgstr "/your-task-has-been-submitted"
+
+#. module: website_project
+#: model:ir.module.module,summary:base.module_website_project
+msgid "Add a task suggestion form to your website"
+msgstr "Ajouter un formulaire de suggestion de tâches à votre site Web"
+
+#. module: website_project
+#. odoo-python
+#: code:addons/website_project/controllers/main.py:0
+msgid "Email"
+msgstr "Courriel"
+
+#. module: website_project
+#. odoo-javascript
+#: code:addons/website_project/static/src/js/website_project_editor.edit.js:0
+msgid "Email Address"
+msgstr "Adresse courriel"
+
+#. module: website_project
+#: model:ir.module.module,shortdesc:base.module_website_project
+msgid "Online Task Submission"
+msgstr "Soumission de tâches en ligne"

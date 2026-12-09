@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_intrastat)\n"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_return.py:0
+msgid "Customers without a VAT number"
+msgstr "Clients sans numéro de taxe"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_report.xml:0
+msgid "Only with VAT numbers"
+msgstr "Seulement avec des numéros de taxe"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_partner_vat model:account.report.column,name:account_intrastat.intrastat_report_column_services_partner_vat
+msgid "Partner VAT"
+msgstr "Taxe du partenaire"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filters.js:0
+msgid "Partners with VAT numbers"
+msgstr "Partenaires avec un numéro de taxe"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_return.py:0
+msgid "The value of goods should be VAT exclusive."
+msgstr "La valeur des biens doit être avant taxes."
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_return.py:0
+msgid "VAT exclusive"
+msgstr "Avant taxes"

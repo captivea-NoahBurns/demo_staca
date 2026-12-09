@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_stock)\n"
+
+#. module: project_stock
+#: model:ir.module.module,summary:base.module_project_stock
+msgid "Link Stock pickings to Project"
+msgstr "Lier les transferts d'inventaire au projet"
+
+#. module: project_stock
+#: model:ir.module.module,shortdesc:base.module_project_stock
+msgid "Project Stock"
+msgstr "Projet - Inventaire"
+
+#. module: project_stock
+#. odoo-python
+#: code:addons/project_stock/models/project_project.py:0 model:ir.embedded.actions,name:project_stock.project_embedded_action_all_pickings model:ir.embedded.actions,name:project_stock.project_embedded_action_all_pickings_dashboard
+msgid "Stock Moves"
+msgstr "Mouvements d'inventaire"

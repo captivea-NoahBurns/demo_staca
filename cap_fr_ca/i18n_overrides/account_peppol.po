@@ -1,0 +1,117 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_peppol)\n"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_move_send_wizard.py:0
+msgid " (no VAT)"
+msgstr " (avant taxes)"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_contact_email
+msgid "Account Peppol Contact Email"
+msgstr "Adresse courriel du contact Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/peppol_registration.py:0
+msgid "Contact email and phone number are required."
+msgstr "Le courriel et le numéro de téléphone sont obligatoires."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.peppol_registration_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/tools/peppol_errors.py:0
+msgid "If you are not subject to VAT, you should not have a VAT number on your company/contacts and your clients should not have one either."
+msgstr "Si vous n’êtes pas assujetti à la taxe, vous ne devriez pas avoir de numéro de taxe sur votre société/vos contacts, et vos clients ne devraient pas en avoir non plus."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/tools/peppol_errors.py:0
+msgid "Invoice lines with Tax Category 'Exempt from VAT' must have a tax rate of 0. You can change this in the Advanced Options of the tax configuration."
+msgstr "Les lignes de facture avec la catégorie de taxe 'Exonéré de taxe' doivent avoir un taux de taxe de 0. Vous pouvez modifier cela dans les options avancées de la configuration de la taxe."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/tools/peppol_errors.py:0
+msgid "Missing Invoiced Item VAT category code. Action Required: Install the module account_edi_ubl_cii_tax_extension."
+msgstr "Code de catégorie taxe de l’article facturé manquant. Action requise : installez le module account_edi_ubl_cii_tax_extension."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/tools/peppol_errors.py:0
+msgid "Missing VAT category code. Action Required: Install the module account_edi_ubl_cii_tax_extension."
+msgstr "Code de catégorie taxe manquant. Action requise : installez le module account_edi_ubl_cii_tax_extension."
+
+#. module: account_peppol
+#: model:mail.template,description:account_peppol.mail_template_peppol_registration
+msgid "Notification email for peppol registration state update"
+msgstr "Courriel de notification pour la mise à jour de l’état d’enregistrement Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Peppol Contact Email"
+msgstr "Courriel contact Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/peppol_registration.py:0
+msgid "Please make sure the Contact email is a valid email address."
+msgstr "Veuillez vous assurer que l'adresse courriel du contact est valide."
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_peppol_registration__contact_email model:ir.model.fields,field_description:account_peppol.field_res_company__account_peppol_contact_email
+msgid "Primary contact email"
+msgstr "Courriel du contact principal"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_peppol_registration__contact_email model:ir.model.fields,help:account_peppol.field_res_company__account_peppol_contact_email
+msgid ""
+"Primary contact email for Peppol connection related communications and notifications.\n"
+"In particular, this email is used by Odoo to reconnect your Peppol account in case of database change."
+msgstr ""
+"Adresse courriel principale pour les communications et notifications liées à la connexion Peppol.\n"
+"En particulier, cette adresse courriel est utilisée par Odoo pour reconnecter votre compte Peppol en cas de changement de base de données."
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_edi_identification
+msgid "The unique id that identifies this user, typically the vat"
+msgstr "L'identifiant unique qui identifie cet utilisateur, habituellement la taxe"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.peppol_registration_form
+msgid "You accept that any fraudulent activity or spam will result in immediate and permanent exclusion from the Peppol network."
+msgstr "Vous acceptez que toute activité frauduleuse ou tout envoi de pourriel entraîne une exclusion immédiate et définitive du réseau Peppol."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/peppol_registration.py:0
+msgid "You are about to register with your VAT number. Make sure you register with your Company Registry (BCE/KBO) first to be compliant with the new regulation."
+msgstr "Vous êtes sur le point de vous enregistrer avec votre numéro de taxe. Assurez-vous de vous enregistrer d’abord auprès de la Banque-Carrefour des Entreprises (BCE/KBO) afin d’être en conformité avec la nouvelle réglementation."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/exceptions.py:0
+msgid "You are not authorized to change the contact email."
+msgstr "Vous n’êtes pas autorisé à modifier l’adresse courriel du contact."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"You registration has been rejected, the reason has been sent to you via email.\n"
+"                            Please contact our support if you need further assistance."
+msgstr ""
+"Votre inscription a été refusée, la raison vous a été envoyée par courriel.\n"
+"                            Veuillez contacter notre support si vous avez besoin d'aide."

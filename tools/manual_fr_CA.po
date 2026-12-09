@@ -1,0 +1,558 @@
+# Hand-reviewed fr_CA strings: they win over tools/build_overrides.py rules.
+# msgctxt = Odoo module (or * for every module); msgid = Odoo's English source.
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+# fr: Avoir proforma annulé
+msgctxt "account"
+msgid "Cancelled Proforma Credit Note"
+msgstr "Note de crédit proforma annulée"
+
+# fr: Si vide, la remise sera directement comptabilisée sur le compte des produits/charges. Si cette option est activée, la remise sur les factures sera réalisé dans des comptes séparés.
+msgctxt "account"
+msgid "If empty, the discount will be discounted directly on the income/expense account. If set, discount on invoices will be realized in separate accounts."
+msgstr "Si vide, le rabais sera directement comptabilisé sur le compte des produits/charges. Si cette option est activée, le rabais sur les factures sera réalisé dans des comptes séparés."
+
+# fr: Assistant de relance des informations manquantes
+msgctxt "account_followup"
+msgid "Followup missing information wizard"
+msgstr "Assistant de rappel des informations manquantes"
+
+# fr: Nous n'avons pas été en mesure de traiter certaines actions de relance automatisées en raison d'informations manquantes sur les partenaires.
+msgctxt "account_followup"
+msgid "We were not able to process some of the automated follow-up actions due to missing information on the partners."
+msgstr "Nous n'avons pas été en mesure de traiter certaines actions de rappel automatisées en raison d'informations manquantes sur les partenaires."
+
+# fr: Vous essayez d'envoyer un e-mail, mais aucun contact de relance n'a d'adresse e-mail définie pour le client '%s'
+msgctxt "account_followup"
+msgid "You are trying to send an Email, but no follow-up contact has any email address set for customer '%s'"
+msgstr "Vous essayez d'envoyer un courriel, mais aucun contact de rappel n'a d'adresse courriel définie pour le client '%s'"
+
+# fr: Le compte sur lequel les paiements d'avoirs inter-sociétés seront compensés
+msgctxt "account_payment_interco"
+msgid "The account where Intercompany credit note payments will be cleared"
+msgstr "Le compte sur lequel les paiements de notes de crédit inter-sociétés seront compensés"
+
+# fr: Pour chaque créance à risque élevé (> 60 jours), vérifiez les points suivants :
+msgctxt "account_reports"
+msgid ""
+"For each high risk receivables (>60 days), verify the following:\n"
+"- Is there documented follow-up?\n"
+"- Has a payment plan been negotiated?\n"
+"- Is a provision recorded if recovery is doubtful?"
+msgstr ""
+"Pour chaque créance à risque élevé (> 60 jours), vérifiez les points suivants :\n"
+"– Un rappel documenté a-t-il été effectué ?\n"
+"– Un plan de paiement a-t-il été négocié ?\n"
+"– Une provision a-t-elle été enregistrée si le recouvrement est incertain ?"
+
+# fr: Responsable de ce type de rendez-vous. Peut modifier le planning, les ressources ou utilisateurs assignés, ainsi que d’autres paramètres.
+msgctxt "appointment"
+msgid ""
+"Manager of this Appointment Type. Can edit schedule, assigned resources or users, and other settings.\n"
+"             In the case of resource appointments, they will be notified on new bookings."
+msgstr ""
+"Responsable de ce type de rendez-vous. Peut modifier la planification, les ressources ou utilisateurs assignés, ainsi que d’autres paramètres.\n"
+"             Dans le cas des rendez-vous avec ressources, il sera notifié des nouvelles réservations."
+
+# fr: Une fiche de paie doit être validée ou payée pour être envoyée à l’employé.
+msgctxt "documents_hr_payroll"
+msgid "A payslip should be validated or paid to be sent to the employee."
+msgstr "Un talon de paie doit être validé ou payé pour être envoyé à l’employé."
+
+# fr: Certaines fiches de paie n’ont pas pu être renvoyées car elles n’ont pas de document associé
+msgctxt "documents_hr_payroll"
+msgid "Some payslips could not be resend as they do not have related document"
+msgstr "Certains talons de paie n’ont pas pu être renvoyés car ils n’ont pas de document associé"
+
+# fr: Accordez des remises, des produits gratuits ou l'expédition gratuite
+msgctxt "helpdesk"
+msgid "Grant discounts, free products or free shipping"
+msgstr "Accordez des rabais, des produits gratuits ou l'expédition gratuite"
+
+# fr: Nombre d'avoirs
+msgctxt "helpdesk_account"
+msgid "Credit Notes Count"
+msgstr "Nombre de notes de crédit"
+
+# fr: Nombre de notes de frais fractionnées
+msgctxt "hr_expense"
+msgid "Number of Split Expenses"
+msgstr "Nombre de comptes de dépenses fractionnés"
+
+# fr: Les notes de frais approuvées suivantes concernent un employé, un montant et un produit similaires à certaines notes de frais de ce rapport. Veuillez vérifier que ce rapport ne contient pas de doublons.
+msgctxt "hr_expense"
+msgid "The following approved expenses have similar employee, amount and product than some expenses of this report. Please verify this report does not contain duplicates."
+msgstr "Les comptes de dépenses approuvés suivants concernent un employé, un montant et un produit similaires à certains comptes de dépenses de ce rapport. Veuillez vérifier que ce rapport ne contient pas de doublons."
+
+# fr: Il existe des notes de frais en brouillon liées à ce produit. La mise à jour du coût du produit modifiera les montants des notes de frais. Assurez-vous qu’il s’agit bien de l’action souhaitée.
+msgctxt "hr_expense"
+msgid "There are draft expenses linked to this product. Updating the product cost will change expense amounts. Make sure it is what you want to do."
+msgstr "Il existe des comptes de dépenses en brouillon liés à ce produit. La mise à jour du coût du produit modifiera les montants des comptes de dépenses. Assurez-vous qu’il s’agit bien de l’action souhaitée."
+
+# fr: Vous ne pouvez pas ajouter de pièce jointe à une note de frais une fois qu'elle a été approuvée.
+msgctxt "hr_expense"
+msgid "You can't add an attachment to an expense once it has been approved."
+msgstr "Vous ne pouvez pas ajouter de pièce jointe à un compte de dépenses une fois qu'il a été approuvé."
+
+# fr: Vous ne pouvez pas supprimer les pièces jointes d'une note de frais une fois qu'elle a été soumise.
+msgctxt "hr_expense"
+msgid "You can't delete attachments from an expense once it has been submitted."
+msgstr "Vous ne pouvez pas supprimer les pièces jointes d'un compte de dépenses une fois qu'il a été soumis."
+
+# fr: Vous ne pouvez pas supprimer une note de frais qui a été créée à partir d’une transaction par carte Stripe.
+msgctxt "hr_expense_stripe"
+msgid "You cannot delete an expense that was created from a Stripe card transaction."
+msgstr "Vous ne pouvez pas supprimer un compte de dépenses qui a été créé à partir d’une transaction par carte Stripe."
+
+# fr: Vous ne pouvez pas soumettre une note de frais qui est réservée. Veuillez attendre que la transaction soit capturée.
+msgctxt "hr_expense_stripe"
+msgid "You cannot submit an expense that is reserved. Please wait for the transaction to be captured."
+msgstr "Vous ne pouvez pas soumettre un compte de dépenses qui est réservé. Veuillez attendre que la transaction soit capturée."
+
+# fr: Votre carte de notes de frais a été annulée
+msgctxt "hr_expense_stripe"
+msgid "Your Expense Card Has Been Canceled"
+msgstr "Votre carte de dépenses a été annulée"
+
+# fr: Votre carte de notes de frais a été expédiée
+msgctxt "hr_expense_stripe"
+msgid "Your Expense Card Has Been Shipped"
+msgstr "Votre carte de dépenses a été expédiée"
+
+# fr: Votre carte de notes de frais a été commandée
+msgctxt "hr_expense_stripe"
+msgid "Your Expense Card has been Ordered"
+msgstr "Votre carte de dépenses a été commandée"
+
+# fr: <span>fiches de paie ont été affectées par cette augmentation de salaire passée et pourraient devoir être corrigées.</span>
+msgctxt "hr_payroll"
+msgid "<span>payslips have been affected by this past salary increase and may need to be corrected.</span>"
+msgstr "<span>talons de paie ont été affectés par cette augmentation de salaire passée et pourraient devoir être corrigés.</span>"
+
+# fr: Nombre de fiches de paie concernées
+msgctxt "hr_payroll"
+msgid "Affected Payslip Count"
+msgstr "Nombre de talons de paie concernés"
+
+# fr: Impossible de marquer la fiche de paie comme payée si elle n'est pas confirmée.
+msgctxt "hr_payroll"
+msgid "Cannot mark payslip as paid if not confirmed."
+msgstr "Impossible de marquer le talon de paie comme payé s'il n'est pas confirmé."
+
+# fr: Définir le moment où les fiches de paie sont imprimées et envoyées aux employés
+msgctxt "hr_payroll"
+msgid "Define when payslips are printed and sent to employees"
+msgstr "Définir le moment où les talons de paie sont imprimés et envoyés aux employés"
+
+# fr: Si cette case est cochée, les fiches de paie seront automatiquement créées et validées lorsque la date de clôture sera atteinte.
+msgctxt "hr_payroll"
+msgid "If checked, the payslips will be automatically created and validated when the closing date is reached."
+msgstr "Si cette case est cochée, les talons de paie seront automatiquement créés et validés lorsque la date de clôture sera atteinte."
+
+# fr: Oups ! Seules les fiches de paie en brouillon ou annulées peuvent être supprimées sans risque de problème. On ne peut pas reprendre l’argent durement gagné de nos employés dévoués !
+msgctxt "hr_payroll"
+msgid "Oops! Only draft and cancelled payslips can be deleted without causing any chaos. We can't take back our dedicated employees' hard-earned cash!"
+msgstr "Oups ! Seuls les talons de paie en brouillon ou annulés peuvent être supprimés sans risque de problème. On ne peut pas reprendre l’argent durement gagné de nos employés dévoués !"
+
+# fr: Nombre de fiches de paie associées
+msgctxt "hr_payroll"
+msgid "Related payslip count"
+msgstr "Nombre de talons de paie associés"
+
+# fr: Les fiches de paie sélectionnées doivent être liées au même lot
+msgctxt "hr_payroll"
+msgid "The selected payslips should be linked to the same batch"
+msgstr "Les talons de paie sélectionnés doivent être liés au même lot"
+
+# fr: Aucune fiche de paie valide (validée et salaire net > 0) pour générer le fichier.
+msgctxt "hr_payroll"
+msgid "There is no valid payslip (validated and net wage > 0) to generate the file."
+msgstr "Aucun talon de paie valide (validé et salaire net > 0) pour générer le fichier."
+
+# fr: Vous ne pouvez pas supprimer un lot de paie contenant des fiches de paie si elles ne sont pas en brouillon ou annulées.
+msgctxt "hr_payroll"
+msgid "You can't delete a pay run with payslips if they are not draft or cancelled."
+msgstr "Vous ne pouvez pas supprimer un lot de paie contenant des talons de paie s'ils ne sont pas en brouillon ou annulés."
+
+# fr: Vous ne pouvez pas valider une fiche de paie liée à une version archivée.
+msgctxt "hr_payroll"
+msgid "You can't validate a payslip linked to an archived version."
+msgstr "Vous ne pouvez pas valider un talon de paie lié à une version archivée."
+
+# fr: Vous ne pouvez pas créer une pièce comptable pour une fiche de paie déjà payée.
+msgctxt "hr_payroll_account"
+msgid "You can't create a journal entry for a paid payslip."
+msgstr "Vous ne pouvez pas créer une pièce comptable pour un talon de paie déjà payé."
+
+# fr: Les fiches de paie de vos employés sont-elles basées sur les présences ?
+msgctxt "hr_payroll_attendance"
+msgid "Are your employees' payslips attendance based?"
+msgstr "Les talons de paie de vos employés sont-ils basés sur les présences ?"
+
+# fr: Seules les notes de frais approuvées et comptabilisées avec remboursement via la fiche de paie peuvent être reportées sur la prochaine fiche de paie.
+msgctxt "hr_payroll_expense"
+msgid "Only approved and posted expenses with payslip reimbursement can be reported in the next payslip."
+msgstr "Seules les comptes de dépenses approuvés et comptabilisés avec remboursement via le talon de paie peuvent être reportés sur le prochain talon de paie."
+
+# fr: Vous ne pouvez pas supprimer une dépense d'une fiche de paie déjà validée.
+msgctxt "hr_payroll_expense"
+msgid ""
+"You cannot remove an expense from a payslip that has already been validated.\n"
+"Expenses can only be removed from draft or canceled payslips."
+msgstr ""
+"Vous ne pouvez pas supprimer une dépense d'un talon de paie déjà validé.\n"
+"Les dépenses peuvent uniquement être supprimées sur des talons de paie provisoires ou annulés."
+
+# fr: <span name="process_text_sms" invisible="mailing_type != 'sms'">SMS sont en cours de traitement.</span>
+msgctxt "mass_mailing_sms"
+msgid "<span name=\"process_text_sms\" invisible=\"mailing_type != 'sms'\">SMS Text Messages are being processed.</span>"
+msgstr "<span name=\"process_text_sms\" invisible=\"mailing_type != 'sms'\">Les textos sont en cours de traitement.</span>"
+
+# fr: <span name="scheduled_text_sms" invisible="mailing_type != 'sms'">SMS sont dans la file d'attente et seront envoyés sous peu.</span>
+msgctxt "mass_mailing_sms"
+msgid "<span name=\"scheduled_text_sms\" invisible=\"mailing_type != 'sms'\">SMS Text Messages are in queue and will be sent soon.</span>"
+msgstr "<span name=\"scheduled_text_sms\" invisible=\"mailing_type != 'sms'\">Les textos sont dans la file d'attente et seront envoyés sous peu.</span>"
+
+# fr: Jusqu'à quelle date les plannings doivent-il être répétés
+msgctxt "planning"
+msgid "Up to which date should the plannings be repeated"
+msgstr "Jusqu'à quelle date les planifications doivent-elles être répétées"
+
+# fr: <strong>Nombre de remises globales</strong> :
+msgctxt "pos_discount"
+msgid "<strong>Number of global discounts</strong>:"
+msgstr "<strong>Nombre de rabais globaux</strong> :"
+
+# fr: Un produit de remise est nécessaire pour utiliser la fonctionnalité de Remise globale. Allez au Point de Vente > Paramètres pour le configurer.
+msgctxt "pos_discount"
+msgid "A discount product is needed to use the Global Discount feature. Go to Point of Sale > Configuration > Settings to set it."
+msgstr "Un produit de rabais est nécessaire pour utiliser la fonctionnalité de Rabais global. Allez au Point de Vente > Paramètres pour le configurer."
+
+# fr: PdV : envoyer la confirmation de commande par SMS
+msgctxt "pos_sms"
+msgid "POS: Sent Order Confirmation via Text"
+msgstr "PdV : envoyer la confirmation de commande par texto"
+
+# fr: , c'est 100% gratuit ! Vous gagnerez du temps en créant de magnifiques devis tout en suivant vos ventes.
+msgctxt "purchase"
+msgid ", it's 100% free! You'll save time creating beautiful quotations and track sales."
+msgstr ", c'est 100% gratuit ! Vous gagnerez du temps en créant de magnifiques soumissions tout en suivant vos ventes."
+
+# fr: Représente la date à laquelle le devis devrait être validé et converti en bon de commande.
+msgctxt "purchase"
+msgid "Depicts the date within which the Quotation should be confirmed and converted into a purchase order."
+msgstr "Représente la date à laquelle la soumission devrait être validée et convertie en bon de commande."
+
+# fr: <span>Avertissement : ce devis contient des produits archivés</span>
+msgctxt "sale"
+msgid "<span>Warning: This quote contains archived product(s)</span>"
+msgstr "<span>Avertissement : cette soumission contient des produits archivés</span>"
+
+# fr: La modification de la société d'un devis existant peut nécessiter des ajustements manuels dans les détails des lignes. Envisagez de mettre à jour les prix.
+msgctxt "sale"
+msgid "Changing the company of an existing quotation might need some manual adjustments in the details of the lines. You might consider updating the prices."
+msgstr "La modification de la société d'une soumission existante peut nécessiter des ajustements manuels dans les détails des lignes. Envisagez de mettre à jour les prix."
+
+# fr: Période par défaut pendant laquelle le devis est valide et peut être accepté par le client. La valeur par défaut peut être modifiée par commande ou par modèle.
+msgctxt "sale"
+msgid "Default period during which the quote is valid and can still be accepted by the customer. The default can be changed per order or template."
+msgstr "Période par défaut pendant laquelle la soumission est valide et peut être acceptée par le client. La valeur par défaut peut être modifiée par commande ou par modèle."
+
+# fr: Une fois le devis confirmé par le client, il devient une commande client. <br>Vous pourrez créer une facture et encaisser le paiement.
+msgctxt "sale"
+msgid "Once the quotation is confirmed by the customer, it becomes a sales order.<br> You will be able to create an invoice and collect the payment."
+msgstr "Une fois la soumission confirmée par le client, elle devient une commande client. <br>Vous pourrez créer une facture et encaisser le paiement."
+
+# fr: Une fois le devis confirmé, il devient une commande client. <br> Vous pourrez créer une facture et encaisser le paiement.
+msgctxt "sale"
+msgid "Once the quotation is confirmed, it becomes a sales order.<br> You will be able to create an invoice and collect the payment."
+msgstr "Une fois la soumission confirmée, elle devient une commande client. <br> Vous pourrez créer une facture et encaisser le paiement."
+
+# fr: À qui ce nouveau devis doit-il être associé ?
+msgctxt "sale_crm"
+msgid "Who should be linked to this new Quotation?"
+msgstr "À qui cette nouvelle soumission doit-elle être associée ?"
+
+# fr: Une meilleure remise globale est déjà appliquée.
+msgctxt "sale_loyalty"
+msgid "A better global discount is already applied."
+msgstr "Un meilleur rabais global est déjà appliqué."
+
+# fr: Utilisez des modèles pour créer des devis professionnels et soignés en quelques minutes.
+msgctxt "sale_management"
+msgid ""
+"Use templates to create polished, professional quotes in minutes.\n"
+"                Send these quotes by email and let your customers sign online.\n"
+"                Use cross-selling and discounts to push and boost your sales."
+msgstr ""
+"Utilisez des modèles pour créer des soumissions professionnelles et soignées en quelques minutes.\n"
+"                Envoyez ces soumissions par courriel et permettez à vos clients de signer en ligne.\n"
+"                Utilisez les ventes croisées et les rabais pour stimuler vos ventes."
+
+# fr: Utilisez des modèles pour créer des devis professionnels et soignés en quelques minutes.
+msgctxt "sale_management_renting"
+msgid ""
+"Use templates to create polished, professional quotes in minutes.\n"
+"                Send these quotes by email and let your customers sign online.\n"
+"                Use cross-selling and discounts to push and boost your sales."
+msgstr ""
+"Utilisez des modèles pour créer des soumissions professionnelles et soignées en quelques minutes.\n"
+"                Envoyez ces soumissions par courriel et permettez à vos clients de signer en ligne.\n"
+"                Utilisez la vente croisée et les rabais pour stimuler vos ventes."
+
+# fr: <span><b>Félicitations</b>, votre premier devis d'abonnement est prêt à être envoyé !
+msgctxt "sale_subscription"
+msgid ""
+"<span><b>Congratulations</b>, your first subscription quotation is ready to be sent!\n"
+"        </span>"
+msgstr ""
+"<span><b>Félicitations</b>, votre première soumission d'abonnement est prête à être envoyée !\n"
+"        </span>"
+
+# fr: Vous ne pouvez pas remettre en brouillon un devis annulé lié à des abonnements facturés. Veuillez créer un nouveau devis.
+msgctxt "sale_subscription"
+msgid "You cannot set to draft a cancelled quotation linked to invoiced subscriptions. Please create a new quotation."
+msgstr "Vous ne pouvez pas remettre en brouillon une soumission annulée liée à des abonnements facturés. Veuillez créer une nouvelle soumission."
+
+# fr: Envoyé (fr_CA.po had the right value; the stale-entry reset lost it)
+msgctxt "sale"
+msgid "Quotation Sent"
+msgstr "Soumission envoyée"
+
+# fr: Notez que la façon la plus simple de créer un avoir est de le faire directement…
+msgctxt "account"
+msgid ""
+"Note that the easiest way to create a credit note is to do it directly\n"
+"                from the customer invoice."
+msgstr ""
+"Notez que la façon la plus simple de créer une note de crédit est de la faire directement\n"
+" à partir de la facture client."
+
+# fr: Notez que la façon la plus simple de créer un avoir fournisseur est de le faire directement…
+msgctxt "account"
+msgid "Note that the easiest way to create a vendor credit note is to do it directly from the vendor bill."
+msgstr "Notez que la façon la plus simple de créer une note de crédit fournisseur est de la faire directement à partir de la facture fournisseur."
+
+# fr: Produits notes de frais
+msgctxt "hr_expense"
+msgid "Expense Products"
+msgstr "Produits de compte de dépenses"
+
+#. fr: Factures issues de notes de frais approuvées mais pas encore comptabilisées
+msgctxt "hr_expense"
+msgid "Invoices from an expense, approved but not posted yet"
+msgstr "Factures issues de comptes de dépenses approuvés mais pas encore comptabilisés"
+
+#. fr: Vous permet de partager le document avec vos clients dans le cadre d’une vente. À partir du devis : le document sera envoyé aux clients et restera acc
+msgctxt "sale"
+msgid ""
+"Allows you to share the document with your customers within a sale.\n"
+"From Quotation: the document will be sent to and accessible by customers at any time.\n"
+"e.g. this option can be useful to share Product description files.\n"
+"On Order Confirmation: the document will be sent to and accessible by customers.\n"
+"e.g. this option can be useful to share User Manual or digital content bought on ecommerce. \n"
+"On Product Page: the document will be accessible by customers on the product page.\n"
+"e.g. this option can be useful to share Product description files."
+msgstr ""
+"Vous permet de partager le document avec vos clients dans le cadre d’une vente.\n"
+"À partir de la soumission : le document sera envoyé aux clients et restera accessible à tout moment.\n"
+"Par exemple, cette option peut être utile pour partager des fichiers de description des produits.\n"
+"À la confirmation de la commande : le document sera envoyé aux clients et leur sera accessible.\n"
+"Par exemple, cette option peut être utile pour partager un manuel d’utilisation ou du contenu numérique acheté sur le commerce électronique. \n"
+"Sur la page du produit : le document sera accessible aux clients sur la page du produit.\n"
+"Par exemple, cette option peut être utile pour partager des fichiers de description des produits."
+
+#. fr: Les fiches de paie des employés seront automatiquement intégrées à l'app Documents.
+msgctxt "documents_hr_payroll"
+msgid ""
+"\n"
+"Employee payslips will be automatically integrated to the Document app.\n"
+msgstr ""
+"\n"
+"Les talons de paie des employés seront automatiquement intégrés à l'app Documents.\n"
+
+#. fr: prédire le produit à partir de la description de la note de frais, sur la base des précédentes
+msgctxt "hr_expense_predict_product"
+msgid "predict the product from the expense description based on old ones"
+msgstr "prédire le produit à partir de la description du compte de dépenses, sur la base des précédents"
+
+#. fr: Note de frais automatiquement remise à l’état de brouillon en raison d’un solde de journal négatif
+msgctxt "hr_expense_stripe"
+msgid "Expense automatically reset to draft due to negative journal balance"
+msgstr "Compte de dépenses automatiquement remis à l’état de brouillon en raison d’un solde de journal négatif"
+
+#. fr: Le litige ne peut être soumis que si les écritures comptables de toutes les notes de frais liées sont comptabilisées.
+msgctxt "hr_expense_stripe"
+msgid "The dispute can only be submitted if the journal entries of all related expenses are posted."
+msgstr "Le litige ne peut être soumis que si les écritures comptables de tous les comptes de dépenses liés sont comptabilisées."
+
+#. fr: Une règle de saisie salariale doit être disponible sur l'employé ou sur la fiche de paie, sinon elle ne pourra jamais recevoir de valeur (règle %(code
+msgctxt "hr_payroll"
+msgid "A Salary Input rule must be available on the employee or on the payslip, otherwise it can never receive a value (rule %(code)s)."
+msgstr "Une règle de saisie salariale doit être disponible sur l'employé ou sur le talon de paie, sinon elle ne pourra jamais recevoir de valeur (règle %(code)s)."
+
+#. fr: Les fiches de paie en brouillon peuvent encore être générées. Tant qu'elles restent en brouillon, elles sont automatiquement mises à jour au fil de vo
+msgctxt "hr_payroll"
+msgid "Draft payslips can still be generated. As long as they are in draft, they will auto-update along your validations."
+msgstr "Les talons de paie en brouillon peuvent encore être générés. Tant qu'ils restent en brouillon, ils sont automatiquement mis à jour au fil de vos validations."
+
+#. fr: Permet d'utiliser cette règle comme entrée de fiche de paie, saisie manuellement sur la fiche de paie ou alimentée par un ajustement salarial de l'emp
+msgctxt "hr_payroll"
+msgid "Let this rule be used as a payslip input, either entered manually on the payslip, or fed by a salary adjustment of the employee. The entered value is available to every rule computation of the structure as inputs['<code>']."
+msgstr "Permet d'utiliser cette règle comme entrée de talon de paie, saisie manuellement sur le talon de paie ou alimentée par un ajustement salarial de l'employé. La valeur saisie est disponible pour chaque calcul de règle de la structure sous la forme inputs['<code>']."
+
+#. fr: La fiche de paie du mois est déjà validée.
+msgctxt "hr_payroll"
+msgid "Payslip for the month is already validated."
+msgstr "Le talon de paie du mois est déjà validé."
+
+#. fr: Cela créera un nouveau lot de paie avec les fiches de paie annulées et corrigées. Voulez-vous vraiment continuer ?
+msgctxt "hr_payroll"
+msgid "This will create a new pay run with reverted and corrected payslips. Are you sure you want to proceed?"
+msgstr "Cela créera un nouveau lot de paie avec les talons de paie annulés et corrigés. Voulez-vous vraiment continuer ?"
+
+#. fr: Vous ne pouvez corriger que les fiches de paie qui ont été payées.
+msgctxt "hr_payroll"
+msgid "You can only correct payslips that have been paid."
+msgstr "Vous ne pouvez corriger que les talons de paie qui ont été payés."
+
+#. fr: Les fiches de paie suivantes sont liées à une écriture comptable comptabilisée. Seul un utilisateur disposant des droits comptables peut les annuler :
+msgctxt "hr_payroll_account"
+msgid ""
+"The following payslips are linked to a posted journal entry, only a user with accounting rights can cancel them:\n"
+"%s"
+msgstr ""
+"Les talons de paie suivants sont liés à une écriture comptable comptabilisée. Seul un utilisateur disposant des droits comptables peut les annuler :\n"
+"%s"
+
+# Swiss VAT number formats: TVA/MWST/IVA are the official Swiss abbreviations
+msgctxt "base"
+msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
+msgstr "CHE-123.456.788 TVA ou CHE-123.456.788 MWST ou CHE-123.456.788 IVA"
+
+# --- Odoo.sh QA, 2026-11-19 ---------------------------------------------------------------
+
+# fr: Rem.%
+msgctxt "*"
+msgid "Disc.%"
+msgstr "Rab. %"
+
+# fr: Reçu de ventes
+msgctxt "account"
+msgid "Sales Receipt"
+msgstr "Reçu de vente"
+
+# fr: Addition (the POS "Invoice" toggle: a France restaurant word, and wrong here)
+msgctxt "point_of_sale"
+msgid "Invoice"
+msgstr "Facture"
+
+# fr: Connexion (res.users login field label)
+msgctxt "mail"
+msgid "Login"
+msgstr "Identifiant"
+
+# fr: Alias Contact Securité
+msgctxt "*"
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+# fr: Dispatcher les tickets en fonction des tags
+msgctxt "helpdesk"
+msgid "Dispatch tickets based on tags"
+msgstr "Répartir les billets selon les étiquettes"
+
+# fr: Canaux live chat
+msgctxt "im_livechat"
+msgid "Live Chat Channels"
+msgstr "Canaux de clavardage en direct"
+
+# fr: Help Center
+msgctxt "helpdesk"
+msgid "Help Center"
+msgstr "Centre d'aide"
+
+# fr: Self-Service
+msgctxt "helpdesk"
+msgid "Self-Service"
+msgstr "Libre-service"
+
+# fr: Import & Export
+msgctxt "base_setup"
+msgid "Import & Export"
+msgstr "Importation et exportation"
+
+# fr: Progressive Web App
+msgctxt "base_setup"
+msgid "Progressive Web App"
+msgstr "Application Web progressive"
+
+# fr: Cash entrant/sortant
+msgctxt "point_of_sale"
+msgid "Cash In / Out"
+msgstr "Entrées/sorties d'espèces"
+
+# fr: Cash entrant/sortant
+msgctxt "point_of_sale"
+msgid "Cash In/Out"
+msgstr "Entrées/sorties d'espèces"
+
+# fr: Cash entrant/sortant de %s a été ignoré.
+msgctxt "point_of_sale"
+msgid "Cash in/out of %s is ignored."
+msgstr "L'entrée/sortie d'espèces de %s a été ignorée."
+
+# fr: Backend
+msgctxt "point_of_sale"
+msgid "Backend"
+msgstr "Interface de gestion"
+
+# fr: Mail échoué
+msgctxt "mail"
+msgid "Fail Mail"
+msgstr "Courriel en échec"
+
+# --- Odoo.sh QA #2, 2026-11-19 ------------------------------------------------------------
+
+# fr: Comptage (POS payment method created at install: "Card" means a bank card)
+msgctxt "point_of_sale"
+msgid "Card"
+msgstr "Carte"
+
+# fr: Point de Vente
+msgctxt "*"
+msgid "Point of Sale"
+msgstr "Point de vente"
+
+# fr: Tracker de liens
+msgctxt "*"
+msgid "Link Tracker"
+msgstr "Suivi des liens"
+
+# fr: Alias de messagerie
+msgctxt "*"
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+# fr: Alias de messagerie
+msgctxt "*"
+msgid "Alias Email"
+msgstr "Courriel de l'alias"
+
+# fr: commandes : (shown after a count, "1 commandes")
+msgctxt "point_of_sale"
+msgid "orders:"
+msgstr "commande(s) :"
+
+# fr: … CSV/KLS/XLSX/ODS
+msgctxt "base_setup"
+msgid "Allow users to import data from CSV/XLS/XLSX/ODS files"
+msgstr "Permettre aux utilisateurs d'importer des fichiers CSV/XLS/XLSX/ODS"
+
+# fr: … s'ils n'ont pas activité une autre méthode …
+msgctxt "auth_totp_mail"
+msgid "Enforce the two-factor authentication by email for employees or for all users (including portal users) if they didn't enable any other two-factor authentication method."
+msgstr "Appliquer l'authentification à deux facteurs par courriel pour les employés ou pour tous les utilisateurs (y compris les utilisateurs du portail) s'ils n'ont pas activé une autre méthode d'authentification à deux facteurs."

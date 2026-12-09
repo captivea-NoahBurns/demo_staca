@@ -1,0 +1,989 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module point_of_sale)\n"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/receipt/pos_order_receipt.py:0 code:addons/point_of_sale/static/src/app/models/pos_order_line.js:0
+msgid " (after discount)"
+msgstr " (après rabais)"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/receipt/pos_order_receipt.py:0 code:addons/point_of_sale/static/src/app/models/pos_order_line.js:0
+msgid " (before discount)"
+msgstr " (avant rabais)"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_orderline_receipt_information
+msgid "% discount off on"
+msgstr "% de rabais sur"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "(%(price_excl)s) + %(amount)s = %(price_recalc)s incl."
+msgstr "(%(price_excl)s) + %(amount)s = %(price_recalc)s Taxes incluses."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "(%(price_excl)s) × %(factor)s = %(price_recalc)s incl."
+msgstr "(%(price_excl)s) × %(factor)s = %(price_recalc)s Taxes incluses."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "(%(price_incl)s) ÷ %(factor)s = %(price_excl)s excl."
+msgstr "(%(price_incl)s) ÷ %(factor)s = %(price_excl)s Avant taxes."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "(%(price_incl)s) − %(amount)s = %(price_excl)s excl."
+msgstr "(%(price_incl)s) − %(amount)s = %(price_excl)s Avant taxes."
+
+#. module: point_of_sale
+#: model:mail.template,body_html:point_of_sale.email_template_pos_receipt
+msgid ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"                    <t t-set=\"client_name\" t-value=\"object.partner_id.name\"></t>\n"
+"                    <t t-set=\"store_name\" t-value=\"object.config_id.name\"></t>\n"
+"                    <t t-set=\"tz\" t-value=\"object.company_id.partner_id.tz\"></t>\n"
+"                    <t t-set=\"lg\" t-value=\"object.partner_id.lang or user.lang\"></t>\n"
+"                    <div>\n"
+"                        <t t-if=\"client_name\">Hello <t t-out=\"client_name\">Client name</t>,</t>\n"
+"                        <t t-else=\"\">Hello,</t>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <div>Thank you for purchasing from <t t-out=\"store_name\">Store name</t>!</div>\n"
+"                    <div>Attached, you will find your receipt for the purchase of <span><t t-out=\"format_datetime(dt=object.date_order, tz=tz, dt_format=&quot;EEEE d MMMM&quot;,                          lang_code=lg) or ''\">date</t> <t t-out=\"format_time(time=object.date_order, tz=tz, time_format='short',                          lang_code=lg)\">time</t>.</span>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <div>With kind regards,</div>\n"
+"                    <br>\n"
+"                    <t t-out=\"store_name\">Store name</t>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"                    <t t-set=\"client_name\" t-value=\"object.partner_id.name\"></t>\n"
+"                    <t t-set=\"store_name\" t-value=\"object.config_id.name\"></t>\n"
+"                    <t t-set=\"tz\" t-value=\"object.company_id.partner_id.tz\"></t>\n"
+"                    <t t-set=\"lg\" t-value=\"object.partner_id.lang or user.lang\"></t>\n"
+"                    <div>\n"
+"                        <t t-if=\"client_name\">Bonjour <t t-out=\"client_name\">Nom du client</t>,</t>\n"
+"                        <t t-else=\"\">Bonjour,</t>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <div>Merci pour votre achat chez <t t-out=\"store_name\">Nom du magasin</t> !</div>\n"
+"                    <div>Vous trouverez ci-joint votre reçu pour l'achat du <span><t t-out=\"format_datetime(dt=object.date_order, tz=tz, dt_format=&quot;EEEE d MMMM&quot;,                          lang_code=lg) or ''\">date</t> à <t t-out=\"format_time(time=object.date_order, tz=tz, time_format='short',                          lang_code=lg)\">heure</t>.</span>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <div>Cordialement,</div>\n"
+"                    <br>\n"
+"                    <t t-out=\"store_name\">Nom du magasin</t>\n"
+"                </div>\n"
+"            "
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_order_receipt_header
+msgid "<span name=\"ticket\">Ticket</span>"
+msgstr "<span name=\"ticket\">Billet</span>"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_config_kanban
+msgid "<span>View</span>"
+msgstr "<span>Vue</span>"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
+msgid "<strong>Amount of discounts</strong>:"
+msgstr "<strong>Montant des rabais</strong> :"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
+msgid "<strong>Number of discounts</strong>:"
+msgstr "<strong>Nombre de rabais</strong> :"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_order.py:0
+msgid "A customer is required on the order to create an invoice."
+msgstr "Un client est requis sur la commande pour créer une facture."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_payment.py:0
+msgid "A customer must be set on the order to pay with a customer account."
+msgstr "Un client doit être défini sur la commande pour payer avec un compte client."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__receipt_footer
+msgid "A short text that will be inserted as a footer in the printed receipt."
+msgstr "Un texte court qui sera inséré comme pied de page dans le reçu de reçu."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__receipt_header
+msgid "A short text that will be inserted as a header in the printed receipt."
+msgstr "Un texte court qui sera inséré comme en-tête dans le reçu de reçu."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__module_pos_sms model:ir.model.fields,help:point_of_sale.field_res_config_settings__pos_module_pos_sms
+msgid "Activate SMS feature for point_of_sale"
+msgstr "Activer la fonctionnalté texto pour point_de_vente"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Adds a button to set a global discount"
+msgstr "Ajoute un bouton pour appliquer un rabais global"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Allow cashiers to set a discount per line"
+msgstr "Permettre aux caissiers d'appliquer un rabais par ligne"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Allow to print receipt before payment"
+msgstr "Permet d'imprimer le reçu avant le paiement"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/cash_move_popup/cash_move_popup.js:0 code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.xml:0 model:ir.model.fields,field_description:point_of_sale.field_pos_make_payment__amount model:ir.model.fields,field_description:point_of_sale.field_pos_payment__amount model:ir.model.fields,field_description:point_of_sale.field_pos_preset__service_fee_amount
+msgid "Amount"
+msgstr "Montant"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/navbar/burger_menu/burger_menu_dialog.xml:0 code:addons/point_of_sale/static/src/app/screens/login_screen/login_screen.js:0
+msgid "Backend"
+msgstr "Interface de gestion"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/product_screen/control_buttons/control_buttons.xml:0
+msgid "Bill"
+msgstr "Addition"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Boost your sales with multiple kinds of programs: Coupons, Promotions, Gift Card, Loyalty. Specific conditions can be set (products, customers, minimum purchase amount, period). Rewards can be discounts (% or amount) or free products."
+msgstr "Boostez vos ventes avec plusieurs types de programmes : Coupons, Promotions, Cartes-cadeaux, Fidélité. Des conditions spécifiques peuvent être fixées (produits, clients, montant minimum d'achat, période). Les récompenses peuvent être des rabais (% ou montant) ou des produits gratuits."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/product_screen/control_buttons/control_buttons.xml:0
+msgid "Break Combo"
+msgstr "Séparer le combo"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_config.py:0
+msgid "Card"
+msgstr "Carte"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/closing_popup/closing_popup.xml:0
+msgid "Cash In / Out"
+msgstr "Entrées/sorties d'espèces"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/navbar/burger_menu/burger_menu_dialog.xml:0 code:addons/point_of_sale/static/src/app/components/popups/closing_popup/closing_popup.xml:0
+msgid "Cash In/Out"
+msgstr "Entrées/sorties d'espèces"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/cash_move_popup/cash_move_popup.js:0
+msgid "Cash in/out of %s is ignored."
+msgstr "L'entrée/sortie d'espèces de %s a été ignorée."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Changes Receipt"
+msgstr "Reçu de modifications"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "Computed tax amount: %(price_excl)s → %(price_recalc)s incl."
+msgstr "Montant de la taxe calculé : %(price_excl)s → %(price_recalc)s Taxes incluses."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "Computed tax amount: %(price_incl)s → %(price_excl)s excl."
+msgstr "Montant de la taxe calculé : %(price_incl)s → %(price_excl)s Avant taxes."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/cash_move_popup/cash_move_popup.xml:0 code:addons/point_of_sale/static/src/app/components/popups/error_dialog/error_dialog.js:0 code:addons/point_of_sale/static/src/app/components/popups/money_details_popup/money_details_popup.xml:0 code:addons/point_of_sale/static/src/app/components/popups/number_popup/number_popup.js:0 code:addons/point_of_sale/static/src/app/components/popups/select_default_payment_method_popup/select_default_payment_method_popup.xml:0 code:addons/point_of_sale/static/src/app/components/popups/select_default_printer_popup/select_default_printer_popup.xml:0 code:addons/point_of_sale/static/src/app/components/tour_selector_popup/tour_selector_popup.xml:0 model_terms:ir.ui.view,arch_db:point_of_sale.view_confirm_action_wizard
+msgid "Confirm"
+msgstr "Confirmer"
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_order_line__product_uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr "Unité de mesure par défaut utilisée pour toutes les opérations d'inventaire."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Details Receipt"
+msgstr "Détails du reçu"
+
+#. module: point_of_sale
+#: model:ir.model,name:point_of_sale.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_pos_form
+msgid "Disc.%"
+msgstr "Rab. %"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__discount
+msgid "Discount (%)"
+msgstr "Rabais (%)"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__notice
+msgid "Discount Notice"
+msgstr "Note de rabais"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_order_receipt
+msgid "Discount:"
+msgstr "Rabais :"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
+msgid "Discounts"
+msgstr "Rabais"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_account_account__display_name model:ir.model.fields,field_description:point_of_sale.field_account_bank_statement__display_name model:ir.model.fields,field_description:point_of_sale.field_account_bank_statement_line__display_name model:ir.model.fields,field_description:point_of_sale.field_account_cash_rounding__display_name model:ir.model.fields,field_description:point_of_sale.field_account_fiscal_position__display_name model:ir.model.fields,field_description:point_of_sale.field_account_journal__display_name model:ir.model.fields,field_description:point_of_sale.field_account_move__display_name model:ir.model.fields,field_description:point_of_sale.field_account_move_line__display_name model:ir.model.fields,field_description:point_of_sale.field_account_payment__display_name model:ir.model.fields,field_description:point_of_sale.field_account_tax__display_name model:ir.model.fields,field_description:point_of_sale.field_account_tax_group__display_name model:ir.model.fields,field_description:point_of_sale.field_barcode_rule__display_name model:ir.model.fields,field_description:point_of_sale.field_decimal_precision__display_name model:ir.model.fields,field_description:point_of_sale.field_digest_digest__display_name model:ir.model.fields,field_description:point_of_sale.field_ir_http__display_name model:ir.model.fields,field_description:point_of_sale.field_ir_sequence__display_name model:ir.model.fields,field_description:point_of_sale.field_ir_ui_view__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_bill__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_bus_mixin__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_category__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_config__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_confirmation_wizard__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_daily_sales_reports_wizard__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_details_wizard__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_load_mixin__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_make_invoice__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_make_payment__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_note__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_order__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_order_receipt__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_payment__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_prep_line__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_prep_order__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_preset__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_price_inclusion_wizard__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_printer__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_session__display_name model:ir.model.fields,field_description:point_of_sale.field_pos_snooze__display_name model:ir.model.fields,field_description:point_of_sale.field_product_attribute__display_name model:ir.model.fields,field_description:point_of_sale.field_product_attribute_custom_value__display_name model:ir.model.fields,field_description:point_of_sale.field_product_category__display_name model:ir.model.fields,field_description:point_of_sale.field_product_combo__display_name model:ir.model.fields,field_description:point_of_sale.field_product_combo_item__display_name model:ir.model.fields,field_description:point_of_sale.field_product_pricelist__display_name model:ir.model.fields,field_description:point_of_sale.field_product_pricelist_item__display_name model:ir.model.fields,field_description:point_of_sale.field_product_product__display_name model:ir.model.fields,field_description:point_of_sale.field_product_tag__display_name model:ir.model.fields,field_description:point_of_sale.field_product_template__display_name model:ir.model.fields,field_description:point_of_sale.field_product_template_attribute_line__display_name model:ir.model.fields,field_description:point_of_sale.field_product_template_attribute_value__display_name model:ir.model.fields,field_description:point_of_sale.field_product_uom__display_name model:ir.model.fields,field_description:point_of_sale.field_report_point_of_sale_report_invoice__display_name model:ir.model.fields,field_description:point_of_sale.field_report_point_of_sale_report_saledetails__display_name model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__display_name model:ir.model.fields,field_description:point_of_sale.field_res_company__display_name model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__display_name model:ir.model.fields,field_description:point_of_sale.field_res_country__display_name model:ir.model.fields,field_description:point_of_sale.field_res_country_state__display_name model:ir.model.fields,field_description:point_of_sale.field_res_currency__display_name model:ir.model.fields,field_description:point_of_sale.field_res_groups__display_name model:ir.model.fields,field_description:point_of_sale.field_res_lang__display_name model:ir.model.fields,field_description:point_of_sale.field_res_partner__display_name model:ir.model.fields,field_description:point_of_sale.field_res_users__display_name model:ir.model.fields,field_description:point_of_sale.field_resource_calendar_attendance__display_name model:ir.model.fields,field_description:point_of_sale.field_uom_uom__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_pos_form
+msgid "Download Receipt"
+msgstr "Télécharger le reçu"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Early Receipt Printing"
+msgstr "Impression anticipée du reçu"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/product_info_banner/product_info_banner.xml:0
+msgid "Free To Use:"
+msgstr "Inventaire disponible :"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_res_company__point_of_sale_ticket_unique_code model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__point_of_sale_ticket_unique_code
+msgid "Generate a code on ticket"
+msgstr "Générer un code sur le billet"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__module_pos_discount model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_module_pos_discount
+msgid "Global Discounts"
+msgstr "Rabais globaux"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "How to manage tax-included prices"
+msgstr "Comment gérer les prix taxes incluses"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_account_account__id model:ir.model.fields,field_description:point_of_sale.field_account_bank_statement__id model:ir.model.fields,field_description:point_of_sale.field_account_bank_statement_line__id model:ir.model.fields,field_description:point_of_sale.field_account_cash_rounding__id model:ir.model.fields,field_description:point_of_sale.field_account_fiscal_position__id model:ir.model.fields,field_description:point_of_sale.field_account_journal__id model:ir.model.fields,field_description:point_of_sale.field_account_move__id model:ir.model.fields,field_description:point_of_sale.field_account_move_line__id model:ir.model.fields,field_description:point_of_sale.field_account_payment__id model:ir.model.fields,field_description:point_of_sale.field_account_tax__id model:ir.model.fields,field_description:point_of_sale.field_account_tax_group__id model:ir.model.fields,field_description:point_of_sale.field_barcode_rule__id model:ir.model.fields,field_description:point_of_sale.field_decimal_precision__id model:ir.model.fields,field_description:point_of_sale.field_digest_digest__id model:ir.model.fields,field_description:point_of_sale.field_ir_http__id model:ir.model.fields,field_description:point_of_sale.field_ir_sequence__id model:ir.model.fields,field_description:point_of_sale.field_ir_ui_view__id model:ir.model.fields,field_description:point_of_sale.field_pos_bill__id model:ir.model.fields,field_description:point_of_sale.field_pos_bus_mixin__id model:ir.model.fields,field_description:point_of_sale.field_pos_category__id model:ir.model.fields,field_description:point_of_sale.field_pos_config__id model:ir.model.fields,field_description:point_of_sale.field_pos_confirmation_wizard__id model:ir.model.fields,field_description:point_of_sale.field_pos_daily_sales_reports_wizard__id model:ir.model.fields,field_description:point_of_sale.field_pos_details_wizard__id model:ir.model.fields,field_description:point_of_sale.field_pos_load_mixin__id model:ir.model.fields,field_description:point_of_sale.field_pos_make_invoice__id model:ir.model.fields,field_description:point_of_sale.field_pos_make_payment__id model:ir.model.fields,field_description:point_of_sale.field_pos_note__id model:ir.model.fields,field_description:point_of_sale.field_pos_order__id model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__id model:ir.model.fields,field_description:point_of_sale.field_pos_order_receipt__id model:ir.model.fields,field_description:point_of_sale.field_pos_payment__id model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__id model:ir.model.fields,field_description:point_of_sale.field_pos_prep_line__id model:ir.model.fields,field_description:point_of_sale.field_pos_prep_order__id model:ir.model.fields,field_description:point_of_sale.field_pos_preset__id model:ir.model.fields,field_description:point_of_sale.field_pos_price_inclusion_wizard__id model:ir.model.fields,field_description:point_of_sale.field_pos_printer__id model:ir.model.fields,field_description:point_of_sale.field_pos_session__id model:ir.model.fields,field_description:point_of_sale.field_pos_snooze__id model:ir.model.fields,field_description:point_of_sale.field_product_attribute__id model:ir.model.fields,field_description:point_of_sale.field_product_attribute_custom_value__id model:ir.model.fields,field_description:point_of_sale.field_product_category__id model:ir.model.fields,field_description:point_of_sale.field_product_combo__id model:ir.model.fields,field_description:point_of_sale.field_product_combo_item__id model:ir.model.fields,field_description:point_of_sale.field_product_pricelist__id model:ir.model.fields,field_description:point_of_sale.field_product_pricelist_item__id model:ir.model.fields,field_description:point_of_sale.field_product_product__id model:ir.model.fields,field_description:point_of_sale.field_product_tag__id model:ir.model.fields,field_description:point_of_sale.field_product_template__id model:ir.model.fields,field_description:point_of_sale.field_product_template_attribute_line__id model:ir.model.fields,field_description:point_of_sale.field_product_template_attribute_value__id model:ir.model.fields,field_description:point_of_sale.field_product_uom__id model:ir.model.fields,field_description:point_of_sale.field_report_point_of_sale_report_invoice__id model:ir.model.fields,field_description:point_of_sale.field_report_point_of_sale_report_saledetails__id model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__id model:ir.model.fields,field_description:point_of_sale.field_res_company__id model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__id model:ir.model.fields,field_description:point_of_sale.field_res_country__id model:ir.model.fields,field_description:point_of_sale.field_res_country_state__id model:ir.model.fields,field_description:point_of_sale.field_res_currency__id model:ir.model.fields,field_description:point_of_sale.field_res_groups__id model:ir.model.fields,field_description:point_of_sale.field_res_lang__id model:ir.model.fields,field_description:point_of_sale.field_res_partner__id model:ir.model.fields,field_description:point_of_sale.field_res_users__id model:ir.model.fields,field_description:point_of_sale.field_resource_calendar_attendance__id model:ir.model.fields,field_description:point_of_sale.field_uom_uom__id
+msgid "ID"
+msgstr "ID"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/product_screen/control_buttons/control_buttons.xml:0
+msgid "Info"
+msgstr "Info"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/payment_screen/payment_screen.xml:0 code:addons/point_of_sale/static/src/app/screens/ticket_screen/invoice_button/invoice_button.js:0 model:ir.model.fields,field_description:point_of_sale.field_pos_order__account_move model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_pos_form
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_res_partner__invoice_emails model:ir.model.fields,field_description:point_of_sale.field_res_users__invoice_emails
+msgid "Invoice Emails"
+msgstr "Courriels de facturation"
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__journal_id model:ir.model.fields,help:point_of_sale.field_pos_order__sale_journal model:ir.model.fields,help:point_of_sale.field_res_config_settings__pos_journal_id
+msgid "Journal used for customer invoices and refunds credit notes. "
+msgstr "Journal utilisé pour les factures clients et les notes de crédit de remboursement. "
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_bill__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_category__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_config__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_confirmation_wizard__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_daily_sales_reports_wizard__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_details_wizard__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_make_invoice__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_make_payment__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_note__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_order__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_payment__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_prep_line__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_prep_order__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_preset__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_price_inclusion_wizard__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_printer__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_session__write_uid model:ir.model.fields,field_description:point_of_sale.field_pos_snooze__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_bill__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_category__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_config__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_confirmation_wizard__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_daily_sales_reports_wizard__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_details_wizard__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_make_invoice__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_make_payment__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_note__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_order__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_payment__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_prep_line__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_prep_order__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_preset__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_price_inclusion_wizard__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_printer__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_session__write_date model:ir.model.fields,field_description:point_of_sale.field_pos_snooze__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__manual_discount model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_manual_discount
+msgid "Line Discounts"
+msgstr "Rabais appliqués à la ligne"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Manage promotion that will grant customers discounts or gifts"
+msgstr "Gérer la promotion qui accordera des rabais ou des cadeaux aux clients"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__mobile
+msgid "Mobile"
+msgstr "Cellulaire"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: point_of_sale
+#: model:ir.module.module,description:base.module_point_of_sale
+msgid ""
+"Odoo Point of Sale\n"
+"-----------------------------\n"
+"\n"
+"Odoo's Point of Sale\n"
+"introduces a super clean interface with no installation required that runs\n"
+"online and offline on modern hardwares.\n"
+"\n"
+"It's full integration with the company inventory and accounting, gives you real\n"
+"time statistics and consolidations amongst all shops without the hassle of\n"
+"integrating several applications.\n"
+"\n"
+"Work with the hardware you already have\n"
+"---------------------------------------\n"
+"\n"
+"### In your web browser\n"
+"\n"
+"Odoo's POS is a web application that can run on any device that can display\n"
+"websites with little to no setup required.\n"
+"\n"
+"### Touchscreen or Keyboard?\n"
+"\n"
+"The Point of Sale works perfectly on any kind of touch enabled device, whether\n"
+"it's multi-touch tablets like an iPad or keyboardless resistive touchscreen\n"
+"terminals.\n"
+"\n"
+"### Scales and Printers\n"
+"\n"
+"Barcode scanners and printers are supported out of the box with no setup\n"
+"required. Scales, cashboxes, and other peripherals can be used with the proxy\n"
+"API.\n"
+"\n"
+"Online and Offline\n"
+"------------------\n"
+"\n"
+"### Odoo's POS stays reliable even if your connection isn't\n"
+"\n"
+"Deploy new stores with just an internet connection: **no installation, no\n"
+"specific hardware required**. It works with any **iPad, Tablet PC, laptop** or\n"
+"industrial POS machine.\n"
+"\n"
+"While an internet connection is required to start the Point of Sale, it will\n"
+"stay operational even after a complete disconnection.\n"
+"\n"
+"\n"
+"A super clean user interface\n"
+"----------------------------\n"
+"\n"
+"### Simple and beautiful\n"
+"\n"
+"Say goodbye to ugly, outdated POS software and enjoy the Odoo web interface\n"
+"designed for modern retailer.\n"
+"\n"
+"### Designed for Productivity\n"
+"\n"
+"Whether it's for a restaurant or a shop, you can activate the multiple orders\n"
+"in parallel to not make your customers wait.\n"
+"\n"
+"### Blazing fast search\n"
+"\n"
+"Scan products, browse through hierarchical categories, or get quick information\n"
+"about products with the blasting fast filter across all your products.\n"
+"\n"
+"Integrated Inventory Management\n"
+"-------------------------------\n"
+"\n"
+"Consolidate all your Sales Teams in real time: stores, ecommerce, sales\n"
+"teams. Get real time control of the inventory and accurate forecasts to manage\n"
+"procurements.\n"
+"\n"
+"A full warehouse management system at your fingertips: get information about\n"
+"products availabilities, trigger procurement requests, etc.\n"
+"\n"
+"Deliver in-store customer services\n"
+"----------------------------------\n"
+"\n"
+"Give your shopper a strong experience by integrating in-store customer\n"
+"services. Handle reparations, track warantees, follow customer claims, plan\n"
+"delivery orders, etc.\n"
+"\n"
+"Invoicing & Accounting Integration\n"
+"----------------------------------\n"
+"\n"
+"Produce customer invoices in just a few clicks. Control sales and cash in real\n"
+"time and use Odoo's powerful reporting to make smarter decisions to improve\n"
+"your store's efficiency.\n"
+"\n"
+"No more hassle of having to integrate softwares: get all your sales and\n"
+"inventory operations automatically posted in your G/L.\n"
+"\n"
+"Unified Data Amongst All Shops\n"
+"------------------------------\n"
+"\n"
+"Get new products, pricing strategies and promotions applied automatically to\n"
+"selected stores. Work on a unified customer base. No complex interface is\n"
+"required to pilot a global strategy amongst all your stores.\n"
+"\n"
+"With Odoo as a backend, you have a system proven to be perfectly suitable for\n"
+"small stores or large multinationals.\n"
+"\n"
+"Know your customers - in store and out\n"
+"--------------------------------------\n"
+"\n"
+"Successful brands integrates all their customer relationship accross all their\n"
+"channels to develop accurate customer profile and communicate with shoppers as\n"
+"they make buying decisions, in store or online.\n"
+"\n"
+"With Odoo, you get a 360° customer view, including cross-channel sales,\n"
+"interaction history, profiles, and more.\n"
+"\n"
+msgstr ""
+"Point de Vente Odoo\n"
+"-----------------------------\n"
+"\n"
+"Le Point de Vente d'Odoo\n"
+"propose une interface épurée, sans installation nécessaire, qui fonctionne\n"
+"en ligne et hors ligne sur du matériel moderne.\n"
+"\n"
+"Son intégration complète à l'Inventaire et à la Comptabilité de l'entreprise vous permet d'obtenir des statistiques\n"
+"en temps réel et de consolider les données de toutes vos boutiques sans avoir à\n"
+"intégrer plusieurs applications.\n"
+"\n"
+"Travaillez avec votre matériel existant\n"
+"---------------------------------------\n"
+"\n"
+"### Dans votre navigateur web\n"
+"\n"
+"Le Point de Vente d'Odoo est une application web qui fonctionne sur tout appareil capable d'afficher\n"
+"des sites web, avec peu ou pas de configuration nécessaire.\n"
+"\n"
+"### Écran tactile ou clavier ?\n"
+"\n"
+"Le Point de Vente fonctionne parfaitement sur tout type d'appareil tactile, qu'il s'agisse\n"
+"de tablettes multipoints comme l'iPad ou de terminaux à écran tactile résistif\n"
+"sans clavier.\n"
+"\n"
+"### Balances et imprimantes\n"
+"\n"
+"Les lecteurs de codes-barres et les imprimantes sont pris en charge nativement, sans configuration\n"
+"nécessaire. Les balances, les tiroirs-caisses et les autres périphériques peuvent être utilisés avec l'API\n"
+"proxy.\n"
+"\n"
+"En ligne et hors ligne\n"
+"------------------\n"
+"\n"
+"### Le Point de Vente d'Odoo reste fiable même lorsque votre connexion ne l'est pas\n"
+"\n"
+"Déployez de nouvelles boutiques avec une simple connexion Internet : \\*\\*aucune installation, aucun\n"
+"matériel spécifique nécessaire\\*\\*. Il fonctionne avec n'importe quel \\*\\*iPad, tablette PC, ordinateur portable\\*\\* ou\n"
+"terminal de Point de Vente industriel.\n"
+"\n"
+"Même si une connexion Internet est nécessaire pour démarrer le Point de Vente, celui-ci\n"
+"reste opérationnel même après une déconnexion complète.\n"
+"\n"
+"\n"
+"Une interface utilisateur épurée\n"
+"----------------------------\n"
+"\n"
+"### Simple et élégante\n"
+"\n"
+"Dites adieu aux logiciels de Point de Vente dépassés et peu esthétiques et profitez de l'interface web Odoo\n"
+"conçue pour les commerçants modernes.\n"
+"\n"
+"### Conçue pour la productivité\n"
+"\n"
+"Que ce soit pour un restaurant ou une boutique, vous pouvez activer plusieurs commandes\n"
+"en parallèle pour éviter de faire attendre vos clients.\n"
+"\n"
+"### Une recherche ultrarapide\n"
+"\n"
+"Scannez les produits, parcourez les catégories hiérarchisées ou obtenez rapidement des informations\n"
+"sur les produits grâce au filtre ultrarapide qui couvre l'ensemble de vos produits.\n"
+"\n"
+"Gestion intégrée des inventaires\n"
+"-------------------------------\n"
+"\n"
+"Centralisez toutes vos équipes de vente en temps réel : boutiques, commerce électronique, équipes\n"
+"commerciales. Contrôlez les inventaires en temps réel et obtenez des prévisions précises pour gérer\n"
+"les approvisionnements.\n"
+"\n"
+"Un système complet de gestion d'entrepôt à portée de main : consultez les informations sur\n"
+"la disponibilité des produits, déclenchez des demandes d'approvisionnement, etc.\n"
+"\n"
+"Proposez des services clients en boutique\n"
+"----------------------------------\n"
+"\n"
+"Offrez une expérience de qualité à vos clients en intégrant des services\n"
+"en boutique. Gérez les réparations, suivez les garanties, traitez les réclamations des clients, planifiez\n"
+"les bons de livraison, etc.\n"
+"\n"
+"Intégration à la Facturation & Comptabilité\n"
+"----------------------------------\n"
+"\n"
+"Émettez des factures clients en quelques clics. Suivez les ventes et la trésorerie en temps\n"
+"réel et utilisez les puissants outils de reporting d'Odoo pour prendre de meilleures décisions et améliorer\n"
+"l'efficacité de votre boutique.\n"
+"\n"
+"Plus besoin d'intégrer différents logiciels : toutes vos opérations de vente et\n"
+"d'inventaire sont automatiquement enregistrées dans votre grand livre comptable.\n"
+"\n"
+"Des données unifiées entre toutes les boutiques\n"
+"------------------------------\n"
+"\n"
+"Appliquez automatiquement de nouveaux produits, des stratégies tarifaires et des promotions aux\n"
+"boutiques sélectionnées. Travaillez avec une base clients unifiée. Aucune interface complexe n'est\n"
+"nécessaire pour piloter une stratégie globale dans toutes vos boutiques.\n"
+"\n"
+"Avec Odoo comme système de gestion, vous disposez d'une solution parfaitement adaptée aux\n"
+"petites boutiques comme aux grandes multinationales.\n"
+"\n"
+"Connaissez vos clients, en boutique et ailleurs\n"
+"--------------------------------------\n"
+"\n"
+"Les marques qui réussissent centralisent leurs relations clients sur tous leurs\n"
+"canaux afin de créer des profils clients précis et de communiquer avec les acheteurs\n"
+"lorsqu'ils prennent leurs décisions d'achat, en boutique ou en ligne.\n"
+"\n"
+"Avec Odoo, bénéficiez d'une vue à 360° de vos clients, comprenant les ventes multicanales,\n"
+"l'historique des interactions, les profils et bien plus encore.\n"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/backend/lna_checklist/lna_checklist.xml:0
+msgid "Open your POS and try to print a ticket"
+msgstr "Ouvrez votre Point de Vente et essayez d’imprimer un billet"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Order Receipt"
+msgstr "Reçu de commande"
+
+#. module: point_of_sale
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_preset__service_fee_based_on__post_discount
+msgid "Order total after discount(s)"
+msgstr "Total de la commande après rabais(s)"
+
+#. module: point_of_sale
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_preset__service_fee_based_on__pre_discount
+msgid "Order total before discount(s)"
+msgstr "Total de la commande avant rabais(s)"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_session.py:0 code:addons/point_of_sale/static/src/app/components/navbar/navbar.xml:0 model:ir.actions.act_window,name:point_of_sale.action_pos_order_filtered model:ir.actions.act_window,name:point_of_sale.action_pos_pos_form model:ir.actions.act_window,name:point_of_sale.action_pos_sale_graph model:ir.model.fields,field_description:point_of_sale.field_pos_session__order_ids model:ir.ui.menu,name:point_of_sale.menu_point_of_sale model:ir.ui.menu,name:point_of_sale.menu_point_ofsale model:ir.ui.menu,name:point_of_sale.menu_report_pos_order_all model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_config_kanban model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_form
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/models/account_journal.py:0 code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0 model:ir.actions.act_window,name:point_of_sale.action_pos_config_kanban model:ir.model.fields,field_description:point_of_sale.field_pos_config__name model:ir.model.fields,field_description:point_of_sale.field_pos_order__config_id model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__config_ids model:ir.model.fields,field_description:point_of_sale.field_pos_printer__pos_config_ids model:ir.model.fields,field_description:point_of_sale.field_pos_session__config_id model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__config_id model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_config_id model:ir.model.fields.selection,name:point_of_sale.selection__pos_order__source__pos model:ir.module.module,shortdesc:base.module_point_of_sale model:ir.ui.menu,name:point_of_sale.menu_point_root model:res.groups.privilege,name:point_of_sale.res_groups_privilege_point_of_sale model_terms:ir.ui.view,arch_db:point_of_sale.digest_digest_view_form model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_search model_terms:ir.ui.view,arch_db:point_of_sale.product_tag_form_view_inherit_point_of_sale model_terms:ir.ui.view,arch_db:point_of_sale.product_template_form_view model_terms:ir.ui.view,arch_db:point_of_sale.product_template_search_view_pos model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_order_filter model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_search model_terms:ir.ui.view,arch_db:point_of_sale.view_report_pos_order_search
+msgid "Point of Sale"
+msgstr "Point de vente"
+
+#. module: point_of_sale
+#: model:ir.model,name:point_of_sale.model_pos_order_receipt
+msgid "Point of Sale Order Receipt Generator"
+msgstr "Générateur de reçu de commande du point de vente"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_order.py:0
+msgid "Price discount from %(list_price)s to %(price_unit)s"
+msgstr "Rabais sur le prix de %(list_price)s à %(price_unit)s"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Price excl. Tax:"
+msgstr "Prix avant taxes :"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Price incl. Tax:"
+msgstr "Prix taxes incluses :"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print cash move receipt"
+msgstr "Imprimer le reçu du mouvement de caisse"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print cash receipt"
+msgstr "Imprimer le reçu espèces"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print changes receipt"
+msgstr "Imprimer reçu de modifications"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print details receipt"
+msgstr "Imprimer le reçu détaillé"
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__basic_receipt model:ir.model.fields,help:point_of_sale.field_res_config_settings__pos_basic_receipt model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Print gift ticket without prices. Can be used for gifts."
+msgstr "Imprimer un billet cadeau sans les prix. Peut être utilisé pour les cadeaux."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_printer__is_split_per_product
+msgid "Print one ticket for each product instead of one ticket grouping all products of the order."
+msgstr "Imprimer un billet par produit au lieu d'un seul billet regroupant tous les produits de la commande."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print order receipt"
+msgstr "Imprimer le reçu de commande"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Print tip receipt"
+msgstr "Imprimer le reçu de pourboire"
+
+#. module: point_of_sale
+#: model_terms:ir.actions.act_window,help:point_of_sale.action_pos_printer_form
+msgid ""
+"Printers are typically used by restaurants and bars to print the\n"
+"            orders at the kitchen/bar, the bills or the receipts for the customers."
+msgstr "Les imprimantes sont généralement utilisées par les restaurants et les bars pour imprimer les commandes en cuisine/au bar, les additions ou les reçus pour les clients."
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_order_receipt_header
+msgid "Pro forma receipt"
+msgstr "Reçu pro forma"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Promotions, Coupons, Gift Card & Loyalty Program"
+msgstr "Promotions, coupons, cartes-cadeaux & programmes de fidélité"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/ticket_screen/ticket_screen.xml:0 model:ir.model.fields.selection,name:point_of_sale.selection__pos_printer__use_type__receipt
+msgid "Receipt"
+msgstr "Reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_res_company__receipt_address model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__custom_address_placeholder
+msgid "Receipt Address"
+msgstr "Adresse du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__receipt_address
+msgid "Receipt address"
+msgstr "Adresse du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__email
+msgid "Receipt email"
+msgstr "Courriel du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__logo
+msgid "Receipt logo"
+msgstr "Logo du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__phone
+msgid "Receipt phone"
+msgstr "Téléphone du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__website
+msgid "Receipt website"
+msgstr "Site web du reçu"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__message_has_sms_error model:ir.model.fields,field_description:point_of_sale.field_pos_session__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__module_pos_sms model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_module_pos_sms
+msgid "SMS Enabled"
+msgstr "Texto activé"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_form
+msgid "Select a journal"
+msgstr "Sélectionner un journal"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/select_default_payment_method_popup/select_default_payment_method_popup.xml:0
+msgid "Select your default payment method"
+msgstr "Sélectionnez votre mode de paiement par défaut"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_order.py:0 model:ir.actions.server,name:point_of_sale.model_pos_order_send_mail
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Send Text receipt Using sms"
+msgstr "Envoyer un reçu par texto"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "Set multiple prices per product, automated discounts, etc."
+msgstr "Un produit peut avoir plusieurs prix, rabais automatiques, etc."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/loader/loader.js:0
+msgid "Still loading, thank you for your patience…"
+msgstr "Chargement en cours, merci de votre patience…"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/backend/pos_kanban_view/pos_kanban_view.js:0
+msgid "Stock, product configurator, replenishment, discounts"
+msgstr "Inventaire, configurateur de produits, réapprovisionnement, rabais"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__price_subtotal_excl
+msgid "Subtotal w/o Tax"
+msgstr "Sous-total avant taxes"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__price_sub_total
+msgid "Subtotal w/o discount"
+msgstr "Sous-total hors rabais"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/screens/product_screen/control_buttons/control_buttons.xml:0 model:ir.model,name:point_of_sale.model_account_tax model_terms:ir.ui.view,arch_db:point_of_sale.pos_order_receipt
+msgid "Tax"
+msgstr "Taxe"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__price_subtotal
+msgid "Tax Excl."
+msgstr "Avant taxes"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_price_inclusion_wizard_form
+msgid "Tax Excluded"
+msgstr "Avant taxes"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/receipt/pos_order_receipt.py:0
+msgid "Tax ID"
+msgstr "Numéro de taxe"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__price_subtotal_incl
+msgid "Tax Incl."
+msgstr "Taxes incluses"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_price_inclusion_wizard_form
+msgid "Tax Included"
+msgstr "Taxes incluses"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "Tax excluded:"
+msgstr "Avant taxes :"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/wizard/pos_price_inclusion_wizard.py:0
+msgid "Tax included:"
+msgstr "Taxes incluses :"
+
+#. module: point_of_sale
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_config__iface_tax_included__subtotal
+msgid "Tax-Excluded Price"
+msgstr "Prix avant taxes"
+
+#. module: point_of_sale
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_config__iface_tax_included__total
+msgid "Tax-Included Price"
+msgstr "Montant taxes incluses"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/controllers/main.py:0
+msgid "The Ticket Number should be at least 12 characters long."
+msgstr "Le numéro de billet doit comporter au moins 12 caractères."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_order.py:0
+msgid "The mail template with xmlid %s has been deleted."
+msgstr "Le modèle de courriel avec xmlid %s a été supprimé."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_order.py:0
+msgid "The order was validated with a total of %(paid)s, but its lines now amount to %(total)s because they were changed on another device. The order stays open until the difference is settled."
+msgstr "La commande a été validée pour un total de %(paid)s, mais ses lignes totalisent maintenant %(total)s, car elles ont été modifiées sur un autre appareil. La commande reste ouverte jusqu'à ce que la différence soit réglée."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_payment_method.py:0
+msgid ""
+"The payment method %(payment_method)s has no outstanding account, its payments cannot be posted.\n"
+"Set an outstanding account on it."
+msgstr ""
+"Le mode de paiement %(payment_method)s n'a pas de compte d'attente ; ses paiements ne peuvent pas être comptabilisés.\n"
+"Définissez un compte d'attente sur ce mode."
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/select_default_payment_method_popup/select_default_payment_method_popup.xml:0
+msgid "The payment method you choose will be linked to your device. You can change it later from the menu on top right."
+msgstr "Le mode de paiement choisi sera lié à votre appareil. Vous pourrez le modifier plus tard à partir du menu en haut à droite."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__fiscal_position_ids
+msgid "This is useful for restaurants with onsite and take-away services that imply specific tax rates."
+msgstr "Ceci est utile pour les restaurants qui proposent des services sur place et à emporter, qui impliquant des taux de taxe spécifiques."
+
+#. module: point_of_sale
+#: model:ir.model.fields,help:point_of_sale.field_pos_config__tip_product_id model:ir.model.fields,help:point_of_sale.field_res_config_settings__pos_tip_product_id model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid "This product is used as reference on customer receipts."
+msgstr "Ce produit est utilisé comme référence sur les reçus des clients."
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__ticket_code
+msgid "Ticket Code"
+msgstr "Code du billet"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_request_with_code
+msgid "Ticket Nr"
+msgstr "Billet n°"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0 model_terms:ir.ui.view,arch_db:point_of_sale.pos_tip_receipt
+msgid "Tip Receipt"
+msgstr "Reçu de pourboire"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__total_discount
+msgid "Total Discount"
+msgstr "Rabais total"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Total Price excl. Tax:"
+msgstr "Prix total avant taxes :"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Total Price incl. Tax:"
+msgstr "Prix total taxes incluses :"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_order_receipt_header
+msgid "VAT"
+msgstr "Taxe"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
+msgid "VAT:"
+msgstr "Taxe :"
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/models/pos_config.py:0
+msgid "You need a loss and profit account on your cash journal."
+msgstr "Vous devez avoir un état des résultats sur votre journal de caisse."
+
+#. module: point_of_sale
+#. odoo-python
+#: code:addons/point_of_sale/controllers/main.py:0
+msgid "by Email"
+msgstr "par courriel"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/orderline/orderline.xml:0
+msgid "discount off on"
+msgstr "rabais sur"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/customer_display/customer_display.xml:0
+msgid "discount on"
+msgstr "rabais sur"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_pos_form
+msgid "email"
+msgstr "courriel"
+
+#. module: point_of_sale
+#: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_custom_email
+msgid "email placeholder"
+msgstr "placeholder courriel"
+
+#. module: point_of_sale
+#. odoo-javascript
+#: code:addons/point_of_sale/static/src/app/components/popups/closing_popup/closing_popup.xml:0
+msgid "orders:"
+msgstr "commande(s) :"

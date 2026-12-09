@@ -1,0 +1,75 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_online_synchronization)\n"
+
+#. module: account_online_synchronization
+#. odoo-python
+#: code:addons/account_online_synchronization/models/account_online.py:0
+msgid ""
+"\n"
+"\n"
+"If you've already opened a ticket for this issue, don't report it again: a support agent will contact you shortly."
+msgstr ""
+"\n"
+"\n"
+"Si vous avez déjà créé un billet pour ce problème, ne le signalez pas à nouveau : un agent d'assistance vous contactera sous peu."
+
+#. module: account_online_synchronization
+#: model:mail.template,body_html:account_online_synchronization.email_template_sync_reminder
+msgid ""
+"<div style=\"font-size: 14px;\">\n"
+"                    <t t-set=\"base_url\" t-value=\"object.get_base_url()\"></t>\n"
+"                    <p>\n"
+"                        Dear <t t-out=\"object.bank_account_id.holder_name or ''\">Marc Demo</t>,<br><br>\n"
+"                        The connection between <b><a t-att-href=\"base_url\" t-out=\"base_url or ''\">https://yourcompany.odoo.com</a></b>\n"
+"                        and <t t-out=\"object.account_online_link_id.name or ''\">Belfius</t>\n"
+"                        <t t-if=\"not object.expiring_synchronization_due_day\">expired.</t>\n"
+"                        <t t-else=\"\">expires in <t t-out=\"object.expiring_synchronization_due_day or ''\">10</t> days.</t>\n"
+"                    </p>\n"
+"                    <p>Renew your consent to keep using bank synchronization seamlessly with Odoo.</p>\n"
+"                    <t t-set=\"renew_concent_url\" t-value=\"base_url + '/renew_consent/%s?access_token=%s' % (object.id, object.access_token)\"></t>\n"
+"                    <div style=\"margin:16px auto; text-align:center\">\n"
+"                        <a t-att-href=\"renew_concent_url\" t-attf-style=\"padding: 8px 16px 8px 16px; border-radius: 3px; background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-align:center; text-decoration:none; color: {{object.company_id.email_primary_color or '#FFFFFF'}};\">\n"
+"                            Renew Consent\n"
+"                        </a>\n"
+"                    </div>\n"
+"                    <p>This is an automated email sent by Odoo Accounting to remind you before a bank sync consent expiration.</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div style=\"font-size: 14px;\">\n"
+"                    <t t-set=\"base_url\" t-value=\"object.get_base_url()\"></t>\n"
+"                    <p>\n"
+"                        Bonjour <t t-out=\"object.bank_account_id.holder_name or ''\">Marc Demo</t>,<br><br>\n"
+"                        La connexion entre <b><a t-att-href=\"base_url\" t-out=\"base_url or ''\">https://yourcompany.odoo.com</a></b>\n"
+"                        et <t t-out=\"object.account_online_link_id.name or ''\">Belfius</t>\n"
+"                        <t t-if=\"not object.expiring_synchronization_due_day\">a expiré.</t>\n"
+"                        <t t-else=\"\">expire dans <t t-out=\"object.expiring_synchronization_due_day or ''\">10</t> jours.</t>\n"
+"                    </p>\n"
+"                    <p>Renouvelez votre consentement pour continuer à utiliser la synchronisation bancaire avec Odoo sans interruption.</p>\n"
+"                    <t t-set=\"renew_concent_url\" t-value=\"base_url + '/renew_consent/%s?access_token=%s' % (object.id, object.access_token)\"></t>\n"
+"                    <div style=\"margin:16px auto; text-align:center\">\n"
+"                        <a t-att-href=\"renew_concent_url\" t-attf-style=\"padding: 8px 16px 8px 16px; border-radius: 3px; background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-align:center; text-decoration:none; color: {{object.company_id.email_primary_color or '#FFFFFF'}};\">\n"
+"                            Renouveler le consentement\n"
+"                        </a>\n"
+"                    </div>\n"
+"                    <p>Ce courriel automatique est envoyé par Odoo Comptabilité pour vous rappeler l'expiration prochaine de votre consentement à la synchronisation bancaire.</p>\n"
+"                </div>\n"
+"            "
+
+#. module: account_online_synchronization
+#: model:ir.model.fields,help:account_online_synchronization.field_account_journal__renewal_contact_email model:ir.model.fields,help:account_online_synchronization.field_account_online_link__renewal_contact_email
+msgid "Comma separated list of email addresses to send consent renewal notifications 15, 3 and 1 days before expiry"
+msgstr "Liste d'adresses courriel séparées par des virgules pour envoyer des notifications de renouvellement du consentement 15, 3 et 1 jour avant l'expiration"
+
+#. module: account_online_synchronization
+#: model:ir.model.fields,field_description:account_online_synchronization.field_account_online_link__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"

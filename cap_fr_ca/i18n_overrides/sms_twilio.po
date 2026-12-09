@@ -1,0 +1,80 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sms_twilio)\n"
+
+#. module: sms_twilio
+#: model:ir.model,name:sms_twilio.model_sms_tracker
+msgid "Link SMS to mailing/sms tracking models"
+msgstr "Lier le texto aux modèles de suivi envoi massif/texto"
+
+#. module: sms_twilio
+#. odoo-python
+#: code:addons/sms_twilio/models/res_company.py:0 code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
+msgid "Manage Twilio SMS"
+msgstr "Gérer les textos Twilio"
+
+#. module: sms_twilio
+#: model:ir.model,name:sms_twilio.model_sms_sms
+msgid "Outgoing SMS"
+msgstr "Texto sortant"
+
+#. module: sms_twilio
+#. odoo-python
+#: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
+msgid "Please set the number to which you want to send a test SMS."
+msgstr "Veuillez définir le numéro auquel vous souhaitez envoyer un texto de test."
+
+#. module: sms_twilio
+#: model:ir.model.fields,field_description:sms_twilio.field_res_company__sms_provider model:ir.model.fields,field_description:sms_twilio.field_res_config_settings__sms_provider model:ir.model.fields,field_description:sms_twilio.field_sms_twilio_account_manage__sms_provider
+msgid "SMS Provider"
+msgstr "Prestataire texto"
+
+#. module: sms_twilio
+#: model:ir.model,name:sms_twilio.model_sms_twilio_account_manage
+msgid "SMS Twilio Connection Wizard"
+msgstr "Assistant de connexion texto Twilio"
+
+#. module: sms_twilio
+#: model:ir.model,name:sms_twilio.model_sms_composer
+msgid "Send SMS Wizard"
+msgstr "Assistant d'envoi de texto"
+
+#. module: sms_twilio
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
+msgid "Send test SMS"
+msgstr "Envoyer texto de test"
+
+#. module: sms_twilio
+#. odoo-python
+#: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
+msgid "The SMS has been sent from %s"
+msgstr "Le texto a été envoyé depuis %s"
+
+#. module: sms_twilio
+#. odoo-python
+#: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
+msgid "This is a test SMS from Odoo"
+msgstr "Ceci est un texto de test d'Odoo"
+
+#. module: sms_twilio
+#. odoo-python
+#: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0 model:ir.module.module,shortdesc:base.module_sms_twilio
+msgid "Twilio SMS"
+msgstr "Texto Twilio"
+
+#. module: sms_twilio
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
+msgid "Twilio SMS Manage Connection"
+msgstr "Gestion de la connexion texto Twilio"
+
+#. module: sms_twilio
+#: model:ir.model.fields,field_description:sms_twilio.field_sms_sms__sms_twilio_sid model:ir.model.fields,field_description:sms_twilio.field_sms_tracker__sms_twilio_sid
+msgid "Twilio SMS SID"
+msgstr "SID texto Twilio"

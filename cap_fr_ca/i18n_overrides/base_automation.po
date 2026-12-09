@@ -1,0 +1,98 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module base_automation)\n"
+
+#. module: base_automation
+#: model:ir.module.module,description:base.module_base_automation
+msgid ""
+"\n"
+"This module allows to implement automation rules for any object.\n"
+"================================================================\n"
+"\n"
+"Use automation rules to automatically trigger actions for various screens.\n"
+"\n"
+"**Example:** A lead created by a specific user may be automatically set to a specific\n"
+"Sales Team, or an opportunity which still has status pending after 14 days might\n"
+"trigger an automatic reminder email.\n"
+msgstr ""
+"\n"
+"Ce module permet d’implémenter des règles d’automatisation pour n’importe quel objet.\n"
+"================================================================\n"
+"\n"
+"Utilisez les règles d’automatisation pour déclencher automatiquement des actions sur différents écrans.\n"
+"\n"
+"**Exemple :** Une piste créée par un utilisateur spécifique peut être automatiquement définie sur une équipe\n"
+"commerciale spécifique, ou une opportunité dont le statut est toujours en attente après 14 jours peut\n"
+"déclencher un courriel de rappel automatique.\n"
+
+#. module: base_automation
+#: model:ir.model.fields,field_description:base_automation.field_base_automation__display_name model:ir.model.fields,field_description:base_automation.field_ir_actions_server__display_name model:ir.model.fields,field_description:base_automation.field_ir_cron__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: base_automation
+#. odoo-javascript
+#: code:addons/base_automation/static/src/base_automation_trigger_selection_field.js:0
+msgid "Email Events"
+msgstr "Courriel Evénéments"
+
+#. module: base_automation
+#. odoo-python
+#: code:addons/base_automation/models/base_automation.py:0
+msgid "Email, follower or activity action types cannot be used when deleting records, as there are no more records to apply these changes to!"
+msgstr "Les types d'action courriel, abonné ou activité ne peuvent pas être utilisés lors de la suppression d'enregistrements, car il n'y a plus d'enregistrements sur lesquels appliquer ces changements !"
+
+#. module: base_automation
+#: model:ir.model.fields,field_description:base_automation.field_base_automation__id model:ir.model.fields,field_description:base_automation.field_ir_actions_server__id model:ir.model.fields,field_description:base_automation.field_ir_cron__id
+msgid "ID"
+msgstr "ID"
+
+#. module: base_automation
+#: model:ir.model.fields,field_description:base_automation.field_base_automation__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: base_automation
+#: model:ir.model.fields,field_description:base_automation.field_base_automation__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: base_automation
+#. odoo-python
+#: code:addons/base_automation/models/base_automation.py:0
+msgid "Mail event can not be configured on model %s. Only models with discussion feature can be used."
+msgstr "Courriel événement ne peut pas être configuré sur le modèle %s. Seuls les modèles dotés de la fonction de discussion peuvent être utilisés."
+
+#. module: base_automation
+#: model:ir.model.fields,field_description:base_automation.field_base_automation__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: base_automation
+#: model_terms:ir.actions.act_window,help:base_automation.base_automation_act
+msgid ""
+"Send an email when an object changes state, archive records\n"
+"                after a month of inactivity or remind yourself to follow-up on\n"
+"                tasks when a specific tag is added."
+msgstr ""
+"Envoyez un courriel lorsque le statut d'un objet change, archivez les enregistrements\n"
+"après un mois d'inactivité ou rappelez-vous de suivre\n"
+"les tâches lorsqu'une étiquette spécifique est ajoutée."
+
+#. module: base_automation
+#: model_terms:digest.tip,tip_description:base_automation.digest_tip_base_automation_0
+msgid "Send an email when an object changes state, archive records after a month of inactivity or remind yourself to follow-up on tasks when a specific tag is added.<br>With Automation Rules, you can automate any workflow."
+msgstr "Envoyez un courriel lorsqu'un objet change d'état, archivez les enregistrements après un mois d'inactivité ou rappelez-vous de suivre les tâches lorsqu'une étiquette spécifique est ajoutée.<br>Les règles d'automatisation permettent d'automatiser n'importe quel flux de travail."
+
+#. module: base_automation
+#. odoo-python
+#: code:addons/base_automation/models/base_automation.py:0
+msgid "You cannot send an email, add followers or create an activity for a deleted record.  It simply does not work."
+msgstr "Vous ne pouvez pas envoyer de courriel, ajouter des abonnés ou créer une activité pour un enregistrement supprimé. Cela ne fonctionne tout simplement pas."

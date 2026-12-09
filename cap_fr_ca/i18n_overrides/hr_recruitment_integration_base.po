@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_recruitment_integration_base)\n"
+
+#. module: hr_recruitment_integration_base
+#: model:ir.model.fields,field_description:hr_recruitment_integration_base.field_hr_recruitment_post_job_wizard__job_apply_mail model:ir.model.fields.selection,name:hr_recruitment_integration_base.selection__hr_job_post__apply_method__email model_terms:ir.ui.view,arch_db:hr_recruitment_integration_base.hr_job_post_view_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: hr_recruitment_integration_base
+#. odoo-python
+#: code:addons/hr_recruitment_integration_base/wizard/hr_recruitment_post.py:0
+msgid "Email is required if the apply method is 'Send an email'.\n"
+msgstr "Le courriel est requis si la méthode de candidature est \"Envoyer un courriel\".\n"
+
+#. module: hr_recruitment_integration_base
+#: model:ir.model.fields,field_description:hr_recruitment_integration_base.field_hr_job_post__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_recruitment_integration_base
+#: model:ir.model.fields.selection,name:hr_recruitment_integration_base.selection__hr_recruitment_post_job_wizard__apply_method__email
+msgid "Send an Email"
+msgstr "Envoyer un courriel"
+
+#. module: hr_recruitment_integration_base
+#: model:ir.model.fields,help:hr_recruitment_integration_base.field_hr_job_post__apply_vector
+msgid "The email address, phone number, url to send applications to."
+msgstr "L'adresse courriel, le numéro de téléphone, l'URL pour l'envoi de candidatures."

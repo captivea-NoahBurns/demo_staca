@@ -1,0 +1,81 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_amazon)\n"
+
+#. module: sale_amazon
+#: model:ir.model.fields,field_description:sale_amazon.field_amazon_account__location_id
+msgid "FBA Stock Location"
+msgstr "Emplacement d'inventaire FBA"
+
+#. module: sale_amazon
+#: model:ir.model.fields,field_description:sale_amazon.field_amazon_account__synchronize_inventory
+msgid "FBM Stock"
+msgstr "Inventaire FBM"
+
+#. module: sale_amazon
+#: model:ir.model.fields.selection,name:sale_amazon.selection__amazon_offer__amazon_sync_status__reset
+msgid "Reset FBM stock"
+msgstr "Réinitialiser l'inventaire FBM"
+
+#. module: sale_amazon
+#: model:ir.model,name:sale_amazon.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: sale_amazon
+#: model:ir.model.fields,field_description:sale_amazon.field_amazon_offer__sync_stock
+msgid "Stock Synchronization"
+msgstr "Synchronisation de l'inventaire"
+
+#. module: sale_amazon
+#: model:mail.template,subject:sale_amazon.inventory_sync_failure
+msgid "Synchronization of Amazon Stock has failed"
+msgstr "Échec de la synchronisation de l'inventaire Amazon"
+
+#. module: sale_amazon
+#: model:ir.model.fields,field_description:sale_amazon.field_amazon_marketplace__tax_included
+msgid "Tax Included"
+msgstr "Taxes incluses"
+
+#. module: sale_amazon
+#: model:ir.model.fields,help:sale_amazon.field_amazon_offer__sku
+msgid "The Stock Keeping Unit."
+msgstr "L'unité de gestion des inventaires."
+
+#. module: sale_amazon
+#: model:ir.model.fields,help:sale_amazon.field_amazon_offer__amazon_channel
+msgid "The channel will be updated with the incomming orders or, if left empty, during the next stock synchronization."
+msgstr "Le canal sera mis à jour avec les commandes entrantes ou, s'il est laissé vide, lors de la prochaine synchronisation des inventaires."
+
+#. module: sale_amazon
+#: model:ir.model.fields,help:sale_amazon.field_amazon_account__location_id
+msgid "The location of the stock managed by Amazon under the Amazon Fulfillment program."
+msgstr "L'emplacement de l'inventaire géré par Amazon dans le cadre du programme Amazon Fulfillment."
+
+#. module: sale_amazon
+#. odoo-python
+#: code:addons/sale_amazon/models/sale_order.py:0
+msgid "The order has been cancelled by the Amazon customer while someproducts have already been delivered. Please create a return for this order to adjust the stock."
+msgstr "La commande a été annulée par le client Amazon, alors que certains produits ont déjà été livrés. Créez un retour pour cette commande afin d'ajuster l'inventaire."
+
+#. module: sale_amazon
+#: model:ir.model.fields,help:sale_amazon.field_amazon_offer__amazon_sync_status
+msgid ""
+"The synchronization status of the product's stock level to Amazon:\n"
+"- Processing: The stock level has been sent and is being processed.\n"
+"- Done: The stock level has been processed.\n"
+"- Error: The synchronization of the stock level failed.\n"
+"- Reset: The next stock synchronization will reset the FBM stock level to 0."
+msgstr ""
+"Le statut de synchronisation du niveau d'inventaire du produit vers Amazon :\n"
+"- En cours : Le niveau d'inventaire a été envoyé et est en cours de traitement.\n"
+"- Terminé : Le niveau d'inventaire a été traité.\n"
+"- Erreur : La synchronisation du niveau d'inventaire a échoué.\n"
+"- Réinitialisation : La prochaine synchronisation de l'inventaire réinitialisera le niveau d'inventaire FBM à 0."

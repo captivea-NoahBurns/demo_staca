@@ -1,0 +1,61 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module marketing_automation_website_sale)\n"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">8000 Marina Blvd, Suite 300</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">Brisbane, California 94005</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">You received this email from</font>\n"
+"            </span>"
+msgstr ""
+"<span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">8000 Marina Blvd, Suite 300</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">Brisbane, California 94005</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">Vous avez reçu ce courriel de la part de</font>\n"
+"            </span>"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Anniversary Discount"
+msgstr "Rabais anniversaire"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Anniversary Discount Coupon Recipient"
+msgstr "Coupon destinataire du rabais anniversaire"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Send Anniversary Email"
+msgstr "Envoyer le courriel d’anniversaire"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Send an email to customers that bought a specific product after their purchase."
+msgstr "Envoyer un courriel après un achat à des clients qui ont acheté un produit spécifique."
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "eCommerce"
+msgstr "Commerce électronique"

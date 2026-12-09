@@ -1,0 +1,1620 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cap_l10n_ca_hr_payroll
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e-20261207\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 05:03+0000\n"
+"PO-Revision-Date: 2026-12-08 05:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.module.module,description:base.module_cap_l10n_ca_hr_payroll
+msgid ""
+"\n"
+"Canadian payroll rules for Odoo Payroll (Québec first).\n"
+"\n"
+"- Provinces: the standard Canadian states, enabled per company in Payroll settings once a salary\n"
+"  structure exists for them; each employee version has a province of employment.\n"
+"- Legal values (brackets, rates, maximums, personal amounts) are dated rule parameters shipped\n"
+"  from the official sources (CRA T4127, Revenu Québec TP-1015.F, Retraite Québec, ESDC, QPIP),\n"
+"  editable in Payroll > Configuration > Rule Parameters; a changed value is kept by the updates\n"
+"  and can be reset to the official one.\n"
+"- Québec structure: federal tax with the Québec abatement, Québec tax, QPP and QPP2, EI at the\n"
+"  Québec rate, QPIP, employer shares, bonus method, year-to-date maximums by payment date.\n"
+"- Hourly employees are paid the hours of their timesheets, overtime past the weekly threshold at\n"
+"  1.5; public holidays and the paid sick days at 1/20 of the 4 weeks before; vacation pay accrued\n"
+"  on each pay (4 % or 6 %) and paid when the employee takes vacation.\n"
+"- Hour bank (company option): overtime banked as Time Off allocations (1.5 h per hour, 12\n"
+"  months), taken as time off, paid out when a deposit ends, at year end or at departure.\n"
+"- Payment date: the payment delay of the company after the period, before weekends and holidays.\n"
+msgstr ""
+"\n"
+"Règles de paie canadiennes pour la Paie d'Odoo (Québec d'abord).\n"
+"\n"
+"- Provinces : les provinces canadiennes standard, activées par entreprise dans les paramètres de la Paie dès\n"
+"  qu'une structure salariale existe pour elles; chaque version d'employé a une province d'emploi.\n"
+"- Les valeurs légales (paliers, taux, maximums, montants personnels) sont des paramètres de règle datés fournis\n"
+"  à partir des sources officielles (ARC T4127, Revenu Québec TP-1015.F, Retraite Québec, EDSC, RQAP),\n"
+"  modifiables dans Paie > Configuration > Paramètres de règle; une valeur modifiée est conservée par les mises\n"
+"  à jour et peut être remise à la valeur officielle.\n"
+"- Structure Québec : impôt fédéral avec l'abattement du Québec, impôt du Québec, RRQ et RRQ2, AE au taux du\n"
+"  Québec, RQAP, parts de l'employeur, méthode des primes, maximums cumulatifs selon la date de paiement.\n"
+"- Les employés à l'heure sont payés selon les heures de leurs feuilles de temps, les heures supplémentaires\n"
+"  au-delà du seuil hebdomadaire à 1,5; jours fériés et jours de maladie payés à 1/20 des 4 semaines précédentes;\n"
+"  indemnité de vacances accumulée à chaque paie (4 % ou 6 %) et versée quand l'employé prend ses vacances.\n"
+"- Banque d'heures (option de l'entreprise) : heures supplémentaires mises en banque comme allocations de congé\n"
+"  (1,5 h par heure, 12 mois), prises en congé, payées à la fin d'un dépôt, en fin d'année ou au départ.\n"
+"- Date de paiement : le délai de paiement de l'entreprise après la période, avant les fins de semaine et les fériés.\n"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid ""
+"%(employees)s recorded no timesheet in the period. They will be paid 0 "
+"hours."
+msgstr ""
+"Aucune feuille de temps dans la période pour : %(employees)s. Ces employés "
+"seront payés 0 heure."
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_employee.py:0
+msgid "%s is not a valid social insurance number."
+msgstr "%s n'est pas un numéro d'assurance sociale valide."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_rq_identification
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_rq_identification
+msgid "10-digit identification number."
+msgstr "Numéro d'identification à 10 chiffres."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "123456789RP0001"
+msgstr "123456789RP0001"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_sin
+msgid ""
+"9-digit number given by Service Canada. Printed on the T4 and RL-1 slips, "
+"never on the pay stub."
+msgstr ""
+"Numéro à 9 chiffres attribué par Service Canada. Imprimé sur les feuillets "
+"T4 et RL-1, jamais sur le talon de paie."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "<span class=\"mx-2 text-muted\" invisible=\"not cap_ca_payment_date\">|</span>"
+msgstr ""
+"<span class=\"mx-2 text-muted\" invisible=\"not "
+"cap_ca_payment_date\">|</span>"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.report_payslip
+msgid "<strong class=\"me-2\">Employee Number:</strong>"
+msgstr "<strong class=\"me-2\">Numéro d'employé :</strong>"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.report_payslip_extra_info
+msgid "<strong class=\"me-2\">Hour Bank Balance:</strong>"
+msgstr "<strong class=\"me-2\">Solde de la banque d'heures :</strong>"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.report_payslip
+msgid "<strong class=\"me-2\">Payment Date:</strong>"
+msgstr "<strong class=\"me-2\">Date de paiement :</strong>"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_attendance
+msgid "A"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid ""
+"A pay run paid every %(frequency)s starting on %(start)s must end on "
+"%(end)s."
+msgstr ""
+"Un lot de paie payé chaque %(frequency)s qui commence le %(start)s doit se "
+"terminer le %(end)s."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_extra_tax_federal
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_extra_tax_federal
+msgid "Additional Federal Tax per Pay"
+msgstr "Impôt fédéral additionnel par paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_extra_tax_provincial
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_extra_tax_provincial
+msgid "Additional Provincial Tax per Pay"
+msgstr "Impôt provincial additionnel par paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Ask a payroll officer to check and validate the pay run."
+msgstr "Demander à un agent de paie de vérifier et de valider le lot de paie."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_version__cap_overtime_choice__bank
+msgid "Bank it"
+msgstr "Les mettre en banque"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_version__cap_overtime_choice__split
+msgid "Bank part of it"
+msgstr "En mettre une partie en banque"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_hour_bank
+msgid "Banked Hours Ending Soon"
+msgstr "Heures en banque bientôt échues"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hour_bank.py:0
+msgid "Banked overtime, %(start)s to %(end)s"
+msgstr "Heures supplémentaires mises en banque, du %(start)s au %(end)s"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_basic
+msgid "Basic Salary"
+msgstr "Salaire de base"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Basic personal amount"
+msgstr "Montant personnel de base"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_bonus
+msgid "Bonus"
+msgstr "Prime"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_non_periodic
+msgid ""
+"Bonus, retroactive pay or other lump sum: taxed with the bonus method "
+"instead of as if paid every pay."
+msgstr ""
+"Prime, paie rétroactive ou autre montant forfaitaire : imposé selon la "
+"méthode des primes au lieu de l'être comme s'il était versé à chaque paie."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_rl1_box
+msgid "Box of the RL-1 slip where the amount is reported."
+msgstr "Case du relevé 1 où le montant est déclaré."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_t4_box
+msgid "Box of the T4 slip where the amount is reported."
+msgstr "Case du feuillet T4 où le montant est déclaré."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid ""
+"Business number and payroll program account (RP) used for the federal "
+"remittances."
+msgstr ""
+"Numéro d'entreprise et compte de programme de retenues sur la paie (RP) "
+"utilisés pour les versements fédéraux."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_company__cap_cra_payroll_account
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_cra_payroll_account
+msgid "Business number and payroll program account, e.g. 123456789RP0001."
+msgstr ""
+"Numéro d'entreprise et compte de programme de retenues sur la paie, p. ex. "
+"123456789RP0001."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "CNESST"
+msgstr "CNESST"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_cnesst_number
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_cnesst_number
+msgid "CNESST Number"
+msgstr "Numéro CNESST"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_cnesst_rate
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_cnesst_rate
+msgid "CNESST Rate (%)"
+msgstr "Taux CNESST (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "CRA Payroll Account"
+msgstr "Compte de retenues sur la paie de l'ARC"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_cra_payroll_account
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_cra_payroll_account
+msgid "CRA Payroll Account (RP)"
+msgstr "Compte de retenues sur la paie de l'ARC (RP)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_salary_rule_form
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.payroll_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Canada"
+msgstr "Canada"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_cap_l10n_ca_hr_payroll
+msgid "Canada - Payroll"
+msgstr "Canada - Paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_yampe
+msgid "Canada: Additional maximum pensionable earnings (YAMPE)"
+msgstr "Canada : Maximum supplémentaire des gains admissibles (MSGAP)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_cpp_base_rate
+msgid "Canada: CPP base rate (%)"
+msgstr "Canada : Taux de base du RPC (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_cpp_rate
+msgid "Canada: CPP rate (%)"
+msgstr "Canada : Taux du RPC (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_cpp2_rate
+msgid "Canada: CPP2 rate (%)"
+msgstr "Canada : Taux du RPC2 (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_canada_employment_amount
+msgid "Canada: Canada employment amount (CEA)"
+msgstr "Canada : Montant canadien pour emploi"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_ei_rate
+msgid "Canada: EI employee rate outside Québec (%)"
+msgstr "Canada : Taux de cotisation à l'AE hors Québec (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_ei_employer_factor
+msgid "Canada: EI employer factor"
+msgstr "Canada : Facteur de cotisation de l'employeur à l'AE"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_ei_max
+msgid "Canada: EI maximum insurable earnings"
+msgstr "Canada : Maximum de la rémunération assurable (AE)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.structure.type,name:cap_l10n_ca_hr_payroll.structure_type_employee_ca
+msgid "Canada: Employee"
+msgstr "Canada : Employé"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_federal_personal_amount
+msgid "Canada: Federal basic personal amount (BPAF)"
+msgstr "Canada : Montant personnel de base fédéral"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_indexation
+msgid "Canada: Federal indexation of claim amounts (%)"
+msgstr "Canada : Indexation fédérale des montants de demande (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_federal_brackets
+msgid "Canada: Federal tax brackets [(income up to, rate %)]"
+msgstr "Canada : Paliers d'imposition fédéraux [(revenu jusqu'à, taux %)]"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_ympe
+msgid "Canada: Maximum pensionable earnings (YMPE)"
+msgstr "Canada : Maximum des gains admissibles (MGA)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_pension_exemption
+msgid "Canada: Pension basic exemption"
+msgstr "Canada : Exemption de base du régime de retraite"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.actions.act_window,name:cap_l10n_ca_hr_payroll.action_cap_ca_rule_parameters
+msgid "Canadian Legal Values"
+msgstr "Valeurs légales canadiennes"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_work_entry_type__cap_ca_pay_code
+msgid "Canadian Payroll Use"
+msgstr "Utilisation de la paie canadienne"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payroll_structure__cap_state_id
+msgid "Canadian Province"
+msgstr "Province canadienne"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.module.module,summary:base.module_cap_l10n_ca_hr_payroll
+msgid ""
+"Canadian payroll on Odoo Payroll: provinces enabled from the settings, "
+"Québec income tax, QPP, EI and QPIP"
+msgstr ""
+"Paie canadienne sur la Paie d'Odoo : provinces activées dans les paramètres,"
+" impôt du Québec, RRQ, AE et RQAP"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_available_payroll_state_ids
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_available_payroll_state_ids
+msgid "Available Payroll Provinces"
+msgstr "Provinces de paie disponibles"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_payroll_quebec
+msgid "Québec Payroll"
+msgstr "Paie du Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:mail.activity.type,summary:cap_l10n_ca_hr_payroll.mail_activity_type_payrun_validation
+msgid "Check and validate the pay run"
+msgstr "Vérifier et valider le lot de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_claim_year
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_claim_year
+msgid "Claim Forms Year"
+msgstr "Année des formulaires de demande"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.constraint,message:cap_l10n_ca_hr_payroll.constraint_hr_version_check_cap_claims
+msgid ""
+"Claim amounts and additional taxes cannot be negative, and a rate is between"
+" 0 and 100."
+msgstr ""
+"Les montants de demande et les impôts additionnels ne peuvent pas être "
+"négatifs, et un taux est entre 0 et 100."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_res_company
+msgid "Company"
+msgstr "Entreprise"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+#: model:hr.payroll.warning,button_name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_province
+#: model:hr.payroll.warning,button_name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_sin
+msgid "Complete Employees"
+msgstr "Compléter les employés"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_cnesst_rate
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_cnesst_rate
+msgid "Contribution rate of the company per 100 $ of insurable payroll."
+msgstr ""
+"Taux de cotisation de l'entreprise par tranche de 100 $ de masse salariale "
+"assurable."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Contributions and Leave"
+msgstr "Cotisations et congés"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_pensionable
+msgid "Counts in the QPP / CPP pensionable earnings."
+msgstr "Compte dans les gains admissibles au RRQ / RPC."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_insurable_qpip
+msgid "Counts in the Québec parental insurance insurable earnings."
+msgstr "Compte dans la rémunération assurable du RQAP."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_vacation_base
+msgid "Counts in the earnings that accrue vacation pay."
+msgstr "Compte dans les gains qui accumulent l'indemnité de vacances."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_insurable_ei
+msgid "Counts in the employment insurance insurable earnings."
+msgstr "Compte dans la rémunération assurable de l'assurance-emploi."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_taxable_federal
+msgid "Counts in the federal taxable income (deductions reduce it)."
+msgstr "Compte dans le revenu imposable fédéral (les retenues le réduisent)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_taxable_provincial
+msgid "Counts in the provincial taxable income (deductions reduce it)."
+msgstr ""
+"Compte dans le revenu imposable provincial (les retenues le réduisent)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_ca_payment_date
+msgid ""
+"Day the employees receive their pay. It sets the year of the legal values "
+"and of the year-to-date totals. By default: the end of the period plus the "
+"payment delay of the company, moved back before a weekend or a public "
+"holiday."
+msgstr ""
+"Jour où les employés reçoivent leur paie. Il fixe l'année des valeurs "
+"légales et des cumulatifs annuels. Par défaut : la fin de la période plus le"
+" délai de paiement de l'entreprise, avancé avant une fin de semaine ou un "
+"jour férié."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_payment_delay
+msgid ""
+"Days between the end of a pay period and the payment date. A payment date on"
+" a weekend or a public holiday moves to the working day before. The year of "
+"the payment date sets the legal values and the year-to-date totals."
+msgstr ""
+"Jours entre la fin d'une période de paie et la date de paiement. Une date de"
+" paiement qui tombe une fin de semaine ou un jour férié est avancée au jour "
+"ouvrable précédent. L'année de la date de paiement fixe les valeurs légales "
+"et les cumulatifs annuels."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_payslip_id
+msgid "Deposited by"
+msgstr "Déposé par"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payroll_structure__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip_run__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_work_entry_type__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__display_name
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nom affiché"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_insurable_ei
+msgid "EI Insurable"
+msgstr "Assurable AE"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_employee
+msgid "Employee"
+msgstr "Employé"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_version
+msgid "Employee Contract"
+msgstr "Contrat de l'employé"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Employees"
+msgstr "Employés"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_province
+msgid "Employees Without a Payroll Province"
+msgstr "Employés sans province de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_sin
+msgid "Employees Without a Social Insurance Number"
+msgstr "Employés sans numéro d'assurance sociale"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank
+msgid ""
+"Employees can bank their overtime as paid time off instead of being paid for"
+" it (Québec: LNT s. 55)."
+msgstr ""
+"Les employés peuvent mettre leurs heures supplémentaires en banque comme "
+"congé payé au lieu d'être payés (Québec : LNT art. 55)."
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Employees to Complete"
+msgstr "Employés à compléter"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:hr.salary.rule,user_instructions:cap_l10n_ca_hr_payroll.rule_qc_taxben
+msgid ""
+"Employer-paid group insurance premiums: taxable in Québec only, not paid in "
+"cash."
+msgstr ""
+"Primes d'assurance collective payées par l'employeur : imposables au Québec "
+"seulement, non versées en argent."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_ei
+msgid "Employment Insurance"
+msgstr "Assurance-emploi"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_ei_er
+msgid "Employment Insurance - Employer Share"
+msgstr "Assurance-emploi - Part de l'employeur"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_ei
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_ei
+msgid "Exempt from EI"
+msgstr "Exempté de l'AE"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_qpip
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_qpip
+msgid "Exempt from QPIP"
+msgstr "Exempté du RQAP"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_pension
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_pension
+msgid "Exempt from QPP / CPP"
+msgstr "Exempté du RRQ / RPC"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_extra_tax_federal
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_extra_tax_federal
+msgid "Extra federal tax the employee asked to withhold on each pay (TD1)."
+msgstr ""
+"Impôt fédéral additionnel que l'employé a demandé de retenir sur chaque paie"
+" (TD1)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_extra_tax_provincial
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_extra_tax_provincial
+msgid ""
+"Extra provincial tax the employee asked to withhold on each pay (Québec: "
+"TP-1015.3-V)."
+msgstr ""
+"Impôt provincial additionnel que l'employé a demandé de retenir sur chaque "
+"paie (Québec : TP-1015.3-V)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_federal_claim
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_federal_claim
+msgid "Federal Claim (TD1)"
+msgstr "Demande fédérale (TD1)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_fed_tax
+msgid "Federal Income Tax"
+msgstr "Impôt fédéral"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_taxable_federal
+msgid "Federal Taxable"
+msgstr "Imposable au fédéral"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_rq_file
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_rq_file
+msgid "File number of the source deductions (RS)."
+msgstr "Numéro de dossier des retenues à la source (RS)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_garnish
+msgid "Garnishment"
+msgstr "Saisie de salaire"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_gross
+msgid "Gross Salary"
+msgstr "Salaire brut"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_rrsp
+msgid "Group RRSP"
+msgstr "REER collectif"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_hour_bank
+msgid "HB"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_hour_bank
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank
+msgid "Hour Bank"
+msgstr "Banque d'heures"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_max_hours
+msgid "Hour Bank Cap (h)"
+msgstr "Plafond de la banque d'heures (h)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_bank_exp
+msgid "Hour Bank Paid Out"
+msgstr "Banque d'heures payée"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__bank
+msgid "Hour Bank Time Off"
+msgstr "Congé de la banque d'heures"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Hourly Employees Without Hours"
+msgstr "Employés à l'heure sans heures"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_hourly_rate
+msgid ""
+"Hourly rate when the overtime was worked: hours left at the end are paid at "
+"this rate."
+msgstr ""
+"Taux horaire au moment où les heures supplémentaires ont été faites : les "
+"heures restantes à la fin sont payées à ce taux."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_paid_out_hours
+msgid "Hours Paid Out"
+msgstr "Heures payées"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hour_bank.py:0
+msgid ""
+"Hours banked by the payslip %s were already taken from the hour bank: cancel"
+" that time off first."
+msgstr ""
+"Des heures mises en banque par le talon de paie %s ont déjà été prises dans "
+"la banque d'heures : annulez d'abord ce congé."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_bank
+msgid "Hours from the Hour Bank"
+msgstr "Heures de la banque d'heures"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,description:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_hour_bank
+msgid "Hours left when a deposit ends are paid out on the next payslip."
+msgstr ""
+"Les heures restantes à la fin d'un dépôt sont payées sur le talon de paie "
+"suivant."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_paid_out_hours
+msgid ""
+"Hours of a running deposit paid out at year end or departure, given back if "
+"that payslip is cancelled."
+msgstr ""
+"Heures d'un dépôt en cours payées en fin d'année ou au départ, rendues si ce"
+" talon de paie est annulé."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_work_entry_type__cap_ca_pay_code
+msgid ""
+"How the Canadian payroll pays this type. Overtime: at its rate. Public "
+"holiday: 1/20 of the wages of the 4 weeks before (hourly employees). "
+"Vacation: from the vacation pay accrued. Sick leave: the paid sick days of "
+"the province. Overtime banked: added to the hour bank, not paid. Hour bank "
+"time off: paid hours."
+msgstr ""
+"Comment la paie canadienne paie ce type. Heures supplémentaires : à leur "
+"taux. Jour férié : 1/20 du salaire des 4 semaines précédentes (employés à "
+"l'heure). Vacances : à partir de l'indemnité de vacances accumulée. Maladie "
+": les jours de maladie payés de la province. Heures supplémentaires en "
+"banque : ajoutées à la banque d'heures, non payées. Congé de la banque "
+"d'heures : heures payées."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payroll_structure__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip_run__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_work_entry_type__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Income Tax"
+msgstr "Impôt sur le revenu"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,description:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_next_year
+msgid ""
+"Install the yearly update of the Canadian payroll before the first pay of "
+"January."
+msgstr ""
+"Installez la mise à jour annuelle de la paie canadienne avant la première "
+"paie de janvier."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Legal Values"
+msgstr "Valeurs légales"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_next_year
+msgid "Legal Values of Next Year Missing"
+msgstr "Valeurs légales de l'année prochaine manquantes"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Legal minimum"
+msgstr "Minimum légal"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_max_hours
+msgid ""
+"Most hours an employee may have in the hour bank: the overtime beyond it is "
+"paid. 0: no cap."
+msgstr ""
+"Nombre maximal d'heures qu'un employé peut avoir dans la banque d'heures : "
+"les heures supplémentaires au-delà sont payées. 0 : aucun plafond."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_net
+msgid "Net Salary"
+msgstr "Salaire net"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.actions.act_window,help:cap_l10n_ca_hr_payroll.action_cap_ca_rule_parameters
+msgid "No Canadian legal values yet."
+msgstr "Aucune valeur légale canadienne pour l'instant."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_no_claim
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_no_claim
+msgid "No Personal Amounts"
+msgstr "Aucun montant personnel"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_qpip
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_qpip
+msgid "No Québec parental insurance premium, employee or employer."
+msgstr "Aucune cotisation au RQAP, ni employé ni employeur."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_ei
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_ei
+msgid ""
+"No employment insurance premium, employee or employer (e.g. a related "
+"person)."
+msgstr ""
+"Aucune cotisation à l'assurance-emploi, ni employé ni employeur (p. ex. une "
+"personne liée)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_exempt_pension
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_exempt_pension
+msgid ""
+"No pension plan contribution, employee or employer (e.g. disability "
+"pension)."
+msgstr ""
+"Aucune cotisation au régime de retraite, ni employé ni employeur (p. ex. "
+"rente d'invalidité)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_non_periodic
+msgid "Non-periodic Payment"
+msgstr "Paiement non périodique"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Numbers of the Québec source deductions account."
+msgstr "Numéros du compte de retenues à la source du Québec."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_overtime
+msgid "OT"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_overtime_banked
+msgid "OTB"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid ""
+"Occupational health and safety account and contribution rate of the company."
+msgstr ""
+"Compte de santé et sécurité du travail et taux de cotisation de "
+"l'entreprise."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_ca_schedule_pay
+msgid ""
+"Only the employees paid at this frequency are added to the pay run. The "
+"period must be exactly one period of this frequency."
+msgstr ""
+"Seuls les employés payés à cette fréquence sont ajoutés au lot de paie. La "
+"période doit être exactement une période de cette fréquence."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Other provinces: coming soon."
+msgstr "Autres provinces : bientôt disponibles."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_ot
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_overtime_choice
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_overtime_choice
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__ot
+msgid "Overtime"
+msgstr "Heures supplémentaires"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_overtime
+msgid "Overtime (1.5x)"
+msgstr "Heures supplémentaires (1,5x)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_overtime_banked
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__banked
+msgid "Overtime Banked"
+msgstr "Heures supplémentaires en banque"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_public_holiday
+msgid "PH"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_payout_payslip_id
+msgid "Paid Out by"
+msgstr "Payé par"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_sick
+msgid "Paid Sick Days"
+msgstr "Jours de maladie payés"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Paid on"
+msgstr "Payé le"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_advance
+msgid "Pay Advance Recovery"
+msgstr "Récupération d'avance sur salaire"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_ca_schedule_pay
+msgid "Pay Frequency"
+msgstr "Fréquence de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_payout_departure
+msgid "Pay Out at Departure"
+msgstr "Payer au départ"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_payout_year_end
+msgid "Pay Out at Year End"
+msgstr "Payer en fin d'année"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_payslip_run
+msgid "Pay Run"
+msgstr "Lot de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:mail.activity.type,name:cap_l10n_ca_hr_payroll.mail_activity_type_payrun_validation
+msgid "Pay Run to Validate"
+msgstr "Lot de paie à valider"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_version__cap_overtime_choice__pay
+msgid "Pay it"
+msgstr "Les payer"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_ca_payment_date
+msgid "Payment Date"
+msgstr "Date de paiement"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_payment_delay
+msgid "Payment Delay (days)"
+msgstr "Délai de paiement (jours)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_payroll_config_settings
+msgid "Payroll Configuration"
+msgstr "Configuration de la paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__company_cap_payroll_state_ids
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__company_cap_payroll_state_ids
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_payroll_state_ids
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_payroll_state_ids
+msgid "Payroll Provinces"
+msgstr "Provinces de paie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_payout_payslip_id
+msgid "Payslip that paid the hours left of this deposit."
+msgstr "Talon de paie qui a payé les heures restantes de ce dépôt."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_payslip_id
+msgid "Payslip whose banked overtime made this hour bank deposit."
+msgstr ""
+"Talon de paie dont les heures supplémentaires mises en banque ont fait ce "
+"dépôt."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_pensionable
+msgid "Pensionable"
+msgstr "Admissible au régime de retraite"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_state_id
+msgid "Province"
+msgstr "Province"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_state_id
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_state_id
+msgid "Province of Employment"
+msgstr "Province d'emploi"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Province of the work address"
+msgstr "Province de l'adresse de travail"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_payroll_structure__cap_state_id
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_payslip_run__cap_state_id
+msgid ""
+"Province whose employees are paid with this structure. A province can be "
+"enabled in the payroll settings once a structure exists for it."
+msgstr ""
+"Province dont les employés sont payés avec cette structure. Une province "
+"peut être activée dans les paramètres de la paie dès qu'une structure existe"
+" pour elle."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_state_id
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_state_id
+msgid ""
+"Province whose income tax and contributions apply (usually the province of "
+"the work address). Only the provinces enabled in the payroll settings can be"
+" chosen."
+msgstr ""
+"Province dont l'impôt et les cotisations s'appliquent (habituellement la "
+"province de l'adresse de travail). Seules les provinces activées dans les "
+"paramètres de la paie peuvent être choisies."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Provinces"
+msgstr "Provinces"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__company_cap_payroll_state_ids
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__company_cap_payroll_state_ids
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_company__cap_payroll_state_ids
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_payroll_state_ids
+msgid "Provinces where the company employs people."
+msgstr "Provinces où l'entreprise emploie du personnel."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid ""
+"Provinces where the company employs people. Their legal values (tax "
+"brackets, rates, maximums) are filled from the official sources and can be "
+"reviewed in Configuration › Rule Parameters."
+msgstr ""
+"Provinces où l'entreprise emploie du personnel. Leurs valeurs légales "
+"(paliers d'imposition, taux, maximums) sont remplies à partir des sources "
+"officielles et peuvent être revues dans Configuration › Paramètres de règle."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_provincial_claim
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_provincial_claim
+msgid "Provincial Claim"
+msgstr "Demande provinciale"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid "Provincial Claim (TP-1015.3)"
+msgstr "Demande provinciale (TP-1015.3)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_taxable_provincial
+msgid "Provincial Taxable"
+msgstr "Imposable au provincial"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_public_holiday
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__hol
+msgid "Public Holiday"
+msgstr "Jour férié"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_hol
+msgid "Public Holiday Pay"
+msgstr "Indemnité de jour férié"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_qpip
+msgid "QPIP - Employee Premium"
+msgstr "RQAP - Cotisation de l'employé"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_qpip_er
+msgid "QPIP - Employer Share"
+msgstr "RQAP - Part de l'employeur"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_insurable_qpip
+msgid "QPIP Insurable"
+msgstr "Assurable RQAP"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_qpp2
+msgid "QPP - Additional Contribution (QPP2)"
+msgstr "RRQ - Cotisation supplémentaire (RRQ2)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_qpp
+msgid "QPP - Base Contribution"
+msgstr "RRQ - Cotisation de base"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_qpp_er
+msgid "QPP - Employer Share"
+msgstr "RRQ - Part de l'employeur"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.structure,name:cap_l10n_ca_hr_payroll.structure_quebec
+msgid "Québec"
+msgstr "Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_prov_tax
+msgid "Québec Income Tax"
+msgstr "Impôt du Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_personal_amount
+msgid "Québec: Basic personal amount"
+msgstr "Québec : Montant personnel de base"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_worker_deduction_max
+msgid "Québec: Deduction for workers maximum"
+msgstr "Québec : Maximum de la déduction pour travailleur"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_worker_deduction_rate
+msgid "Québec: Deduction for workers rate (%)"
+msgstr "Québec : Taux de la déduction pour travailleur (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_ei_rate
+msgid "Québec: EI employee rate in Québec (%)"
+msgstr "Québec : Taux de cotisation à l'AE au Québec (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_abatement
+msgid "Québec: Federal abatement for Québec (%)"
+msgstr "Québec : Abattement fédéral du Québec (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_holiday_pay_divisor
+msgid "Québec: Holiday pay divisor (1/20)"
+msgstr "Québec : Diviseur de l'indemnité de jour férié (1/20)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_hour_bank_rate
+msgid "Québec: Hour bank hours per overtime hour"
+msgstr "Québec : Heures en banque par heure supplémentaire"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_indexation
+msgid "Québec: Indexation of claim amounts (%)"
+msgstr "Québec : Indexation des montants de demande (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_lump_sum_rate
+msgid "Québec: Lump-sum flat rate (%)"
+msgstr "Québec : Taux fixe des montants forfaitaires (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_lump_sum_threshold
+msgid "Québec: Lump-sum flat rate threshold"
+msgstr "Québec : Seuil du taux fixe des montants forfaitaires"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_paid_sick_service_months
+msgid "Québec: Months of service before paid sick days"
+msgstr "Québec : Mois de service avant les jours de maladie payés"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_hour_bank_months
+msgid "Québec: Months to take banked hours"
+msgstr "Québec : Mois pour prendre les heures en banque"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_paid_sick_days
+msgid "Québec: Paid sick days per year"
+msgstr "Québec : Jours de maladie payés par année"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpip_rate
+msgid "Québec: QPIP employee rate (%)"
+msgstr "Québec : Taux de cotisation de l'employé au RQAP (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpip_employer_rate
+msgid "Québec: QPIP employer rate (%)"
+msgstr "Québec : Taux de cotisation de l'employeur au RQAP (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpip_max
+msgid "Québec: QPIP maximum insurable earnings"
+msgstr "Québec : Maximum de la rémunération assurable du RQAP"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpp_base_rate
+msgid "Québec: QPP base rate (%)"
+msgstr "Québec : Taux de base du RRQ (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpp_rate
+msgid "Québec: QPP rate (%)"
+msgstr "Québec : Taux du RRQ (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_qpp2_rate
+msgid "Québec: QPP2 rate (%)"
+msgstr "Québec : Taux du RRQ2 (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_brackets
+msgid "Québec: Tax brackets [(income up to, rate %, constant K)]"
+msgstr "Québec : Paliers d'imposition [(revenu jusqu'à, taux %, constante K)]"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_vacation_rate
+msgid "Québec: Vacation pay rate (%)"
+msgstr "Québec : Taux de l'indemnité de vacances (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_vacation_rate_senior
+msgid "Québec: Vacation pay rate after the seniority below (%)"
+msgstr ""
+"Québec : Taux de l'indemnité de vacances après l'ancienneté ci-dessous (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_overtime_threshold
+msgid "Québec: Weekly hours before overtime"
+msgstr "Québec : Heures par semaine avant les heures supplémentaires"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_holiday_pay_weeks
+msgid "Québec: Weeks of wages for the holiday pay"
+msgstr "Québec : Semaines de salaire pour l'indemnité de jour férié"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.rule.parameter,name:cap_l10n_ca_hr_payroll.rule_parameter_ca_qc_vacation_senior_years
+msgid "Québec: Years of service for the higher vacation pay rate"
+msgstr "Québec : Années de service pour le taux de vacances supérieur"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_rl1_box
+msgid "RL-1 Box"
+msgstr "Case du relevé 1"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "RS0001"
+msgstr "RS0001"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_leave_allocation__cap_ca_hourly_rate
+msgid "Rate When Worked"
+msgstr "Taux au moment du travail"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Record Timesheets"
+msgstr "Saisir les feuilles de temps"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.res_config_settings_view_form
+msgid "Revenu Québec"
+msgstr "Revenu Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_rq_file
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_rq_file
+msgid "Revenu Québec File Number"
+msgstr "Numéro de dossier Revenu Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_company__cap_qc_rq_identification
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_res_config_settings__cap_qc_rq_identification
+msgid "Revenu Québec Identification Number"
+msgstr "Numéro d'identification Revenu Québec"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,button_name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_hour_bank
+msgid "Review Hour Bank"
+msgstr "Revoir la banque d'heures"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,button_name:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_next_year
+msgid "Review Records"
+msgstr "Revoir les enregistrements"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_sick
+msgid "SIC"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_salary_rule
+msgid "Salary Rule"
+msgstr "Règle salariale"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_payroll_structure
+msgid "Salary Structure"
+msgstr "Structure salariale"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_bank_percent
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_bank_percent
+msgid "Share Banked (%)"
+msgstr "Part mise en banque (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_vacation_rate
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_vacation_rate
+msgid ""
+"Share of the earnings accrued as vacation pay on each pay. Leave empty to "
+"use the legal minimum of the province by years of service (Québec: 4 %, 6 % "
+"after 3 years)."
+msgstr ""
+"Part des gains accumulée comme indemnité de vacances à chaque paie. Laissez "
+"vide pour utiliser le minimum légal de la province selon les années de "
+"service (Québec : 4 %, 6 % après 3 ans)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_bank_percent
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_bank_percent
+msgid "Share of the overtime banked when the employee banks part of it."
+msgstr ""
+"Part des heures supplémentaires mise en banque quand l'employé en met une "
+"partie en banque."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_sick
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__sick
+msgid "Sick Leave"
+msgstr "Congé de maladie"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_sin
+msgid "Social Insurance Number"
+msgstr "Numéro d'assurance sociale"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid ""
+"Some employees have no social insurance number, or no province enabled in "
+"the payroll settings. Their payslips cannot be validated."
+msgstr ""
+"Des employés n'ont pas de numéro d'assurance sociale, ou pas de province "
+"activée dans les paramètres de la paie. Leurs talons de paie ne peuvent pas "
+"être validés."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_state_code
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_state_code
+msgid "State Code"
+msgstr "Code de province"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_salary_rule_form
+msgid "Subject to"
+msgstr "Assujetti à"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Submit for Validation"
+msgstr "Soumettre pour validation"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Submitted for validation."
+msgstr "Soumis pour validation."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_t4_box
+msgid "T4 Box"
+msgstr "Case T4"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_taxben
+msgid "Taxable Benefit (Québec only)"
+msgstr "Avantage imposable (Québec seulement)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule.category,name:cap_l10n_ca_hr_payroll.category_benefit
+msgid "Taxable Benefits"
+msgstr "Avantages imposables"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.constraint,message:cap_l10n_ca_hr_payroll.constraint_res_company_check_cap_qc_cnesst_rate
+msgid "The CNESST rate must be between 0 and 100."
+msgstr "Le taux CNESST doit être entre 0 et 100."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,description:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_sin
+msgid "The SIN is required on the T4 and RL-1 slips."
+msgstr "Le NAS est obligatoire sur les feuillets T4 et RL-1."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_no_claim
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_no_claim
+msgid ""
+"The employee claims their personal amounts with another employer (claim code"
+" 0): tax is withheld from the first dollar."
+msgstr ""
+"L'employé demande ses montants personnels chez un autre employeur (code de "
+"demande 0) : l'impôt est retenu dès le premier dollar."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.constraint,message:cap_l10n_ca_hr_payroll.constraint_payroll_config_settings_check_cap_ca_values
+msgid "The payment delay and the hour bank cap cannot be negative."
+msgstr ""
+"Le délai de paiement et le plafond de la banque d'heures ne peuvent pas être"
+" négatifs."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_payout_departure
+msgid ""
+"The payslip of the period the employee leaves in pays the hours left in the "
+"bank."
+msgstr ""
+"Le talon de paie de la période où l'employé quitte paie les heures restantes"
+" dans la banque."
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip.py:0
+msgid "The salary structure %s is not linked to a Canadian province."
+msgstr "La structure salariale %s n'est liée à aucune province canadienne."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_state_code
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_state_code
+msgid "The state code."
+msgstr "Le code de la province."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_payroll_config_settings__cap_ca_hour_bank_payout_year_end
+msgid "The year's last payslip pays the hours left in the bank."
+msgstr ""
+"Le dernier talon de paie de l'année paie les heures restantes dans la "
+"banque."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.payroll.warning,description:cap_l10n_ca_hr_payroll.hr_payroll_warning_ca_province
+msgid ""
+"Their payslips cannot be validated: set a province enabled in the payroll "
+"settings on the employee."
+msgstr ""
+"Leurs talons de paie ne peuvent pas être validés : indiquez sur l'employé "
+"une province activée dans les paramètres de la paie."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.actions.act_window,help:cap_l10n_ca_hr_payroll.action_cap_ca_rule_parameters
+msgid ""
+"They are installed with the module, one value per year, from the official sources\n"
+"               (CRA T4127, Revenu Québec TP-1015.F, labour standards). Open one to see its yearly\n"
+"               values; a changed value can be put back with \"Reset\"."
+msgstr ""
+"Elles sont installées avec le module, une valeur par année, à partir des sources officielles\n"
+"               (ARC T4127, Revenu Québec TP-1015.F, normes du travail). Ouvrez-en une pour voir ses valeurs\n"
+"               annuelles; une valeur modifiée peut être remise avec « Réinitialiser »."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_leave_allocation
+msgid "Time Off Allocation"
+msgstr "Allocation de congé"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model,name:cap_l10n_ca_hr_payroll.model_hr_work_entry_type
+msgid "Time Type"
+msgstr "Type de temps"
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Timesheets"
+msgstr "Feuilles de temps"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_employee_view_form
+msgid ""
+"To pay this employee, enter their province of employment and their social\n"
+"                        insurance number (Private Information tab). Leave the claim amounts empty\n"
+"                        until you receive the TD1 forms: the basic personal amounts apply."
+msgstr ""
+"Pour payer cet employé, inscrivez sa province d'emploi et son numéro\n"
+"                        d'assurance sociale (onglet Informations privées). Laissez les montants de demande vides\n"
+"                        jusqu'à la réception des formulaires TD1 : les montants personnels de base s'appliquent."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_federal_claim
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_federal_claim
+msgid ""
+"Total claim amount of the federal TD1 form. Leave empty to use the basic "
+"personal amount of the year."
+msgstr ""
+"Montant total de la demande du formulaire TD1 fédéral. Laissez vide pour "
+"utiliser le montant personnel de base de l'année."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_provincial_claim
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_provincial_claim
+msgid ""
+"Total claim amount of the provincial form (Québec: TP-1015.3-V). Leave empty"
+" to use the basic personal amount of the year."
+msgstr ""
+"Montant total de la demande du formulaire provincial (Québec : TP-1015.3-V)."
+" Laissez vide pour utiliser le montant personnel de base de l'année."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_unpaid
+msgid "UN"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_union
+msgid "Union Dues"
+msgstr "Cotisations syndicales"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_unpaid
+msgid "Unpaid Leave"
+msgstr "Congé sans solde"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,display_code:cap_l10n_ca_hr_payroll.work_entry_type_vacation
+msgid "VAC"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_vacation
+#: model:ir.model.fields.selection,name:cap_l10n_ca_hr_payroll.selection__hr_work_entry_type__cap_ca_pay_code__vac
+msgid "Vacation"
+msgstr "Vacances"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_vac
+msgid "Vacation Pay"
+msgstr "Indemnité de vacances"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_vac_acc
+#: model:hr.salary.rule.category,name:cap_l10n_ca_hr_payroll.category_vacation_accrual
+msgid "Vacation Pay Accrued"
+msgstr "Indemnité de vacances accumulée"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.salary.rule,name:cap_l10n_ca_hr_payroll.rule_qc_vac_bal
+msgid "Vacation Pay Balance"
+msgstr "Solde de l'indemnité de vacances"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_salary_rule__cap_vacation_base
+msgid "Vacation Pay Base"
+msgstr "Base de l'indemnité de vacances"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_employee__cap_vacation_rate
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll.field_hr_version__cap_vacation_rate
+msgid "Vacation Pay Rate (%)"
+msgstr "Taux de l'indemnité de vacances (%)"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_overtime_choice
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_overtime_choice
+msgid ""
+"What the employee chose for their overtime when the company offers an hour "
+"bank: paid at 1.5, or banked as paid time off (1.5 h per overtime hour in "
+"Québec)."
+msgstr ""
+"Ce que l'employé a choisi pour ses heures supplémentaires quand l'entreprise"
+" offre une banque d'heures : payées à 1,5, ou mises en banque comme congé "
+"payé (1,5 h par heure supplémentaire au Québec)."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:hr.work.entry.type,name:cap_l10n_ca_hr_payroll.work_entry_type_attendance
+msgid "Work"
+msgstr "Travail"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_employee__cap_claim_year
+#: model:ir.model.fields,help:cap_l10n_ca_hr_payroll.field_hr_version__cap_claim_year
+msgid ""
+"Year of the forms the claim amounts come from, filled when they are entered."
+" In a later year, the claim amounts are indexed until new forms are "
+"received."
+msgstr ""
+"Année des formulaires d'où viennent les montants de demande, remplie à leur "
+"saisie. Une année plus tard, les montants de demande sont indexés jusqu'à la"
+" réception de nouveaux formulaires."
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_salary_rule_form
+msgid "Year-End Slips"
+msgstr "Feuillets de fin d'année"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_salary_rule_form
+msgid "e.g. 14"
+msgstr "p. ex. 14"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.hr_salary_rule_form
+msgid "e.g. A"
+msgstr "p. ex. A"
+
+#. module: cap_l10n_ca_hr_payroll
+#: model_terms:ir.ui.view,arch_db:cap_l10n_ca_hr_payroll.report_payslip_extra_info
+msgid "h"
+msgstr "h"
+
+#. module: cap_l10n_ca_hr_payroll
+#: code:addons/cap_l10n_ca_hr_payroll/models/hr_payslip_run.py:0
+msgid "Only a computed pay run can be submitted for validation."
+msgstr "Seul un lot de paie calculé peut être soumis pour validation."
+
+#. module: cap_l10n_ca_hr_payroll
+#. odoo-python
+#: code:addons/cap_l10n_ca_hr_payroll/models/hour_bank.py:0
+#, python-format
+msgid ""
+"The hour bank of %(employee)s changed since the payslip %(payslip)s was "
+"computed: compute it again."
+msgstr ""
+"La banque d'heures de %(employee)s a changé depuis le calcul du talon de "
+"paie %(payslip)s : calculez-le de nouveau."

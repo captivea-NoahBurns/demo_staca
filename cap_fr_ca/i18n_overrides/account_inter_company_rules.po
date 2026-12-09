@@ -1,0 +1,21 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_inter_company_rules)\n"
+
+#. module: account_inter_company_rules
+#: model:ir.module.module,description:base.module_account_inter_company_rules
+msgid ""
+"Module for synchronization of Documents between several companies. For example, this allow you to have a Sales Order created automatically when a Purchase Order is validated with another company of the system as vendor, and inversely.\n"
+"\n"
+"   Supported documents are invoices/credit notes.\n"
+msgstr ""
+"Module de synchronisation des documents entre plusieurs sociétés. Par exemple, cela vous permet de créer automatiquement une commande client lorsqu’une commande fournisseur est validée avec une autre société du système comme fournisseur, et inversement.\n"
+"\n"
+"   Les documents pris en charge sont les factures/notes de crédit.\n"

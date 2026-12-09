@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_payroll_warning_ca_province" model="hr.payroll.warning">
+        <field name="name">Employees Without a Payroll Province</field>
+        <field name="description">Their payslips cannot be validated: set a province enabled in the payroll settings on the employee.</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="warning_color_class">danger</field>
+        <field name="block_payslips" eval="True"/>
+        <field name="button_name">Complete Employees</field>
+        <field name="warning_type">python</field>
+        <field name="model_id" ref="hr.model_hr_employee"/>
+        <field name="evaluation_code">
+employees = model.search([('company_id', '=', company.id), ('structure_type_id.country_id.code', '=', 'CA')])
+warning_records = employees.filtered_domain(['|', ('cap_state_id', '=', False), ('cap_state_id', 'not in', company.cap_payroll_state_ids.ids)])
+        </field>
+    </record>
+
+    <record id="hr_payroll_warning_ca_sin" model="hr.payroll.warning">
+        <field name="name">Employees Without a Social Insurance Number</field>
+        <field name="description">The SIN is required on the T4 and RL-1 slips.</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="warning_color_class">warning</field>
+        <field name="button_name">Complete Employees</field>
+        <field name="warning_type">domain</field>
+        <field name="model_id" ref="hr.model_hr_employee"/>
+        <field name="warning_domain">[('structure_type_id.country_id.code', '=', 'CA'), ('cap_sin', '=', False)]</field>
+    </record>
+
+    <record id="hr_payroll_warning_ca_next_year" model="hr.payroll.warning">
+        <field name="name">Legal Values of Next Year Missing</field>
+        <field name="description">Install the yearly update of the Canadian payroll before the first pay of January.</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="warning_color_class">warning</field>
+        <field name="visible_to">admin</field>
+        <field name="warning_type">python</field>
+        <field name="model_id" ref="base.model_res_company"/>
+        <field name="evaluation_code">
+today = date.today()
+if today.month == 12 and not self.env['hr.rule.parameter.value'].search_count([
+        ('rule_parameter_id.code', '=', 'cap_ca_ympe'), ('date_from', '&gt;=', date(today.year + 1, 1, 1))]):
+    warning_records = company
+    warning_count = 0
+        </field>
+    </record>
+
+    <record id="hr_payroll_warning_ca_hour_bank" model="hr.payroll.warning">
+        <field name="name">Banked Hours Ending Soon</field>
+        <field name="description">Hours left when a deposit ends are paid out on the next payslip.</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="warning_color_class">info</field>
+        <field name="button_name">Review Hour Bank</field>
+        <field name="warning_type">python</field>
+        <field name="model_id" ref="hr_holidays.model_hr_leave_allocation"/>
+        <field name="evaluation_code">
+today = date.today()
+deposits = model.search([
+    ('employee_id.company_id', '=', company.id), ('state', '=', 'validate'),
+    ('cap_ca_payslip_id', '!=', False), ('cap_ca_payout_payslip_id', '=', False),
+    ('date_to', '&gt;=', today), ('date_to', '&lt;=', today + relativedelta(days=30))])
+warning_records = deposits.filtered(lambda d: d.leaves_taken &lt; d.max_leaves)
+        </field>
+    </record>
+</odoo>

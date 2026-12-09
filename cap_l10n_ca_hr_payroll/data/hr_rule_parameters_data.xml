@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Official 2026 values. A new year adds a value dated January 1 of that year; values
+         changed by the user are kept by the updates ("Reset" restores the official one). -->
+    <record id="rule_parameter_ca_pension_exemption" model="hr.rule.parameter">
+        <field name="name">Canada: Pension basic exemption</field>
+        <field name="code">cap_ca_pension_exemption</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters; CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_pension_exemption_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">3500.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_pension_exemption"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_ympe" model="hr.rule.parameter">
+        <field name="name">Canada: Maximum pensionable earnings (YMPE)</field>
+        <field name="code">cap_ca_ympe</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters; CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_ympe_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">74600.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_ympe"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_yampe" model="hr.rule.parameter">
+        <field name="name">Canada: Additional maximum pensionable earnings (YAMPE)</field>
+        <field name="code">cap_ca_yampe</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters; CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_yampe_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">85000.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_yampe"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_cpp_rate" model="hr.rule.parameter">
+        <field name="name">Canada: CPP rate (%)</field>
+        <field name="code">cap_ca_cpp_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_cpp_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">5.95</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_cpp_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_cpp_base_rate" model="hr.rule.parameter">
+        <field name="name">Canada: CPP base rate (%)</field>
+        <field name="code">cap_ca_cpp_base_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_cpp_base_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">4.95</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_cpp_base_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_cpp2_rate" model="hr.rule.parameter">
+        <field name="name">Canada: CPP2 rate (%)</field>
+        <field name="code">cap_ca_cpp2_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_cpp2_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">4.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_cpp2_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_ei_max" model="hr.rule.parameter">
+        <field name="name">Canada: EI maximum insurable earnings</field>
+        <field name="code">cap_ca_ei_max</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: ESDC / CRA, EI premium rates and maximums 2026.</p></field>
+    </record>
+    <record id="rule_parameter_ca_ei_max_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">68900.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_ei_max"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_ei_rate" model="hr.rule.parameter">
+        <field name="name">Canada: EI employee rate outside Québec (%)</field>
+        <field name="code">cap_ca_ei_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: ESDC / CRA, EI premium rates and maximums 2026.</p></field>
+    </record>
+    <record id="rule_parameter_ca_ei_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1.63</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_ei_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_ei_employer_factor" model="hr.rule.parameter">
+        <field name="name">Canada: EI employer factor</field>
+        <field name="code">cap_ca_ei_employer_factor</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: ESDC / CRA, EI premium rates and maximums 2026.</p></field>
+    </record>
+    <record id="rule_parameter_ca_ei_employer_factor_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1.4</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_ei_employer_factor"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_federal_personal_amount" model="hr.rule.parameter">
+        <field name="name">Canada: Federal basic personal amount (BPAF)</field>
+        <field name="code">cap_ca_federal_personal_amount</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026), chapter 2.</p></field>
+    </record>
+    <record id="rule_parameter_ca_federal_personal_amount_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">{'max': 16452.0, 'min': 14829.0}</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_federal_personal_amount"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_canada_employment_amount" model="hr.rule.parameter">
+        <field name="name">Canada: Canada employment amount (CEA)</field>
+        <field name="code">cap_ca_canada_employment_amount</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_canada_employment_amount_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1501.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_canada_employment_amount"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_federal_brackets" model="hr.rule.parameter">
+        <field name="name">Canada: Federal tax brackets [(income up to, rate %)]</field>
+        <field name="code">cap_ca_federal_brackets</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026), table 8.1.</p></field>
+    </record>
+    <record id="rule_parameter_ca_federal_brackets_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">[(58523.0, 14.0), (117045.0, 20.5), (181440.0, 26.0), (258482.0, 29.0), (0.0, 33.0)]</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_federal_brackets"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_indexation" model="hr.rule.parameter">
+        <field name="name">Canada: Federal indexation of claim amounts (%)</field>
+        <field name="code">cap_ca_indexation</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026), table 8.23.</p></field>
+    </record>
+    <record id="rule_parameter_ca_indexation_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">2.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_indexation"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp_rate" model="hr.rule.parameter">
+        <field name="name">Québec: QPP rate (%)</field>
+        <field name="code">cap_ca_qc_qpp_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">6.3</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpp_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp_base_rate" model="hr.rule.parameter">
+        <field name="name">Québec: QPP base rate (%)</field>
+        <field name="code">cap_ca_qc_qpp_base_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp_base_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">5.3</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpp_base_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp2_rate" model="hr.rule.parameter">
+        <field name="name">Québec: QPP2 rate (%)</field>
+        <field name="code">cap_ca_qc_qpp2_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Retraite Québec, QPP 2026 parameters.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpp2_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">4.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpp2_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_ei_rate" model="hr.rule.parameter">
+        <field name="name">Québec: EI employee rate in Québec (%)</field>
+        <field name="code">cap_ca_qc_ei_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: ESDC / CRA, EI premium rates and maximums 2026.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_ei_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1.3</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_ei_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_max" model="hr.rule.parameter">
+        <field name="name">Québec: QPIP maximum insurable earnings</field>
+        <field name="code">cap_ca_qc_qpip_max</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Conseil de gestion de l'assurance parentale, QPIP 2026 rates.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_max_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">103000.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpip_max"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_rate" model="hr.rule.parameter">
+        <field name="name">Québec: QPIP employee rate (%)</field>
+        <field name="code">cap_ca_qc_qpip_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Conseil de gestion de l'assurance parentale, QPIP 2026 rates.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">0.43</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpip_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_employer_rate" model="hr.rule.parameter">
+        <field name="name">Québec: QPIP employer rate (%)</field>
+        <field name="code">cap_ca_qc_qpip_employer_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Conseil de gestion de l'assurance parentale, QPIP 2026 rates.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_qpip_employer_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">0.602</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_qpip_employer_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_personal_amount" model="hr.rule.parameter">
+        <field name="name">Québec: Basic personal amount</field>
+        <field name="code">cap_ca_qc_personal_amount</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_personal_amount_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">18952.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_personal_amount"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_worker_deduction_rate" model="hr.rule.parameter">
+        <field name="name">Québec: Deduction for workers rate (%)</field>
+        <field name="code">cap_ca_qc_worker_deduction_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_worker_deduction_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">6.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_worker_deduction_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_worker_deduction_max" model="hr.rule.parameter">
+        <field name="name">Québec: Deduction for workers maximum</field>
+        <field name="code">cap_ca_qc_worker_deduction_max</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_worker_deduction_max_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1450.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_worker_deduction_max"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_lump_sum_threshold" model="hr.rule.parameter">
+        <field name="name">Québec: Lump-sum flat rate threshold</field>
+        <field name="code">cap_ca_qc_lump_sum_threshold</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01), section 2.1.2.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_lump_sum_threshold_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">18952.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_lump_sum_threshold"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_lump_sum_rate" model="hr.rule.parameter">
+        <field name="name">Québec: Lump-sum flat rate (%)</field>
+        <field name="code">cap_ca_qc_lump_sum_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01), section 2.1.2.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_lump_sum_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">7.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_lump_sum_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_abatement" model="hr.rule.parameter">
+        <field name="name">Québec: Federal abatement for Québec (%)</field>
+        <field name="code">cap_ca_qc_abatement</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: CRA T4127 Payroll Deductions Formulas, 122nd edition (January 1, 2026).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_abatement_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">16.5</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_abatement"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_brackets" model="hr.rule.parameter">
+        <field name="name">Québec: Tax brackets [(income up to, rate %, constant K)]</field>
+        <field name="code">cap_ca_qc_brackets</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_brackets_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">[(54345.0, 14.0, 0.0), (108680.0, 19.0, 2717.0), (132245.0, 24.0, 8151.0), (0.0, 25.75, 10465.0)]</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_brackets"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_indexation" model="hr.rule.parameter">
+        <field name="name">Québec: Indexation of claim amounts (%)</field>
+        <field name="code">cap_ca_qc_indexation</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Revenu Québec TP-1015.F-V (2026-01).</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_indexation_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">2.05</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_indexation"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <!-- Labour standards (Québec) -->
+    <record id="rule_parameter_ca_qc_overtime_threshold" model="hr.rule.parameter">
+        <field name="name">Québec: Weekly hours before overtime</field>
+        <field name="code">cap_ca_qc_overtime_threshold</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 52.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_overtime_threshold_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">40.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_overtime_threshold"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_rate" model="hr.rule.parameter">
+        <field name="name">Québec: Vacation pay rate (%)</field>
+        <field name="code">cap_ca_qc_vacation_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 74.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">4.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_vacation_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_rate_senior" model="hr.rule.parameter">
+        <field name="name">Québec: Vacation pay rate after the seniority below (%)</field>
+        <field name="code">cap_ca_qc_vacation_rate_senior</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 69 and 74.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_rate_senior_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">6.0</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_vacation_rate_senior"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_senior_years" model="hr.rule.parameter">
+        <field name="name">Québec: Years of service for the higher vacation pay rate</field>
+        <field name="code">cap_ca_qc_vacation_senior_years</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 69.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_vacation_senior_years_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">3</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_vacation_senior_years"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_paid_sick_days" model="hr.rule.parameter">
+        <field name="name">Québec: Paid sick days per year</field>
+        <field name="code">cap_ca_qc_paid_sick_days</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 79.7.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_paid_sick_days_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">2</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_paid_sick_days"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_paid_sick_service_months" model="hr.rule.parameter">
+        <field name="name">Québec: Months of service before paid sick days</field>
+        <field name="code">cap_ca_qc_paid_sick_service_months</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 79.7.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_paid_sick_service_months_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">3</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_paid_sick_service_months"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_holiday_pay_weeks" model="hr.rule.parameter">
+        <field name="name">Québec: Weeks of wages for the holiday pay</field>
+        <field name="code">cap_ca_qc_holiday_pay_weeks</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 62.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_holiday_pay_weeks_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">4</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_holiday_pay_weeks"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_holiday_pay_divisor" model="hr.rule.parameter">
+        <field name="name">Québec: Holiday pay divisor (1/20)</field>
+        <field name="code">cap_ca_qc_holiday_pay_divisor</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 62.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_holiday_pay_divisor_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">20</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_holiday_pay_divisor"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_hour_bank_rate" model="hr.rule.parameter">
+        <field name="name">Québec: Hour bank hours per overtime hour</field>
+        <field name="code">cap_ca_qc_hour_bank_rate</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 55.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_hour_bank_rate_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">1.5</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_hour_bank_rate"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+    <record id="rule_parameter_ca_qc_hour_bank_months" model="hr.rule.parameter">
+        <field name="name">Québec: Months to take banked hours</field>
+        <field name="code">cap_ca_qc_hour_bank_months</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="description" type="html"><p>Source: Act respecting labour standards (CQLR c N-1.1), CNT, s. 55.</p></field>
+    </record>
+    <record id="rule_parameter_ca_qc_hour_bank_months_2026" model="hr.rule.parameter.value">
+        <field name="parameter_value">12</field>
+        <field name="rule_parameter_id" ref="rule_parameter_ca_qc_hour_bank_months"/>
+        <field name="date_from" eval="datetime(2026, 1, 1).date()"/>
+    </record>
+</odoo>

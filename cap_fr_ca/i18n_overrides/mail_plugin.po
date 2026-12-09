@@ -1,0 +1,67 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mail_plugin)\n"
+
+#. module: mail_plugin
+#: model:ir.module.module,summary:base.module_mail_plugin
+msgid "Allows integration with mail plugins."
+msgstr "Permet l'intégration avec les plugiciels de courriel."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "Bad Email."
+msgstr "Mauvais courriel."
+
+#. module: mail_plugin
+#: model_terms:digest.tip,tip_description:mail_plugin.digest_tip_mail_plugin
+msgid "Connect Odoo to your inbox to access your data from any email."
+msgstr "Connectez Odoo à votre boîte de réception pour accéder à vos données depuis n'importe quel courriel."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Email already logged"
+msgstr "Courriel déjà enregistré"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Email already logged on the contact"
+msgstr "Courriel déjà enregistré sur le contact"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Log email"
+msgstr "Enregistrer le courriel"
+
+#. module: mail_plugin
+#: model:ir.module.module,shortdesc:base.module_mail_plugin
+msgid "Mail Plugin"
+msgstr "Plugiciel de courriel"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No contact found."
+msgstr "Aucun contact trouvé."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "This is your notification address. Search the Contact manually to link this email to a record."
+msgstr "Il s'agit de votre adresse de notification. Recherchez le Contact manuellement pour lier ce courriel à un enregistrement."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "You need to specify at least the partner_id or the email"
+msgstr "Vous devez spécifier au moins le partner_id ou le courriel"

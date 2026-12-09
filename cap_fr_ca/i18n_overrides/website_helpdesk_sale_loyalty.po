@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_helpdesk_sale_loyalty)\n"
+
+#. module: website_helpdesk_sale_loyalty
+#: model:ir.model,name:website_helpdesk_sale_loyalty.model_helpdesk_sale_coupon_generate
+msgid "Generate Sales Coupon from Helpdesk"
+msgstr "Générer des coupons depuis le module Assistance"

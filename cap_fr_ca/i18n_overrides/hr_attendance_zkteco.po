@@ -1,0 +1,31 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_attendance_zkteco)\n"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0 model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Email used to authenticate with the BioTime server"
+msgstr "Courriel utilisé pour s'authentifier auprès du serveur BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_email model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_email
+msgid "Zkteco Email"
+msgstr "Courriel Zkteco"

@@ -1,0 +1,128 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_settle_due)\n"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "Action not allowed"
+msgstr "Action non autorisée"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "An error occurred while depositing the money. Please try again."
+msgstr "Une erreur s'est produite lors du dépôt de l'argent. Veuillez réessayer."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "An error occurred while settling the invoice(s). Please try again."
+msgstr "Une erreur s'est produite lors du règlement de la ou des factures. Veuillez réessayer."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "Are you sure you want to cancel the settlement process?"
+msgstr "Voulez-vous vraiment annuler le processus de règlement ?"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "Cancel Settlement"
+msgstr "Annuler le règlement"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "Deposit Money"
+msgstr "Déposer de l'argent"
+
+#. module: pos_settle_due
+#. odoo-python
+#: code:addons/pos_settle_due/models/res_partner.py:0
+msgid "Deposit money from PoS session %s"
+msgstr "Dépôt d'argent depuis la session PdV %s"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "Deposit successful."
+msgstr "Dépôt effectué avec succès."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/screens/partner_list/partner_line/partner_line.xml:0
+msgid "Deposit:"
+msgstr "Dépôt :"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/screens/partner_list/partner_line/partner_line.xml:0
+msgid "Due:"
+msgstr "Dû :"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/screens/payment_screen/payment_screen.js:0
+msgid "Invalid Payment"
+msgstr "Paiement non valide"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "Invoice(s) settled successfully."
+msgstr "Facture(s) réglée(s) avec succès."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "Pay later payments cannot be used when settling invoices."
+msgstr "Les paiements différés ne peuvent pas être utilisés lors du règlement de factures."
+
+#. module: pos_settle_due
+#: model:ir.module.module,shortdesc:base.module_pos_settle_due
+msgid "Point of Sale Settle Due"
+msgstr "Point de vente - Règlement des soldes dus"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "Settle Invoice (%(name)s)"
+msgstr "Régler la facture (%(name)s)"
+
+#. module: pos_settle_due
+#: model:ir.module.module,summary:base.module_pos_settle_due
+msgid "Settle partner's due in the POS UI."
+msgstr "Régler le solde dû d'un partenaire dans l'interface du PdV."
+
+#. module: pos_settle_due
+#. odoo-python
+#: code:addons/pos_settle_due/models/account_move.py:0
+msgid "Settling invoice %(invoice)s"
+msgstr "Règlement de la facture %(invoice)s"
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/services/pos_store.js:0
+msgid "You cannot change the customer while settling invoices."
+msgstr "Vous ne pouvez pas changer de client pendant le règlement de factures."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/utils/order_payment_validation.js:0
+msgid "You cannot have a change when settling invoices."
+msgstr "Vous ne pouvez pas rendre de monnaie lors du règlement de factures."
+
+#. module: pos_settle_due
+#. odoo-javascript
+#: code:addons/pos_settle_due/static/src/app/screens/payment_screen/payment_screen.js:0
+msgid "You cannot validate a payment of 0 amount when you are depositing money."
+msgstr "Vous ne pouvez pas valider un paiement d'un montant de 0 lorsque vous déposez de l'argent."

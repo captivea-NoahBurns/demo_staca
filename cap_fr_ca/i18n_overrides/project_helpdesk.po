@@ -1,0 +1,76 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_helpdesk)\n"
+
+#. module: project_helpdesk
+#: model:ir.model,name:project_helpdesk.model_helpdesk_ticket_convert_wizard
+msgid "Convert Helpdesk Tickets to Tasks"
+msgstr "Convertir des billets d'assistance en tâches"
+
+#. module: project_helpdesk
+#: model:ir.model,name:project_helpdesk.model_project_task_convert_wizard
+msgid "Convert Project Tasks to Tickets"
+msgstr "Convertir des tâches de projet en billets"
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/models/project_task.py:0 model:ir.actions.server,name:project_helpdesk.action_task_convert_to_ticket model_terms:ir.ui.view,arch_db:project_helpdesk.project_task_convert_to_ticket_wizard_view_form
+msgid "Convert to Ticket"
+msgstr "Convertir en billet"
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/wizard/project_task_convert_wizard.py:0
+msgid "Converted Tickets"
+msgstr "Billets convertis"
+
+#. module: project_helpdesk
+#: model:ir.model,website_form_label:project_helpdesk.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: project_helpdesk
+#: model:ir.model,name:project_helpdesk.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: project_helpdesk
+#: model:ir.module.module,shortdesc:base.module_project_helpdesk
+msgid "Project Helpdesk"
+msgstr "Projet Assistance"
+
+#. module: project_helpdesk
+#: model:ir.module.module,summary:base.module_project_helpdesk
+msgid "Project helpdesk"
+msgstr "Projet assistance"
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/models/project_task.py:0
+msgid "Recurring tasks cannot be converted into tickets."
+msgstr "Les tâches récurrentes ne peuvent pas être converties en billets."
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/wizard/project_task_convert_wizard.py:0
+msgid "Task converted into ticket %s"
+msgstr "Tâche convertie en billet %s"
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/models/project_task.py:0
+msgid "Tasks templates cannot be converted into tickets."
+msgstr "Les modèles de tâche ne peuvent pas être convertis en billets."
+
+#. module: project_helpdesk
+#. odoo-python
+#: code:addons/project_helpdesk/wizard/helpdesk_ticket_convert_wizard.py:0
+msgid "Ticket converted into task %s"
+msgstr "Billet convertie en tâche %s"

@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_account_reports)\n"
+
+#. module: pos_account_reports
+#: model:ir.module.module,summary:base.module_pos_account_reports
+msgid "Bridge module between point_of_sale and account_reports, for tax reporting."
+msgstr "Module de liaison entre point_of_sale et account_reports, pour les déclarations de taxes."
+
+#. module: pos_account_reports
+#: model:ir.module.module,shortdesc:base.module_pos_account_reports
+msgid "pos_account_reports"
+msgstr "pos_account_reports"

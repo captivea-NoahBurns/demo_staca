@@ -1,0 +1,49 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_project_stock)\n"
+
+#. module: sale_project_stock
+#: model:ir.module.module,description:base.module_sale_project_stock model:ir.module.module,summary:base.module_sale_project_stock
+msgid "Adds a full traceability of inventory operations on the profitability report."
+msgstr "Ajoute une traçabilité complète des opérations d'inventaire dans le rapport de rentabilité."
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/account_analytic_line.py:0
+msgid "Inventory Transfers (Revenue)"
+msgstr "Transferts d'inventaire (revenus)"
+
+#. module: sale_project_stock
+#: model:ir.module.module,shortdesc:base.module_sale_project_stock
+msgid "Sale Project - Sale Stock"
+msgstr "Ventes Projet - Ventes Inventaire"
+
+#. module: sale_project_stock
+#: model:ir.model,name:sale_project_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid "The Sales Order %(order)s linked to the Project %(project)s is cancelled. You cannot validate a stock picking on a cancelled Sales Order."
+msgstr "La commande client %(order)s liée au projet %(project)s est annulée. Vous ne pouvez pas valider un transfert d'inventaire pour une commande client annulée."
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid "The Sales Order %(order)s linked to the Project %(project)s is currently locked. You cannot validate a stock picking on a locked Sales Order. Please create a new SO linked to this Project."
+msgstr "La commande client %(order)s liée au projet %(project)s est actuellement verrouillée. Vous ne pouvez pas valider un transfert d'inventaire sur une commande client verrouillée. Veuillez créer une nouvelle commande client liée à ce projet."
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid "The Sales Order %(order)s linked to the Project %(project)s must be validated before validating the stock picking."
+msgstr "La commande client %(order)s liée au projet %(project)s doit être validée avant de valider le transfert d'inventaire."

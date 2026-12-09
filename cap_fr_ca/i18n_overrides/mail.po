@@ -1,0 +1,1405 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mail)\n"
+
+#. module: mail
+#: model:ir.module.module,description:base.module_mail
+msgid ""
+"\n"
+"\n"
+"Chat, mail gateway and private channel.\n"
+"=======================================\n"
+"\n"
+"Communicate with your colleagues/customers/guest within Odoo.\n"
+"\n"
+"Discuss/Chat\n"
+"------------\n"
+"User-friendly \"Discuss\" features that allows one 2 one or group communication\n"
+"(text chat/voice call/video call), invite guests and share documents with\n"
+"them, all real-time.\n"
+"\n"
+"Mail gateway\n"
+"------------\n"
+"Sending information and documents made simplified. You can send emails\n"
+"from Odoo itself, and that too with great possibilities. For example,\n"
+"design a beautiful email template for the invoices, and use the same\n"
+"for all your customers, no need to do the same exercise every time.\n"
+"\n"
+"Chatter\n"
+"-------\n"
+"Do all the contextual conversation on a document. For example on an\n"
+"applicant, directly post an update to send email to the applicant,\n"
+"schedule the next interview call, attach the contract, add HR officer\n"
+"to the follower list to notify them for important events(with help of\n"
+"subtypes),...\n"
+"\n"
+"\n"
+"Retrieve incoming email on POP/IMAP servers.\n"
+"============================================\n"
+"Enter the parameters of your POP/IMAP account(s), and any incoming emails on\n"
+"these accounts will be automatically downloaded into your Odoo system. All\n"
+"POP3/IMAP-compatible servers are supported, included those that require an\n"
+"encrypted SSL/TLS connection.\n"
+"This can be used to easily create email-based workflows for many email-enabled Odoo documents, such as:\n"
+"\n"
+"* CRM Leads/Opportunities\n"
+"* CRM Claims\n"
+"* Project Issues\n"
+"* Project Tasks\n"
+"* Human Resource Recruitment (Applicants)\n"
+"\n"
+"Just install the relevant application, and you can assign any of these document\n"
+"types (Leads, Project Issues) to your incoming email accounts. New emails will\n"
+"automatically spawn new documents of the chosen type, so it's a snap to create a\n"
+"mailbox-to-Odoo integration. Even better: these documents directly act as mini\n"
+"conversations synchronized by email. You can reply from within Odoo, and the\n"
+"answers will automatically be collected when they come back, and attached to the\n"
+"same *conversation* document.\n"
+"For more specific needs, you may also assign custom-defined actions\n"
+"(technically: Server Actions) to be triggered for each incoming mail.\n"
+msgstr ""
+"\n"
+"\n"
+"Discussion, passerelle de messagerie et canaux privés.\n"
+"=======================================\n"
+"\n"
+"Communiquez avec vos collègues, clients et invités dans Odoo.\n"
+"\n"
+"Discussion/Clavardage\n"
+"------------\n"
+"Les fonctions conviviales de Discussion permettent de communiquer à deux ou en groupe\n"
+"(discussion écrite, appel vocal ou vidéo), d’inviter des personnes et de partager des documents avec\n"
+"elles, le tout en temps réel.\n"
+"\n"
+"Passerelle de messagerie\n"
+"------------\n"
+"L’envoi d’informations et de documents est simplifié. Vous pouvez envoyer des courriels\n"
+"directement depuis Odoo, avec de nombreuses possibilités. Par exemple,\n"
+"créez un beau modèle de courriel pour les factures et réutilisez-le\n"
+"pour tous vos clients, sans avoir à recommencer à chaque fois.\n"
+"\n"
+"Chatter\n"
+"-------\n"
+"Centralisez les conversations contextuelles sur un document. Par exemple, sur une\n"
+"candidature, publiez directement une mise à jour pour envoyer un courriel au candidat,\n"
+"planifiez le prochain entretien, joignez le contrat, ajoutez un responsable RH\n"
+"à la liste des abonnés pour le notifier des événements importants (à l’aide des\n"
+"sous-types),...\n"
+"\n"
+"\n"
+"Récupérer les courriels entrants sur les serveurs POP/IMAP.\n"
+"============================================\n"
+"Saisissez les paramètres de vos comptes POP/IMAP ; tous les courriels reçus sur\n"
+"ces comptes seront automatiquement téléchargés dans votre système Odoo. Tous les\n"
+"serveurs compatibles POP3/IMAP sont pris en charge, y compris ceux qui nécessitent une\n"
+"connexion chiffrée SSL/TLS.\n"
+"Cette fonction permet de créer facilement des flux de travail par courriel pour de nombreux documents Odoo, tels que :\n"
+"\n"
+"* Pistes/Opportunités CRM\n"
+"* Réclamations CRM\n"
+"* Incidents de projet\n"
+"* Tâches de projet\n"
+"* Recrutement RH (candidatures)\n"
+"\n"
+"Installez simplement l’application concernée et associez l’un de ces types de\n"
+"documents (pistes, incidents de projet) à vos comptes de messagerie entrants. Les nouveaux courriels\n"
+"créeront automatiquement de nouveaux documents du type choisi : l’intégration\n"
+"entre votre boîte mail et Odoo est donc très simple. Mieux encore, ces documents servent de\n"
+"mini-conversations synchronisées par courriel. Vous pouvez répondre depuis Odoo et les\n"
+"réponses reçues seront automatiquement récupérées et rattachées au\n"
+"même document de *conversation*.\n"
+"Pour des besoins plus spécifiques, vous pouvez également associer des actions personnalisées\n"
+"(techniquement : des actions serveur) à déclencher pour chaque courriel entrant.\n"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_gateway_allowed.py:0
+msgid ""
+"\n"
+"            <p class=\"o_view_nocontent_smiling_face\">\n"
+"                Add addresses to the Allowed List\n"
+"            </p><p>\n"
+"                To protect you from spam and reply loops, Odoo automatically blocks emails\n"
+"                coming to your gateway past a threshold of <b>%(threshold)i</b> emails every <b>%(minutes)i</b>\n"
+"                minutes. If there are some addresses from which you need to receive very frequent\n"
+"                updates, you can however add them below and Odoo will let them go through.\n"
+"            </p>"
+msgstr ""
+"\n"
+"            <p class=\"o_view_nocontent_smiling_face\">\n"
+"                Ajouter des adresses à la liste des adresses autorisées\n"
+"            </p><p>\n"
+"                Pour vous protéger des pourriels et des boucles de réponse, Odoo bloque automatiquement des courriels\n"
+"                venant de votre passerelle au-delà d'un seuil de <b>%(threshold)i</b> courriels toutes les <b>%(minutes)i</b>\n"
+"                minutes. S'il y a toutefois certaines adresses qui vous envoient très fréquemment des\n"
+"                mises à jour, vous pouvez les ajouter ci-dessous et Odoo les laissera passer.\n"
+"            </p>"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public_web/messaging_menu_empty_channel.js:0
+msgid "%(count)s followers"
+msgstr "%(count)s abonnés"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_partner.py:0
+msgid "%(email)s is not recognized as a valid email. This is required to create a new customer."
+msgstr "%(email)s n'est pas reconnue comme une adresse courriel valide. Ceci est obligatoire pour créer un nouveau client."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/ir_mail_server.py:0
+msgid "%s (Email Template)"
+msgstr "%s (Modèle de courriel)"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/composer.js:0
+msgid "%s are not valid email addresses"
+msgstr "%s ne sont pas des adresses courriel valides"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/composer.js:0
+msgid "%s is not a valid email address"
+msgstr "%s n'est pas une adresse courriel valide"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "%s's outgoing email"
+msgstr "Courriel sortant de %s"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public_web/messaging_menu_empty_channel.js:0
+msgid "1 follower"
+msgstr "1 abonné"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "A channel of type 'chat' cannot have more than two users."
+msgstr "Un canal du type 'clavardage' ne peut pas avoir plus de deux utilisateurs."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "A chat should not be created with more than 2 persons. Create a group instead."
+msgstr "Un clavardage ne peut pas être créé avec plus de 2 personnes. Créez plutôt un groupe."
+
+#. module: mail
+#: model:ir.model.constraint,message:mail.constraint_mail_presence_partner_or_guest_exists
+msgid "A mail presence must have a user or a guest."
+msgstr "Une présence par courriel doit avoir un utilisateur ou un invité."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_email_server_form
+msgid "Actions to Perform on Incoming Mails"
+msgstr "Actions à effectuer à l'arrivée des courriels"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_activity_schedule_line__activity_schedule_id
+msgid "Activity Schedule"
+msgstr "Planification activités"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_blacklist_view_form
+msgid "Add Email Blacklist"
+msgstr "Ajouter le courriel à la liste noire"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_thread.py:0
+msgid "Add a new %(document)s or send an email to %(email_link)s"
+msgstr "Ajoutez un nouveau %(document)s ou envoyez un courriel à %(email_link)s"
+
+#. module: mail
+#: model_terms:ir.actions.act_window,help:mail.mail_blacklist_action
+msgid "Add an email address to the blacklist"
+msgstr "Ajouter une adresse courriel à la liste noire"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel_member.py:0
+msgid "Adding more members to this chat isn't possible; it's designed for just two people."
+msgstr "Il n'est pas possible d'ajouter plus de membres à ce clavardage ; il est conçu pour deux personnes seulement."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_alias__alias_contact
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_alias__alias_full_name
+msgid "Alias Email"
+msgstr "Courriel de l'alias"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_partner.py:0
+msgid "An email is required for find_or_create to work"
+msgstr "Un courriel est demandé pour trouver_ou_créer du travail"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/failure_model.js:0
+msgid "An error occurred when sending an email"
+msgstr "Une erreur est survenue lors de l'envoi d'un courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/failure_model.js:0
+msgid "An error occurred when sending an email on “%(record_name)s”"
+msgstr "Une erreur s'est produite lors de l'envoi d'un courriel sur “%(record_name)s”"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/store_service.js:0
+msgid "An unexpected error occurred during the creation of the chat."
+msgstr "Une erreur inattendue s'est produite lors de la création du clavardage."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_template_reset_view_form
+msgid "Are you sure you want to reset these email templates to their original configuration? Changes and translations will be lost."
+msgstr "Êtes-vous sûr de vouloir réinitialiser ces modèles de courriel à leur configuration initiale ? Toutes les modifications et traductions seront perdues."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_thread_blacklist.py:0
+msgid "Are you sure you want to unblacklist this Email Address?"
+msgstr "Êtes-vous sûr de vouloir enlever cette adresse courriel de la liste noire ?"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_blacklist.py:0
+msgid "Are you sure you want to unblacklist this email address?"
+msgstr "Êtes-vous sûr de vouloir enlever cette adresse courriel de la liste noire ?"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__author_id model:ir.model.fields,help:mail.field_mail_mail__author_id model:ir.model.fields,help:mail.field_mail_message__author_id model:ir.model.fields,help:mail.field_mail_message_link_preview__author_id
+msgid "Author of the message. If not set, email_from may hold an email address that did not match any partner."
+msgstr "Auteur du message. S'il n'est pas indiqué, email_from peut contenir une adresse courriel ne correspondant à aucun partenaire."
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_blacklist_action
+msgid "Blacklisted Email Addresses"
+msgstr "Adresses courriel sur liste noire"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_alias_domain__bounce_email model:ir.model.fields,field_description:mail.field_res_company__bounce_email
+msgid "Bounce Email"
+msgstr "Courriel de rebond"
+
+#. module: mail
+#: model:ir.model.constraint,message:mail.constraint_mail_alias_domain_bounce_email_uniques
+msgid "Bounce emails should be unique"
+msgstr "Les courriels de rebond doivent être uniques"
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__res_users__notification_type__email
+msgid "By Emails"
+msgstr "Par courriels"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__can_edit_body model:ir.model.fields,field_description:mail.field_mail_composer_mixin__can_edit_body
+msgid "Can Edit Body"
+msgstr "Peut modifier le corps du courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_mail_tree
+msgid "Cancel Email"
+msgstr "Annuler le courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_alias_domain__catchall_email model:ir.model.fields,field_description:mail.field_res_company__catchall_email
+msgid "Catchall Email"
+msgstr "Courriel Catchall"
+
+#. module: mail
+#: model:ir.model.constraint,message:mail.constraint_mail_alias_domain_catchall_email_uniques
+msgid "Catchall emails should be unique"
+msgstr "Les courriels catchall doivent être uniques"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_discuss_channel__channel_type
+msgid "Chat is private and unique between 2 persons. Group is private among invited persons. Channel can be freely joined (depending on its configuration)."
+msgstr "Le clavardage est privé et unique entre 2 personnes. Le groupe est privé parmi les personnes invitées. Le canal peut être librement rejoint (selon sa configuration)."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public_web/messaging_menu_model_patch.js:0
+msgid "Chats"
+msgstr "Clavardages"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_actions.js:0
+msgid "Close Chat Window (ESC)"
+msgstr "Fermer la fenêtre de clavardage (ESC)"
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_compose_message__reply_to_mode__new
+msgid "Collect replies on a specific email address"
+msgstr "Recueillir des réponses pour une adresse courriel spécifique"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias_domain__company_ids
+msgid "Companies using this domain as default for sending mails"
+msgstr "Les entreprises utilisent ce domaine par défaut pour envoyer des courriels."
+
+#. module: mail
+#. odoo-javascript
+#. odoo-python
+#: code:addons/mail/static/src/core/common/composer.js:0 code:addons/mail/static/src/core/web/activity.js:0 code:addons/mail/static/src/core/web/activity_list_popover_item.js:0 code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0 code:addons/mail/static/src/core/web/activity_mail_template.js:0 code:addons/mail/wizard/mail_compose_message.py:0 model:ir.actions.act_window,name:mail.action_email_compose_message_wizard model_terms:ir.ui.view,arch_db:mail.email_compose_message_wizard_form
+msgid "Compose Email"
+msgstr "Rédiger un courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+msgid "Compose Mail"
+msgstr "Rédiger un courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "Could not contact the mail server, please check your outgoing email server configuration."
+msgstr "Impossible de contacter le serveur de messagerie, veuillez vérifier la configuration de votre serveur de courriels sortants."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_thread_blacklist__message_bounce model:ir.model.fields,help:mail.field_res_partner__message_bounce model:ir.model.fields,help:mail.field_res_users__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Le compteur du nombre de courriels rebondis pour ce contact"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_invitation.js:0
+msgid "Create Group Chat"
+msgstr "Créer un clavardage de groupe"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/wizard/mail_compose_message.py:0
+msgid "Create a Mail Template"
+msgstr "Créer un modèle de courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_thread.py:0
+msgid "Create new %(document)s by sending an email to %(email_link)s"
+msgstr "Créer un nouveau %(document)s en envoyant un courriel à %(email_link)s"
+
+#. module: mail
+#: model:ir.model.constraint,message:mail.constraint_mail_notification_notification_partner_or_email_required
+msgid "Customer or email is required for inbox / email notification"
+msgstr "Un client ou une adresse courriel est requis pour la notification dans la boîte de réception ou par courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Customize the look and feel of automated emails"
+msgstr "Personnaliser la présentation des courriels automatisés"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias_domain__default_from
+msgid "Default from when it does not match outgoing server filters. Can be either a local-part e.g. 'notifications' either a complete email address e.g. 'notifications@example.com' to override all outgoing emails."
+msgstr "Par défaut lorsqu'il n'y a pas de correspondance avec les filtres sortants du serveur. Il peut s'agir d'une partie locale, par ex. 'notifications' ou d'une adresse courriel complète, par ex. 'notifications@example.com' pour outrepasser tous les courriels sortants."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__use_default_to
+msgid ""
+"Default recipients of the record:\n"
+"- partner (using id on a partner or the partner_id field) OR\n"
+"- email (using email_from or email field)"
+msgstr ""
+"Destinataires par défaut de l'enregistrement :\n"
+"- partenaire (utilisant l'ID d'un partenaire ou le champ partner_id)\n"
+"OU\n"
+"- courriel (utilisant le champ email_from ou courriel)"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__auto_delete
+msgid "Delete Emails"
+msgstr "Supprimer les courriels"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0 model:ir.model.fields.selection,name:mail.selection__mail_mail__failure_type__mail_spam model:ir.model.fields.selection,name:mail.selection__mail_notification__failure_type__mail_spam
+msgid "Detected As Spam"
+msgstr "Détecté comme pourriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_base_module_uninstall__display_name model:ir.model.fields,field_description:mail.field_base_partner_merge_automatic_wizard__display_name model:ir.model.fields,field_description:mail.field_bus_bus__display_name model:ir.model.fields,field_description:mail.field_bus_listener_mixin__display_name model:ir.model.fields,field_description:mail.field_bus_sync_mixin__display_name model:ir.model.fields,field_description:mail.field_discuss_call_history__display_name model:ir.model.fields,field_description:mail.field_discuss_category__display_name model:ir.model.fields,field_description:mail.field_discuss_channel__display_name model:ir.model.fields,field_description:mail.field_discuss_channel_last_interest_update__display_name model:ir.model.fields,field_description:mail.field_discuss_channel_member__display_name model:ir.model.fields,field_description:mail.field_discuss_channel_rtc_session__display_name model:ir.model.fields,field_description:mail.field_discuss_gif_favorite__display_name model:ir.model.fields,field_description:mail.field_discuss_voice_metadata__display_name model:ir.model.fields,field_description:mail.field_fetchmail_server__display_name model:ir.model.fields,field_description:mail.field_ir_access__display_name model:ir.model.fields,field_description:mail.field_ir_actions_act_window_view__display_name model:ir.model.fields,field_description:mail.field_ir_actions_server__display_name model:ir.model.fields,field_description:mail.field_ir_attachment__display_name model:ir.model.fields,field_description:mail.field_ir_config_parameter__display_name model:ir.model.fields,field_description:mail.field_ir_cron__display_name model:ir.model.fields,field_description:mail.field_ir_http__display_name model:ir.model.fields,field_description:mail.field_ir_mail_server__display_name model:ir.model.fields,field_description:mail.field_ir_model__display_name model:ir.model.fields,field_description:mail.field_ir_model_fields__display_name model:ir.model.fields,field_description:mail.field_ir_qweb__display_name model:ir.model.fields,field_description:mail.field_ir_ui_menu__display_name model:ir.model.fields,field_description:mail.field_ir_ui_view__display_name model:ir.model.fields,field_description:mail.field_ir_websocket__display_name model:ir.model.fields,field_description:mail.field_kpi_provider__display_name model:ir.model.fields,field_description:mail.field_mail_activity__display_name model:ir.model.fields,field_description:mail.field_mail_activity_mixin__display_name model:ir.model.fields,field_description:mail.field_mail_activity_plan__display_name model:ir.model.fields,field_description:mail.field_mail_activity_plan_template__display_name model:ir.model.fields,field_description:mail.field_mail_activity_schedule__display_name model:ir.model.fields,field_description:mail.field_mail_activity_schedule_line__display_name model:ir.model.fields,field_description:mail.field_mail_activity_type__display_name model:ir.model.fields,field_description:mail.field_mail_alias__display_name model:ir.model.fields,field_description:mail.field_mail_alias_domain__display_name model:ir.model.fields,field_description:mail.field_mail_alias_mixin__display_name model:ir.model.fields,field_description:mail.field_mail_alias_mixin_optional__display_name model:ir.model.fields,field_description:mail.field_mail_blacklist__display_name model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__display_name model:ir.model.fields,field_description:mail.field_mail_call_artifact__display_name model:ir.model.fields,field_description:mail.field_mail_canned_response__display_name model:ir.model.fields,field_description:mail.field_mail_compose_message__display_name model:ir.model.fields,field_description:mail.field_mail_composer_mixin__display_name model:ir.model.fields,field_description:mail.field_mail_followers__display_name model:ir.model.fields,field_description:mail.field_mail_followers_edit__display_name model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__display_name model:ir.model.fields,field_description:mail.field_mail_guest__display_name model:ir.model.fields,field_description:mail.field_mail_ice_server__display_name model:ir.model.fields,field_description:mail.field_mail_link_preview__display_name model:ir.model.fields,field_description:mail.field_mail_mail__display_name model:ir.model.fields,field_description:mail.field_mail_message__display_name model:ir.model.fields,field_description:mail.field_mail_message_link_preview__display_name model:ir.model.fields,field_description:mail.field_mail_message_reaction__display_name model:ir.model.fields,field_description:mail.field_mail_message_schedule__display_name model:ir.model.fields,field_description:mail.field_mail_message_subtype__display_name model:ir.model.fields,field_description:mail.field_mail_message_translation__display_name model:ir.model.fields,field_description:mail.field_mail_notification__display_name model:ir.model.fields,field_description:mail.field_mail_poll__display_name model:ir.model.fields,field_description:mail.field_mail_poll_option__display_name model:ir.model.fields,field_description:mail.field_mail_poll_vote__display_name model:ir.model.fields,field_description:mail.field_mail_presence__display_name model:ir.model.fields,field_description:mail.field_mail_push__display_name model:ir.model.fields,field_description:mail.field_mail_push_device__display_name model:ir.model.fields,field_description:mail.field_mail_render_mixin__display_name model:ir.model.fields,field_description:mail.field_mail_scheduled_message__display_name model:ir.model.fields,field_description:mail.field_mail_template__display_name model:ir.model.fields,field_description:mail.field_mail_template_preview__display_name model:ir.model.fields,field_description:mail.field_mail_template_reset__display_name model:ir.model.fields,field_description:mail.field_mail_thread__display_name model:ir.model.fields,field_description:mail.field_mail_thread_blacklist__display_name model:ir.model.fields,field_description:mail.field_mail_thread_main_attachment__display_name model:ir.model.fields,field_description:mail.field_mail_thread_subject_suggested__display_name model:ir.model.fields,field_description:mail.field_mail_track_mixin__display_name model:ir.model.fields,field_description:mail.field_mail_tracking_duration_mixin__display_name model:ir.model.fields,field_description:mail.field_publisher_warranty_contract__display_name model:ir.model.fields,field_description:mail.field_res_company__display_name model:ir.model.fields,field_description:mail.field_res_config_settings__display_name model:ir.model.fields,field_description:mail.field_res_groups__display_name model:ir.model.fields,field_description:mail.field_res_partner__display_name model:ir.model.fields,field_description:mail.field_res_role__display_name model:ir.model.fields,field_description:mail.field_res_users__display_name model:ir.model.fields,field_description:mail.field_res_users_settings__display_name model:ir.model.fields,field_description:mail.field_res_users_settings_volumes__display_name model:ir.model.fields,field_description:mail.field_template_reset_mixin__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0 model:ir.model.fields.selection,name:mail.selection__mail_mail__failure_type__mail_dup model:ir.model.fields.selection,name:mail.selection__mail_notification__failure_type__mail_dup
+msgid "Duplicated Email"
+msgstr "Courriel dupliqué"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__email model:ir.model.fields,field_description:mail.field_mail_followers__email model:ir.model.fields,field_description:mail.field_mail_guest__email model:ir.model.fields,field_description:mail.field_res_partner__email model:ir.model.fields,field_description:mail.field_res_users__email model:ir.model.fields.selection,name:mail.selection__mail_notification__notification_type__email model:mail.activity.type,name:mail.mail_activity_data_email model:mail.activity.type,summary:mail.mail_activity_data_email model_terms:ir.ui.view,arch_db:mail.view_mail_search
+msgid "Email"
+msgstr "Courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__email_add_signature model:ir.model.fields,field_description:mail.field_mail_message__email_add_signature
+msgid "Email Add Signature"
+msgstr "Signature d'ajout de courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_blacklist__email model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__email model_terms:ir.ui.view,arch_db:mail.mail_blacklist_remove_view_form
+msgid "Email Address"
+msgstr "Adresse courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_alias model:ir.model.fields,field_description:mail.field_mail_alias_mixin__alias_email model:ir.model.fields,field_description:mail.field_mail_alias_mixin_optional__alias_email
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: mail
+#: model:ir.ui.menu,name:mail.mail_blacklist_menu model_terms:ir.ui.view,arch_db:mail.mail_blacklist_view_tree
+msgid "Email Blacklist"
+msgstr "Liste noire des adresses courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_company__email_secondary_color model:ir.model.fields,field_description:mail.field_res_config_settings__email_secondary_color
+msgid "Email Button Color"
+msgstr "Couleur du bouton du courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_company__email_primary_color model:ir.model.fields,field_description:mail.field_res_config_settings__email_primary_color
+msgid "Email Button Text"
+msgstr "Texte bouton courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.js:0
+msgid "Email Failure: %(modelName)s"
+msgstr "Échec courriel : %(modelName)s"
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_compose_message__composition_mode__mass_mail
+msgid "Email Mass Mailing"
+msgstr "Marketing par courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__email_notification_allow_header
+msgid "Email Notification Allow Header"
+msgstr "En-tête d'autorisation des notifications par courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__email_layout_xmlid model:ir.model.fields,field_description:mail.field_mail_template__email_layout_xmlid
+msgid "Email Notification Layout"
+msgstr "Mise en page des notifications par courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_template_preview_view_form
+msgid "Email Preview"
+msgstr "Aperçu du courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_mail_search
+msgid "Email Search"
+msgstr "Recherche des courriels"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_template
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_template_preview
+msgid "Email Template Preview"
+msgstr "Aperçu du modèle de courriel"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.action_email_template_tree_all model:ir.ui.menu,name:mail.menu_email_templates model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Email Templates"
+msgstr "Modèles de courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_thread
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: mail
+#: model:ir.model.constraint,message:mail.constraint_mail_blacklist_unique_email
+msgid "Email address already exists!"
+msgstr "L'adresse courriel existe déjà !"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__email_from model:ir.model.fields,help:mail.field_mail_mail__email_from model:ir.model.fields,help:mail.field_mail_message__email_from
+msgid "Email address of the sender. This field is set when no matching partner is found and replaces the author_id field in the chatter."
+msgstr "Adresse courriel de l'expéditeur. Ce champ est défini quand aucun partenaire correspondant n'est trouvé et remplace le champ author_id dans le chatter."
+
+#. module: mail
+#: model_terms:ir.actions.act_window,help:mail.mail_blacklist_action
+msgid "Email addresses that are blacklisted won't receive Email mailings anymore."
+msgstr "Les adresses qui sont sur liste noire ne recevront plus de courriels."
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_compose_message
+msgid "Email composition wizard"
+msgstr "Assistant de composition de courriels"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias__alias_domain model:ir.model.fields,help:mail.field_mail_alias_domain__name model:ir.model.fields,help:mail.field_mail_alias_mixin__alias_domain model:ir.model.fields,help:mail.field_mail_alias_mixin_optional__alias_domain
+msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
+msgstr "Domaine du courriel e.g. 'example.com' dans 'odoo@example.com'"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_mail_form model_terms:ir.ui.view,arch_db:mail.view_mail_message_subtype_form
+msgid "Email message"
+msgstr "Courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_activity__mail_template_ids model:ir.model.fields,field_description:mail.field_mail_activity_type__mail_template_ids
+msgid "Email templates"
+msgstr "Modèles de courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_mail.py:0 model:ir.actions.act_window,name:mail.action_view_mail_mail model:ir.ui.menu,name:mail.menu_mail_mail model_terms:ir.ui.view,arch_db:mail.mail_message_schedule_view_tree model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form model_terms:ir.ui.view,arch_db:mail.view_mail_tree
+msgid "Emails"
+msgstr "Courriels"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__incoming_email_cc model:ir.model.fields,field_description:mail.field_mail_message__incoming_email_cc
+msgid "Emails Cc"
+msgstr "Courriels en Cc"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__incoming_email_to model:ir.model.fields,field_description:mail.field_mail_message__incoming_email_to
+msgid "Emails To"
+msgstr "Envoyer les courriels à"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/views/fields/mail_server_configurator_selection/mail_server_configurator_selection.xml:0
+msgid "Emails sent via"
+msgstr "Courriels envoyés via"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_invitation.js:0
+msgid "Enter name or email"
+msgstr "Saisissez un nom ou un courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_mail.py:0
+msgid "Error without exception. Probably due to sending an email without computed recipients."
+msgstr "Erreur sans exception. Probablement due à l'envoi d'un courriel sans destinataires calculés."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_config_settings__fail_counter
+msgid "Fail Mail"
+msgstr "Courriel en échec"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_mail__failure_reason
+msgid "Failure reason. This is usually the exception thrown by the email server, stored to ease the debugging of mailing issues."
+msgstr "Raison de l'échec. Ceci est souvent l'exception envoyée par le serveur de messagerie, stockée pour faciliter le débogage des courriels d'incidents."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/ir_model.py:0
+msgid "Field \"Mail Activity\" cannot be changed to \"False\"."
+msgstr "Le champ \"Activité par courriel\" ne peut être remis à \"Faux\""
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/ir_model.py:0
+msgid "Field \"Mail Blacklist\" cannot be changed to \"False\"."
+msgstr "Le champ \"Liste noire courriel\" ne peut être remis à \"Faux\""
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_company__email_formatted
+msgid "Formatted Email"
+msgstr "Courriel formaté"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_ir_model__is_mail_activity
+msgid "Has Mail Activity"
+msgstr "A de l'activité par courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_ir_model__is_mail_blacklist
+msgid "Has Mail Blacklist"
+msgstr "A une liste noire des courriels"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_fetchmail_server__server
+msgid "Hostname or IP of the mail server"
+msgstr "Nom de domaine ou adresse IP du serveur courriel"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_res_users__notification_type
+msgid ""
+"How notifications for document messages and system updates are delivered:\n"
+"- By email: Notifications are sent to your email address.\n"
+"- In Odoo: Notifications appear in your Odoo inbox."
+msgstr ""
+"Comment les notifications relatives aux messages des documents et aux mises à jour système sont envoyées :\n"
+"- Par courriel : les notifications sont envoyées à votre adresse courriel.\n"
+"- Dans Odoo : les notifications apparaissent dans votre boîte de réception Odoo."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_base_module_uninstall__id model:ir.model.fields,field_description:mail.field_base_partner_merge_automatic_wizard__id model:ir.model.fields,field_description:mail.field_bus_bus__id model:ir.model.fields,field_description:mail.field_bus_listener_mixin__id model:ir.model.fields,field_description:mail.field_bus_sync_mixin__id model:ir.model.fields,field_description:mail.field_discuss_call_history__id model:ir.model.fields,field_description:mail.field_discuss_category__id model:ir.model.fields,field_description:mail.field_discuss_channel__id model:ir.model.fields,field_description:mail.field_discuss_channel_last_interest_update__id model:ir.model.fields,field_description:mail.field_discuss_channel_member__id model:ir.model.fields,field_description:mail.field_discuss_channel_rtc_session__id model:ir.model.fields,field_description:mail.field_discuss_gif_favorite__id model:ir.model.fields,field_description:mail.field_discuss_voice_metadata__id model:ir.model.fields,field_description:mail.field_fetchmail_server__id model:ir.model.fields,field_description:mail.field_ir_access__id model:ir.model.fields,field_description:mail.field_ir_actions_act_window_view__id model:ir.model.fields,field_description:mail.field_ir_actions_server__id model:ir.model.fields,field_description:mail.field_ir_attachment__id model:ir.model.fields,field_description:mail.field_ir_config_parameter__id model:ir.model.fields,field_description:mail.field_ir_cron__id model:ir.model.fields,field_description:mail.field_ir_http__id model:ir.model.fields,field_description:mail.field_ir_mail_server__id model:ir.model.fields,field_description:mail.field_ir_model__id model:ir.model.fields,field_description:mail.field_ir_model_fields__id model:ir.model.fields,field_description:mail.field_ir_qweb__id model:ir.model.fields,field_description:mail.field_ir_ui_menu__id model:ir.model.fields,field_description:mail.field_ir_ui_view__id model:ir.model.fields,field_description:mail.field_ir_websocket__id model:ir.model.fields,field_description:mail.field_kpi_provider__id model:ir.model.fields,field_description:mail.field_mail_activity__id model:ir.model.fields,field_description:mail.field_mail_activity_mixin__id model:ir.model.fields,field_description:mail.field_mail_activity_plan__id model:ir.model.fields,field_description:mail.field_mail_activity_plan_template__id model:ir.model.fields,field_description:mail.field_mail_activity_schedule__id model:ir.model.fields,field_description:mail.field_mail_activity_schedule_line__id model:ir.model.fields,field_description:mail.field_mail_activity_type__id model:ir.model.fields,field_description:mail.field_mail_alias__id model:ir.model.fields,field_description:mail.field_mail_alias_domain__id model:ir.model.fields,field_description:mail.field_mail_alias_mixin__id model:ir.model.fields,field_description:mail.field_mail_alias_mixin_optional__id model:ir.model.fields,field_description:mail.field_mail_blacklist__id model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__id model:ir.model.fields,field_description:mail.field_mail_call_artifact__id model:ir.model.fields,field_description:mail.field_mail_canned_response__id model:ir.model.fields,field_description:mail.field_mail_compose_message__id model:ir.model.fields,field_description:mail.field_mail_composer_mixin__id model:ir.model.fields,field_description:mail.field_mail_followers__id model:ir.model.fields,field_description:mail.field_mail_followers_edit__id model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__id model:ir.model.fields,field_description:mail.field_mail_guest__id model:ir.model.fields,field_description:mail.field_mail_ice_server__id model:ir.model.fields,field_description:mail.field_mail_link_preview__id model:ir.model.fields,field_description:mail.field_mail_mail__id model:ir.model.fields,field_description:mail.field_mail_message__id model:ir.model.fields,field_description:mail.field_mail_message_link_preview__id model:ir.model.fields,field_description:mail.field_mail_message_reaction__id model:ir.model.fields,field_description:mail.field_mail_message_schedule__id model:ir.model.fields,field_description:mail.field_mail_message_subtype__id model:ir.model.fields,field_description:mail.field_mail_message_translation__id model:ir.model.fields,field_description:mail.field_mail_notification__id model:ir.model.fields,field_description:mail.field_mail_poll__id model:ir.model.fields,field_description:mail.field_mail_poll_option__id model:ir.model.fields,field_description:mail.field_mail_poll_vote__id model:ir.model.fields,field_description:mail.field_mail_presence__id model:ir.model.fields,field_description:mail.field_mail_push__id model:ir.model.fields,field_description:mail.field_mail_push_device__id model:ir.model.fields,field_description:mail.field_mail_render_mixin__id model:ir.model.fields,field_description:mail.field_mail_scheduled_message__id model:ir.model.fields,field_description:mail.field_mail_template__id model:ir.model.fields,field_description:mail.field_mail_template_preview__id model:ir.model.fields,field_description:mail.field_mail_template_reset__id model:ir.model.fields,field_description:mail.field_mail_thread__id model:ir.model.fields,field_description:mail.field_mail_thread_blacklist__id model:ir.model.fields,field_description:mail.field_mail_thread_main_attachment__id model:ir.model.fields,field_description:mail.field_mail_thread_subject_suggested__id model:ir.model.fields,field_description:mail.field_mail_track_mixin__id model:ir.model.fields,field_description:mail.field_mail_tracking_duration_mixin__id model:ir.model.fields,field_description:mail.field_publisher_warranty_contract__id model:ir.model.fields,field_description:mail.field_res_company__id model:ir.model.fields,field_description:mail.field_res_config_settings__id model:ir.model.fields,field_description:mail.field_res_groups__id model:ir.model.fields,field_description:mail.field_res_partner__id model:ir.model.fields,field_description:mail.field_res_role__id model:ir.model.fields,field_description:mail.field_res_users__id model:ir.model.fields,field_description:mail.field_res_users_settings__id model:ir.model.fields,field_description:mail.field_res_users_settings_volumes__id model:ir.model.fields,field_description:mail.field_template_reset_mixin__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__email_layout_force_footer
+msgid "If checked, the footer will be always shown in the email body when this template is used withnotification layout."
+msgstr "Si coché, le pied de page est toujours affiché dans le corps du courriel lorsque ce modèle est utilisé avec une mise en page de notification."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__email_layout_force_header
+msgid "If checked, the header will be always shown in the email body when this template is used withnotification layout."
+msgstr "Si coché, l'en-tête est toujours affiché dans le corps du courriel lorsque ce modèle est utilisé avec une mise en page de notification."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_mail__scheduled_date
+msgid "If set, the queue manager will send the email after the date. If not set, the email will be send as soon as possible. Unless a timezone is specified, it is considered as being in UTC timezone."
+msgstr "Si cette option est définie, le gestionnaire de file d'attente enverra le courriel après la date. Si cette option n'est pas définie, le courriel sera envoyé dès que possible. Sauf si un fuseau horaire est spécifié, il est considéré comme étant dans le fuseau horaire UTC."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__scheduled_date
+msgid "If set, the queue manager will send the email after the date. If not set, the email will be send as soon as possible. You can use dynamic expression."
+msgstr "Si l'option est définie, le gestionnaire de la file d'attente enverra le courriel après la date. Si l'option n'est pas définie, le courriel sera envoyé dès que possible. Vous pouvez utiliser l'expression dynamique."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_thread_blacklist__is_blacklisted model:ir.model.fields,help:mail.field_res_partner__is_blacklisted model:ir.model.fields,help:mail.field_res_users__is_blacklisted
+msgid "If the email address is on the blacklist, the contact won't receive mass mailing anymore, from any list"
+msgstr "Si l'adresse courriel est sur liste noire, le contact ne recevra plus de massmail d'aucune liste"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_res_config_settings__alias_domain_id
+msgid "If you have setup a catch-all email domain redirected to the Odoo server, enter the domain name here."
+msgstr "Si vous avez configuré un domain de courriel \"catch-all\" redirigé vers le serveur d'Odoo, entrez le nom du domaine ici."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__scheduled_date
+msgid "In comment mode: if set, postpone notifications sending. In mass mail mode: if sent, send emails after that date. This date is considered as being in UTC timezone."
+msgstr "En mode Commentaire : si cette option est activée, l'envoi des notifications est reporté. En mode Envoi de groupe : si cette option est activée, l'envoi des courriels se fera après cette date. Cette date est considérée comme étant dans le fuseau horaire UTC."
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_message__message_type__email model_terms:ir.ui.view,arch_db:mail.view_mail_search
+msgid "Incoming Email"
+msgstr "Courriel entrant"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0 model:ir.model.fields.selection,name:mail.selection__mail_mail__failure_type__mail_email_invalid model:ir.model.fields.selection,name:mail.selection__mail_notification__failure_type__mail_email_invalid
+msgid "Invalid email address"
+msgstr "Adresse courriel non valide"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_blacklist.py:0
+msgid "Invalid email address “%s”"
+msgstr "Adresse courriel invalide “%s”"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_thread_blacklist.py:0
+msgid "Invalid primary email field on model %s"
+msgstr "Champ courriel principal non valide sur le modèle %s"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/views/web/fields/avatar_autocomplete/avatar_many2x_autocomplete.js:0
+msgid "Invite teammates via email"
+msgstr "Inviter des membres de l’équipe par courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_invitation.js:0
+msgid "Invite to Group Chat"
+msgstr "Inviter au clavardage de groupe"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "Inviting by email is not allowed for this channel type (%s)."
+msgstr "L’invitation par courriel n’est pas autorisée pour ce type de canal (%s)."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__auto_delete_keep_log
+msgid "Keep a copy of the email content if emails are removed (mass mailing only)"
+msgstr "Conserver une copie du contenu du courriel si les courriels sont supprimés (envoi de masse uniquement)"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_discuss_call_history__write_uid model:ir.model.fields,field_description:mail.field_discuss_category__write_uid model:ir.model.fields,field_description:mail.field_discuss_channel__write_uid model:ir.model.fields,field_description:mail.field_discuss_channel_member__write_uid model:ir.model.fields,field_description:mail.field_discuss_channel_rtc_session__write_uid model:ir.model.fields,field_description:mail.field_discuss_gif_favorite__write_uid model:ir.model.fields,field_description:mail.field_discuss_voice_metadata__write_uid model:ir.model.fields,field_description:mail.field_fetchmail_server__write_uid model:ir.model.fields,field_description:mail.field_mail_activity__write_uid model:ir.model.fields,field_description:mail.field_mail_activity_plan__write_uid model:ir.model.fields,field_description:mail.field_mail_activity_plan_template__write_uid model:ir.model.fields,field_description:mail.field_mail_activity_schedule__write_uid model:ir.model.fields,field_description:mail.field_mail_activity_schedule_line__write_uid model:ir.model.fields,field_description:mail.field_mail_activity_type__write_uid model:ir.model.fields,field_description:mail.field_mail_alias__write_uid model:ir.model.fields,field_description:mail.field_mail_alias_domain__write_uid model:ir.model.fields,field_description:mail.field_mail_blacklist__write_uid model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__write_uid model:ir.model.fields,field_description:mail.field_mail_call_artifact__write_uid model:ir.model.fields,field_description:mail.field_mail_canned_response__write_uid model:ir.model.fields,field_description:mail.field_mail_compose_message__write_uid model:ir.model.fields,field_description:mail.field_mail_followers__write_uid model:ir.model.fields,field_description:mail.field_mail_followers_edit__write_uid model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__write_uid model:ir.model.fields,field_description:mail.field_mail_guest__write_uid model:ir.model.fields,field_description:mail.field_mail_ice_server__write_uid model:ir.model.fields,field_description:mail.field_mail_link_preview__write_uid model:ir.model.fields,field_description:mail.field_mail_mail__write_uid model:ir.model.fields,field_description:mail.field_mail_message__write_uid model:ir.model.fields,field_description:mail.field_mail_message_link_preview__write_uid model:ir.model.fields,field_description:mail.field_mail_message_schedule__write_uid model:ir.model.fields,field_description:mail.field_mail_message_subtype__write_uid model:ir.model.fields,field_description:mail.field_mail_message_translation__write_uid model:ir.model.fields,field_description:mail.field_mail_poll__write_uid model:ir.model.fields,field_description:mail.field_mail_poll_option__write_uid model:ir.model.fields,field_description:mail.field_mail_poll_vote__write_uid model:ir.model.fields,field_description:mail.field_mail_push__write_uid model:ir.model.fields,field_description:mail.field_mail_push_device__write_uid model:ir.model.fields,field_description:mail.field_mail_scheduled_message__write_uid model:ir.model.fields,field_description:mail.field_mail_template__write_uid model:ir.model.fields,field_description:mail.field_mail_template_preview__write_uid model:ir.model.fields,field_description:mail.field_mail_template_reset__write_uid model:ir.model.fields,field_description:mail.field_res_role__write_uid model:ir.model.fields,field_description:mail.field_res_users_settings_volumes__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_discuss_call_history__write_date model:ir.model.fields,field_description:mail.field_discuss_category__write_date model:ir.model.fields,field_description:mail.field_discuss_channel__write_date model:ir.model.fields,field_description:mail.field_discuss_channel_member__write_date model:ir.model.fields,field_description:mail.field_discuss_gif_favorite__write_date model:ir.model.fields,field_description:mail.field_discuss_voice_metadata__write_date model:ir.model.fields,field_description:mail.field_fetchmail_server__write_date model:ir.model.fields,field_description:mail.field_mail_activity__write_date model:ir.model.fields,field_description:mail.field_mail_activity_plan__write_date model:ir.model.fields,field_description:mail.field_mail_activity_plan_template__write_date model:ir.model.fields,field_description:mail.field_mail_activity_schedule__write_date model:ir.model.fields,field_description:mail.field_mail_activity_schedule_line__write_date model:ir.model.fields,field_description:mail.field_mail_activity_type__write_date model:ir.model.fields,field_description:mail.field_mail_alias__write_date model:ir.model.fields,field_description:mail.field_mail_alias_domain__write_date model:ir.model.fields,field_description:mail.field_mail_blacklist__write_date model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__write_date model:ir.model.fields,field_description:mail.field_mail_call_artifact__write_date model:ir.model.fields,field_description:mail.field_mail_canned_response__write_date model:ir.model.fields,field_description:mail.field_mail_compose_message__write_date model:ir.model.fields,field_description:mail.field_mail_followers__write_date model:ir.model.fields,field_description:mail.field_mail_followers_edit__write_date model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__write_date model:ir.model.fields,field_description:mail.field_mail_guest__write_date model:ir.model.fields,field_description:mail.field_mail_ice_server__write_date model:ir.model.fields,field_description:mail.field_mail_link_preview__write_date model:ir.model.fields,field_description:mail.field_mail_mail__write_date model:ir.model.fields,field_description:mail.field_mail_message__write_date model:ir.model.fields,field_description:mail.field_mail_message_link_preview__write_date model:ir.model.fields,field_description:mail.field_mail_message_schedule__write_date model:ir.model.fields,field_description:mail.field_mail_message_subtype__write_date model:ir.model.fields,field_description:mail.field_mail_message_translation__write_date model:ir.model.fields,field_description:mail.field_mail_poll__write_date model:ir.model.fields,field_description:mail.field_mail_poll_option__write_date model:ir.model.fields,field_description:mail.field_mail_poll_vote__write_date model:ir.model.fields,field_description:mail.field_mail_push__write_date model:ir.model.fields,field_description:mail.field_mail_push_device__write_date model:ir.model.fields,field_description:mail.field_mail_scheduled_message__write_date model:ir.model.fields,field_description:mail.field_mail_template__write_date model:ir.model.fields,field_description:mail.field_mail_template_preview__write_date model:ir.model.fields,field_description:mail.field_mail_template_reset__write_date model:ir.model.fields,field_description:mail.field_res_role__write_date model:ir.model.fields,field_description:mail.field_res_users_settings_volumes__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias_domain__catchall_alias
+msgid "Local-part of email used for Reply-To to catch answers e.g. 'catchall' in 'catchall@example.com'"
+msgstr "Partie locale du courriel utilisée pour obtenir une réponse par ex. 'catchall' dans 'catchall@example.com'"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias_domain__bounce_alias
+msgid "Local-part of email used for Return-Path used when emails bounce e.g. 'bounce' in 'bounce@example.com'"
+msgstr "Partie locale du courriel utilisée pour le chemin de retour lorsque des courriels rebondissent  par ex. 'bounce' dans 'bounce@example.com'"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_users__login
+msgid "Login"
+msgstr "Identifiant"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_mail_template.xml:0 model:ir.model.fields,field_description:mail.field_mail_notification__mail_mail_id
+msgid "Mail"
+msgstr "Courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.model_search_view
+msgid "Mail Activity"
+msgstr "Activité par courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_activity_schedule_line
+msgid "Mail Activity Schedule Line"
+msgstr "Ligne planification d’activité mail"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__mail_activity_type_id model:ir.model.fields,field_description:mail.field_mail_mail__mail_activity_type_id model:ir.model.fields,field_description:mail.field_mail_message__mail_activity_type_id
+msgid "Mail Activity Type"
+msgstr "Envoyer le type d'activité par courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_blacklist model_terms:ir.ui.view,arch_db:mail.model_search_view
+msgid "Mail Blacklist"
+msgstr "Liste noire des courriels"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_thread_blacklist
+msgid "Mail Blacklist mixin"
+msgstr "Liste noire des courriels mixin"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
+msgid "Mail Channel Form"
+msgstr "Formulaire canal courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_composer_mixin
+msgid "Mail Composer Mixin"
+msgstr "Compositeur de courriels Mixin"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_notification__mail_email_address
+msgid "Mail Email Address"
+msgstr "Adresse courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.js:0
+msgid "Mail Failures"
+msgstr "Échecs de courriels"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_gateway_allowed_action model:ir.model,name:mail.model_mail_gateway_allowed model:ir.ui.menu,name:mail.mail_gateway_allowed_menu model_terms:ir.ui.view,arch_db:mail.mail_gateway_allowed_view_tree
+msgid "Mail Gateway Allowed"
+msgstr "Passerelle courriels autorisés"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_config_settings.py:0
+msgid "Mail Layout"
+msgstr "Mise en page du courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_thread_main_attachment
+msgid "Mail Main Attachment management"
+msgstr "Gestion des pièces jointes principales des courriels"
+
+#. module: mail
+#: model:ir.model,name:mail.model_discuss_channel_rtc_session
+msgid "Mail RTC session"
+msgstr "Courriel session RTC"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_render_mixin
+msgid "Mail Render Mixin"
+msgstr "Rendu de courriel Mixin"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_ir_actions_server__template_id model:ir.model.fields,field_description:mail.field_ir_cron__template_id model:ir.model.fields,field_description:mail.field_mail_composer_mixin__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: mail
+#: model:res.groups,name:mail.group_mail_template_editor
+msgid "Mail Template Editor"
+msgstr "Éditeur de modèle de courriel"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_template_reset
+msgid "Mail Template Reset"
+msgstr "Réinitialisation du modèle de courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_render_mixin.py:0
+msgid "Mail Template: '%(name)s' (ID: %(record_id)s)"
+msgstr "Modèle de courriel : '%(name)s' (ID : %(record_id)s)"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_track_mixin
+msgid "Mail Track Mixin"
+msgstr "Mixin de suivi des courriels"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/wizard/mail_compose_message.py:0
+msgid "Mail composer in comment mode should run on at least one record. No records found (model %(model_name)s)."
+msgstr "Le compositeur de courriels en mode commentaire doit fonctionner sur au moins un enregistrement. Aucun enregistrement n'a été trouvé (modèle %(model_name)s)."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/ir_actions_server.py:0
+msgid "Mail template model of $(action_name)s does not match action model."
+msgstr "Le modèle de courriel de $(action_name)s ne correspond pas au modèle d’action."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_ir_mail_server__mail_template_ids
+msgid "Mail template using this mail server"
+msgstr "Modèle de courriel utilisant ce serveur de courriel"
+
+#. module: mail
+#: model:ir.actions.server,name:mail.ir_cron_mail_scheduler_action_ir_actions_server
+msgid "Mail: Email Queue Manager"
+msgstr "Courriel : Gestionnaire de la file d'attente des courriels"
+
+#. module: mail
+#: model:ir.actions.server,name:mail.ir_cron_mail_end_polls_ir_actions_server
+msgid "Mail: End polls"
+msgstr "Courriel : clôturer les sondages"
+
+#. module: mail
+#: model:ir.actions.server,name:mail.ir_cron_mail_gateway_action_ir_actions_server
+msgid "Mail: Fetchmail Service"
+msgstr "Courriel : service fetchmail"
+
+#. module: mail
+#: model:ir.actions.server,name:mail.ir_cron_post_scheduled_message_ir_actions_server
+msgid "Mail: Post scheduled messages"
+msgstr "Courriel : publier les messages planifiés"
+
+#. module: mail
+#: model:ir.actions.server,name:mail.ir_cron_web_push_notification_ir_actions_server
+msgid "Mail: send web push notification"
+msgstr "Courriel : envoyer une notification push web"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__mail_ids model:ir.model.fields,field_description:mail.field_mail_message__mail_ids
+msgid "Mails"
+msgstr "Courriels"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__reply_to_force_new
+msgid "Manage answers as new incoming emails instead of replies going to the same thread."
+msgstr "Gérez les réponses comme de nouveaux courriels entrants, au lieu que les réponses aillent dans le même fil de discussion."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_mail__email_to
+msgid "Message recipients (emails)"
+msgstr "Destinataires du message (courriels)"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__message_type
+msgid "Message type: email for email message, notification for system message, comment for other messages such as user replies"
+msgstr "Type de message : Courriel pour les courriels, Notification pour les messages du système, Commentaire pour les autres messages tels que les réponses des utilisateurs"
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_mail__failure_type__mail_email_missing
+msgid "Missing email"
+msgstr "Courriel manquant"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0 model:ir.model.fields.selection,name:mail.selection__mail_notification__failure_type__mail_email_missing
+msgid "Missing email address"
+msgstr "Adresse courriel manquante"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_gateway_allowed__email_normalized model:ir.model.fields,field_description:mail.field_mail_thread_blacklist__email_normalized model:ir.model.fields,field_description:mail.field_res_partner__email_normalized model:ir.model.fields,field_description:mail.field_res_users__email_normalized
+msgid "Normalized Email"
+msgstr "Courriel normalisé"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__is_notification
+msgid "Notification Email"
+msgstr "Notifications par courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_message.py:0
+msgid "Only administrators are allowed to export mail message"
+msgstr "Seuls les administrateurs sont autorisés à exporter le courriel"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__mail_server_id
+msgid "Optional preferred server for outgoing mails. If not set, the highest priority one will be used."
+msgstr "Serveur préféré facultatif pour les courriels sortants. S'il n'est pas défini, la plus haute priorité sera utilisée."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__lang model:ir.model.fields,help:mail.field_mail_composer_mixin__lang model:ir.model.fields,help:mail.field_mail_render_mixin__lang model:ir.model.fields,help:mail.field_mail_template__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__reply_to_mode
+msgid ""
+"Original Discussion: Answers go in the original document discussion thread. \n"
+" Another Email Address: Answers go to the email address mentioned in the tracking message-id instead of original document discussion thread. \n"
+" This has an impact on the generated message-id."
+msgstr ""
+"Discussion originale : les réponses vont au fil de discussion du document original. \n"
+" Une autre adresse courriel : les réponses vont à l'adresse courriel mentionnée dans l'ID de suivi du message au lieu du fil de discussion du document original. \n"
+" Ceci a un impact sur l'ID du message généré."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.account_security_alert
+msgid "Otherwise, you can safely ignore this email."
+msgstr "Sinon, vous pouvez ignorer ce courriel en toute sécurité."
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_message__message_type__email_outgoing model_terms:ir.ui.view,arch_db:mail.view_mail_search
+msgid "Outgoing Email"
+msgstr "Courriel sortant"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_mail
+msgid "Outgoing Mail"
+msgstr "Courriels sortants"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__partner_ids_all_have_email
+msgid "Partner Ids All Have Email"
+msgstr "Tous les partenaires ont une adresse courriel"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/recipients_input_tags_list_popover.xml:0
+msgid "Please provide a valid email"
+msgstr "Merci de fournir une adresse courriel valide"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Please set your email before connecting your mail server."
+msgstr "Veuillez définir votre adresse courriel avant de connecter votre serveur de messagerie."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias__alias_contact
+msgid ""
+"Policy to post a message on the document using the mailgateway.\n"
+"- everyone: everyone can post\n"
+"- partners: only authenticated partners\n"
+"- followers: only followers of the related document or members of following channels\n"
+msgstr ""
+"Politique de publication d'un message sur le document via la passerelle de courriels.\n"
+"- tout le monde : tout le monde peut publier\n"
+"- partenaires : seulement les partenaires authentifiés\n"
+"- abonnés : seulement les abonnés aux canaux suivis\n"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_fetchmail_server__object_id
+msgid "Process each incoming mail as part of a conversation corresponding to this document type. This will create new documents for new conversations, or attach follow-up emails to the existing conversations (documents)."
+msgstr "Traiter chaque courriel entrant comme une partie de conversation correspondant à ce type de documents. Cela créera un nouveau document pour chaque nouvelle conversation, or attachera les courriels à une conversation (document) existante."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_notification__mail_email_address
+msgid "Recipient email address"
+msgstr "Adresse courriel du destinataire"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_template_preview__mail_template_id
+msgid "Related Mail Template"
+msgstr "Modèle de courriel lié"
+
+#. module: mail
+#: model:ir.model,name:mail.model_mail_blacklist_remove
+msgid "Remove email from blacklist wizard"
+msgstr "Assistant pour supprimer le courriel de la liste noire"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__reply_to model:ir.model.fields,help:mail.field_mail_mail__reply_to model:ir.model.fields,help:mail.field_mail_message__reply_to
+msgid "Reply email address. Setting the reply_to bypasses the automatic thread creation."
+msgstr "Adresse courriel de réponse. Définir le champ reply_to contourne la création automatique de fil."
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_template_reset_action
+msgid "Reset Mail Template"
+msgstr "Réinitialiser le modèle de courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Restrict mail templates edition and QWEB placeholders usage."
+msgstr "Restreindre l'édition les modèles de courriel et l'utilisation des placeholders QWEB."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_activity_schedule__plan_schedule_line_ids
+msgid "Schedule Lines"
+msgstr "Lignes de planification"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Security Update: Email Changed"
+msgstr "Mise à jour de sécurité : Courriel modifié"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Security Update: Login Changed"
+msgstr "Mise à jour de sécurité : Identifiant modifié"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/recipients_popover.xml:0
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_template.py:0
+msgid "Send Mail (%s)"
+msgstr "Envoyer un courriel (%s)"
+
+#. module: mail
+#: model:ir.model,website_form_label:mail.model_mail_mail
+msgid "Send an E-mail"
+msgstr "Envoyer un courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Send and receive emails through your Gmail account."
+msgstr "Envoyer et recevoir des courriels via votre compte Gmail."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Send and receive emails through your Outlook account."
+msgstr "Envoyer et recevoir des courriels via votre compte Outlook."
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.action_partner_mass_mail
+msgid "Send email"
+msgstr "Envoyer un courriel"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_compose_message__force_send
+msgid "Send mailing or notifications directly"
+msgstr "Envoyer directement des courriels ou des notifications"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template__email_from
+msgid "Sender address (placeholders may be used here). If not set, the default value will be the author's email alias if configured, or email address."
+msgstr "Adresse de l’expéditeur (les placeholders sont acceptés). Si non renseigné, la valeur par défaut sera l’alias de messagerie de l’auteur si il est configuré, ou son adresse courriel."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.email_template_form
+msgid "Sender's email"
+msgstr "Adresse courriel de l’expéditeur"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_email_server_form
+msgid "Server & Login"
+msgstr "Serveur et identifiant"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/recipients_input_tags_list_popover.xml:0
+msgid "Set Email"
+msgstr "Définir le courriel"
+
+#. module: mail
+#: model:ir.model.fields.selection,name:mail.selection__mail_compose_message__reply_to_mode__update
+msgid "Store email and replies in the chatter of each record"
+msgstr "Sauvegarder le courriel et les réponses dans le chatter de chaque enregistrement"
+
+#. module: mail
+#: model_terms:ir.actions.act_window,help:mail.ir_ui_view_action_usage_mail_post
+msgid "System Notifications are templates used when generating emails"
+msgstr "Les notifications système sont des modèles utilisés lors de la génération de courriels"
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_res_partner__vat model:ir.model.fields,field_description:mail.field_res_users__vat
+msgid "Tax ID"
+msgstr "NUMÉRO DE TAXE"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_bounce_catchall
+msgid "The email sent to"
+msgstr "Le courriel envoyé à"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/wizard/mail_template_reset.py:0
+msgid "The email template(s) have been restored to their original settings."
+msgstr "Les modèles de courriel ont été rétablis dans leurs paramètres d'origine."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/template_reset_mixin.py:0
+msgid ""
+"The following email templates could not be reset because their related source files could not be found:\n"
+"- %s"
+msgstr ""
+"Les modèles de courriel suivants ne pouvaient pas être réinitialisés, parce leurs fichiers sources liés sont introuvables :\n"
+"- %s"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias__alias_model_id
+msgid "The model (Odoo Document Kind) to which this alias corresponds. Any incoming email that does not reply to an existing record will cause the creation of a new record of this model (e.g. a Project Task)"
+msgstr "Le modèle (type de document Odoo) auquel correspond cet alias. Chaque courriel entrant ne correspondant pas à un enregistrement existant entraînera la création d'un nouvel enregistrement de ce modèle (par ex. une tâche d'un projet)"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/ir_actions_server.py:0
+msgid "The model of the mail template is different from the one on the action server"
+msgstr "Le modèle du modèle de courriel est différent de celui de l'action serveur"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_alias__alias_name model:ir.model.fields,help:mail.field_mail_alias_mixin__alias_name model:ir.model.fields,help:mail.field_mail_alias_mixin_optional__alias_name
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "Le nom de l'alias, par exemple 'carrières' pour récupérer les courriels de <carrières@example.odoo.com>"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_template_preview__scheduled_date
+msgid "The queue manager will send the email after the date"
+msgstr "Le gestionnaire de file d'attente enverra le courriel après la date"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_mail__preview model:ir.model.fields,help:mail.field_mail_message__preview
+msgid "The text-only beginning of the body used as email preview."
+msgstr "Le début du texte du corps utilisé comme un aperçu du courriel."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "There was an error when trying to deliver your Email, please check your configuration."
+msgstr "Une erreur s’est produite lors de la tentative d’envoi de votre courriel, veuillez vérifier votre configuration."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/views/web/activity/activity_renderer.xml:0
+msgid "This action will send an email."
+msgstr "Cette action enverra un courriel"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_partner_view_form_inherit_mail
+msgid "This email is blacklisted for mass mailings. Click to unblacklist."
+msgstr "Cette adresse courriel est sur liste noire. Cliquez pour l'enlever de la liste noire."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_thread_blacklist__email_normalized model:ir.model.fields,help:mail.field_res_partner__email_normalized model:ir.model.fields,help:mail.field_res_users__email_normalized
+msgid "This field is used to search on email address as the primary email field can contain more than strictly an email address."
+msgstr "Ce champ est utilisé pour rechercher un courriel étant donné que le champ courriel primaire peut contenir plus que strictement un courriel."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_compose_message__auto_delete model:ir.model.fields,help:mail.field_mail_mail__auto_delete model:ir.model.fields,help:mail.field_mail_template__auto_delete
+msgid "This option permanently removes any track of email after it's been sent, including from the Technical menu in the Settings, in order to preserve storage space of your Odoo database."
+msgstr "Cette option supprime définitivement quelconque trace du courriel après son envoi, y compris du Menu technique dans les Paramètres, afin de préserver de l'espace de stockage dans votre base de données Odoo."
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_template__email_to
+msgid "To (Emails)"
+msgstr "À (courriels)"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_invitation.xml:0
+msgid "Type email to invite"
+msgstr "Saisir l'adresse courriel à inviter"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_ir_actions_server__state model:ir.model.fields,help:mail.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server actions\n"
+msgstr ""
+"Type d'action serveur. Les valeurs suivantes sont disponibles :\n"
+"- 'Mettre à jour un enregistrement' : mettre à jours les valeurs d'un enregistrement\n"
+"- 'Créer une activité' : créer une activité (Discussion)\n"
+"- 'Envoyer un courriel' : publier un message, une note ou envoyer un courriel (Discussion)\n"
+"- 'Envoyer un texto' : envoyer des textos, les enregistrer dans les documents (Texto)\n"
+"- 'Ajouter/supprimer des abonnés' : ajouter ou supprimer des abonnés sur un enregistrement (Discussion)\n"
+"- 'Créer un enregistrement' : créer un nouvel enregistrement avec de nouvelles valeurs\n"
+"- 'Exécuter un code' : exécuter un bloc de code Python\n"
+"- 'Envoyer une notification Webhook' : envoyer une demande de PUBLICATION à un système externe, également connu sous le nom de Webhook\n"
+"- 'Multi-Action' : définir une action qui déclenche plusieurs autres actions serveur.\n"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/wizard/mail_followers_edit.py:0
+msgid "Unable to post message, please configure the sender's email address."
+msgstr "Impossible de publier un message, veuillez configurer l'adresse courriel de l'expéditeur."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_mail.py:0
+msgid "Unauthorized server for some of the sending mails."
+msgstr "Serveur non autorisé pour certains courriels envoyés."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_render_mixin.py:0
+msgid "Unnamed Mail Template"
+msgstr "Modèle de courriel sans nom"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_render_mixin.py:0
+msgid "Unnamed Mailing"
+msgstr "Envoi massif sans nom"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Update Mail Layout"
+msgstr "Mettre à jour la mise en page du courriel"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/fetchmail.py:0
+msgid "Use a local script to fetch your emails and create new records."
+msgstr "Utiliser un script local pour récupérer vos courriels et créer de nouveaux enregistrements."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_mail_mail__message_type model:ir.model.fields,help:mail.field_mail_message__message_type
+msgid ""
+"Used to categorize message generator\n"
+"'email': generated by an incoming email e.g. mailgateway\n"
+"'comment': generated by user input e.g. through discuss or composer\n"
+"'email_outgoing': generated by a mailing\n"
+"'notification': generated by system e.g. tracking messages\n"
+"'auto_comment': generated by automated notification mechanism e.g. acknowledgment\n"
+"'user_notification': generated for a specific recipient"
+msgstr ""
+"Utilisé pour catégoriser les générateurs de messages\n"
+"'courriel' : généré par un courriel entrant, par ex. mailgateway\n"
+"'comment' : généré par la contribution d'un utilisateur, par ex. via discussion ou le compositeur\n"
+"'email_outgoing' : généré par un envoi massif\n"
+"'notification' : généré par un système, par ex. messages de suivi\n"
+"'auto_comment' : généré par un mécanisme de notification automatisé, par ex. un accusé de réception\n"
+"'user_notification' : généré pour un destinataire spécifique"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.ir_mail_server_view_form
+msgid "User email"
+msgstr "Adresse courriel de l’utilisateur"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_res_config_settings__restrict_template_rendering
+msgid ""
+"Users will still be able to render templates.\n"
+"However only Mail Template Editors will be able to create new dynamic templates or modify existing ones."
+msgstr ""
+"Les utilisateurs peuvent reproduire des modèles.\n"
+"Néanmoins, seuls les Éditeurs des modèles de courriel pourront créer des modèles dynamiques ou modifier les modèles existants."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Using your own email server is required to send/receive emails in Community and Enterprise versions. Online users already benefit from a ready-to-use email server (@mycompany.odoo.com)."
+msgstr "Vous devez utiliser votre propre serveur de messagerie pour envoyer ou recevoir des courriels dans les versions Community et Enterprise. Les utilisateurs en ligne bénéficient déjà d'un serveur de messagerie préalablement compatible (@mycompany.odoo.com)."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/recipients_input_tags_list_popover.xml:0
+msgid "What's the email address of"
+msgstr "Quelle est l'adresse courriel de"
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_fetchmail_server__original
+msgid "Whether a full original copy of each email should be kept for reference and attached to each processed message. This will usually double the size of your message database."
+msgstr "Une copie originale complète de chaque courriel doit être conservée comme référence et attachée à chaque message traité. Cela engendrera le doublement de la taille de votre base de données des messages."
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_fetchmail_server__attach
+msgid "Whether attachments should be downloaded. If not enabled, incoming emails will be stripped of any attachments before being processed"
+msgstr "Si les pièces jointes doivent être ou non téléchargées. Si cela n'est pas activé, les courriels entrants seront détachés de leurs pièces jointes avant d'être traités."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Wrong email address %s."
+msgstr "Adresse courriel incorrecte %s."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_thread_blacklist.py:0
+msgid "You do not have the access right to unblacklist emails. Please contact your administrator."
+msgstr "Vous n'avez pas les droits d'accès aux courriels sur liste noire. Veuillez contacter votre administrateur."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public/welcome_page.xml:0
+msgid "You've been invited to a chat!"
+msgstr "Vous êtes invités à un clavardage !"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Your account email has been changed from %(old_email)s to %(new_email)s."
+msgstr "L'adresse courriel de votre compte a été changée de %(old_email)s en %(new_email)s."
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Your account login has been updated"
+msgstr "L'identifiant de votre compte a été mis à jour"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/res_users.py:0
+msgid "Your email address is used by an alias domain, and so you can not create a mail server for it."
+msgstr "Votre adresse courriel est utilisée par un domaine d’alias, vous ne pouvez donc pas créer de serveur de messagerie pour celle-ci."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_mail_form
+msgid "attachment(s) of this email."
+msgstr "pièce(s) jointe(s) de ce courriel."
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_blacklist_remove_view_form
+msgid "e.g \"Asked to receive our next newsletters\""
+msgstr "par ex \"A demandé à recevoir nos prochaines infolettres\""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.email_template_form
+msgid "e.g. \"Welcome email\""
+msgstr "par ex. \"Courriel de bienvenue\""
+
+#. module: mail
+#: model:ir.model.fields,field_description:mail.field_mail_mail__outgoing_email_to model:ir.model.fields,field_description:mail.field_mail_message__outgoing_email_to
+msgid "emails To"
+msgstr "courriels à"

@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_event_track_live)\n"
+
+#. module: website_event_track_live
+#: model:ir.model.fields,help:website_event_track_live.field_event_track__is_youtube_replay
+msgid "Check this option if the video is already available on YouTube to avoid showing 'Direct' options (Chat, ...)"
+msgstr "Cochez cette option si la vidéo est déjà disponible sur YouTube pour éviter d'afficher les options 'Direct' (Clavardage, ...)"
+
+#. module: website_event_track_live
+#: model:ir.model.fields,field_description:website_event_track_live.field_event_track__is_youtube_chat_available
+msgid "Is Chat Available"
+msgstr "Est un clavardage disponible"

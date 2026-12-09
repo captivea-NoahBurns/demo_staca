@@ -1,0 +1,174 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_direct_debit)\n"
+
+#. module: account_direct_debit
+#: model:ir.module.module,description:base.module_account_direct_debit
+msgid ""
+"\n"
+"This module provides the base model and logic for managing Direct Debit Mandates.\n"
+"The module is not meant to use as a standalone module, only through its dependent modules.\n"
+msgstr ""
+"\n"
+"Ce module fournit le modèle de base et la logique nécessaires à la gestion des mandats de débit préautorisé.\n"
+"Le module n’est pas destiné à être utilisé de manière autonome, mais uniquement via ses modules dépendants.\n"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "A customer bank account is required to validate a direct debit mandate."
+msgstr "Un compte bancaire client est requis pour valider un mandat de débit préautorisé."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "Check Partner(s) Email(s)"
+msgstr "Vérifier l’/les courriel(s) du/des partenaire(s)"
+
+#. module: account_direct_debit
+#: model_terms:ir.actions.act_window,help:account_direct_debit.account_direct_debit_mandate_action
+msgid "Create a new direct debit customer mandate"
+msgstr "Créer un nouveau mandat de débit préautorisé client"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_direct_debit_mandate model:ir.module.module,shortdesc:base.module_account_direct_debit
+msgid "Direct Debit Mandate"
+msgstr "Mandat de débit préautorisé"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_mandate_send_wizard
+msgid "Direct Debit Mandate Send"
+msgstr "Envoi du mandat de débit préautorisé"
+
+#. module: account_direct_debit
+#: model:ir.actions.act_window,name:account_direct_debit.account_direct_debit_mandate_action model:ir.ui.menu,name:account_direct_debit.account_direct_debit_mandate_menuitem model_terms:ir.ui.view,arch_db:account_direct_debit.res_partner_view_form_inherit_account_direct_debit
+msgid "Direct Debit Mandates"
+msgstr "Mandats de débit préautorisé"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__payments_to_collect_nber
+msgid "Direct Debit Payments to Collect"
+msgstr "Débits préautorisés à collecter"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__checkbox_send_mail
+msgid "Email"
+msgstr "Courriel"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__template_id
+msgid "Email template"
+msgstr "Modèle de courriel"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_res_partner__mandate_ids model:ir.model.fields,help:account_direct_debit.field_res_users__mandate_ids
+msgid "Every direct debit mandate belonging to this partner."
+msgstr "Chaque mandat de débit préautorisé appartenant à ce partenaire."
+
+#. module: account_direct_debit
+#: model:mail.message.subtype,description:account_direct_debit.mt_invoice_paid_with_mandate
+msgid "Invoice paid via direct debit."
+msgstr "Facture payée par débit préautorisé."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_filter_inherit_account_direct_debit
+msgid "Invoices matching a valid Direct Debit Mandate"
+msgstr "Factures correspondant à un mandat de débit préautorisé valide"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_line_filter_inherit_account_direct_debit
+msgid "Journal Items matching a valid Direct Debit Mandate"
+msgstr "Lignes d’écriture correspondant à un mandat de débit préautorisé valide"
+
+#. module: account_direct_debit
+#: model:ir.module.module,summary:base.module_account_direct_debit
+msgid "Manage Direct Debit Mandates"
+msgstr "Gérer les mandats de débit préautorisé"
+
+#. module: account_direct_debit
+#: model_terms:ir.actions.act_window,help:account_direct_debit.account_direct_debit_mandate_action
+msgid ""
+"Once an invoice is made in Odoo for a customer having a mandate active on the invoice date,\n"
+"                    its validation will trigger its automatic payment, and you will then only have to generate a\n"
+"                    direct debit file containing this operation and send it to your bank to effectively get paid."
+msgstr ""
+"Lorsqu’une facture est créée dans Odoo pour un client ayant un mandat actif à la date de facturation,\n"
+"                    sa validation déclenchera son paiement automatique, et vous n’aurez plus qu’à générer un\n"
+"                    fichier de débit préautorisé contenant cette opération et à l’envoyer à votre banque pour être effectivement payé."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_payment__mandate_id
+msgid "Once this invoice has been paid with Direct Debit, contains the mandate that allowed the payment."
+msgstr "Une fois cette facture payée par débit préautorisé, contient le mandat qui a permis le paiement."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_mandate_send_wizard__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction facultative (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue du partenaire principal sera utilisée. Il doit généralement s’agir d’une expression de substitution fournissant la langue appropriée, par ex. {{ object.partner_id.lang }}."
+
+#. module: account_direct_debit
+#: model:mail.message.subtype,name:account_direct_debit.mt_invoice_paid_with_mandate
+msgid "Paid via direct debit"
+msgstr "Payé par débit préautorisé"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "Partner should have an email address."
+msgstr "Le partenaire doit avoir une adresse courriel."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur de livraison du texto"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_batch_payment.py:0
+msgid "Some payments are missing a Direct Debit Mandate, or are linked to an invalid one."
+msgstr "Certains paiements n’ont pas de mandat de débit préautorisé ou sont liés à un mandat invalide."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "The bank account %(account_number)s of %(partner_name)s must be trusted before it can be used in a direct debit mandate."
+msgstr "Le compte bancaire %(account_number)s de %(partner_name)s doit être approuvé avant de pouvoir être utilisé dans un mandat de débit préautorisé."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__pre_notification_period
+msgid "The minimum notice period in days, used to inform the customer prior to collection."
+msgstr "Le délai de préavis minimum en jours, utilisé pour informer le client avant le débit préautorisé."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.report_invoice_document_inherit_account_direct_debit
+msgid ""
+"This invoice will be paid using direct debit and is only\n"
+"                        sent for informative purposes."
+msgstr ""
+"Cette facture sera payée par débit préautorisé et est uniquement\n"
+"                        envoyée à titre informatif."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_payment_register.py:0
+msgid "You can't pay any of the selected invoices using direct debit, as no valid mandate is available."
+msgstr "Vous ne pouvez payer aucune des factures sélectionnées par débit préautorisé, car aucun mandat valide n’est disponible."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/res_partner_bank.py:0
+msgid "You cannot delete a bank account linked to an active Direct Debit Mandate."
+msgstr "Vous ne pouvez pas supprimer un compte bancaire lié à un mandat de débit préautorisé actif."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "You don't have the rights to validate direct debit mandates."
+msgstr "- Vous n’avez pas les droits pour valider les mandats de débit préautorisé."

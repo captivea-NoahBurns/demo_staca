@@ -1,0 +1,696 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_expense_stripe)\n"
+
+#. module: hr_expense_stripe
+#: model:mail.template,body_html:hr_expense_stripe.email_template_hr_expense_stripe_card_assigned
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"padding-top: 16px; background-color: #F1F1F1; font-family:Verdana, Arial,sans-serif; color: #454748; width: 100%; border-collapse:separate;\"><tr><td align=\"center\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"padding: 16px; background-color: white; color: #454748; border-collapse:separate;\">\n"
+"            <tbody>\n"
+"            <!-- HEADER -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\">\n"
+"                    <t t-set=\"company\" t-value=\"object.company_id\"></t>\n"
+"                    <span style=\"font-size: 10px;\">Card Shipment Notification</span><br>\n"
+"                    <span style=\"font-size: 20px; font-weight: bold;\">Your Card Has Been Assigned</span>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"right\" t-if=\"not company.uses_default_logo\">\n"
+"                    <img t-attf-src=\"/logo.png?company={{ company.id }}\" style=\"padding: 0px; margin: 0px; height: auto; width: 80px;\" t-att-alt=\"company.name\">\n"
+"                    </td></tr>\n"
+"                    <tr><td colspan=\"2\" style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin:16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <!-- CONTENT -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"top\" style=\"font-size: 13px;\">\n"
+"                    Hi <t t-out=\"ctx.get('recipient_name', object.user_id.name)\">[Recipient Name]</t>,<br><br>\n"
+"                    We have assigned a company expense card to you.\n"
+"                    You can view and manage it anytime by going to My Profile and selecting the Cards section.<br><br>\n"
+"                    If you have any questions, feel free to reach out.<br><br>\n"
+"                    Best regards,<br>\n"
+"                    <t t-out=\"object.ordered_by.name or ''\">[Expense Administrator]</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin: 16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <!-- FOOTER -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; font-size: 11px; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\" align=\"left\">\n"
+"                        <t t-out=\"company.name or ''\">YourCompany</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"left\" style=\"opacity: 0.7;\">\n"
+"                    <t t-if=\"company.phone\">\n"
+"                        <t t-out=\"company.phone or ''\">+1 650-123-4567</t> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.email\">\n"
+"                        <a t-attf-href=\"mailto:{{ company.email }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.email or ''\">info@yourcompany.com</a> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.website\">\n"
+"                        <a t-attf-href=\"{{ company.website }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.website or ''\">http://www.example.com</a>\n"
+"                    </t>\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            </tbody>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            <!-- POWERED BY -->\n"
+"            <tr><td align=\"center\" style=\"min-width: 590px;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: #F1F1F1; color: #454748; padding: 8px; border-collapse:separate;\">\n"
+"            <tr><td style=\"text-align: center; font-size: 13px;\">\n"
+"                Powered by <a target=\"_blank\" href=\"https://www.odoo.com?utm_source=db&amp;utm_medium=mail\" t-attf-style=\"color: {{company.email_secondary_color or '#875A7B'}};\">Odoo</a>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"        "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"padding-top: 16px; background-color: #F1F1F1; font-family:Verdana, Arial,sans-serif; color: #454748; width: 100%; border-collapse:separate;\"><tr><td align=\"center\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"padding: 16px; background-color: white; color: #454748; border-collapse:separate;\">\n"
+"            <tbody>\n"
+"            <!-- HEADER -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\">\n"
+"                    <t t-set=\"company\" t-value=\"object.company_id\"></t>\n"
+"                    <span style=\"font-size: 10px;\">Notification d’expédition de carte</span><br>\n"
+"                    <span style=\"font-size: 20px; font-weight: bold;\">Votre carte a été attribuée</span>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"right\" t-if=\"not company.uses_default_logo\">\n"
+"                    <img t-attf-src=\"/logo.png?company={{ company.id }}\" style=\"padding: 0px; margin: 0px; height: auto; width: 80px;\" t-att-alt=\"company.name\">\n"
+"                    </td></tr>\n"
+"                    <tr><td colspan=\"2\" style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin:16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <!-- CONTENT -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"top\" style=\"font-size: 13px;\">\n"
+"                    Bonjour <t t-out=\"ctx.get('recipient_name', object.user_id.name)\">[Nom du destinataire]</t>,<br><br>\n"
+"                    Nous vous avons attribué une carte de dépenses de l’entreprise.\n"
+"                    Vous pouvez la consulter et la gérer à tout moment en accédant à Mon profil, puis à la section Cartes.<br><br>\n"
+"                    N’hésitez pas à nous contacter si vous avez des questions.<br><br>\n"
+"                    Cordialement,<br>\n"
+"                    <t t-out=\"object.ordered_by.name or ''\">[Administrateur des comptes de dépenses]</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin: 16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <!-- FOOTER -->\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; font-size: 11px; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\" align=\"left\">\n"
+"                        <t t-out=\"company.name or ''\">YourCompany</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"left\" style=\"opacity: 0.7;\">\n"
+"                    <t t-if=\"company.phone\">\n"
+"                        <t t-out=\"company.phone or ''\">+1 650-123-4567</t> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.email\">\n"
+"                        <a t-attf-href=\"mailto:{{ company.email }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.email or ''\">info@yourcompany.com</a> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.website\">\n"
+"                        <a t-attf-href=\"{{ company.website }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.website or ''\">http://www.example.com</a>\n"
+"                    </t>\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            </tbody>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            <!-- POWERED BY -->\n"
+"            <tr><td align=\"center\" style=\"min-width: 590px;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: #F1F1F1; color: #454748; padding: 8px; border-collapse:separate;\">\n"
+"            <tr><td style=\"text-align: center; font-size: 13px;\">\n"
+"                Propulsé par <a target=\"_blank\" href=\"https://www.odoo.com?utm_source=db&amp;utm_medium=mail\" t-attf-style=\"color: {{company.email_secondary_color or '#875A7B'}};\">Odoo</a>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"        "
+
+#. module: hr_expense_stripe
+#: model:mail.template,body_html:hr_expense_stripe.email_template_hr_expense_stripe_restriction
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"padding-top: 16px; background-color: #F1F1F1; font-family:Verdana, Arial,sans-serif; color: #454748; width: 100%; border-collapse:separate;\"><tr><td align=\"center\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"padding: 16px; background-color: white; color: #454748; border-collapse:separate;\">\n"
+"            <tbody>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\">\n"
+"                    <t t-set=\"company\" t-value=\"object\"></t>\n"
+"                    <span style=\"font-size: 10px;\">Stripe Account Notification</span><br>\n"
+"                    <span style=\"font-size: 20px; font-weight: bold;\">Action Required</span>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"right\" t-if=\"not company.uses_default_logo\">\n"
+"                    <img t-attf-src=\"/logo.png?company={{ company.id }}\" style=\"padding: 0px; margin: 0px; height: auto; width: 80px;\" t-att-alt=\"company.name\">\n"
+"                    </td></tr>\n"
+"                    <tr><td colspan=\"2\" style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin:16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"top\" style=\"font-size: 13px;\">\n"
+"                        <p>Dear <t t-out=\"ctx.get('user_name')\"></t>,</p>\n"
+"                        <t t-if=\"ctx.get('due_date')\">\n"
+"                            <p>\n"
+"                                Stripe has identified an issue while reviewing your connected account.\n"
+"                                If this issue is not resolved, your account will be restricted soon, by <t t-out=\"ctx.get('due_date')\"></t>,\n"
+"                                and you won't be able to issue expense cards.\n"
+"                            </p>\n"
+"                        </t>\n"
+"                        <t t-else=\"\">\n"
+"                            <p>\n"
+"                                Stripe has identified an issue while reviewing your connected account.\n"
+"                                If this issue is not resolved, your account will be restricted soon\n"
+"                                and you won't be able to issue expense cards.\n"
+"                            </p>\n"
+"                        </t>\n"
+"                        <p>\n"
+"                            To address this, please review and update the required information by going to\n"
+"                            <strong>Expense &gt; Configuration &gt; Expense Card &gt; Configure</strong>, or by using the following link:\n"
+"                        </p>\n"
+"                        <p>\n"
+"                            <a t-attf-href=\"{{ object.get_base_url() }}/odoo/settings#hr_expense\" style=\"color: #875A7B; text-decoration: underline;\">Update Information</a>\n"
+"                        </p>\n"
+"                        <p>\n"
+"                            Once the update is completed, Stripe will review the information again.\n"
+"                            If you need any assistance, please don’t hesitate to contact our support team.\n"
+"                        </p>\n"
+"                        <p>Kind regards,</p><br>\n"
+"                        <p><t t-out=\"object.name\"></t></p>\n"
+"                    </td></tr>\n"
+"                    <tr><td style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin: 16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; font-size: 11px; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\" align=\"left\">\n"
+"                        <t t-out=\"company.name or ''\">YourCompany</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"left\" style=\"opacity: 0.7;\">\n"
+"                    <t t-if=\"company.phone\">\n"
+"                        <t t-out=\"company.phone or ''\">+1 650-123-4567</t> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.email\">\n"
+"                        <a t-attf-href=\"mailto:{{ company.email }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.email or ''\">info@yourcompany.com</a> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.website\">\n"
+"                        <a t-attf-href=\"{{ company.website }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.website or ''\">http://www.example.com</a>\n"
+"                    </t>\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            </tbody>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            <tr><td align=\"center\" style=\"min-width: 590px;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: #F1F1F1; color: #454748; padding: 8px; border-collapse:separate;\">\n"
+"            <tr><td style=\"text-align: center; font-size: 13px;\">\n"
+"                Powered by <a target=\"_blank\" href=\"https://www.odoo.com?utm_source=db&amp;utm_medium=mail\" t-attf-style=\"color: {{company.email_secondary_color or '#875A7B'}};\">Odoo</a>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"        "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"padding-top: 16px; background-color: #F1F1F1; font-family:Verdana, Arial,sans-serif; color: #454748; width: 100%; border-collapse:separate;\"><tr><td align=\"center\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"padding: 16px; background-color: white; color: #454748; border-collapse:separate;\">\n"
+"            <tbody>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\">\n"
+"                    <t t-set=\"company\" t-value=\"object\"></t>\n"
+"                    <span style=\"font-size: 10px;\">Notification de compte Stripe</span><br>\n"
+"                    <span style=\"font-size: 20px; font-weight: bold;\">Action requise</span>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"right\" t-if=\"not company.uses_default_logo\">\n"
+"                    <img t-attf-src=\"/logo.png?company={{ company.id }}\" style=\"padding: 0px; margin: 0px; height: auto; width: 80px;\" t-att-alt=\"company.name\">\n"
+"                    </td></tr>\n"
+"                    <tr><td colspan=\"2\" style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin:16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"top\" style=\"font-size: 13px;\">\n"
+"                        <p>Bonjour <t t-out=\"ctx.get('user_name')\"></t>,</p>\n"
+"                        <t t-if=\"ctx.get('due_date')\">\n"
+"                            <p>\n"
+"                                Stripe a identifié un problème lors de l’examen de votre compte connecté.\n"
+"                                Si ce problème n’est pas résolu, votre compte sera prochainement restreint, au plus tard le <t t-out=\"ctx.get('due_date')\"></t>,\n"
+"                                et vous ne pourrez plus émettre de cartes de dépenses.\n"
+"                            </p>\n"
+"                        </t>\n"
+"                        <t t-else=\"\">\n"
+"                            <p>\n"
+"                                Stripe a identifié un problème lors de l’examen de votre compte connecté.\n"
+"                                Si ce problème n’est pas résolu, votre compte sera prochainement restreint\n"
+"                                et vous ne pourrez plus émettre de cartes de dépenses.\n"
+"                            </p>\n"
+"                        </t>\n"
+"                        <p>\n"
+"                            Pour y remédier, veuillez vérifier et mettre à jour les informations requises dans\n"
+"                            <strong>Comptes de dépenses &gt; Configuration &gt; Carte de dépenses &gt; Configurer</strong>, ou en utilisant le lien suivant :\n"
+"                        </p>\n"
+"                        <p>\n"
+"                            <a t-attf-href=\"{{ object.get_base_url() }}/odoo/settings#hr_expense\" style=\"color: #875A7B; text-decoration: underline;\">Mettre à jour les informations</a>\n"
+"                        </p>\n"
+"                        <p>\n"
+"                            Une fois la mise à jour terminée, Stripe examinera à nouveau les informations.\n"
+"                            Si vous avez besoin d’aide, n’hésitez pas à contacter notre équipe d’assistance.\n"
+"                        </p>\n"
+"                        <p>Cordialement,</p><br>\n"
+"                        <p><t t-out=\"object.name\"></t></p>\n"
+"                    </td></tr>\n"
+"                    <tr><td style=\"text-align:center;\">\n"
+"                    <hr width=\"100%\" style=\"background-color:rgb(204,204,204);border:medium none;clear:both;display:block;font-size:0px;min-height:1px;line-height:0; margin: 16px 0px 16px 0px;\">\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            <tr>\n"
+"                <td align=\"center\" style=\"min-width: 590px;\">\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: white; font-size: 11px; padding: 0px 8px 0px 8px; border-collapse:separate;\">\n"
+"                    <tr><td valign=\"middle\" align=\"left\">\n"
+"                        <t t-out=\"company.name or ''\">YourCompany</t>\n"
+"                    </td></tr>\n"
+"                    <tr><td valign=\"middle\" align=\"left\" style=\"opacity: 0.7;\">\n"
+"                    <t t-if=\"company.phone\">\n"
+"                        <t t-out=\"company.phone or ''\">+1 650-123-4567</t> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.email\">\n"
+"                        <a t-attf-href=\"mailto:{{ company.email }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.email or ''\">info@yourcompany.com</a> |\n"
+"                    </t>\n"
+"                    <t t-if=\"company.website\">\n"
+"                        <a t-attf-href=\"{{ company.website }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"company.website or ''\">http://www.example.com</a>\n"
+"                    </t>\n"
+"                    </td></tr>\n"
+"                </table>\n"
+"                </td>\n"
+"            </tr>\n"
+"            </tbody>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            <tr><td align=\"center\" style=\"min-width: 590px;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" style=\"min-width: 590px; background-color: #F1F1F1; color: #454748; padding: 8px; border-collapse:separate;\">\n"
+"            <tr><td style=\"text-align: center; font-size: 13px;\">\n"
+"                Généré par <a target=\"_blank\" href=\"https://www.odoo.com?utm_source=db&amp;utm_medium=mail\" t-attf-style=\"color: {{company.email_secondary_color or '#875A7B'}};\">Odoo</a>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"            </td></tr>\n"
+"            </table>\n"
+"        "
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/controllers/main.py:0
+msgid "An expense that doesn't exist on the database was used"
+msgstr "Un compte de dépenses inexistante dans la base de données a été utilisée"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/wizard/hr_expense_split.py:0
+msgid "Cannot split an expense that is already disputed."
+msgstr "Impossible de fractionner un compte de dépenses faisant déjà l’objet d’un litige."
+
+#. module: hr_expense_stripe
+#: model:product.mcc.stripe.tag,name:hr_expense_stripe.duty_free_stores
+msgid "Duty Free Stores"
+msgstr "Boutiques avant taxes"
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,field_description:hr_expense_stripe.field_hr_expense_stripe_cardholder_wizard__email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: hr_expense_stripe
+#. odoo-javascript
+#: code:addons/hr_expense_stripe/static/src/components/private_card_view_action.js:0
+msgid "Enter the code we sent to the cardholder's email %(email)s."
+msgstr "Saisissez le code que nous avons envoyé à l'adresse courriel du titulaire de la carte %(email)s."
+
+#. module: hr_expense_stripe
+#. odoo-javascript
+#: code:addons/hr_expense_stripe/static/src/components/private_card_view_action.js:0
+msgid "Enter the code we sent to the cardholder's phone or email: Fetching ..."
+msgstr "Saisissez le code que nous avons envoyé au téléphone ou au courriel du titulaire de la carte : récupération ..."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_card.py:0
+msgid "Expense Settings"
+msgstr "Paramètres des comptes de dépenses"
+
+#. module: hr_expense_stripe
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe.hr_expense_stripe_dispute_form
+msgid "Expense Stripe Dispute"
+msgstr "Litige Stripe lié aux comptes de dépenses"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Expense automatically approved due to negative journal balance"
+msgstr "Compte de dépenses approuvé automatiquement en raison d’un solde de journal négatif"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Expense automatically posted due to negative balance"
+msgstr "Compte de dépenses comptabilisé automatiquement en raison d’un solde négatif"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Expense automatically reset to draft due to negative journal balance"
+msgstr "Compte de dépenses automatiquement remis à l’état de brouillon en raison d’un solde de journal négatif"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Expense automatically submitted due to negative journal balance"
+msgstr "Compte de dépenses soumis automatiquement en raison d’un solde de journal négatif"
+
+#. module: hr_expense_stripe
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe.hr_expense_stripe_dispute_form
+msgid "Expenses must be paid to submit a dispute."
+msgstr "Les comptes de dépenses doivent être payés pour soumettre un litige."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "Failed to find the related expense for the dispute from Stripe."
+msgstr "Impossible de trouver le compte de dépenses associé au litige Stripe."
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,help:hr_expense_stripe.field_product_product__stripe_mcc_ids
+msgid ""
+"For expenses created through Stripe Expense Cards, this Expense Category will be automatically assigned when a transaction matching the following MCC code occurs.\n"
+" Each MCC code can be linked to only one Expense Category."
+msgstr ""
+"Pour les comptes de dépenses créés via les cartes de dépenses Stripe, cette catégorie de dépenses sera automatiquement attribuée lorsqu’une transaction correspondant au code MCC suivant se produit.\n"
+" Chaque code MCC ne peut être lié qu’à une seule catégorie de dépenses."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Go to expenses"
+msgstr "Accéder aux comptes de dépenses"
+
+#. module: hr_expense_stripe
+#: model:mail.template,name:hr_expense_stripe.email_template_hr_expense_stripe_restriction
+msgid "HR Expense Stripe Account Restriction"
+msgstr "Restriction du compte Stripe pour les comptes de dépenses RH"
+
+#. module: hr_expense_stripe
+#: model:ir.model,name:hr_expense_stripe.model_hr_expense_stripe_dispute
+msgid "HR Expense Stripe Dispute"
+msgstr "Litige Stripe des comptes de dépenses RH"
+
+#. module: hr_expense_stripe
+#: model:mail.template,name:hr_expense_stripe.email_template_hr_expense_stripe_dispute_lost
+msgid "HR Expense Stripe Dispute Lost"
+msgstr "Litige Stripe des comptes de dépenses RH perdu"
+
+#. module: hr_expense_stripe
+#: model:mail.template,name:hr_expense_stripe.email_template_hr_expense_stripe_dispute_submitted
+msgid "HR Expense Stripe Dispute Submitted"
+msgstr "Litige Stripe des comptes de dépenses RH soumis"
+
+#. module: hr_expense_stripe
+#: model:mail.template,name:hr_expense_stripe.email_template_hr_expense_stripe_dispute_won
+msgid "HR Expense Stripe Dispute Won"
+msgstr "Litige Stripe des comptes de dépenses RH gagné"
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,field_description:hr_expense_stripe.field_hr_expense_stripe_dispute__has_only_one_expense
+msgid "Has Only One Expense"
+msgstr "Ne comporte qu’un seul compte de dépenses"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "Invalid email type must be one of 'submitted', 'won' or 'lost'."
+msgstr "Le type de courriel n’est pas valide ; il doit être 'submitted', 'won' ou 'lost'."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_card.py:0
+msgid "Invalid email type, must be 'canceled', 'ordered', 'assigned' or 'shipped'."
+msgstr "Type de courriel invalide, il doit être \"annulé\", \"commandé\", \"attribué\" ou \"expédié\"."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Linked expenses"
+msgstr "Comptes de dépenses liés"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/product_mcc_stripe_tag.py:0
+msgid "MCC %(mcc_code)s %(mcc_name)s not allowed, because it is not mapped to any expense product."
+msgstr "Le MCC %(mcc_code)s %(mcc_name)s n'est pas autorisé, car il n'est associé à aucun produit de comptes de dépenses."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "Only an expense manager can create or update a dispute."
+msgstr "Seul un responsable des comptes de dépenses peut créer ou modifier un litige."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "Only an expense manager can edit a dispute."
+msgstr "Seul un responsable des comptes de dépenses peut modifier un litige."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "Only an expense manager can submit a dispute."
+msgstr "Seul un responsable des comptes de dépenses peut soumettre un litige."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_card.py:0
+msgid "Operation only allowed for expense administrators."
+msgstr "Opération autorisée uniquement pour les administrateurs des comptes de dépenses."
+
+#. module: hr_expense_stripe
+#: model:product.mcc.stripe.tag,name:hr_expense_stripe.parking_lots_garages
+msgid "Parking Lots Garages"
+msgstr "Stationnements et garages"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Please upload the receipt."
+msgstr "Veuillez uploader le reçu."
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,field_description:hr_expense_stripe.field_hr_expense_stripe_topup_wizard__pull_push_funds
+msgid "Pull Push Funds"
+msgstr "Débit préautorisé / Virement"
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,field_description:hr_expense_stripe.field_hr_expense_stripe_card__message_has_sms_error model:ir.model.fields,field_description:hr_expense_stripe.field_hr_expense_stripe_cardholder_wizard__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "Several expenses sharing the same stripe transaction id use different currencies. Please verify the currencies of the expenses."
+msgstr "Plusieurs comptes de dépenses partageant le même identifiant de transaction Stripe utilisent des devises différentes. Veuillez vérifier les devises des comptes de dépenses."
+
+#. module: hr_expense_stripe
+#: model:ir.module.module,description:base.module_hr_expense_stripe
+msgid "Stripe Issuing integration for expenses"
+msgstr "Intégration de Stripe Issuing aux comptes de dépenses"
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,help:hr_expense_stripe.field_account_journal__stripe_card_ids
+msgid "Stripe cards associated with this journal. They can be used to pay for expenses, or to top up the Stripe Issuing balance."
+msgstr "Cartes Stripe associées à ce journal. Elles peuvent être utilisées pour payer des comptes de dépenses ou pour recharger le solde Stripe Issuing."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "The amount disputed should match the amount on the expenses."
+msgstr "Le montant contesté doit correspondre au montant des comptes de dépenses."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_card.py:0
+msgid "The code to access your Odoo Expense Card is: %(code)s"
+msgstr "Le code pour accéder à votre carte de comptes de dépenses Odoo est : %(code)s"
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/utils.py:0
+msgid "The country of the phone number is not supported for SMS."
+msgstr "Le pays du numéro de téléphone n'est pas pris en charge pour les textos."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_dispute.py:0
+msgid "The dispute can only be submitted if the journal entries of all related expenses are posted."
+msgstr "Le litige ne peut être soumis que si les écritures comptables de tous les comptes de dépenses liés sont comptabilisées."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "The disputed amount cannot be greater than the expense amount."
+msgstr "Le montant contesté ne peut pas dépasser le montant du compte de dépenses."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense_stripe_card.py:0
+msgid "The phone number associated with your Odoo Expense card(s) has been updated. If it was not requested by you, please contact your administrator."
+msgstr "Le numéro de téléphone associé à votre/vos carte(s) de comptes de dépenses Odoo a été mis à jour. Si vous n’êtes pas à l’origine de cette demande, veuillez contacter votre administrateur."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/utils.py:0
+msgid "The sms service is currently experiencing a lot of request. Please try again in a few minutes."
+msgstr "Le service texto reçoit actuellement un grand nombre de requêtes. Veuillez réessayer dans quelques minutes."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/utils.py:0
+msgid "There was an error when sending the SMS, please try again later. If the problem persists, please contact the support."
+msgstr "Une erreur s'est produite lors de l'envoi du texto, veuillez réessayer plus tard. Si le problème persiste, veuillez contacter le support."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/utils.py:0
+msgid "There was an error when sending the email, please try again later. If the problem persists, please contact the support."
+msgstr "Une erreur s'est produite lors de l'envoi du courriel, veuillez réessayer plus tard. Si le problème persiste, veuillez contacter le support."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/product_mcc_stripe_tag.py:0
+msgid "To be used by Expense cards, the product '%(name)s' must have a cost of 0.00"
+msgstr "Pour être utilisé par les cartes de comptes de dépenses, le produit \"%(name)s\" doit avoir un coût de 0,00"
+
+#. module: hr_expense_stripe
+#: model:ir.model.fields,help:hr_expense_stripe.field_hr_expense_stripe_card_receive_wizard__phone_number
+msgid "Viewing confidential card details requires 2FA authentication. Make sure the cardholder mobile number is correct."
+msgstr "La consultation des détails confidentiels de la carte nécessite une authentification à deux facteurs (2FA). Veillez à ce que le numéro de cellulaire du titulaire de la carte soit correct."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "You can only create a dispute for an expense linked to a Stripe transaction or authorization."
+msgstr "Vous ne pouvez créer un litige que pour un compte de dépenses lié à une transaction ou à une autorisation Stripe."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "You cannot delete an expense that was created from a Stripe card transaction."
+msgstr "Vous ne pouvez pas supprimer un compte de dépenses qui a été créé à partir d’une transaction par carte Stripe."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/product_product.py:0
+msgid "You cannot set a cost on a product that is used as an Expense card category. Please duplicate it instead."
+msgstr "Vous ne pouvez pas définir un coût sur un produit utilisé comme catégorie de carte de comptes de dépenses. Veuillez le dupliquer à la place."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "You cannot split an expense that is reserved. Please wait for the transaction to be captured."
+msgstr "Vous ne pouvez pas fractionner un compte de dépenses réservé. Veuillez attendre que la transaction soit capturée."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "You cannot submit an expense that is reserved. Please wait for the transaction to be captured."
+msgstr "Vous ne pouvez pas soumettre un compte de dépenses qui est réservé. Veuillez attendre que la transaction soit capturée."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/__init__.py:0
+msgid "You cannot uninstall the 'Expense cards' module while there are active or inactive Stripe cards. Please manually block all cards before uninstalling the module."
+msgstr "Vous ne pouvez pas désinstaller le module \"Cartes de comptes de dépenses\" tant qu’il existe des cartes Stripe actives ou inactives. Veuillez d’abord bloquer manuellement toutes les cartes avant de désinstaller le module."
+
+#. module: hr_expense_stripe
+#. odoo-javascript
+#: code:addons/hr_expense_stripe/static/src/components/open_card_receive_terms.xml:0
+msgid "You confirm you have received the physical expense card."
+msgstr "Vous confirmez avoir reçu la carte de comptes de dépenses physique."
+
+#. module: hr_expense_stripe
+#. odoo-python
+#: code:addons/hr_expense_stripe/models/hr_expense.py:0
+msgid "You do not have the necessary access rights to file a dispute. Please contact your expense administrator to file the dispute."
+msgstr "Vous ne disposez pas des droits d’accès nécessaires pour déposer un litige. Veuillez contacter votre administrateur des comptes de dépenses pour le déposer."
+
+#. module: hr_expense_stripe
+#. odoo-javascript
+#: code:addons/hr_expense_stripe/static/src/components/open_expense_issuing_terms.xml:0
+msgid ""
+"You must comply with all applicable laws and regulations and you are responsible\n"
+"                    for ensuring lawful use of funds and expense cards in your jurisdiction."
+msgstr ""
+"Vous devez respecter toutes les lois et réglementations applicables et vous êtes responsable\n"
+"                     de garantir l’utilisation licite des fonds et des cartes de comptes de dépenses dans votre juridiction."
+
+#. module: hr_expense_stripe
+#: model:mail.template,subject:hr_expense_stripe.email_template_hr_expense_stripe_card_canceled
+msgid "Your Expense Card Has Been Canceled"
+msgstr "Votre carte de dépenses a été annulée"
+
+#. module: hr_expense_stripe
+#: model:mail.template,subject:hr_expense_stripe.email_template_hr_expense_stripe_card_shipped
+msgid "Your Expense Card Has Been Shipped"
+msgstr "Votre carte de dépenses a été expédiée"
+
+#. module: hr_expense_stripe
+#: model:mail.template,subject:hr_expense_stripe.email_template_hr_expense_stripe_card_ordered
+msgid "Your Expense Card has been Ordered"
+msgstr "Votre carte de dépenses a été commandée"

@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_dashboard_crm)\n"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0
+msgid "Bar"
+msgstr "Barres"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0 code:addons/spreadsheet_dashboard_crm/data/files/pipeline_sample_dashboard.json:0
+msgid "Graph"
+msgstr "Graphique"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/leads_dashboard.json:0
+msgid "Map"
+msgstr "Carte"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0
+msgid "Revenues by source"
+msgstr "Revenus par source"
+
+#. module: spreadsheet_dashboard_crm
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_crm model:ir.module.module,summary:base.module_spreadsheet_dashboard_crm
+msgid "Spreadsheet"
+msgstr "Feuille de calcul"
+
+#. module: spreadsheet_dashboard_crm
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_crm
+msgid "Spreadsheet dashboard for CRM"
+msgstr "Tableau de bord sous forme de feuille de calcul pour le CRM"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/leads_dashboard.json:0 code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0 code:addons/spreadsheet_dashboard_crm/data/files/pipeline_sample_dashboard.json:0
+msgid "Top 50"
+msgstr "Top 50"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/leads_dashboard.json:0 code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0
+msgid "Top Countries"
+msgstr "Principaux pays"
+
+#. module: spreadsheet_dashboard_crm
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_crm/data/files/pipeline_dashboard.json:0 code:addons/spreadsheet_dashboard_crm/data/files/pipeline_sample_dashboard.json:0
+msgid "Top Opportunities"
+msgstr "Principales opportunités"

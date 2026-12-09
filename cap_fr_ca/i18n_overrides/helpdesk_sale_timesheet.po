@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_sale_timesheet)\n"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.module.module,description:base.module_helpdesk_sale_timesheet
+msgid ""
+"\n"
+"Bill timesheets logged on helpdesk tickets.\n"
+msgstr ""
+"\n"
+"Facturer les feuilles de temps enregistrées sur les billets d'assistance.\n"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model,name:helpdesk_sale_timesheet.model_helpdesk_ticket_convert_wizard
+msgid "Convert Helpdesk Tickets to Tasks"
+msgstr "Convertir des billets d'assistance en tâches"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model,name:helpdesk_sale_timesheet.model_project_task_convert_wizard
+msgid "Convert Project Tasks to Tickets"
+msgstr "Convertir des tâches de projet en billets"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model,website_form_label:helpdesk_sale_timesheet.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model,name:helpdesk_sale_timesheet.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: helpdesk_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:helpdesk_sale_timesheet.portal_my_timesheets_inherit
+msgid "No Ticket"
+msgstr "Pas de billet"
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/models/helpdesk_ticket.py:0
+msgid "No invoice was created because none of the selected tickets are billable."
+msgstr "Aucune facture n'a été créée car aucun des billets sélectionnés n'est facturable."
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/models/helpdesk_ticket.py:0
+msgid "No invoice was created because none of the selected tickets have sale orders ready to be invoiced."
+msgstr "Aucune facture n'a été créée car aucun des billets sélectionnés n'a de commande client prête à être facturée."
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/models/helpdesk_ticket.py:0
+msgid "No invoice was created because some of the selected tickets are not billable."
+msgstr "Aucune facture n'a été créée car certains des billets sélectionnés ne sont pas facturables."
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model.fields,help:helpdesk_sale_timesheet.field_helpdesk_team__project_id
+msgid "Project to which the timesheets of this helpdesk team's tickets will be linked."
+msgstr "Projet auquel seront liées les feuilles de temps des billets de cette équipe de l'assistance."
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model.fields,help:helpdesk_sale_timesheet.field_helpdesk_ticket__sale_line_id
+msgid ""
+"Sales Order Item to which the time spent on this ticket will be added in order to be invoiced to your customer.\n"
+"By default the last prepaid sales order item that has time remaining will be selected.\n"
+"Remove the sales order item in order to make this ticket non-billable.\n"
+"You can also change or remove the sales order item of each timesheet entry individually."
+msgstr ""
+"Article de la commande client à laquelle viendra s'ajouter le temps passé sur ce billet afin d'être facturé à votre client.\n"
+"Par défaut, le dernier article de la commande client prépayée qui a du temps restant sera sélectionné.\n"
+"Supprimez l'article de la commande client afin de rendre ce billet non facturable.\n"
+"Vous pouvez également modifier ou supprimer l'article de la commande client de chaque entrée de feuille de temps individuellement."
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/controllers/portal.py:0
+msgid "Search in Ticket"
+msgstr "Chercher dans billet"
+
+#. module: helpdesk_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:helpdesk_sale_timesheet.portal_my_timesheets_inherit
+msgid "Task/Ticket"
+msgstr "Tâches/Billet"
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/controllers/portal.py:0 code:addons/helpdesk_sale_timesheet/models/sale_order.py:0
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model,name:helpdesk_sale_timesheet.model_helpdesk_ticket_report_analysis
+msgid "Ticket Analysis"
+msgstr "Analyse des billets"
+
+#. module: helpdesk_sale_timesheet
+#: model:ir.model.fields,field_description:helpdesk_sale_timesheet.field_sale_order__ticket_count
+msgid "Ticket Count"
+msgstr "Nombre de billets"
+
+#. module: helpdesk_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:helpdesk_sale_timesheet.sale_order_form_inherit_helpdesk_sale
+msgid "Tickets"
+msgstr "Billets"
+
+#. module: helpdesk_sale_timesheet
+#. odoo-python
+#: code:addons/helpdesk_sale_timesheet/models/helpdesk_ticket.py:0
+msgid "You cannot link order item %(order_id)s - %(product_id)s to this ticket because it is not a service product."
+msgstr "Vous ne pouvez pas lier l'article de commande %(order_id)s - %(product_id)s à ce billet car ce n'est pas un produit de service."

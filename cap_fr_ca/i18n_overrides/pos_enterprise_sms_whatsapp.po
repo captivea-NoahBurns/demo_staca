@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_enterprise_sms_whatsapp)\n"
+
+#. module: pos_enterprise_sms_whatsapp
+#: model_terms:ir.ui.view,arch_db:pos_enterprise_sms_whatsapp.view_pos_prep_display_form_inherit_comm
+msgid "<span>Enable this option to send order status updates via SMS.</span>"
+msgstr "<span>Activez cette option pour envoyer des mises à jour du statut de la commande par texto.</span>"
+
+#. module: pos_enterprise_sms_whatsapp
+#: model:ir.model.fields,field_description:pos_enterprise_sms_whatsapp.field_pos_prep_display__sms_order_ready_id
+msgid "Order is ready (SMS)"
+msgstr "La commande est prête (Texto)"
+
+#. module: pos_enterprise_sms_whatsapp
+#: model:ir.model.fields,field_description:pos_enterprise_sms_whatsapp.field_pos_prep_display__sms_order_received_id
+msgid "Order received (SMS)"
+msgstr "Commande reçue (Texto)"
+
+#. module: pos_enterprise_sms_whatsapp
+#: model:ir.model.fields,field_description:pos_enterprise_sms_whatsapp.field_pos_prep_display__sms_enabled
+msgid "SMS Enabled"
+msgstr "Texto activé"

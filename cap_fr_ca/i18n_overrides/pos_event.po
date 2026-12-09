@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_event)\n"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid "<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/>Print Event Tickets"
+msgstr "<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/>Imprimer les billets de l’événement"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_event_ticket model:ir.model.fields,field_description:pos_event.field_pos_order_line__event_ticket_id
+msgid "Event Ticket"
+msgstr "Billet d'événement"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/print_popup/print_popup.js:0
+msgid "Full Page Ticket"
+msgstr "Billet pleine page"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Select tickets for %(event)s"
+msgstr "Sélectionnez des billets pour %(event)s"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Select tickets for %(event)s (%(seats)s seats available%(suffix)s)"
+msgstr "Sélectionnez des billets pour %(event)s (%(seats)s places disponibles%(suffix)s)"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "The selected ticket (%s) is not available. Please select a different ticket."
+msgstr "Le billet (%s) sélectionné n'est pas disponible. Veuillez sélectionner un autre billet."
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "Ticket #"
+msgstr "Billet #"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/models/pos_order_line.js:0
+msgid "Ticket error"
+msgstr "Erreur de billet"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "Tickets"
+msgstr "Billets"

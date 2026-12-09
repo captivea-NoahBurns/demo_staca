@@ -1,0 +1,37 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_dashboard_website_sale)\n"
+
+#. module: spreadsheet_dashboard_website_sale
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_website_sale model:ir.module.module,summary:base.module_spreadsheet_dashboard_website_sale
+msgid "Spreadsheet"
+msgstr "Feuille de calcul"
+
+#. module: spreadsheet_dashboard_website_sale
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_website_sale
+msgid "Spreadsheet dashboard for eCommerce"
+msgstr "Tableau de bord de feuille de calcul pour le commerce électronique"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0 code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Top 50"
+msgstr "Top 50"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0 code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Top Categories"
+msgstr "Meilleures catégories"
+
+#. module: spreadsheet_dashboard_website_sale
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_website_sale.spreadsheet_dashboard_ecommerce
+msgid "eCommerce"
+msgstr "Commerce électronique"

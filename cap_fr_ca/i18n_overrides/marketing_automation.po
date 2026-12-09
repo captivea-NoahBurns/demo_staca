@@ -1,0 +1,237 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module marketing_automation)\n"
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_ir_actions_server__display_name model:ir.model.fields,field_description:marketing_automation.field_mail_compose_message__display_name model:ir.model.fields,field_description:marketing_automation.field_mailing_filter__display_name model:ir.model.fields,field_description:marketing_automation.field_mailing_list__display_name model:ir.model.fields,field_description:marketing_automation.field_mailing_mailing__display_name model:ir.model.fields,field_description:marketing_automation.field_mailing_trace__display_name model:ir.model.fields,field_description:marketing_automation.field_mailing_trace_report__display_name model:ir.model.fields,field_description:marketing_automation.field_marketing_activity__display_name model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign__display_name model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign_test__display_name model:ir.model.fields,field_description:marketing_automation.field_marketing_participant__display_name model:ir.model.fields,field_description:marketing_automation.field_marketing_trace__display_name model:ir.model.fields,field_description:marketing_automation.field_utm_campaign__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__activity_type__mail model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__mass_mailing_id_mailing_type__mail model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_category_ui__mail
+msgid "Email"
+msgstr "Courriel"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Email cancelled"
+msgstr "Courriel annulé"
+
+#. module: marketing_automation
+#: model:ir.model,name:marketing_automation.model_mail_compose_message
+msgid "Email composition wizard"
+msgstr "Assistant de composition de courriels"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/mailing_trace.py:0 code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Email failed"
+msgstr "Courriel a échoué"
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_ir_actions_server__id model:ir.model.fields,field_description:marketing_automation.field_mail_compose_message__id model:ir.model.fields,field_description:marketing_automation.field_mailing_filter__id model:ir.model.fields,field_description:marketing_automation.field_mailing_list__id model:ir.model.fields,field_description:marketing_automation.field_mailing_mailing__id model:ir.model.fields,field_description:marketing_automation.field_mailing_trace__id model:ir.model.fields,field_description:marketing_automation.field_mailing_trace_report__id model:ir.model.fields,field_description:marketing_automation.field_marketing_activity__id model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign__id model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign_test__id model:ir.model.fields,field_description:marketing_automation.field_marketing_participant__id model:ir.model.fields,field_description:marketing_automation.field_marketing_trace__id model:ir.model.fields,field_description:marketing_automation.field_utm_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign__is_mailing_campaign_activated
+msgid "Is Mailing Campaign Activated"
+msgstr "Est une campagne d'envoi massif activée"
+
+#. module: marketing_automation
+#: model:ir.ui.menu,name:marketing_automation.link_tracker_menu_reporting_marketing_automation
+msgid "Link Tracker"
+msgstr "Suivi des liens"
+
+#. module: marketing_automation
+#: model_terms:ir.actions.act_window,help:marketing_automation.link_tracker_action_marketing_campaign
+msgid "Link Trackers are created when mailings with links are sent to track how many clicks they get."
+msgstr "Les trackers de liens sont créés lorsque des envois massifs avec des liens sont envoyés pour suivre le nombre de clics qu'ils obtiennent."
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_category__mail
+msgid "Mail"
+msgstr "Courriel"
+
+#. module: marketing_automation
+#: model_terms:ir.ui.view,arch_db:marketing_automation.mailing_mailing_view_form_marketing_automation
+msgid "Mail Body"
+msgstr "Corps du courriel"
+
+#. module: marketing_automation
+#: model_terms:ir.ui.view,arch_db:marketing_automation.marketing_activity_view_form
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_bounce
+msgid "Mail: bounced"
+msgstr "Courriel : rejeté"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_click
+msgid "Mail: clicked"
+msgstr "Courriel : cliqué"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_not_click
+msgid "Mail: not clicked"
+msgstr "Courriel : pas cliqué"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_not_open
+msgid "Mail: not opened"
+msgstr "Courriel : pas ouvert"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_not_reply
+msgid "Mail: not replied"
+msgstr "Courriel : pas répondu"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_open
+msgid "Mail: opened"
+msgstr "Courriel : ouvert"
+
+#. module: marketing_automation
+#: model:ir.model.fields.selection,name:marketing_automation.selection__marketing_activity__trigger_type__mail_reply
+msgid "Mail: replied"
+msgstr "Courriel : répondu"
+
+#. module: marketing_automation
+#: model:ir.model,name:marketing_automation.model_mailing_trace
+msgid "Mailing Statistics"
+msgstr "Statistiques des courriels"
+
+#. module: marketing_automation
+#: model:ir.actions.act_window,name:marketing_automation.mailing_mailing_action model:ir.ui.menu,name:marketing_automation.mailing_mailing_menu_action_marketing_automation model_terms:ir.ui.view,arch_db:marketing_automation.marketing_campaign_view_form model_terms:ir.ui.view,arch_db:marketing_automation.marketing_campaign_view_tree
+msgid "Mailings"
+msgstr "Envois massifs"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/mailing_mailing.py:0
+msgid "Mailings %(mailing_names)s are used in marketing campaigns. You should take care of this before unlinking the mailings."
+msgstr "Les envois massifs %(mailing_names)s sont utilisés dans des campagnes marketing. Vous devez en tenir compte avant de dissocier les envois massifs."
+
+#. module: marketing_automation
+#: model:ir.model,name:marketing_automation.model_mailing_mailing
+msgid "Mass Mailing"
+msgstr "Marketing par courriel"
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_marketing_campaign__mailing_mail_ids
+msgid "Mass Mailings"
+msgstr "Marketing par courriel"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Next activity: Check Email Address"
+msgstr "Prochaine activité : Vérifier l'adresse courriel"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Parent activity mail bounced"
+msgstr "Courriel de l'activité parente rejeté"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Parent activity mail clicked"
+msgstr "Courriel de l'activité parente cliqué"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Parent activity mail opened"
+msgstr "Courriel de l'activité parente ouvert"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_activity.py:0
+msgid "Parent activity mail replied"
+msgstr "Courriel de l'activité parente répondu"
+
+#. module: marketing_automation
+#: model:ir.model.fields,help:marketing_automation.field_marketing_campaign__ab_testing_winner_selection
+msgid "Selection to determine the winner mailing that will be sent."
+msgstr "Sélection pour déterminer l'envoi massif gagnant qui sera envoyé."
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Send 10% Welcome Discount"
+msgstr "Envoyez un rabais de bienvenue de 10 %"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Send Welcome Email"
+msgstr "Envoyez un courriel de bienvenue"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Send a welcome email to contacts and tag them if they click in it."
+msgstr "Envoyez un courriel de bienvenue aux contacts et taguez-les s'ils cliquent dessus."
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Send a welcome email to new subscribers, remove the addresses that bounced."
+msgstr "Envoyez un courriel de bienvenue aux nouveaux abonnés, supprimez les adresses qui ont rebondi."
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "Send an email to new recipients to confirm their consent."
+msgstr "Envoyez un courriel aux nouveaux destinataires pour confirmer leur consentement."
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_mailing_mailing__use_in_marketing_automation
+msgid "Specific mailing used in marketing campaign"
+msgstr "Envoi massif spécifique utilisé dans la campagne marketing"
+
+#. module: marketing_automation
+#: model:ir.model.fields,field_description:marketing_automation.field_marketing_activity__total_open
+msgid "Total Open"
+msgstr "Nombre total de courriels ouverts"
+
+#. module: marketing_automation
+#: model:ir.model.fields,help:marketing_automation.field_marketing_campaign__enroll_unique_field_id
+msgid ""
+"Used to avoid duplicates based on model field.\n"
+"e.g.\n"
+"                For model 'Customers', select email field here if you don't\n"
+"                want to process records which have the same email address"
+msgstr ""
+"Utilisé pour éviter les doublons en fonction du champ de modèle.\n"
+"Par ex.\n"
+"               pour le modèle 'Clients', sélectionnez le champ du courriel ici si vous ne\n"
+"                souhaitez pas traiter les enregistrements qui disposent de la même adresse courriel"
+
+#. module: marketing_automation
+#: model_terms:ir.ui.view,arch_db:marketing_automation.marketing_activity_view_form
+msgid "e.g. eCommerce Offers"
+msgstr "par ex. les offres commerce électronique"
+
+#. module: marketing_automation
+#: model_terms:ir.ui.view,arch_db:marketing_automation.marketing_campaign_view_form
+msgid "e.g. eCommerce Offers Plan"
+msgstr "par ex. Plan d'offres commerce électronique"
+
+#. module: marketing_automation
+#. odoo-python
+#: code:addons/marketing_automation/models/marketing_campaign.py:0
+msgid "email"
+msgstr "courriel"

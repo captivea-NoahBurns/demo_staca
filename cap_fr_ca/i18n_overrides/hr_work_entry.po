@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_work_entry)\n"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
+msgid "<span class=\"text-muted fst-italic\">Define how this time type affects payslips and salary computation.</span>"
+msgstr "<span class=\"text-muted fst-italic\">Définissez comment ce type de temps affecte les talons de paie et le calcul du salaire.</span>"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_ge_work_entry_type_additional_leave
+msgid "Additional Paid Leave"
+msgstr "Vacances supplémentaire"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_kw_work_entry_type_paid_leave
+msgid "Kuwait: Paid Leave"
+msgstr "Koweït : Vacances"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.za_work_entry_type_legal_leave
+msgid "Paid Time Off"
+msgstr "Vacances"
+
+#. module: hr_work_entry
+#: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry_type__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur de livraison texto"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_ae_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_eg_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_hk_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_sa_work_entry_type_weekend
+msgid "Weekend"
+msgstr "Fin de semaine"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
+msgid "e.g. Paid Time Off, Sick Leave, Work From Home"
+msgstr "ex. Vacances, Congé maladie, Télétravail"

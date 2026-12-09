@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_planning)\n"
+
+#. module: pos_planning
+#: model:ir.module.module,summary:base.module_pos_planning
+msgid "Link module between Point of Sale and Planning"
+msgstr "Module de liaison entre Point de vente et Planification"
+
+#. module: pos_planning
+#: model:ir.model,name:pos_planning.model_planning_role
+msgid "Planning Role"
+msgstr "Rôle de planification"
+
+#. module: pos_planning
+#: model:ir.model,name:pos_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de planification"
+
+#. module: pos_planning
+#: model:ir.module.module,shortdesc:base.module_pos_planning
+msgid "PoS - Planning"
+msgstr "PdV - Planification"

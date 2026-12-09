@@ -1,0 +1,351 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr)\n"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_res_company__hr_presence_control_email_amount model:ir.model.fields,field_description:hr.field_res_config_settings__hr_presence_control_email_amount
+msgid "# emails to send"
+msgstr "# courriels à envoyer"
+
+#. module: hr
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
+msgid "<span class=\"flex-shrink-0 ml8 me-2\">Sent Emails</span>"
+msgstr "<span class=\"flex-shrink-0 ml8 me-2\">Courriels envoyés</span>"
+
+#. module: hr
+#. odoo-python
+#: code:addons/hr/models/hr_employee.py:0
+msgid "A portal user already exist with the following login: %(login)s. User Name: %(user_name)s. You should set another email address on the employee."
+msgstr "Un utilisateur du portail existe déjà avec l’identifiant suivant : %(login)s. Nom de l’utilisateur : %(user_name)s. Vous devez définir une autre adresse courriel pour l’employé."
+
+#. module: hr
+#. odoo-python
+#: code:addons/hr/models/hr_employee.py:0
+msgid "A signup link was sent by email"
+msgstr "Un lien d’inscription a été envoyé par courriel"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_crm_team__alias_contact model:ir.model.fields,field_description:hr.field_mail_alias__alias_contact model:ir.model.fields,field_description:hr.field_mail_group__alias_contact model:ir.model.fields,field_description:hr.field_maintenance_team__alias_contact
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_res_company__hr_presence_control_email model:ir.model.fields,field_description:hr.field_res_config_settings__hr_presence_control_email
+msgid "Based on number of emails sent"
+msgstr "Sur base du nombre de courriels envoyés"
+
+#. module: hr
+#. odoo-python
+#: code:addons/hr/models/hr_employee.py:0
+msgid "Cannot create light user for an employee without login (email address or related contact)."
+msgstr "Impossible de créer un utilisateur simplifié pour un employé sans identifiant (adresse courriel ou contact associé)."
+
+#. module: hr
+#: model:ir.model.fields,help:hr.field_hr_employee__departure_action_date model:ir.model.fields,help:hr.field_hr_employee_departure__action_date model:ir.model.fields,help:hr.field_hr_version__departure_action_date
+msgid "Date at which the employee (and their user, if they have no other active employee) is archived, by default the day after the departure. If it is today or earlier, the departure is applied on confirmation; otherwise it is scheduled for that date."
+msgstr "Date à laquelle l'employé (et son utilisateur, s'il n'a pas d'autre employé actif) est archivé, par défaut le lendemain du départ. Si elle est aujourd'hui ou antérieure, le départ est appliqué à la confirmation ; sinon, il est planifié à cette date."
+
+#. module: hr
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
+msgid "Define the minimum number of sent emails to be displayed as Present."
+msgstr "Définissez le nombre minimum de courriels envoyés à afficher comme Présents."
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_discuss_channel__display_name model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard__display_name model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard_line__display_name model:ir.model.fields,field_description:hr.field_hr_department__display_name model:ir.model.fields,field_description:hr.field_hr_departure_reason__display_name model:ir.model.fields,field_description:hr.field_hr_employee__display_name model:ir.model.fields,field_description:hr.field_hr_employee_category__display_name model:ir.model.fields,field_description:hr.field_hr_employee_create_version_wizard__display_name model:ir.model.fields,field_description:hr.field_hr_employee_departure__display_name model:ir.model.fields,field_description:hr.field_hr_employee_location__display_name model:ir.model.fields,field_description:hr.field_hr_employee_public__display_name model:ir.model.fields,field_description:hr.field_hr_employee_type__display_name model:ir.model.fields,field_description:hr.field_hr_job__display_name model:ir.model.fields,field_description:hr.field_hr_manager_department_report__display_name model:ir.model.fields,field_description:hr.field_hr_mixin__display_name model:ir.model.fields,field_description:hr.field_hr_payroll_structure_type__display_name model:ir.model.fields,field_description:hr.field_hr_version__display_name model:ir.model.fields,field_description:hr.field_hr_work_location__display_name model:ir.model.fields,field_description:hr.field_ir_ui_menu__display_name model:ir.model.fields,field_description:hr.field_mail_activity__display_name model:ir.model.fields,field_description:hr.field_mail_activity_plan__display_name model:ir.model.fields,field_description:hr.field_mail_activity_plan_template__display_name model:ir.model.fields,field_description:hr.field_mail_activity_schedule__display_name model:ir.model.fields,field_description:hr.field_mail_alias__display_name model:ir.model.fields,field_description:hr.field_publisher_warranty_contract__display_name model:ir.model.fields,field_description:hr.field_res_company__display_name model:ir.model.fields,field_description:hr.field_res_config_settings__display_name model:ir.model.fields,field_description:hr.field_res_partner__display_name model:ir.model.fields,field_description:hr.field_res_partner_bank__display_name model:ir.model.fields,field_description:hr.field_res_users__display_name model:ir.model.fields,field_description:hr.field_resource_calendar__display_name model:ir.model.fields,field_description:hr.field_resource_calendar_leaves__display_name model:ir.model.fields,field_description:hr.field_resource_resource__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee__email model:ir.model.fields,field_description:hr.field_hr_employee_public__email model_terms:ir.ui.view,arch_db:hr.view_employee_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: hr
+#: model:ir.model,name:hr.model_mail_alias
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_discuss_channel__id model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard__id model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard_line__id model:ir.model.fields,field_description:hr.field_hr_department__id model:ir.model.fields,field_description:hr.field_hr_departure_reason__id model:ir.model.fields,field_description:hr.field_hr_employee__id model:ir.model.fields,field_description:hr.field_hr_employee_category__id model:ir.model.fields,field_description:hr.field_hr_employee_create_version_wizard__id model:ir.model.fields,field_description:hr.field_hr_employee_departure__id model:ir.model.fields,field_description:hr.field_hr_employee_location__id model:ir.model.fields,field_description:hr.field_hr_employee_public__id model:ir.model.fields,field_description:hr.field_hr_employee_type__id model:ir.model.fields,field_description:hr.field_hr_job__id model:ir.model.fields,field_description:hr.field_hr_manager_department_report__id model:ir.model.fields,field_description:hr.field_hr_mixin__id model:ir.model.fields,field_description:hr.field_hr_payroll_structure_type__id model:ir.model.fields,field_description:hr.field_hr_version__id model:ir.model.fields,field_description:hr.field_hr_work_location__id model:ir.model.fields,field_description:hr.field_ir_ui_menu__id model:ir.model.fields,field_description:hr.field_mail_activity__id model:ir.model.fields,field_description:hr.field_mail_activity_plan__id model:ir.model.fields,field_description:hr.field_mail_activity_plan_template__id model:ir.model.fields,field_description:hr.field_mail_activity_schedule__id model:ir.model.fields,field_description:hr.field_mail_alias__id model:ir.model.fields,field_description:hr.field_publisher_warranty_contract__id model:ir.model.fields,field_description:hr.field_res_company__id model:ir.model.fields,field_description:hr.field_res_config_settings__id model:ir.model.fields,field_description:hr.field_res_partner__id model:ir.model.fields,field_description:hr.field_res_partner_bank__id model:ir.model.fields,field_description:hr.field_res_users__id model:ir.model.fields,field_description:hr.field_resource_calendar__id model:ir.model.fields,field_description:hr.field_resource_calendar_leaves__id model:ir.model.fields,field_description:hr.field_resource_resource__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr
+#: model:ir.model.fields,help:hr.field_hr_employee__phone_sanitized_blacklisted
+msgid "If the sanitized phone number is on the blacklist, the contact won't receive mass mailing sms anymore, from any list"
+msgstr "Si le numéro de téléphone nettoyé figure sur la liste noire, le contact ne recevra plus de texto de masse, d'aucune liste"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard__write_uid model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard_line__write_uid model:ir.model.fields,field_description:hr.field_hr_department__write_uid model:ir.model.fields,field_description:hr.field_hr_departure_reason__write_uid model:ir.model.fields,field_description:hr.field_hr_employee__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_category__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_create_version_wizard__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_departure__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_location__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_public__write_uid model:ir.model.fields,field_description:hr.field_hr_employee_type__write_uid model:ir.model.fields,field_description:hr.field_hr_job__write_uid model:ir.model.fields,field_description:hr.field_hr_payroll_structure_type__write_uid model:ir.model.fields,field_description:hr.field_hr_version__write_uid model:ir.model.fields,field_description:hr.field_hr_work_location__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard__write_date model:ir.model.fields,field_description:hr.field_hr_bank_account_allocation_wizard_line__write_date model:ir.model.fields,field_description:hr.field_hr_department__write_date model:ir.model.fields,field_description:hr.field_hr_departure_reason__write_date model:ir.model.fields,field_description:hr.field_hr_employee__write_date model:ir.model.fields,field_description:hr.field_hr_employee_category__write_date model:ir.model.fields,field_description:hr.field_hr_employee_create_version_wizard__write_date model:ir.model.fields,field_description:hr.field_hr_employee_departure__write_date model:ir.model.fields,field_description:hr.field_hr_employee_location__write_date model:ir.model.fields,field_description:hr.field_hr_employee_public__write_date model:ir.model.fields,field_description:hr.field_hr_employee_type__write_date model:ir.model.fields,field_description:hr.field_hr_job__write_date model:ir.model.fields,field_description:hr.field_hr_payroll_structure_type__write_date model:ir.model.fields,field_description:hr.field_hr_version__write_date model:ir.model.fields,field_description:hr.field_hr_work_location__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee_public__mobile_phone
+msgid "Mobile Phone"
+msgstr "Cellulaire"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee_public__mobile_phone_formatted
+msgid "Mobile Phone Formatted"
+msgstr "Téléphone cellulaire formaté"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee_public__mobile_phone_sanitized
+msgid "Mobile Phone Sanitized"
+msgstr "Téléphone cellulaire nettoyé"
+
+#. module: hr
+#: model:ir.module.module,description:base.module_hr
+msgid ""
+"Odoo Human Resources\n"
+"--------------------\n"
+"\n"
+"With Odoo <a href=\"https://www.odoo.com/app/employees\">Human Resources</a>,\n"
+"manage the most important asset in your company: People\n"
+"\n"
+"Get all your HR operations managed easily: knowledge sharing, recruitments,\n"
+"appraisals, timesheets, contracts, attendances, payroll, etc.\n"
+"\n"
+"Each need is provided by a specific app that you activate on demand.\n"
+"\n"
+"Manage Your Employees\n"
+"---------------------\n"
+"\n"
+"Oversee all important information in your company address book. Some\n"
+"information are restricted to HR managers, others are public to easily look\n"
+"colleagues.\n"
+"\n"
+"Record employee contracts and get alerts when they have to be renewed.\n"
+"\n"
+"Streamline Your Recruitment Process\n"
+"-----------------------------------\n"
+"\n"
+"Index resumes, track applicants, search profiles with <a href=\"https://www.odoo.com/app/employees\">Odoo HR</a>.\n"
+"\n"
+"Post job offers and keep track of each application received. Follow applicants\n"
+"in your recruitment process with the smart kanban view.\n"
+"\n"
+"Save time by automating some communications with email templates. Resumes are\n"
+"indexed automatically, allowing you to easily find for specific profiles.\n"
+"\n"
+"Enterprise Social Network\n"
+"-------------------------\n"
+"\n"
+"Break down information silos. Share knowledge and best practices amongst all\n"
+"employees. Follow specific people or documents and join groups of interests to\n"
+"share expertise and documents.\n"
+"\n"
+"Interact with your coworkers in real time with website live chat.\n"
+"\n"
+"Track time and attendances\n"
+"--------------------------\n"
+"\n"
+"Keep track of the time spent by project, client or task. It's easy to record\n"
+"timesheets or check attendances for each employee. Get your analytic accounting\n"
+"posted automatically based on time spent on your projects.\n"
+"\n"
+"Time Off Management\n"
+"-------------------\n"
+"\n"
+"Keep track of the vacation days accrued by each employee. Employees enter their\n"
+"requests (paid time off, sick time off, etc), for managers to approve and\n"
+"validate. It's all done in just a few clicks. The agenda of each employee is\n"
+"updated accordingly.\n"
+"\n"
+"Keep Track of Employee Expenses\n"
+"-------------------------------\n"
+"\n"
+"Get rid of the paper work and follow employee's expenses directly in Odoo.\n"
+"Don't loose time or money by controlling the full flow: expense validation,\n"
+"reimbursement of employees, posting in the accounting and re-invoicing to\n"
+"customers.\n"
+"\n"
+"Follow Periodic Appraisals\n"
+"--------------------------\n"
+"\n"
+"Set-up appraisals plans and/or surveys for your employees and watch their\n"
+"evolution. Define steps for interviews and Odoo will notify managers or\n"
+"subordinates automatically to prepare appraisals. Keep track of the progress of\n"
+"your staff periodically.\n"
+"\n"
+"Boost Engagement With Gamification\n"
+"----------------------------------\n"
+"\n"
+"### Define clear objective and provide real time feedback\n"
+"\n"
+"Inspire achievement with challenges, goals and rewards. Define clear objectives\n"
+"and provide real time feedback and tangible results. Showcase the top\n"
+"performers to the entire channel and publicly recognize a job well done.\n"
+"\n"
+"### Leaderboards\n"
+"\n"
+"Promote leaders and competition amongst Sales Team with performance ratios.\n"
+"\n"
+"### Personal Objectives\n"
+"\n"
+"Assign clear goals to users to align them with the company objectives.\n"
+"\n"
+"### Team Targets\n"
+"\n"
+"Compare revenues with forecasts and budgets in real time.\n"
+"\n"
+msgstr ""
+"Odoo Ressources humaines\n"
+"--------------------\n"
+"\n"
+"Avec Odoo <a href=\"https://www.odoo.com/app/employees\">Ressources humaines</a>,\n"
+"gérez la ressource la plus précieuse de votre entreprise : ses employés.\n"
+"\n"
+"Gérez facilement toutes vos activités RH : partage des connaissances, recrutement,\n"
+"évaluations, feuilles de temps, contrats, présences, paie, etc.\n"
+"\n"
+"Chaque besoin est couvert par une application spécifique à activer à la demande.\n"
+"\n"
+"Gérez vos employés\n"
+"---------------------\n"
+"\n"
+"Consultez toutes les informations importantes dans l'annuaire de votre entreprise. Certaines\n"
+"informations sont réservées aux responsables RH, tandis que d'autres sont publiques pour retrouver facilement\n"
+"vos collègues.\n"
+"\n"
+"Enregistrez les contrats des employés et recevez des alertes lorsqu'ils doivent être renouvelés.\n"
+"\n"
+"Simplifiez votre processus de recrutement\n"
+"-----------------------------------\n"
+"\n"
+"Indexez les CV, suivez les candidats et recherchez des profils avec <a href=\"https://www.odoo.com/app/employees\">Odoo RH</a>.\n"
+"\n"
+"Publiez des offres d'emploi et suivez chaque candidature reçue. Suivez les candidats\n"
+"tout au long du recrutement grâce à la vue Kanban intelligente.\n"
+"\n"
+"Gagnez du temps en automatisant certaines communications avec des modèles de courriels. Les CV sont\n"
+"indexés automatiquement, ce qui facilite la recherche de profils spécifiques.\n"
+"\n"
+"Réseau social d'entreprise\n"
+"-------------------------\n"
+"\n"
+"Décloisonnez l'information. Partagez les connaissances et les bonnes pratiques entre tous les\n"
+"employés. Suivez des personnes ou des documents et rejoignez des groupes d'intérêt pour\n"
+"partager votre expertise et vos documents.\n"
+"\n"
+"Échangez en temps réel avec vos collègues grâce au clavardage en direct du site web.\n"
+"\n"
+"Suivez le temps et les présences\n"
+"--------------------------\n"
+"\n"
+"Suivez le temps passé par projet, client ou tâche. Enregistrez facilement les\n"
+"feuilles de temps ou vérifiez les présences de chaque employé. Générez automatiquement les écritures de comptabilité analytique\n"
+"en fonction du temps passé sur vos projets.\n"
+"\n"
+"Gestion des congés\n"
+"-------------------\n"
+"\n"
+"Suivez les jours de congé acquis par chaque employé. Les employés saisissent leurs\n"
+"demandes (vacances, congés maladie, etc.), que les responsables peuvent approuver et\n"
+"valider. Tout se fait en quelques clics. Le calendrier de chaque employé est\n"
+"mis à jour en conséquence.\n"
+"\n"
+"Suivez les comptes de dépenses des employés\n"
+"-------------------------------\n"
+"\n"
+"Éliminez la paperasse et suivez directement les comptes de dépenses des employés dans Odoo.\n"
+"Ne perdez ni temps ni argent en maîtrisant l'ensemble du processus : validation des dépenses,\n"
+"remboursement des employés, comptabilisation et refacturation aux\n"
+"clients.\n"
+"\n"
+"Suivez les évaluations périodiques\n"
+"--------------------------\n"
+"\n"
+"Définissez des plans d'évaluation et/ou des sondages pour vos employés et suivez leur\n"
+"évolution. Définissez les étapes des entretiens et Odoo avertira automatiquement les responsables ou\n"
+"les collaborateurs pour préparer les évaluations. Suivez régulièrement la progression de\n"
+"vos équipes.\n"
+"\n"
+"Renforcez l'engagement grâce à la gamification\n"
+"----------------------------------\n"
+"\n"
+"### Définissez des objectifs clairs et donnez des retours en temps réel\n"
+"\n"
+"Encouragez la réussite avec des défis, des objectifs et des récompenses. Définissez des objectifs clairs\n"
+"et donnez des retours en temps réel ainsi que des résultats concrets. Mettez en avant les\n"
+"meilleurs éléments auprès de toute l'équipe et reconnaissez publiquement leur travail.\n"
+"\n"
+"### Classements\n"
+"\n"
+"Encouragez les meilleurs résultats et l'émulation au sein de l'équipe commerciale à l'aide d'indicateurs de performance.\n"
+"\n"
+"### Objectifs individuels\n"
+"\n"
+"Attribuez des objectifs clairs aux utilisateurs pour les aligner sur ceux de l'entreprise.\n"
+"\n"
+"### Objectifs d'équipe\n"
+"\n"
+"Comparez les revenus aux prévisions et aux budgets en temps réel.\n"
+"\n"
+
+#. module: hr
+#. odoo-javascript
+#: code:addons/hr/static/src/views/hr_employee_action_helper/onboarding_helper_blocks.xml:0
+msgid "Planning"
+msgstr "Planification"
+
+#. module: hr
+#: model:ir.model.fields,help:hr.field_crm_team__alias_contact model:ir.model.fields,help:hr.field_mail_alias__alias_contact model:ir.model.fields,help:hr.field_mail_group__alias_contact model:ir.model.fields,help:hr.field_maintenance_team__alias_contact
+msgid ""
+"Policy to post a message on the document using the mailgateway.\n"
+"- everyone: everyone can post\n"
+"- partners: only authenticated partners\n"
+"- followers: only followers of the related document or members of following channels\n"
+msgstr ""
+"Politique de publication d'un message sur le document via la passerelle de courriels.\n"
+"- tout le monde : tout le monde peut publier\n"
+"- partenaires : seulement les partenaires authentifiés\n"
+"- abonnés : seulement les abonnés aux canaux suivis\n"
+
+#. module: hr
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
+msgid "Presence reporting screen, email and IP address control."
+msgstr "Écran de rapport de présence, contrôle d'adresse courriel et IP."
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee__private_email model:ir.model.fields,field_description:hr.field_res_users__private_email model_terms:ir.ui.view,arch_db:hr.res_users_view_form_preferences
+msgid "Private Email"
+msgstr "Adresse courriel privée"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_department__message_has_sms_error model:ir.model.fields,field_description:hr.field_hr_employee__message_has_sms_error model:ir.model.fields,field_description:hr.field_hr_job__message_has_sms_error model:ir.model.fields,field_description:hr.field_hr_version__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr
+#: model:ir.actions.act_window,name:hr.action_partner_mass_mail
+msgid "Send Email"
+msgstr "Envoyer le courriel"
+
+#. module: hr
+#: model_terms:ir.ui.view,arch_db:hr.view_department_filter model_terms:ir.ui.view,arch_db:hr.view_employee_filter model_terms:ir.ui.view,arch_db:hr.view_job_filter
+msgid "Unread Messages"
+msgstr "Messages non lus"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee__work_email model:ir.model.fields,field_description:hr.field_hr_employee_public__work_email model:ir.model.fields,field_description:hr.field_res_users__work_email model:ir.model.fields,field_description:hr.field_resource_resource__work_email model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form model_terms:ir.ui.view,arch_db:hr.res_users_view_form_preferences model_terms:ir.ui.view,arch_db:hr.view_employee_form
+msgid "Work Email"
+msgstr "Adresse courriel professionnelle"
+
+#. module: hr
+#: model:ir.model.fields,field_description:hr.field_hr_employee__mobile_phone model:ir.model.fields,field_description:hr.field_res_users__mobile_phone model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form model_terms:ir.ui.view,arch_db:hr.res_users_view_form model_terms:ir.ui.view,arch_db:hr.res_users_view_form_preferences model_terms:ir.ui.view,arch_db:hr.view_employee_form
+msgid "Work Mobile"
+msgstr "Téléphone cellulaire professionnel"

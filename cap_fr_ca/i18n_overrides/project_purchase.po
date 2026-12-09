@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_purchase)\n"
+
+#. module: project_purchase
+#: model:ir.module.module,summary:base.module_project_purchase
+msgid "Monitor purchase in project"
+msgstr "Suivre les achats dans les projets"
+
+#. module: project_purchase
+#: model:ir.module.module,shortdesc:base.module_project_purchase
+msgid "Project Purchase"
+msgstr "Projet - Achats"
+
+#. module: project_purchase
+#: model:ir.model,name:project_purchase.model_purchase_report
+msgid "Purchase Report"
+msgstr "Rapport d'achat"

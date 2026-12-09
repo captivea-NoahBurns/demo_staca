@@ -1,0 +1,67 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_event_sale)\n"
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/product_pricelist.py:0
+msgid "A pricelist item with a positive min. quantity cannot be applied to this event tickets product."
+msgstr "Un élément de liste de prix avec une quantité minimale positive ne peut pas être appliquée à ce produit de billets d'événement."
+
+#. module: website_event_sale
+#: model:ir.model,name:website_event_sale.model_event_event_ticket
+msgid "Event Ticket"
+msgstr "Billet d'événement"
+
+#. module: website_event_sale
+#: model:ir.model.fields,field_description:website_event_sale.field_product_product__event_ticket_ids
+msgid "Event Tickets"
+msgstr "Billets d'événement"
+
+#. module: website_event_sale
+#: model:ir.model,name:website_event_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "Sorry, The %(ticket)s tickets for the %(event)s event are sold out."
+msgstr "Désolé, les billets %(ticket)s pour l'événement %(event)s sont tous vendus."
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "Sorry, only %(remaining_seats)d seats are still available for the %(ticket)s ticket for the %(event)s event%(slot)s."
+msgstr "Désolé, il ne reste que %(remaining_seats)d place(s) disponible(s) pour le(s) %(ticket)s billet(s) de l’événement %(event)s%(slot)s."
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "The provided ticket doesn't exist"
+msgstr "Le billet fourni n'existe pas"
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "The provided ticket slot doesn't exist"
+msgstr "Le créneau fourni du billet n’existe pas"
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "The ticket doesn't match with this product."
+msgstr "Le billet ne correspond pas à ce produit."
+
+#. module: website_event_sale
+#. odoo-python
+#: code:addons/website_event_sale/models/sale_order.py:0
+msgid "You cannot raise manually the event ticket quantity in your cart"
+msgstr "Vous ne pouvez pas augmenter manuellement la quantité de billets d'événement dans votre panier"

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_payslip_run_form" model="ir.ui.view">
+        <field name="name">hr.payslip.run.form.cap.ca.payroll</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="hr_payroll.hr_payslip_run_form"/>
+        <field name="arch" type="xml">
+            <field name="structure_id" position="after">
+                <field name="cap_state_id" invisible="1"/>
+                <field name="cap_ca_schedule_pay" invisible="not cap_state_id" required="cap_state_id"/>
+            </field>
+            <xpath expr="//field[@name='date_end']/.." position="after">
+                <field name="cap_ca_payment_date" invisible="not cap_state_id" required="cap_state_id"
+                       readonly="state not in ('00_draft', '01_ready')"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_payrun_payslip_kanban_card_view" model="ir.ui.view">
+        <field name="name">hr.payrun.kanban.card.cap.ca.payroll</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="hr_payroll.hr_payrun_payslip_kanban_card_view"/>
+        <field name="arch" type="xml">
+            <button name="action_validate" position="attributes">
+                <attribute name="groups">hr_payroll.group_hr_payroll_officer</attribute>
+            </button>
+            <button name="action_validate" position="after">
+                <button name="action_cap_ca_submit" type="object" class="btn oe_highlight" string="Submit for Validation"
+                        groups="!hr_payroll.group_hr_payroll_officer"
+                        invisible="state != '01_ready' or empty_payslips > 0 or payslip_count == 0"
+                        help="Ask a payroll officer to check and validate the pay run."/>
+            </button>
+            <xpath expr="//field[@name='employee_count']/.." position="after">
+                <span class="mx-2 text-muted" invisible="not cap_ca_payment_date">|</span>
+                <span class="text-black" invisible="not cap_ca_payment_date">Paid on <field name="cap_ca_payment_date"/></span>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_salary_rule_form" model="ir.ui.view">
+        <field name="name">hr.salary.rule.form.cap.ca.payroll</field>
+        <field name="model">hr.salary.rule</field>
+        <field name="inherit_id" ref="hr_payroll.hr_salary_rule_form"/>
+        <field name="arch" type="xml">
+            <page name="input_options" position="before">
+                <page name="cap_ca" string="Canada" invisible="country_code != 'CA'">
+                    <group>
+                        <group string="Subject to">
+                            <field name="cap_taxable_federal"/>
+                            <field name="cap_taxable_provincial"/>
+                            <field name="cap_pensionable"/>
+                            <field name="cap_insurable_ei"/>
+                            <field name="cap_insurable_qpip"/>
+                            <field name="cap_vacation_base"/>
+                            <field name="cap_non_periodic"/>
+                        </group>
+                        <group string="Year-End Slips">
+                            <field name="cap_t4_box" placeholder="e.g. 14"/>
+                            <field name="cap_rl1_box" placeholder="e.g. A"/>
+                        </group>
+                    </group>
+                </page>
+            </page>
+        </field>
+    </record>
+
+    <record id="view_hr_employee_grade_form" model="ir.ui.view">
+        <field name="name">hr.payroll.structure.form.cap.ca.payroll</field>
+        <field name="model">hr.payroll.structure</field>
+        <field name="inherit_id" ref="hr_payroll.view_hr_employee_grade_form"/>
+        <field name="arch" type="xml">
+            <field name="country_id" position="after">
+                <field name="cap_state_id" options="{'no_create': True, 'no_open': True}"/>
+            </field>
+        </field>
+    </record>
+</odoo>

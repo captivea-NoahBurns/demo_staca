@@ -1,0 +1,133 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_slides)\n"
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_slide_channel_invite__can_edit_body
+msgid "Can Edit Body"
+msgstr "Peut modifier le corps du courriel"
+
+#. module: website_slides
+#: model_terms:ir.ui.view,arch_db:website_slides.slide_channel_invite_view_form
+msgid "Compose Email"
+msgstr "Rédiger un courriel"
+
+#. module: website_slides
+#: model:ir.model.fields,help:website_slides.field_slide_channel__publish_template_id
+msgid "Defines the email your Attendees will receive each time you upload new content."
+msgstr "Définit le courriel que vos participants recevront chaque fois que vous mettez en ligne un nouveau contenu."
+
+#. module: website_slides
+#: model:ir.model.fields,help:website_slides.field_slide_channel__completed_template_id
+msgid "Defines the email your Attendees will receive once they reach the end of your course."
+msgstr "Définit le courriel que vos participants recevront une fois qu'ils auront atteint la fin de votre cours."
+
+#. module: website_slides
+#: model:ir.model,name:website_slides.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_slide_channel_partner__partner_email model_terms:ir.ui.view,arch_db:website_slides.slide_channel_partner_view_tree
+msgid "Email"
+msgstr "Courriel"
+
+#. module: website_slides
+#: model:ir.model.fields,help:website_slides.field_slide_channel__share_channel_template_id
+msgid "Email template used when sharing a channel"
+msgstr "Modèle de courriel utilisé lors du partage d'un canal"
+
+#. module: website_slides
+#: model:ir.model.fields,help:website_slides.field_slide_channel__share_slide_template_id
+msgid "Email template used when sharing a slide"
+msgstr "Modèle de courriel utilisé lors du partage d'une diapositive"
+
+#. module: website_slides
+#. odoo-python
+#: code:addons/website_slides/models/slide_channel.py:0
+msgid "Impossible to send emails. Select a \"Channel Share Template\" for courses %(course_names)s first"
+msgstr "Impossible d'envoyer des courriels. Sélectionnez d'abord un \"Modèle du canal partagé\" pour les cours %(course_names)s"
+
+#. module: website_slides
+#. odoo-python
+#: code:addons/website_slides/models/slide_slide.py:0
+msgid "Impossible to send emails. Select a \"Share Template\" for courses %(course_names)s first"
+msgstr "Impossible d'envoyer des courriels. Sélectionnez d'abord un \"Modèle de partage\" pour les cours %(course_names)s."
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_slide_channel_invite__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_res_config_settings__module_mass_mailing_slides
+msgid "Mailing"
+msgstr "Envoi massif"
+
+#. module: website_slides
+#: model:ir.model.fields,help:website_slides.field_slide_channel_invite__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: website_slides
+#. odoo-javascript
+#: code:addons/website_slides/static/src/js/public/components/slide_share_dialog/email_sharing_input.js:0
+msgid "Please enter valid email(s)"
+msgstr "Veuillez saisir une ou plusieurs adresse(s) courriel valide(s)"
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_slide_channel__message_has_sms_error model:ir.model.fields,field_description:website_slides.field_slide_slide__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: website_slides
+#: model:ir.model.fields,field_description:website_slides.field_res_config_settings__module_website_sale_slides
+msgid "Sell on eCommerce"
+msgstr "Vendre sur le commerce électronique"
+
+#. module: website_slides
+#. odoo-javascript
+#: code:addons/website_slides/static/src/js/public/components/slide_share_dialog/email_sharing_input.xml:0 model:ir.actions.act_window,name:website_slides.slide_channel_partner_action_send_mail model:ir.model.fields,field_description:website_slides.field_slide_channel_invite__send_email
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: website_slides
+#: model:mail.template,description:website_slides.slide_template_shared
+msgid "Sent when attendees share the course by email"
+msgstr "Envoyé lorsque les participants partagent le cours par courriel"
+
+#. module: website_slides
+#. odoo-javascript
+#: code:addons/website_slides/static/src/js/public/components/slide_share_dialog/slide_share_dialog.xml:0
+msgid "Share by Email"
+msgstr "Partager par courriel"
+
+#. module: website_slides
+#. odoo-python
+#: code:addons/website_slides/wizard/slide_channel_invite.py:0
+msgid "Unable to post message, please configure the sender's email address."
+msgstr "Impossible de publier un message, veuillez configurer l'adresse courriel de l'expéditeur."
+
+#. module: website_slides
+#: model_terms:ir.ui.view,arch_db:website_slides.res_config_settings_view_form
+msgid "Update all your Attendees at once through mass mailings."
+msgstr "Mettre à jour tous vos participants en une fois grâce au marketing par courriel."
+
+#. module: website_slides
+#. odoo-javascript
+#: code:addons/website_slides/static/src/js/public/components/slide_share_dialog/email_sharing_input.xml:0
+msgid "Your email(s) will arrive shortly."
+msgstr "Votre/vos courriel(s) arriveront sous peu."
+
+#. module: website_slides
+#. odoo-javascript
+#: code:addons/website_slides/static/src/js/public/components/slide_share_dialog/email_sharing_input.xml:0
+msgid "by email."
+msgstr "par courriel."

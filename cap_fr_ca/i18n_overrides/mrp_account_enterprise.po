@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mrp_account_enterprise)\n"
+
+#. module: mrp_account_enterprise
+#: model:ir.module.module,shortdesc:base.module_mrp_account_enterprise
+msgid "Accounting - MRP"
+msgstr "Comptabilité - MRP"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__extra_cost
+msgid "Additional cost per manufactured unit (e.g. labour, energy, packaging)"
+msgstr "Coût supplémentaire par unité fabriquée (p. ex. main-d'œuvre, énergie, emballage)"
+
+#. module: mrp_account_enterprise
+#: model:ir.module.module,summary:base.module_mrp_account_enterprise
+msgid "Analytic accounting in Manufacturing"
+msgstr "Comptabilité analytique dans la fabrication"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_workcenter_cost_unit
+msgid "Expected Work Center Cost / Unit"
+msgstr "Coût prévu du poste de travail / unité"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__extra_cost
+msgid "Extra Cost"
+msgstr "Coût supplémentaire"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_component_cost
+msgid "Total Component Cost / Unit"
+msgstr "Coût total des composants / unité"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_cost model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Total Cost / Unit"
+msgstr "Coût total / unité"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__workcenter_cost
+msgid "Total Work Center Cost"
+msgstr "Coût total du poste de travail"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_workcenter_cost
+msgid "Total Work Center Cost / Unit"
+msgstr "Coût total du poste de travail / unité"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__workcenter_cost
+msgid "Total work center cost for manufacturing order"
+msgstr "Coût total du poste de travail pour l'ordre de fabrication"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_workcenter_cost
+msgid "Work center cost per unit produced (in product UoM) of manufacturing order"
+msgstr "Coût du poste de travail par unité produite (dans l'UdM du produit) de l'ordre de fabrication"

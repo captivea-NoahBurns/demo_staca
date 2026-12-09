@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_sms)\n"
+
+#. module: stock_sms
+#: model:ir.model,name:stock_sms.model_confirm_stock_sms
+msgid "Confirm Stock SMS"
+msgstr "Texto pour confirmer l'inventaire"
+
+#. module: stock_sms
+#: model:sms.template,name:stock_sms.sms_template_data_stock_delivery
+msgid "Delivery: Send by SMS Text Message"
+msgstr "Livraison : Envoyer par texto"
+
+#. module: stock_sms
+#: model_terms:ir.ui.view,arch_db:stock_sms.view_confirm_stock_sms
+msgid "Disable SMS"
+msgstr "Désactiver texto"
+
+#. module: stock_sms
+#: model:ir.model.fields,field_description:stock_sms.field_res_company__has_received_warning_stock_sms
+msgid "Has Received Warning Stock Sms"
+msgstr "A reçu des avertissements d'inventaire par texto"
+
+#. module: stock_sms
+#. odoo-python
+#: code:addons/stock_sms/models/stock_picking.py:0 model_terms:ir.ui.view,arch_db:stock_sms.view_confirm_stock_sms
+msgid "SMS"
+msgstr "Texto"
+
+#. module: stock_sms
+#: model:ir.model.fields,field_description:stock_sms.field_res_company__stock_sms_confirmation_template_id model:ir.model.fields,field_description:stock_sms.field_res_config_settings__stock_sms_confirmation_template_id
+msgid "SMS Template"
+msgstr "Modèle texto"
+
+#. module: stock_sms
+#: model:ir.model.fields,help:stock_sms.field_res_company__stock_sms_confirmation_template_id model:ir.model.fields,help:stock_sms.field_res_config_settings__stock_sms_confirmation_template_id
+msgid "SMS sent to the customer once the order is delivered."
+msgstr "Texto envoyé au client une fois la commande livrée."
+
+#. module: stock_sms
+#: model:ir.module.module,description:base.module_stock_sms model:ir.module.module,summary:base.module_stock_sms
+msgid "Send text messages when final stock move"
+msgstr "Envoyer des textos lors du mouvement d'inventaire final"
+
+#. module: stock_sms
+#: model:ir.module.module,shortdesc:base.module_stock_sms
+msgid "Stock - SMS"
+msgstr "Inventaire - Textos"
+
+#. module: stock_sms
+#: model_terms:ir.ui.view,arch_db:stock_sms.view_confirm_stock_sms
+msgid ""
+"You are about to confirm this Delivery Order by SMS Text Message.<br/>\n"
+"                This feature can easily be disabled from the Settings of Inventory or by clicking on \"Disable SMS\".<br/>"
+msgstr ""
+"Vous êtes sur le point de confirmer cet ordre de livraison par texto.<br/>\n"
+"                Cette fonctionnalité peut aisément être désactivée depuis la configuration de l'inventaire ou en cliquant sur \"Désactiver texto\".<br/>"

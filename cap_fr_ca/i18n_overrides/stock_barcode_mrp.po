@@ -1,0 +1,91 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_barcode_mrp)\n"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/main.js:0
+msgid "Add By-Product"
+msgstr "Ajouter un sous-produit"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.view_picking_type_form
+msgid "Allow user to produce even if no components were scanned"
+msgstr "Permettre à l'utilisateur de produire même si aucun composant n'a été scanné"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move__is_kit_component
+msgid "Is Kit Component"
+msgstr "Est un composant de kit"
+
+#. module: stock_barcode_mrp
+#: model:ir.module.module,shortdesc:base.module_stock_barcode_mrp
+msgid "MRP Barcode"
+msgstr "Code-barres MRP"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/mrp_production.py:0
+msgid "Manufacturing order was cancelled."
+msgstr "L'ordre de fabrication a été annulé."
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/header.js:0
+msgid "No Package"
+msgstr "Aucun colis"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Print Packages"
+msgstr "Imprimer les colis"
+
+#. module: stock_barcode_mrp
+#: model:ir.module.module,summary:base.module_stock_barcode_mrp
+msgid "Process Manufacturing Orders from the barcode application"
+msgstr "Traiter les ordres de fabrication depuis l'application Code-barres"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/stock_picking_type.py:0
+msgid "Produce or scan another component"
+msgstr "Produire ou scanner un autre composant"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Mouvements de produit (Ligne de mouvement d'inventaire)"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/stock_picking_type.py:0
+msgid "Scan a lot/serial number if component is tracked"
+msgstr "Scanner un numéro de lot/série si le composant est suivi"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_mrp_consumption_warning
+msgid "Wizard for warning about mismatching expected vs actual component consumption quantities for MOs"
+msgstr "Assistant d'avertissement en cas d'écart entre les quantités de composants consommées prévues et réelles pour les OF"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/wizard/mrp_consumption_warning.py:0
+msgid ""
+"You need to supply a Lot/Serial Number for product:\n"
+"%(products)s"
+msgstr ""
+"Vous devez fournir un numéro de lot/série pour le produit :\n"
+"%(products)s"

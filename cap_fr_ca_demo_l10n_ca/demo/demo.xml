@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Runs after l10n_ca's demo data (this module depends on it): at install on a demo database,
+         and when demo data is loaded later. noupdate: not on module upgrades. -->
+    <data noupdate="1">
+        <function model="res.company" name="_cap_fr_ca_demo_l10n_ca_setup"/>
+    </data>
+</odoo>

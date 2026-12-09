@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_dashboard)\n"
+
+#. module: spreadsheet_dashboard
+#: model:ir.model.fields,field_description:spreadsheet_dashboard.field_spreadsheet_dashboard__allowed_user_ids
+msgid "Allowed Users"
+msgstr "Utilisateurs autorisés"
+
+#. module: spreadsheet_dashboard
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard model:ir.module.module,summary:base.module_spreadsheet_dashboard
+msgid "Spreadsheet"
+msgstr "Feuille de calcul"
+
+#. module: spreadsheet_dashboard
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard
+msgid "Spreadsheet dashboard"
+msgstr "Tableau de bord de feuille de calcul"
+
+#. module: spreadsheet_dashboard
+#: model:ir.model.fields,help:spreadsheet_dashboard.field_spreadsheet_dashboard__allowed_user_ids
+msgid "Users allowed to access this dashboard"
+msgstr "Utilisateurs autorisés à accéder à ce tableau de bord"

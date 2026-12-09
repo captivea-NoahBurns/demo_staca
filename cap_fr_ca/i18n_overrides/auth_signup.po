@@ -1,0 +1,82 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module auth_signup)\n"
+
+#. module: auth_signup
+#: model_terms:ir.ui.view,arch_db:auth_signup.reset_password_email
+msgid ""
+",<br/><br/>\n"
+"        A password reset was requested for the account linked to this email.\n"
+"        You may change your password by following this link which will remain valid during"
+msgstr ""
+",<br/><br/>\n"
+"        Une réinitialisation de mot de passe a été demandée pour le compte lié à ce courriel.\n"
+"        Vous pouvez changer votre mot de passe en cliquant sur ce lien, qui restera valide durant"
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/models/res_users.py:0
+msgid "A reset password link was sent by email"
+msgstr "Un lien de réinitialisation de mot de passe a été envoyé par courriel"
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/controllers/main.py:0 code:addons/auth_signup/models/res_users.py:0
+msgid "Another user is already registered using this email address."
+msgstr "Un autre utilisateur est déjà enregistré avec cette adresse courriel."
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/models/res_users.py:0
+msgid "Cannot send email: user %s has no email address."
+msgstr "Impossible d'envoyer le courriel : l'utilisateur %s n'a pas d'adresse courriel."
+
+#. module: auth_signup
+#: model_terms:ir.ui.view,arch_db:auth_signup.reset_password model_terms:ir.ui.view,arch_db:auth_signup.signup
+msgid "Email"
+msgstr "Courriel"
+
+#. module: auth_signup
+#: model_terms:ir.ui.view,arch_db:auth_signup.reset_password_email
+msgid ""
+"If you do not expect this, you can safely ignore this email.<br/><br/>\n"
+"        Thanks,"
+msgstr ""
+"Si vous n’attendiez pas ce message, vous pouvez simplement ignorer ce courriel.<br/><br/>\n"
+"Merci,"
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/controllers/main.py:0
+msgid "Invalid email; please enter a valid email address."
+msgstr "Courriel non valide ; veuillez saisir une adresse courriel valide."
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/controllers/main.py:0
+msgid "Password reset instructions sent to your email address."
+msgstr "Les instructions de réinitialisation du mot de passe ont été envoyées à votre adresse courriel."
+
+#. module: auth_signup
+#: model_terms:ir.ui.view,arch_db:auth_signup.res_users_view_form
+msgid "Send an Invitation Email"
+msgstr "Envoyer une invitation par courriel"
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/models/res_users.py:0
+msgid "Sign-up link sent by email!"
+msgstr "Lien d’inscription envoyé par courriel !"
+
+#. module: auth_signup
+#. odoo-python
+#: code:addons/auth_signup/models/res_users.py:0
+msgid "There was an error when trying to deliver your Email, please check your configuration"
+msgstr "Une erreur s'est produite lors de l'envoi de votre courriel. Veuillez vérifier votre configuration"

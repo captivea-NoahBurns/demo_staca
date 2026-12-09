@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_holidays)\n"
+
+#. module: helpdesk_holidays
+#: model_terms:ir.ui.view,arch_db:helpdesk_holidays.helpdesk_team_view_form
+msgid "<i class=\"oi\" data-icon=\"lightbulb\"/><span class=\"ms-2\">Team members on time off are not assigned any tickets</span>"
+msgstr "<i class=\"oi\" data-icon=\"lightbulb\"/><span class=\"ms-2\">Les membres de l'équipe en congé ne reçoivent pas de billets.</span>"

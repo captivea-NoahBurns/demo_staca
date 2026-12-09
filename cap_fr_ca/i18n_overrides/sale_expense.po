@@ -1,0 +1,111 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_expense)\n"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_hr_expense__attach_receipts_to_invoice
+msgid "Attach receipts to future customer invoices"
+msgstr "Joindre les reçus aux futures factures clients"
+
+#. module: sale_expense
+#: model:ir.model.fields,help:sale_expense.field_hr_expense__attach_receipts_to_invoice
+msgid "Attach the expense receipts to customer invoices generated later from the related sales order"
+msgstr "Joindre les reçus de dépenses aux factures clients générées ultérieurement à partir de la commande client associée"
+
+#. module: sale_expense
+#. odoo-javascript
+#: code:addons/sale_expense/static/src/views/attachment_selector.js:0 model:ir.model,name:sale_expense.model_expense_attachment_selection_wizard
+msgid "Attachment Selection"
+msgstr "Sélection des pièces jointes"
+
+#. module: sale_expense
+#. odoo-python
+#: code:addons/sale_expense/models/sale_order.py:0
+msgid "Attachments Selection"
+msgstr "Sélection des pièces jointes"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: sale_expense
+#. odoo-python
+#: code:addons/sale_expense/models/product_template.py:0
+msgid "Expenses of this product may not be added to a Sales Order."
+msgstr "Les comptes de dépenses de ce produit ne peuvent pas être ajoutées à une commande client."
+
+#. module: sale_expense
+#: model_terms:ir.ui.view,arch_db:sale_expense.expense_attachment_selection_wizard_view
+msgid "Import Attachments"
+msgstr "Importer les pièces jointes"
+
+#. module: sale_expense
+#: model_terms:ir.ui.view,arch_db:sale_expense.sale_order_form_view_inherit
+msgid "Import Expense Attachments"
+msgstr "Importer les pièces jointes des dépenses"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_sale_order__is_linked_to_expense_with_attachment
+msgid "Is Linked To Expense With Attachment"
+msgstr "Est lié à une dépense avec pièce jointe"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: sale_expense
+#. odoo-python
+#: code:addons/sale_expense/models/sale_order.py:0
+msgid "No attachment found to import from linked expense(s)"
+msgstr "Aucune pièce jointe à importer depuis la ou les dépenses liées"
+
+#. module: sale_expense
+#. odoo-python
+#: code:addons/sale_expense/wizard/expense_attachment_selection_wizard.py:0
+msgid "Please select at least one attachment to import."
+msgstr "Veuillez sélectionner au moins une pièce jointe à importer."
+
+#. module: sale_expense
+#: model:ir.module.module,summary:base.module_sale_expense
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr "Soumissions, commandes clients, contrôle des livraisons et de la facturation"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__sale_order_id
+msgid "Sale Order"
+msgstr "Commande client"
+
+#. module: sale_expense
+#: model:ir.module.module,shortdesc:base.module_sale_expense
+msgid "Sales Expense"
+msgstr "Ventes - Dépenses"
+
+#. module: sale_expense
+#: model:ir.model.fields,field_description:sale_expense.field_expense_attachment_selection_wizard__selected_attachments
+msgid "Selected Attachments"
+msgstr "Pièces jointes sélectionnées"
+
+#. module: sale_expense
+#. odoo-python
+#: code:addons/sale_expense/wizard/expense_attachment_selection_wizard.py:0
+msgid "The following expense receipts were attached from reinvoiced expenses."
+msgstr "Les reçus de dépenses suivants ont été joints à partir des dépenses refacturées."

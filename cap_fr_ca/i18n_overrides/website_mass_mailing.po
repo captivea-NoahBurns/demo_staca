@@ -1,0 +1,207 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_mass_mailing)\n"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_benefits_popup
+msgid "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Curated Industry Insights"
+msgstr "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Perspectives sectorielles choisies"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_benefits_popup
+msgid "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Expert Tips &amp; How-Tos"
+msgstr "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Conseils d'experts &amp; tutoriels"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_benefits_popup
+msgid "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Guides &amp; Resources"
+msgstr "<i class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Guides &amp; ressources"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_grid model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_subscribe_form
+msgid "<i class=\"oi\" data-icon=\"check_circle\" role=\"img\"/> Thanks for registering!"
+msgstr "<i class=\"oi\" data-icon=\"check_circle\" role=\"img\"/> Merci de vous être inscrit !"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_aside
+msgid ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">\n"
+"                                        We send one weekly newsletter per list and always try to keep it interesting. You can unsubscribe at any time.\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">\n"
+"                                        Nous envoyons une infolettre hebdomadaire pour chaque liste et nous nous efforçons toujours de proposer un contenu intéressant. Vous pouvez vous désabonner à tout moment.\n"
+"                                    </span>"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_block_form_template
+msgid ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">\n"
+"                                    We send one weekly newsletter per list and always try to keep it interesting. You can unsubscribe at any time.\n"
+"                                </span>"
+msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">\n"
+"                                    Nous envoyons une infolettre hebdomadaire par liste et nous nous efforçons toujours de la rendre intéressante. Vous pouvez vous désabonner à tout moment.\n"
+"                               </span>"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_aside
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                        <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Courriel</span>\n"
+"                                        <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_block_form_template
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Courriel</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: website_mass_mailing
+#: model:ir.module.module,summary:base.module_website_mass_mailing
+msgid "Attract visitors to subscribe to mailing lists"
+msgstr "Inciter les visiteurs à s'abonner aux listes de diffusion"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_waiting_list
+msgid "Be the first to know when we launch.<br/>Leave your email and we'll notify you at launch."
+msgstr "Soyez le premier informé de notre lancement.<br/>Laissez votre courriel et nous vous préviendrons au lancement."
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_subscribe_form
+msgid "Email Address"
+msgstr "Adresse courriel"
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/website_builder/newsletter_layout_option.xml:0
+msgid "Email Subscription"
+msgstr "Abonnement par courriel"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_block_default_template model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_box model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_centered
+msgid "Get all the latest news, blog posts and product updates from our company, delivered directly to your inbox."
+msgstr "Recevez toutes les dernières nouvelles, articles de blogue et mises à jour de produits de notre entreprise, directement dans votre boîte de réception."
+
+#. module: website_mass_mailing
+#. odoo-python
+#: code:addons/website_mass_mailing/controllers/main.py:0
+msgid "Invalid mailing list."
+msgstr "Liste de diffusion invalide."
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/website_builder/mailing_list_subscribe_option.xml:0 model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_aside model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter"
+msgstr "Infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Aside"
+msgstr "Encart infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Benefits"
+msgstr "Avantages de l'infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Block"
+msgstr "Bloc infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Box"
+msgstr "Boîte infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Centered"
+msgstr "Infolettre centrée"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Grid"
+msgstr "Grid Infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "Newsletter Popup"
+msgstr "Popup Infolettre"
+
+#. module: website_mass_mailing
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing
+msgid "Newsletter Subscribe Button"
+msgstr "Bouton d'abonnement à l'infolettre"
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/website_builder/toggle_thanks_message_translation_option.xml:0
+msgid "Newsletter block"
+msgstr "Bloc infolettre"
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/website_builder/toggle_thanks_message_translation_option.xml:0
+msgid "Newsletter popup"
+msgstr "Popup d'infolettre"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_block_default_template model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_centered model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_grid
+msgid "Subscribe to our newsletter"
+msgstr "Abonnez-vous à notre infolettre"
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/interactions/subscribe_list_missing_error.xml:0
+msgid "This block is not linked to an active Newsletter."
+msgstr "Ce bloc n'est pas lié à une infolettre active."
+
+#. module: website_mass_mailing
+#. odoo-javascript
+#: code:addons/website_mass_mailing/static/src/js/mass_mailing_form_editor.edit.js:0
+msgid "Your Email"
+msgstr "Votre courriel"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "forms, updates, digests, bulletins, announcements, notifications, communication, email, prompt, subscription"
+msgstr "formulaires, mises à jour, résumés, bulletins, annonces, notifications, communication, courriel, invite, abonnement"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "updates, digests, bulletins, announcements, notifications, communication, email, prompt, subscription, subscribe, mailing-list, news, waitlist, waiting, signup, heroes, jumbotron, headline, headers, introduction, home"
+msgstr "mises à jour, résumés, bulletins, annonces, notifications, communication, courriel, invite, abonnement, s'abonner, liste de diffusion, nouvelles, liste d'attente, attente, inscription, héros, jumbotron, titre, en-têtes, introduction, accueil"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "updates, digests, bulletins, announcements, notifications, communication, promotional, email, prompt, subscription, subscribe, mailing-list, news"
+msgstr "mises à jour, résumés, bulletins, annonces, notifications, communication, promotionnel, courriel, invite, abonnement, s'abonner, liste de diffusion, nouvelles"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "updates, digests, bulletins, announcements, notifications, communication, promotional, email, prompt, subscription, subscribe, mailing-list, news, boxes, images, pictures"
+msgstr "mises à jour, résumés, bulletins, annonces, notifications, communication, promotionnel, courriel, invite, abonnement, s'abonner, liste de diffusion, nouvelles, boîtes, images, photos"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "updates, digests, bulletins, announcements, notifications, communication, promotional, email, prompt, subscription, subscribe, mailing-list, news, grids, images, pictures"
+msgstr "mises à jour, résumés, bulletins, annonces, notifications, communication, promotionnel, courriel, invite, abonnement, s'abonner, liste de diffusion, nouvelles, grilles, images, photos"
+
+#. module: website_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing.snippets
+msgid "updates, digests, bulletins, announcements, notifications, communication, promotional, email, subscription, subscribe, mailing-list, news, grids, images, pictures"
+msgstr "mises à jour, résumés, bulletins, annonces, notifications, communication, promotionnel, courriel, abonnement, s'abonner, liste de diffusion, nouvelles, grilles, images, photos"

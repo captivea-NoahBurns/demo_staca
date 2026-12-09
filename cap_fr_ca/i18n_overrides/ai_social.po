@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_social)\n"
+
+#. module: ai_social
+#: model:ir.actions.server,name:ai_social.ir_actions_server_add_human
+msgid "AI: Social Live Chat Add Human Operator"
+msgstr "IA : Social clavardage en direct Ajouter un opérateur humain"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__ai_social_livechat_channel_ids
+msgid "Ai Social Livechat Channel"
+msgstr "Canal Social clavardage en direct IA"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__ai_social_livechat_enabled_condition
+msgid "Enable ChatBot"
+msgstr "Activer l'agent conversationnel"
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_im_livechat_channel
+msgid "Livechat Channel"
+msgstr "Canal de clavardage en direct"

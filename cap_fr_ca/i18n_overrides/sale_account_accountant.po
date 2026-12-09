@@ -1,0 +1,151 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_account_accountant)\n"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Accounts used by the inventory valuation report to accrue the value of goods delivered but not invoiced yet, or invoiced but not delivered yet."
+msgstr "Comptes utilisés par le rapport de valorisation de l'inventaire pour comptabiliser par régularisation la valeur des biens livrés mais pas encore facturés, ou facturés mais pas encore livrés."
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order.py:0 model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__accrual_move_ids model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_view_form
+msgid "Accrual Entries"
+msgstr "Écritures de régularisation"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__accrual_move_count
+msgid "Accrual Move Count"
+msgstr "Nombre d'écritures de régularisation"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Accrued Revenue Entry"
+msgstr "Écriture des produits à recevoir"
+
+#. module: sale_account_accountant
+#: model:ir.module.module,summary:base.module_sale_account_accountant
+msgid "Bridge between Sale and Accounting"
+msgstr "Liaison entre Ventes et Comptabilité"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__unit_cost
+msgid "Cost by Unit"
+msgstr "Coût par unité"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Create Invoiced Not Delivered Entry"
+msgstr "Créer une écriture des produits facturés non livrés"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Create Invoices to be Issued Entry"
+msgstr "Créer une écriture des factures à établir"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only non-storable goods lines"
+msgstr "Afficher uniquement les lignes de biens non stockables"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only storable goods lines"
+msgstr "Afficher uniquement les lignes de biens stockables"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoiced_not_delivered_id
+msgid "Invoiced Not Delivered Account"
+msgstr "Compte des produits facturés non livrés"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoiced_not_delivered_active
+msgid "Invoiced Not Delivered Account Active"
+msgstr "Compte des produits facturés non livrés actif"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Invoices to be Issued"
+msgstr "Factures à établir"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoices_to_issue_id
+msgid "Invoices to be Issued Account"
+msgstr "Compte des factures à établir"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoices_to_issue_active
+msgid "Invoices to be Issued Account Active"
+msgstr "Compte des factures à établir actif"
+
+#. module: sale_account_accountant
+#: model:ir.module.module,shortdesc:base.module_sale_account_accountant
+msgid "Sale Accounting"
+msgstr "Comptabilité des ventes"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Sale Accruals:"
+msgstr "Régularisations des ventes :"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_sale_advance_payment_inv
+msgid "Sales Advance Payment Invoice"
+msgstr "Facturation de dépôt client"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_sale_order
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__total_cost
+msgid "Total Cost"
+msgstr "Coût total"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Tracked Goods"
+msgstr "Biens suivis"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_list
+msgid "Unit Cost"
+msgstr "Coût unitaire"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Untracked Goods"
+msgstr "Biens non suivis"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,help:sale_account_accountant.field_sale_order_line__unit_cost
+msgid ""
+"Value of the product (automatically computed in AVCO).\n"
+"        Used to value the product when the purchase cost is not known (e.g. inventory adjustment).\n"
+"        Used to compute margins on sale orders."
+msgstr ""
+"Valeur du produit (calculée automatiquement en CMP).\n"
+"        Utilisée pour valoriser le produit lorsque le coût d'achat n'est pas connu (p. ex. ajustement d'inventaire).\n"
+"        Utilisée pour calculer les marges sur les commandes clients."
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order.py:0
+msgid "id"
+msgstr "id"

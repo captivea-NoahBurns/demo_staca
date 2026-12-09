@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module planning_field_service_sms)\n"
+
+#. module: planning_field_service_sms
+#: model:ir.actions.act_window,name:planning_field_service_sms.planning_slot_act_window_sms_composer
+msgid "Send SMS"
+msgstr "Envoyer texto"

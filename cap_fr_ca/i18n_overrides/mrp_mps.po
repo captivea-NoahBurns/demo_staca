@@ -1,0 +1,90 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mrp_mps)\n"
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/models/master_production_schedule_model.js:0
+msgid ""
+"Are you sure you want to remove these products from your schedule?\n"
+"All forecasts will be gone for good."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer ces produits de votre planification ?\n"
+"Toutes les prévisions seront définitivement perdues."
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/models/master_production_schedule_model.js:0
+msgid ""
+"Are you sure you want to remove this product from your schedule?\n"
+"All forecasts will be gone for good."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer ce produit de votre planification ?\n"
+"Toutes les prévisions seront définitivement perdues."
+
+#. module: mrp_mps
+#: model:ir.model.fields,help:mrp_mps.field_mrp_production_schedule__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr "Unité de mesure par défaut utilisée pour toutes les opérations d'inventaire."
+
+#. module: mrp_mps
+#: model:ir.model.fields,field_description:mrp_mps.field_res_company__mrp_mps_show_safety_stock
+msgid "Display Safety Stock"
+msgstr "Afficher l'inventaire de sécurité"
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/components/line.xml:0 code:addons/mrp_mps/static/src/search/group_menu.xml:0
+msgid "Forecasted Stock"
+msgstr "Inventaire prévu"
+
+#. module: mrp_mps
+#: model:ir.model.fields,field_description:mrp_mps.field_mrp_bom__id model:ir.model.fields,field_description:mrp_mps.field_mrp_mps_forecast_details__id model:ir.model.fields,field_description:mrp_mps.field_mrp_mps_forecast_suggestion__id model:ir.model.fields,field_description:mrp_mps.field_mrp_product_forecast__id model:ir.model.fields,field_description:mrp_mps.field_mrp_production_schedule__id model:ir.model.fields,field_description:mrp_mps.field_product_product__id model:ir.model.fields,field_description:mrp_mps.field_product_template__id model:ir.model.fields,field_description:mrp_mps.field_purchase_order__id model:ir.model.fields,field_description:mrp_mps.field_res_company__id model:ir.model.fields,field_description:mrp_mps.field_res_config_settings__id model:ir.model.fields,field_description:mrp_mps.field_stock_rule__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mrp_mps
+#: model:ir.model.fields,field_description:mrp_mps.field_mrp_production_schedule__forecast_target_qty
+msgid "Safety Stock Target"
+msgstr "Inventaire de sécurité"
+
+#. module: mrp_mps
+#: model:ir.model,name:mrp_mps.model_stock_rule
+msgid "Stock Rule"
+msgstr "Règle d'inventaire"
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/components/line.xml:0
+msgid "The forecasted quantity in stock at the beginning of the period."
+msgstr "La quantité prévue en inventaire au début de la période."
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/components/line.xml:0
+msgid "The forecasted quantity in stock at the end of the period."
+msgstr "La quantité prévue en inventaire à la fin de la période."
+
+#. module: mrp_mps
+#. odoo-javascript
+#: code:addons/mrp_mps/static/src/components/main.xml:0
+msgid ""
+"The master schedule translates your sales and demand forecasts into a production and purchase planning for each component.\n"
+"                    It ensures everything gets scheduled on time, based on constraints such as: safety stock, production capacity, lead times.\n"
+"                    It's the perfect tool to support your S&OP meetings."
+msgstr ""
+"Le programme directeur de production traduit vos ventes et prévisions de demande dans une planification de production et d'achat pour chaque élément.\n"
+"                    Il permet de tout planifier à temps, en fonction des contraintes telles que l'inventaire de sécurité, la capacité de production et les délais.\n"
+"                    C'est l'outil parfait pour gérer votre planification S&OP."
+
+#. module: mrp_mps
+#: model:ir.model.fields,help:mrp_mps.field_mrp_production_schedule__forecast_target_qty
+msgid "This is the minimum free stock you want to keep for that product at all times."
+msgstr "Il s'agit de l'inventaire libre minimum que vous souhaitez conserver pour ce produit à tout moment."

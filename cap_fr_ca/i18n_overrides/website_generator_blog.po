@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_generator_blog)\n"
+
+#. module: website_generator_blog
+#: model:ir.model.fields,field_description:website_generator_blog.field_website_generator_request__blog_platform
+msgid "Blog Platform of the website"
+msgstr "Plateforme de blogue du site Web"
+
+#. module: website_generator_blog
+#: model:ir.model.fields,field_description:website_generator_blog.field_website_generator_request__import_blogs
+msgid "Import Blogs"
+msgstr "Importer des blogues"

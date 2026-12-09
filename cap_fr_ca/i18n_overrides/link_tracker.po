@@ -1,0 +1,50 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module link_tracker)\n"
+
+#. module: link_tracker
+#: model:ir.model.fields,field_description:link_tracker.field_link_tracker__display_name model:ir.model.fields,field_description:link_tracker.field_link_tracker_click__display_name model:ir.model.fields,field_description:link_tracker.field_link_tracker_code__display_name model:ir.model.fields,field_description:link_tracker.field_mail_render_mixin__display_name model:ir.model.fields,field_description:link_tracker.field_utm_campaign__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: link_tracker
+#: model:ir.model.fields,field_description:link_tracker.field_link_tracker__id model:ir.model.fields,field_description:link_tracker.field_link_tracker_click__id model:ir.model.fields,field_description:link_tracker.field_link_tracker_code__id model:ir.model.fields,field_description:link_tracker.field_mail_render_mixin__id model:ir.model.fields,field_description:link_tracker.field_utm_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: link_tracker
+#: model:ir.model.fields,field_description:link_tracker.field_link_tracker__write_uid model:ir.model.fields,field_description:link_tracker.field_link_tracker_click__write_uid model:ir.model.fields,field_description:link_tracker.field_link_tracker_code__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: link_tracker
+#: model:ir.model.fields,field_description:link_tracker.field_link_tracker__write_date model:ir.model.fields,field_description:link_tracker.field_link_tracker_click__write_date model:ir.model.fields,field_description:link_tracker.field_link_tracker_code__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: link_tracker
+#: model:ir.actions.act_window,name:link_tracker.link_tracker_action model:ir.model,name:link_tracker.model_link_tracker model:ir.module.module,shortdesc:base.module_link_tracker model:ir.ui.menu,name:link_tracker.link_tracker_menu_main model_terms:ir.ui.view,arch_db:link_tracker.link_tracker_view_form model_terms:ir.ui.view,arch_db:link_tracker.link_tracker_view_tree
+msgid "Link Tracker"
+msgstr "Suivi des liens"
+
+#. module: link_tracker
+#: model:ir.model,name:link_tracker.model_mail_render_mixin
+msgid "Mail Render Mixin"
+msgstr "Rendu de courriel Mixin"
+
+#. module: link_tracker
+#: model:ir.model.fields,help:link_tracker.field_link_tracker__medium_id
+msgid "This is the method of delivery, e.g. Postcard, Email, or Banner Ad"
+msgstr "Le mode de livraison, par ex. carte postale, courriel ou bannière publicitaire"
+
+#. module: link_tracker
+#: model:ir.model.fields,help:link_tracker.field_link_tracker__source_id
+msgid "This is the source of the link, e.g. Search Engine, another domain, or name of email list"
+msgstr "La source du lien, par ex. moteur de recherche, domaine externe ou nom de la liste d'adresses courriel"

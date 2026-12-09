@@ -1,0 +1,846 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_recruitment)\n"
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "<b>Did you apply by sending an email?</b> Check incoming applications."
+msgstr "<b>Avez-vous postulé par courriel ? </b> Vérifiez les candidatures entrantes."
+
+#. module: hr_recruitment
+#: model:mail.template,body_html:hr_recruitment.email_template_data_applicant_congratulations
+msgid ""
+"<div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"    Hello,\n"
+"    <br><br>\n"
+"    We confirm we successfully received your application for the job\n"
+"    \"<a t-att-href=\"hasattr(object.job_id, 'website_url') and object.job_id.website_url or ''\" style=\"color:#9A6C8E;\"><strong t-out=\"object.job_id.name or ''\">Experienced Developer</strong></a>\" at <strong t-out=\"object.company_id.name or ''\">YourCompany</strong>.\n"
+"    <br><br>\n"
+"    We will come back to you shortly.\n"
+"\n"
+"    <div t-if=\"'website_url' in object.job_id and object.job_id.website_url\" style=\"padding: 16px 8px 16px 8px;\">\n"
+"        <a t-att-href=\"object.job_id.website_url\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; padding: 8px 16px 8px 16px; border-radius: 5px;\">Job Description</a>\n"
+"    </div>\n"
+"\n"
+"    <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"    <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"        <h3 style=\"color:#9A6C8E;\"><strong>Your Contact:</strong></h3>\n"
+"        <p>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            <span>Email: <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t></span><br>\n"
+"            <span>Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t></span>\n"
+"        </p>\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"    </t>\n"
+"\n"
+"    <h3 style=\"color:#9A6C8E;\"><strong>What is the next step?</strong></h3>\n"
+"    We usually <strong>answer applications within a few days.</strong><br><br>\n"
+"    Feel free to <strong>contact us if you want a faster\n"
+"    feedback</strong> or if you don't get news from us\n"
+"    quickly enough (just reply to this email).\n"
+"\n"
+"    <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 17px 0px 16px 0px;\">\n"
+"    <t t-set=\"location\" t-value=\"''\"></t>\n"
+"    <t t-if=\"object.job_id.address_id.name\">\n"
+"        <strong t-out=\"object.job_id.address_id.name or ''\">Teksa SpA</strong><br>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.street\">\n"
+"        <t t-out=\"object.job_id.address_id.street or ''\">Puerto Madero 9710</t><br>\n"
+"        <t t-set=\"location\" t-value=\"object.job_id.address_id.street\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.street2\">\n"
+"        <t t-out=\"object.job_id.address_id.street2 or ''\">Of A15, Santiago (RM)</t><br>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.street2)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.city\">\n"
+"        <t t-out=\"object.job_id.address_id.city or ''\">Pudahuel</t>,\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.city)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.state_id.name\">\n"
+"        <t t-out=\"object.job_id.address_id.state_id.name or ''\">C1</t>,\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.state_id.name)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.zip\">\n"
+"        <t t-out=\"object.job_id.address_id.zip or ''\">98450</t>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.zip)\"></t>\n"
+"    </t>\n"
+"    <br>\n"
+"    <t t-if=\"object.job_id.address_id.country_id.name\">\n"
+"        <t t-out=\"object.job_id.address_id.country_id.name or ''\">Argentina</t><br>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.country_id.name)\"></t>\n"
+"    </t>\n"
+"    <br>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"    Bonjour,\n"
+"    <br><br>\n"
+"    Nous vous confirmons avoir bien reçu votre candidature pour le poste\n"
+"    \"<a t-att-href=\"hasattr(object.job_id, 'website_url') and object.job_id.website_url or ''\" style=\"color:#9A6C8E;\"><strong t-out=\"object.job_id.name or ''\">Développeur expérimenté</strong></a>\" at <strong t-out=\"object.company_id.name or ''\">YourCompany</strong>.\n"
+"    <br><br>\n"
+"    Nous reviendrons vers vous prochainement.\n"
+"\n"
+"    <div t-if=\"'website_url' in object.job_id and object.job_id.website_url\" style=\"padding: 16px 8px 16px 8px;\">\n"
+"        <a t-att-href=\"object.job_id.website_url\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; padding: 8px 16px 8px 16px; border-radius: 5px;\">Description du poste</a>\n"
+"    </div>\n"
+"\n"
+"    <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"    <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"        <h3 style=\"color:#9A6C8E;\"><strong>Votre contact :</strong></h3>\n"
+"        <p>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            <span>Courriel: <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t></span><br>\n"
+"            <span>Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t></span>\n"
+"        </p>\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"    </t>\n"
+"\n"
+"    <h3 style=\"color:#9A6C8E;\"><strong>Quelle est la prochaine étape ?</strong></h3>\n"
+"    Nous <strong>répondons généralement aux candidatures sous quelques jours.</strong><br><br>\n"
+"    N'hésitez pas à <strong>nous contacter si vous souhaitez obtenir une réponse\n"
+"    plus rapidement</strong> ou si vous n'avez pas de nouvelles de notre part\n"
+"    assez rapidement (il vous suffit de répondre à ce courriel).\n"
+"\n"
+"    <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 17px 0px 16px 0px;\">\n"
+"    <t t-set=\"location\" t-value=\"''\"></t>\n"
+"    <t t-if=\"object.job_id.address_id.name\">\n"
+"        <strong t-out=\"object.job_id.address_id.name or ''\">Teksa SpA</strong><br>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.street\">\n"
+"        <t t-out=\"object.job_id.address_id.street or ''\">Puerto Madero 9710</t><br>\n"
+"        <t t-set=\"location\" t-value=\"object.job_id.address_id.street\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.street2\">\n"
+"        <t t-out=\"object.job_id.address_id.street2 or ''\">Of A15, Santiago (RM)</t><br>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.street2)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.city\">\n"
+"        <t t-out=\"object.job_id.address_id.city or ''\">Pudahuel</t>,\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.city)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.state_id.name\">\n"
+"        <t t-out=\"object.job_id.address_id.state_id.name or ''\">C1</t>,\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.state_id.name)\"></t>\n"
+"    </t>\n"
+"    <t t-if=\"object.job_id.address_id.zip\">\n"
+"        <t t-out=\"object.job_id.address_id.zip or ''\">98450</t>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.zip)\"></t>\n"
+"    </t>\n"
+"    <br>\n"
+"    <t t-if=\"object.job_id.address_id.country_id.name\">\n"
+"        <t t-out=\"object.job_id.address_id.country_id.name or ''\">Argentine</t><br>\n"
+"        <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.country_id.name)\"></t>\n"
+"    </t>\n"
+"    <br>\n"
+"</div>\n"
+"        "
+
+#. module: hr_recruitment
+#: model:mail.template,body_html:hr_recruitment.email_template_data_applicant_refuse
+msgid ""
+"<div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"    Hello,<br><br>\n"
+"    Thank you for your interest in joining the\n"
+"    <b><t t-out=\"object.company_id.name or ''\">YourCompany</t></b> team.  We\n"
+"    wanted to let you know that, although your resume is\n"
+"    competitive, our hiring team reviewed your application\n"
+"    and <b>did not select it for further consideration</b>.\n"
+"    <br><br>\n"
+"    Please note that recruiting is hard, and we can make\n"
+"    mistakes. Do not hesitate to reply to this email if you\n"
+"    think we made a mistake, or if you want more information\n"
+"    about our decision.\n"
+"    <br><br>\n"
+"    We will, however, keep your resume on record and get in\n"
+"    touch with you about future opportunities that may be a\n"
+"    better fit for your skills and experience.\n"
+"    <br><br>\n"
+"    We wish you all the best in your job search and hope we\n"
+"    will have the chance to consider you for another role\n"
+"    in the future.\n"
+"    <br><br>\n"
+"    Thank you,\n"
+"    <div style=\"font-size: 11px; color: grey;\">\n"
+"        <t t-if=\"object.recruiter_id\">\n"
+"            -- <br>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            Email: <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t><br>\n"
+"            Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t>\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            -- <br>\n"
+"            <t t-out=\"object.company_id.name or ''\">YourCompany</t><br>\n"
+"            The HR Team\n"
+"        </t>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"    Bonjour,<br><br>\n"
+"    Merci de votre intérêt pour rejoindre l'équipe de\n"
+"    <b><t t-out=\"object.company_id.name or ''\">YourCompany</t></b>.  Nous\n"
+"    tenions à vous informer que, malgré la qualité de votre CV,\n"
+"    notre équipe de recrutement a examiné votre candidature\n"
+"    et <b>n'a pas retenu celle-ci pour la suite du processus</b>.\n"
+"    <br><br>\n"
+"    Sachez que le recrutement est un exercice difficile et que nous pouvons\n"
+"    commettre des erreurs. N'hésitez pas à répondre à ce courriel si vous\n"
+"    pensez que nous avons fait une erreur ou si vous souhaitez obtenir plus d'informations\n"
+"    sur notre decision.\n"
+"    <br><br>\n"
+"    Nous vous souhaitons beaucoup de succès dans votre recherche d'emploi et espérons\n"
+"    avoir l'occasion d'examiner votre candidature pour un autre poste\n"
+"    mieux correspondre à vos compétences et à votre expérience.\n"
+"    <br><br>\n"
+"    We wish you all the best in your job search and hope we\n"
+"    will have the chance to consider you for another role\n"
+"    à l'avenir.\n"
+"    <br><br>\n"
+"    Merci,\n"
+"    <div style=\"font-size: 11px; color: grey;\">\n"
+"        <t t-if=\"object.recruiter_id\">\n"
+"            -- <br>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            Courriel : <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t><br>\n"
+"            Téléphone : <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t>\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            -- <br>\n"
+"            <t t-out=\"object.company_id.name or ''\">YourCompany</t><br>\n"
+"            L'équipe RH\n"
+"        </t>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+
+#. module: hr_recruitment
+#: model:mail.template,body_html:hr_recruitment.email_template_data_applicant_not_interested
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"        Dear,<br><br>\n"
+"        We would like to thank you for your interest and your time.<br>\n"
+"        We wish you all the best in your future endeavors.\n"
+"        <br><br>\n"
+"        Best<br>\n"
+"        <div style=\"font-size: 11px; color: grey;\">\n"
+"            <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"                -- <br>\n"
+"                <strong t-out=\"object.recruiter_id.name or ''\">Marc Demo</strong><br>\n"
+"                Email: <t t-out=\"object.recruiter_id.work_email or ''\">mark.brown23@example.com</t><br>\n"
+"                Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                -- <br>\n"
+"                <t t-out=\"object.company_id.name or ''\">YourCompany</t><br>\n"
+"                The HR Team<br>\n"
+"            </t>\n"
+"        </div>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"        Bonjour,<br><br>\n"
+"        Nous vous remercions de votre intérêt et du temps que vous nous avez accordé.<br>\n"
+"        Nous vous souhaitons beaucoup de succès dans vos projets futurs.\n"
+"        <br><br>\n"
+"        Cordialement<br>\n"
+"        <div style=\"font-size: 11px; color: grey;\">\n"
+"            <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"                -- <br>\n"
+"                <strong t-out=\"object.recruiter_id.name or ''\">Marc Demo</strong><br>\n"
+"                Courriel : <t t-out=\"object.recruiter_id.work_email or ''\">mark.brown23@example.com</t><br>\n"
+"                Téléphone : <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                -- <br>\n"
+"                <t t-out=\"object.company_id.name or ''\">YourCompany</t><br>\n"
+"                L'équipe RH<br>\n"
+"            </t>\n"
+"        </div>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+
+#. module: hr_recruitment
+#: model:mail.template,body_html:hr_recruitment.email_template_data_applicant_interest
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <div style=\"text-align: center\">\n"
+"        <h2>Congratulations!</h2>\n"
+"        <div style=\"color:grey;\">Your resume has been positively reviewed.</div>\n"
+"    </div>\n"
+"    <div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"        We just reviewed your resume, and it caught our\n"
+"        attention. As we think you might be great for the\n"
+"        position, your application has been short listed for a\n"
+"        call or an interview.\n"
+"        <br><br>\n"
+"        <div t-if=\"'website_url' in object.job_id and object.job_id.website_url\" style=\"padding: 16px 8px 16px 8px;\">\n"
+"            <a t-att-href=\"object.job_id.website_url\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; padding: 8px 16px 8px 16px; border-radius: 5px;\">Job Description</a>\n"
+"        </div>\n"
+"\n"
+"        <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"            You will soon be contacted by:<br>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            <span>Email: <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t></span><br>\n"
+"            <span>Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t></span>\n"
+"            <br><br>\n"
+"        </t>\n"
+"        See you soon,\n"
+"        <div style=\"font-size: 11px; color: grey;\">\n"
+"            -- <br>\n"
+"            The HR Team\n"
+"            <t t-if=\"'website_url' in object.job_id and hasattr(object.job_id, 'website_url') and object.job_id.website_url\">\n"
+"                Discover <a href=\"/jobs\" style=\"text-decoration:none;color:#717188;\">all our jobs</a>.<br>\n"
+"            </t>\n"
+"        </div>\n"
+"\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"        <h3 style=\"color:#9A6C8E;\"><strong>What is the next step?</strong></h3>\n"
+"        We usually <strong>answer applications within a few days</strong>.\n"
+"        <br><br>\n"
+"        The next step is either a call or a meeting in our offices.\n"
+"        <br>\n"
+"        Feel free to <strong>contact us if you want a faster\n"
+"        feedback</strong> or if you don't get news from us\n"
+"        quickly enough (just reply to this email).\n"
+"        <br>\n"
+"\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 17px 0px 16px 0px;\">\n"
+"        <t t-set=\"location\" t-value=\"''\"></t>\n"
+"        <t t-if=\"object.job_id.address_id.name\">\n"
+"            <strong t-out=\"object.job_id.address_id.name or ''\">Teksa SpA</strong><br>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.street\">\n"
+"            <t t-out=\"object.job_id.address_id.street or ''\">Puerto Madero 9710</t><br>\n"
+"            <t t-set=\"location\" t-value=\"object.job_id.address_id.street\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.street2\">\n"
+"            <t t-out=\"object.job_id.address_id.street2 or ''\">Of A15, Santiago (RM)</t><br>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.street2)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.city\">\n"
+"            <t t-out=\"object.job_id.address_id.city or ''\">Pudahuel</t>,\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.city)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.state_id.name\">\n"
+"            <t t-out=\"object.job_id.address_id.state_id.name or ''\">C1</t>,\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.state_id.name)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.zip\">\n"
+"            <t t-out=\"object.job_id.address_id.zip or ''\">98450</t>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.zip)\"></t>\n"
+"        </t>\n"
+"        <br>\n"
+"        <t t-if=\"object.job_id.address_id.country_id.name\">\n"
+"            <t t-out=\"object.job_id.address_id.country_id.name or ''\">Argentina</t><br>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.country_id.name)\"></t>\n"
+"        </t>\n"
+"        <br>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <div style=\"text-align: center\">\n"
+"        <h2>Félicitations !</h2>\n"
+"        <div style=\"color:grey;\">Votre CV a reçu un avis favorable.</div>\n"
+"    </div>\n"
+"    <div style=\"font-size: 13px; margin: 0px; padding: 0px;\">\n"
+"        Nous venons d'examiner votre CV et il a retenu notre\n"
+"        attention. Comme nous pensons que votre profil pourrait parfaitement convenir\n"
+"        au poste, votre candidature a été présélectionnée pour un\n"
+"        appel ou un entretien.\n"
+"        <br><br>\n"
+"        <div t-if=\"'website_url' in object.job_id and object.job_id.website_url\" style=\"padding: 16px 8px 16px 8px;\">\n"
+"            <a t-att-href=\"object.job_id.website_url\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or '#875A7B'}}; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; padding: 8px 16px 8px 16px; border-radius: 5px;\">Description du poste</a>\n"
+"        </div>\n"
+"\n"
+"        <t t-if=\"object.recruiter_id and object.recruiter_id.user_id\">\n"
+"            Vous serez prochainement contacté par :<br>\n"
+"            <strong t-out=\"object.recruiter_id.name or ''\">Mitchell Admin</strong><br>\n"
+"            <span>Courriel: <t t-out=\"object.recruiter_id.work_email or ''\">admin@yourcompany.example.com</t></span><br>\n"
+"            <span>Phone: <t t-out=\"object.recruiter_id.work_phone or ''\">+1 650-123-4567</t></span>\n"
+"            <br><br>\n"
+"        </t>\n"
+"        À bientôt,\n"
+"        <div style=\"font-size: 11px; color: grey;\">\n"
+"            -- <br>\n"
+"            L'équipe RH\n"
+"            <t t-if=\"'website_url' in object.job_id and hasattr(object.job_id, 'website_url') and object.job_id.website_url\">\n"
+"                Découvrez <a href=\"/jobs\" style=\"text-decoration:none;color:#717188;\">toutes nos offres d'emploi</a>.<br>\n"
+"            </t>\n"
+"        </div>\n"
+"\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 16px 0px 16px 0px;\">\n"
+"        <h3 style=\"color:#9A6C8E;\"><strong>Quelle est la prochaine étape ?</strong></h3>\n"
+"        Nous <strong>répondons généralement aux candidatures sous quelques jours</strong>.\n"
+"        <br><br>\n"
+"        La prochaine étape sera un appel ou un entretien dans nos bureaux.\n"
+"        <br>\n"
+"        N'hésitez pas à <strong>nous contacter si vous souhaitez obtenir une réponse\n"
+"        plus rapidement</strong> ou si vous n'avez pas de nouvelles de notre part\n"
+"        assez rapidement (il vous suffit de répondre à ce courriel).\n"
+"        <br>\n"
+"\n"
+"        <hr width=\"97%\" style=\"background-color: rgb(204,204,204); border: medium none; clear: both; display: block; font-size: 0px; min-height: 1px; line-height: 0; margin: 17px 0px 16px 0px;\">\n"
+"        <t t-set=\"location\" t-value=\"''\"></t>\n"
+"        <t t-if=\"object.job_id.address_id.name\">\n"
+"            <strong t-out=\"object.job_id.address_id.name or ''\">Teksa SpA</strong><br>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.street\">\n"
+"            <t t-out=\"object.job_id.address_id.street or ''\">Puerto Madero 9710</t><br>\n"
+"            <t t-set=\"location\" t-value=\"object.job_id.address_id.street\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.street2\">\n"
+"            <t t-out=\"object.job_id.address_id.street2 or ''\">Of A15, Santiago (RM)</t><br>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.street2)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.city\">\n"
+"            <t t-out=\"object.job_id.address_id.city or ''\">Pudahuel</t>,\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.city)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.state_id.name\">\n"
+"            <t t-out=\"object.job_id.address_id.state_id.name or ''\">C1</t>,\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.state_id.name)\"></t>\n"
+"        </t>\n"
+"        <t t-if=\"object.job_id.address_id.zip\">\n"
+"            <t t-out=\"object.job_id.address_id.zip or ''\">98450</t>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.zip)\"></t>\n"
+"        </t>\n"
+"        <br>\n"
+"        <t t-if=\"object.job_id.address_id.country_id.name\">\n"
+"            <t t-out=\"object.job_id.address_id.country_id.name or ''\">Argentine</t><br>\n"
+"            <t t-set=\"location\" t-value=\"'%s, %s' % (location, object.job_id.address_id.country_id.name)\"></t>\n"
+"        </t>\n"
+"        <br>\n"
+"    </div>\n"
+"</div>\n"
+"        "
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "<div><b>Try to send an email</b> to the applicant.</div><div><i>Tips: All emails sent or received are saved in the history here</i>"
+msgstr "<div><b>Essayez d'envoyer un courriel </b>au candidat.</div><div><i>Astuce : Tous les courriels envoyés ou reçus sont enregistrés dans l'historique.</i>"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_job__alias_contact
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_job__alias_full_name
+msgid "Alias Email"
+msgstr "Courriel de l'alias"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__applicant_without_email model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__applicant_without_email
+msgid "Applicant(s) not having email"
+msgstr "Candidat(s) n'ayant pas de courriel"
+
+#. module: hr_recruitment
+#: model_terms:ir.actions.act_window,help:hr_recruitment.action_hr_job_applications model_terms:ir.actions.act_window,help:hr_recruitment.crm_case_categ0_act_job
+msgid ""
+"Applicants and their attached résumé are created automatically when an email is sent.\n"
+"                If you install the document management modules, all resumes are indexed automatically,\n"
+"                so that you can easily search through their content."
+msgstr ""
+"Les candidats et leurs CV sont créés automatiquement lorsqu'un courriel est envoyé. \n"
+"Si vous installez les modules de gestion de documents, tous les CV seront automatiquement indexés,\n"
+"ainsi vous pourrez rechercher facilement des infos à travers leur contenu."
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_simple_form
+msgid "Application email"
+msgstr "Courriel de la candidature"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job_platform__email
+msgid "Applications received from this Email won't be linked to a contact.There will be no email address set on the Applicant either."
+msgstr "Les candidatures reçues à partir de ce courriel ne seront pas liées à un contact et le candidat ne disposera pas non plus d'une adresse courriel."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__application_count
+msgid "Applications with the same email or phone or mobile"
+msgstr "Candidatures avec le même courriel, téléphone ou portable"
+
+#. module: hr_recruitment
+#. odoo-python
+#: code:addons/hr_recruitment/wizard/applicant_refuse_reason.py:0
+msgid "At least one applicant doesn't have a email; you can't use send email option."
+msgstr "Un ou plusieurs candidats n'ont pas d'adresse courriel. Vous ne pouvez donc pas utiliser l'option d'envoi par courriel."
+
+#. module: hr_recruitment
+#: model_terms:digest.tip,tip_description:hr_recruitment.digest_tip_hr_recruitment_0
+msgid "By setting an alias to a job position, emails sent to this address create applications automatically. You can even use multiple trackers to get statistics according to the source of the application: LinkedIn, Monster, Indeed, etc."
+msgstr "En définissant un alias sur un poste, les courriels envoyés à cette adresse créent automatiquement des candidatures. Vous pouvez même utiliser plusieurs trackers pour obtenir des statistiques selon la source de l'application : LinkedIn, Monster, Indeed, etc."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__can_edit_body model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__can_edit_body
+msgid "Can Edit Body"
+msgstr "Peut modifier le corps du courriel"
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "Choose an application email."
+msgstr "Saisissez un courriel de candidature."
+
+#. module: hr_recruitment
+#: model:mail.template,description:hr_recruitment.email_template_data_applicant_congratulations
+msgid "Confirmation email sent to all new job applications"
+msgstr "Courriel de confirmation envoyé à toutes les nouvelles candidatures"
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "Copy this email address, to paste it in your email composer, to apply."
+msgstr "Copiez l'adresse courriel afin de l'utiliser pour postuler."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Compteur du nombre de courriels rebondis pour ce contact"
+
+#. module: hr_recruitment
+#: model_terms:ir.actions.act_window,help:hr_recruitment.action_hr_job_platforms
+msgid "Create a new rule to process emails from specific job boards."
+msgstr "Créez une nouvelle règle pour traiter les courriels provenant de sites d'emploi spécifiques."
+
+#. module: hr_recruitment
+#: model_terms:ir.actions.act_window,help:hr_recruitment.action_hr_job_platforms
+msgid "Define a regex: Extract the applicant's name from the email's subject or body."
+msgstr "Définir une expression régulière (regex) : extraire le nom du candidat de l'objet ou du corps du courriel."
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_simple_form model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_survey
+msgid "Define a specific contact address for this job position. If you keep it empty, the default email address will be used which is in human resources settings"
+msgstr "Définissez une adresse courriel spécifique pour ce poste. Si vous la laissez vide, l'adresse courriel par défaut présente dans les paramètres des ressources humaines sera utilisée"
+
+#. module: hr_recruitment
+#: model:ir.model,name:hr_recruitment.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
+msgid "Digitize your résumé to extract name and email automatically."
+msgstr "Numériser votre CV pour extraire automatiquement le nom et le courriel."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__display_name model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__display_name model:ir.model.fields,field_description:hr_recruitment.field_calendar_event__display_name model:ir.model.fields,field_description:hr_recruitment.field_digest_digest__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_category__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_refuse_reason__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_department__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_employee__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_job__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_job_platform__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_job_tag__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_degree__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_source__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_stage__display_name model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__display_name model:ir.model.fields,field_description:hr_recruitment.field_ir_attachment__display_name model:ir.model.fields,field_description:hr_recruitment.field_ir_ui_menu__display_name model:ir.model.fields,field_description:hr_recruitment.field_job_add_applicants__display_name model:ir.model.fields,field_description:hr_recruitment.field_mail_activity_plan__display_name model:ir.model.fields,field_description:hr_recruitment.field_mail_activity_schedule__display_name model:ir.model.fields,field_description:hr_recruitment.field_res_company__display_name model:ir.model.fields,field_description:hr_recruitment.field_res_config_settings__display_name model:ir.model.fields,field_description:hr_recruitment.field_res_groups__display_name model:ir.model.fields,field_description:hr_recruitment.field_res_partner__display_name model:ir.model.fields,field_description:hr_recruitment.field_res_users__display_name model:ir.model.fields,field_description:hr_recruitment.field_talent_pool_add_applicants__display_name model:ir.model.fields,field_description:hr_recruitment.field_utm_campaign__display_name model:ir.model.fields,field_description:hr_recruitment.field_utm_source__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__email_from model:ir.model.fields,field_description:hr_recruitment.field_hr_job_platform__email model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_source__email model_terms:ir.ui.view,arch_db:hr_recruitment.hr_applicant_view_search_bis
+msgid "Email"
+msgstr "Courriel"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_job__alias_email model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_simple_form model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_survey
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.applicant_get_refuse_reason_view_form model_terms:ir.ui.view,arch_db:hr_recruitment.applicant_refuse_single_view_form
+msgid "Email Body..."
+msgstr "Corps du courriel..."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__template_id model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__template_id model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_refuse_reason__template_id model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_stage__template_id
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job__alias_domain
+msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
+msgstr "Domaine du courriel e.g. 'example.com' dans 'odoo@example.com'"
+
+#. module: hr_recruitment
+#: model:ir.actions.act_window,name:hr_recruitment.action_hr_job_platforms model:ir.ui.menu,name:hr_recruitment.menu_hr_recruitment_emails
+msgid "Emails"
+msgstr "Courriels"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__id model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__id model:ir.model.fields,field_description:hr_recruitment.field_calendar_event__id model:ir.model.fields,field_description:hr_recruitment.field_digest_digest__id model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__id model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_category__id model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_refuse_reason__id model:ir.model.fields,field_description:hr_recruitment.field_hr_department__id model:ir.model.fields,field_description:hr_recruitment.field_hr_employee__id model:ir.model.fields,field_description:hr_recruitment.field_hr_job__id model:ir.model.fields,field_description:hr_recruitment.field_hr_job_platform__id model:ir.model.fields,field_description:hr_recruitment.field_hr_job_tag__id model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_degree__id model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_source__id model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_stage__id model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__id model:ir.model.fields,field_description:hr_recruitment.field_ir_attachment__id model:ir.model.fields,field_description:hr_recruitment.field_ir_ui_menu__id model:ir.model.fields,field_description:hr_recruitment.field_job_add_applicants__id model:ir.model.fields,field_description:hr_recruitment.field_mail_activity_plan__id model:ir.model.fields,field_description:hr_recruitment.field_mail_activity_schedule__id model:ir.model.fields,field_description:hr_recruitment.field_res_company__id model:ir.model.fields,field_description:hr_recruitment.field_res_config_settings__id model:ir.model.fields,field_description:hr_recruitment.field_res_groups__id model:ir.model.fields,field_description:hr_recruitment.field_res_partner__id model:ir.model.fields,field_description:hr_recruitment.field_res_users__id model:ir.model.fields,field_description:hr_recruitment.field_talent_pool_add_applicants__id model:ir.model.fields,field_description:hr_recruitment.field_utm_campaign__id model:ir.model.fields,field_description:hr_recruitment.field_utm_source__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__is_blacklisted
+msgid "If the email address is on the blacklist, the contact won't receive mass mailing anymore, from any list"
+msgstr "Si l'adresse mail est sur liste noire, le contact ne recevra plus de campagnes de courriel, d'aucune liste"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__phone_sanitized_blacklisted
+msgid "If the sanitized phone number is on the blacklist, the contact won't receive mass mailing sms anymore, from any list"
+msgstr "Si le numéro de téléphone nettoyé est sur liste noire, le contact ne recevra plus de campagnes de texto, d'aucune liste."
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_job_simple_form
+msgid "Incoming emails create applications automatically. Use it for direct applications or when posting job opportunities on LinkedIn, Monster, etc."
+msgstr "Les courriels entrants créent automatiquement des candidatures. Utilisez cette fonctionnalité pour les candidatures directes ou pour publier des offres d’emploi sur LinkedIn, Monster, etc."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__phone_blacklisted
+msgid "Indicates if a blacklisted sanitized phone number is a phone number. Helps distinguish which number is blacklisted             when there is both a mobile and phone field in a model."
+msgstr "Indique si un numéro de téléphone nettoyé sur liste noire est un numéro fixe. Aide à distinguer quel numéro est sur liste noire lorsqu'il y a à la fois un champ de téléphone cellulaire et de téléphone fixe sur un modèle."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__write_uid model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_category__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_refuse_reason__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_job_platform__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_job_tag__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_degree__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_source__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_stage__write_uid model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__write_uid model:ir.model.fields,field_description:hr_recruitment.field_job_add_applicants__write_uid model:ir.model.fields,field_description:hr_recruitment.field_talent_pool_add_applicants__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__write_date model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_category__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant_refuse_reason__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_job_platform__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_job_tag__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_degree__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_source__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_recruitment_stage__write_date model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__write_date model:ir.model.fields,field_description:hr_recruitment.field_job_add_applicants__write_date model:ir.model.fields,field_description:hr_recruitment.field_talent_pool_add_applicants__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "Let's create the position. An email will be setup for applications, and a public job description, if you use the Website app."
+msgstr "Créons le poste. Si vous utilisez l'application Site Web, le courriel sera établi pour les candidatures et une description publique du poste."
+
+#. module: hr_recruitment
+#: model:ir.module.module,description:base.module_hr_recruitment
+msgid ""
+"Manage Recruitment and Job applications\n"
+"---------------------------------------\n"
+"\n"
+"Publish, promote and organize your job offers with the Odoo\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">Open Source Recruitment Application</a>.\n"
+"\n"
+"Organize your job board, promote your job announces and keep track of\n"
+"application submissions easily. Follow every applicant and build up a database\n"
+"of skills and profiles with indexed documents.\n"
+"\n"
+"Post Your Jobs on Best Job Boards\n"
+"---------------------------------\n"
+"\n"
+"Connect automatically to most famous job board websites; linkedIn, Monster,\n"
+"Craigslist, ... Every job position has a new email address automatically\n"
+"assigned to route applications automatically to the right job position.\n"
+"\n"
+"Whether applicants contact you by email or using an online form, you get all\n"
+"the data indexed automatically (resumes, motivation letter) and you can answer\n"
+"in just a click, reusing templates of answers.\n"
+"\n"
+"Customize Your Recruitment Process\n"
+"----------------------------------\n"
+"\n"
+"Use the kanban view and customize the steps of your recruitments process;\n"
+"pre-qualification, first interview, second interview, negociaiton, ...\n"
+"\n"
+"Get accurate statistics on your recruitment pipeline. Get reports to compare\n"
+"the performance of your different investments on external job boards.\n"
+"\n"
+"Streamline Your Recruitment Process\n"
+"-----------------------------------\n"
+"\n"
+"Follow applicants in your recruitment process with the smart kanban view. Save\n"
+"time by automating some communications with email templates.\n"
+"\n"
+"Documents like resumes and motivation letters are indexed automatically,\n"
+"allowing you to easily find for specific skills and build up a database of\n"
+"profiles.\n"
+msgstr ""
+"Gérer le recrutement et les candidatures\n"
+"---------------------------------------\n"
+"\n"
+"Publiez, mettez en avant et organisez vos offres d'emploi avec l'application\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">Recrutement open source</a> d'Odoo.\n"
+"\n"
+"Organisez votre espace d'offres d'emploi, faites la promotion de vos annonces et suivez\n"
+"facilement les candidatures reçues. Suivez chaque candidat et constituez une base de données\n"
+"de compétences et de profils grâce à des documents indexés.\n"
+"\n"
+"Publiez vos offres sur les meilleures plateformes d'emploi\n"
+"---------------------------------\n"
+"\n"
+"Connectez-vous automatiquement aux plateformes d'emploi les plus connues : LinkedIn, Monster,\n"
+"Craigslist, etc. Une nouvelle adresse courriel est automatiquement attribuée à chaque\n"
+"poste afin de diriger les candidatures vers le bon poste.\n"
+"\n"
+"Que les candidats vous contactent par courriel ou via un formulaire en ligne, toutes\n"
+"les données sont automatiquement indexées (CV, lettres de motivation) et vous pouvez répondre\n"
+"en un seul clic grâce à des modèles de réponse réutilisables.\n"
+"\n"
+"Personnalisez votre processus de recrutement\n"
+"----------------------------------\n"
+"\n"
+"Utilisez la vue Kanban et personnalisez les étapes de votre processus de recrutement :\n"
+"présélection, premier entretien, deuxième entretien, négociation, etc.\n"
+"\n"
+"Obtenez des statistiques précises sur votre pipeline de recrutement. Consultez des rapports pour comparer\n"
+"les performances de vos différents investissements sur les plateformes d'emploi externes.\n"
+"\n"
+"Simplifiez votre processus de recrutement\n"
+"-----------------------------------\n"
+"\n"
+"Suivez les candidats dans votre processus de recrutement grâce à la vue Kanban intuitive. Gagnez\n"
+"du temps en automatisant certaines communications à l'aide de modèles de courriel.\n"
+"\n"
+"Les documents tels que les CV et les lettres de motivation sont automatiquement indexés,\n"
+"ce qui vous permet de rechercher facilement des compétences spécifiques et de constituer une base de données\n"
+"de profils.\n"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_recruitment_stage_form
+msgid "No email"
+msgstr "Aucun courriel"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__email_normalized
+msgid "Normalized Email"
+msgstr "Courriel normalisé"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_applicant_get_refuse_reason__lang model:ir.model.fields,help:hr_recruitment.field_applicant_refuse_single__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job__alias_contact
+msgid ""
+"Policy to post a message on the document using the mailgateway.\n"
+"- everyone: everyone can post\n"
+"- partners: only authenticated partners\n"
+"- followers: only followers of the related document or members of following channels\n"
+msgstr ""
+"Politique de publication d'un message sur le document via la passerelle de courriels.\n"
+"- tout le monde : tout le monde peut publier\n"
+"- partenaires : seulement les partenaires authentifiés\n"
+"- abonnés : seulement les abonnés aux canaux suivis\n"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__recruiter_email
+msgid "Recruiter Work Email"
+msgstr "Courriel professionnel du recruteur"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__message_has_sms_error model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_recruitment
+#: model:ir.actions.act_window,name:hr_recruitment.action_applicant_mass_mail model:ir.model.fields,field_description:hr_recruitment.field_applicant_get_refuse_reason__send_mail model:ir.model.fields,field_description:hr_recruitment.field_applicant_refuse_single__send_mail
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
+msgid "Send SMS"
+msgstr "Envoyer un texto"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
+msgid "Send texts to your contacts"
+msgstr "Envoyer des textos à vos contacts"
+
+#. module: hr_recruitment
+#. odoo-javascript
+#: code:addons/hr_recruitment/static/src/js/tours/hr_recruitment.js:0
+msgid "Send your email. Followers will get a copy of the communication."
+msgstr "Envoyer votre courriel. Les abonnés recevront une copie de la communication."
+
+#. module: hr_recruitment
+#: model:hr.applicant.refuse.reason,name:hr_recruitment.refuse_reason_7
+msgid "Spam"
+msgstr "Pourriel"
+
+#. module: hr_recruitment
+#: model:ir.model.constraint,message:hr_recruitment.constraint_hr_job_platform_email_uniq
+msgid "The Email must be unique, this one already corresponds to another Job Platform."
+msgstr "Le courriel doit être unique, celui-ci correspond déjà à une autre plateforme d'emplois."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job__alias_model_id
+msgid "The model (Odoo Document Kind) to which this alias corresponds. Any incoming email that does not reply to an existing record will cause the creation of a new record of this model (e.g. a Project Task)"
+msgstr "Le modèle (type de document Odoo) auquel correspond cet alias. Chaque courriel entrant ne correspondant pas à un enregistrement existant entraînera la création d'un nouvel enregistrement de ce modèle (par ex. une tâche d'un projet)"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job__alias_name
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "Le nom de l'alias, par exemple 'carrières' pour récupérer les courriels de <carrières@example.odoo.com>"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_job_platform__regex
+msgid "The regex facilitates to extract information from the subject or body of the received email to autopopulate the Applicant's name field"
+msgstr "L'expression régulière permet d'extraire des informations de l'objet ou du corps du courriel reçu afin de remplir automatiquement le champ du nom du candidat."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__medium_id
+msgid "This displays how the applicant has reached out, e.g. via Email, LinkedIn, Website, etc."
+msgstr "Ceci indique comment le candidat a été contacté, par exemple via courriel, LinkedIn, site web, etc."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__email_normalized
+msgid "This field is used to search on email address as the primary email field can contain more than strictly an email address."
+msgstr "Ce champ est utilisé pour rechercher une adresse mail puisque le champ de courriel primaire peut contenir plus que strictement une adresse mail."
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_hr_applicant__source_id
+msgid "This is the source of the link, e.g. Search Engine, another domain, or name of email list"
+msgstr "La source du lien, par ex. moteur de recherche, domaine externe ou nom de la liste d'adresses courriel"
+
+#. module: hr_recruitment
+#: model:digest.tip,name:hr_recruitment.digest_tip_hr_recruitment_0 model_terms:digest.tip,tip_description:hr_recruitment.digest_tip_hr_recruitment_0
+msgid "Tip: Let candidates apply by email"
+msgstr "Astuce : Offrez la possibilité aux candidats de postuler par courriel."
+
+#. module: hr_recruitment
+#: model_terms:digest.tip,tip_description:hr_recruitment.digest_tip_hr_recruitment_0
+msgid "Try sending an email"
+msgstr "Essayez d'envoyer un courriel"
+
+#. module: hr_recruitment
+#. odoo-python
+#: code:addons/hr_recruitment/wizard/applicant_refuse_reason.py:0
+msgid "Unable to post message, please configure the sender's email address."
+msgstr "Impossible de publier un message, veuillez configurer l'adresse courriel de l'expéditeur."
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_applicant_view_search_bis
+msgid "Unread Messages"
+msgstr "Messages non lus"
+
+#. module: hr_recruitment
+#: model_terms:ir.actions.act_window,help:hr_recruitment.action_hr_job_sources
+msgid "Use emails and links trackers"
+msgstr "Utilisez les courriels et les trackers de liens"
+
+#. module: hr_recruitment
+#: model_terms:ir.actions.act_window,help:hr_recruitment.action_hr_job_platforms
+msgid "Without a regex: The applicant's name will be the email's subject."
+msgstr "Sans regex : le nom du candidat deviendra l'objet du courriel."
+
+#. module: hr_recruitment
+#. odoo-python
+#: code:addons/hr_recruitment/wizard/applicant_refuse_reason.py:0
+msgid ""
+"You can't select Send email option.\n"
+"The email will not be sent to the following applicant(s) as they don't have an email address:"
+msgstr ""
+"Vous ne pouvez pas sélectionner l'option Envoyer par courriel.\n"
+"TL'courriel ne sera pas envoyé au(x) candidat(s) suivant(s) car il(s) n'a (n'ont) pas d'adresse courriel :"
+
+#. module: hr_recruitment
+#: model:ir.model.fields,help:hr_recruitment.field_applicant_get_refuse_reason__scheduled_date model:ir.model.fields,help:hr_recruitment.field_applicant_refuse_single__scheduled_date
+msgid "send emails after that date. This date is considered as being in UTC timezone."
+msgstr "envoyer des courriels après cette date. Cette date est considérée comme étant dans le fuseau horaire UTC."

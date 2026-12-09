@@ -1,0 +1,52 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_sale_management)\n"
+
+#. module: spreadsheet_sale_management
+#: model:sale.order.template.line,name:spreadsheet_sale_management.sale_order_template_line_assembly
+msgid "Professional furniture assembly service"
+msgstr "Service d'assemblage de meubles professionnel"
+
+#. module: spreadsheet_sale_management
+#: model:ir.model,name:spreadsheet_sale_management.model_sale_order_spreadsheet
+msgid "Quotation Spreadsheet"
+msgstr "Tableur de soumission"
+
+#. module: spreadsheet_sale_management
+#. odoo-python
+#: code:addons/spreadsheet_sale_management/models/sale_order_spreadsheet.py:0
+msgid "Quotation templates"
+msgstr "Modèles de soumission"
+
+#. module: spreadsheet_sale_management
+#. odoo-python
+#: code:addons/spreadsheet_sale_management/models/sale_order_spreadsheet.py:0
+msgid "Quote"
+msgstr "Soumission"
+
+#. module: spreadsheet_sale_management
+#: model_terms:ir.ui.view,arch_db:spreadsheet_sale_management.sale_order_spreadsheet_view_search
+msgid "Quote Sheets"
+msgstr "Feuilles de soumission"
+
+#. module: spreadsheet_sale_management
+#: model:ir.model.fields,field_description:spreadsheet_sale_management.field_sale_order__spreadsheet_template_id model:ir.model.fields,field_description:spreadsheet_sale_management.field_sale_order_template__spreadsheet_template_id model_terms:ir.ui.view,arch_db:spreadsheet_sale_management.sale_order_view_form
+msgid "Quote calculator"
+msgstr "Calculateur de soumission"
+
+#. module: spreadsheet_sale_management
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_sale_management
+msgid "Sale order spreadsheet"
+msgstr "Feuille de calcul des commandes clients"
+
+#. module: spreadsheet_sale_management
+#: model:sale.order.template.line,name:spreadsheet_sale_management.sale_order_template_line_delivery
+msgid "Standard local delivery service"
+msgstr "Service de livraison locale standard"

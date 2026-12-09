@@ -1,0 +1,858 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module planning)\n"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/planning_slot.py:0
+msgid "%s are looking for a replacement"
+msgstr "%s cherchent un remplaçant"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/planning_slot.py:0
+msgid "%s is looking for a replacement"
+msgstr "%s cherche un remplaçant"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/js/tours/planning.js:0
+msgid "<b>Publish & send</b> your employee's planning."
+msgstr "<b>Publiez & envoyez</b> la planification de vos employés."
+
+#. module: planning
+#: model_terms:digest.tip,tip_description:planning.digest_tip_planning_0
+msgid "<b>Tip: Plan faster</b>"
+msgstr "<b>Astuce : planifiez plus rapidement</b>"
+
+#. module: planning
+#: model_terms:digest.tip,tip_description:planning.digest_tip_planning_1
+msgid "<b>Tip: Quickly schedule multiple shifts</b>"
+msgstr "<b>Astuce : planifiez rapidement plusieurs créneaux</b>"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid ""
+"<br/>\n"
+"                                Employees can no longer remove themselves"
+msgstr ""
+"<br/>\n"
+"                                Les employés ne peuvent plus se retirer eux-mêmes"
+
+#. module: planning
+#: model:mail.template,body_html:planning.email_template_planning_planning
+msgid ""
+"<div>\n"
+"                    <p t-if=\"ctx.get('employee')\">Dear <t t-out=\"ctx['employee'].name or ''\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Hello,</p>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\">\n"
+"                        Your upcoming shifts from <t t-out=\"format_date(ctx['start_datetime'])\">05-05-2021</t>\n"
+"                        to <t t-out=\"format_date(ctx['end_datetime'])\">05-11-2021</t> have been published.\n"
+"                    </p>\n"
+"                    <div style=\"display: flex; margin: 15px;\">\n"
+"                        <div t-if=\"ctx.get('planning_url')\" style=\"margin-right: 15px;\">\n"
+"                            <a t-att-href=\"ctx['planning_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                                View Your Planning\n"
+"                            </a>\n"
+"                        </div>\n"
+"                        <div t-if=\"ctx.get('planning_url_ics')\">\n"
+"                            <a target=\"_blank\" t-att-href=\"ctx['planning_url_ics']\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                                Add to Calendar\n"
+"                            </a>\n"
+"                        </div>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('planning_url') and (ctx.get('slot_unassigned') or (object.allow_self_unassign and object.self_unassign_days_before))\">\n"
+"                        <t t-if=\"ctx.get('slot_unassigned')\">\n"
+"                            We would also like to remind you that there are some open shifts available, and if you are interested and available, please assign yourself to those shifts.\n"
+"                        </t>\n"
+"                        <t t-if=\"object.allow_self_unassign and object.self_unassign_days_before\">\n"
+"                            If you are unable to work a shift that has been assigned to you, please unassign yourself within <t t-out=\"object.self_unassign_days_before or ''\">5</t> day(s) before the start of the shift.\n"
+"                        </t>\n"
+"                    </p>\n"
+"                    <p t-if=\"ctx.get('message')\" t-out=\"ctx['message']\"></p>\n"
+"                    <p t-if=\"ctx.get('is_internal_user') and not object.allow_self_unassign\">In case your current schedule doesn't suit you, we encourage you to reach out to your colleagues and request to switch shifts. They might be interested in exchanging shifts with you.</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <p t-if=\"ctx.get('employee')\">Bonjour <t t-out=\"ctx['employee'].name or ''\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Bonjour,</p>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\">\n"
+"                        Vos prochains créneaux du <t t-out=\"format_date(ctx['start_datetime'])\">05-05-2021</t>\n"
+"                        au <t t-out=\"format_date(ctx['end_datetime'])\">05-11-2021</t> ont été publiés.\n"
+"                    </p>\n"
+"                    <div style=\"display: flex; margin: 15px;\">\n"
+"                        <div t-if=\"ctx.get('planning_url')\" style=\"margin-right: 15px;\">\n"
+"                            <a t-att-href=\"ctx['planning_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                                Voir votre horaire\n"
+"                            </a>\n"
+"                        </div>\n"
+"                        <div t-if=\"ctx.get('planning_url_ics')\">\n"
+"                            <a target=\"_blank\" t-att-href=\"ctx['planning_url_ics']\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                                Ajouter au calendrier\n"
+"                            </a>\n"
+"                        </div>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('planning_url') and (ctx.get('slot_unassigned') or (object.allow_self_unassign and object.self_unassign_days_before))\">\n"
+"                        <t t-if=\"ctx.get('slot_unassigned')\">\n"
+"                            Nous vous rappelons également que des créneaux ouverts sont disponibles. Si vous êtes intéressé et disponible, veuillez vous y assigner.\n"
+"                        </t>\n"
+"                        <t t-if=\"object.allow_self_unassign and object.self_unassign_days_before\">\n"
+"                            Si vous ne pouvez pas travailler pendant un créneau qui vous a été assigné, veuillez vous en désassigner au moins <t t-out=\"object.self_unassign_days_before or ''\">5</t> jour(s) avant le début du créneau.\n"
+"                        </t>\n"
+"                    </p>\n"
+"                    <p t-if=\"ctx.get('message')\" t-out=\"ctx['message']\"></p>\n"
+"                    <p t-if=\"ctx.get('is_internal_user') and not object.allow_self_unassign\">Si votre horaire actuel ne vous convient pas, nous vous encourageons à contacter vos collègues pour demander un échange de créneaux. Ils pourraient être intéressés à échanger des créneaux avec vous.</p>\n"
+"                </div>\n"
+"            "
+
+#. module: planning
+#: model:mail.template,body_html:planning.email_template_shift_switch_email
+msgid ""
+"<div>\n"
+"                    <p t-if=\"ctx.get('old_assignee_name')\">Dear <t t-out=\"ctx['old_assignee_name']\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Hello,</p>\n"
+"                    <br>\n"
+"                    <p>\n"
+"                        The following shift that you requested to switch has been re-assigned\n"
+"                        <t t-if=\"ctx.get('new_assignee_names')\"> to <t t-out=\"ctx['new_assignee_names']\">Marc Demo</t></t>.\n"
+"                    </p>\n"
+"                    <table style=\"margin-left: 30px;\">\n"
+"                        <tr t-if=\"(ctx.get('start_datetime') and ctx.get('end_datetime'))                                   or ctx.get('allocated_hours')                                   or ctx.get('allocated_percentage')\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Date</th>\n"
+"                            <td style=\"padding: 5px;\">\n"
+"                                <span t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\" t-out=\"'%s ⟶ %s' % (                                     ctx['start_datetime'],                                     ctx['end_datetime'],                                 )\">\n"
+"                                    05/31/2021, 8:00 AM ⟶ 05/31/2021, 4:00 PM\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_hours')\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_hours']\">4:00</t>h)\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_percentage') and ctx['allocated_percentage'] != '100'\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_percentage']\">50</t>%)\n"
+"                                </span>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"object.role_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Role</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.role_id.name or ''\">Bartender</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'project_id') and object.project_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Project</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().project_id.name or ''\">Gathering</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'task_id') and object.task_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Task</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().task_id.name or ''\">Chef</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'sale_line_id') and object.sale_line_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Sales Order Item</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().sale_line_id.name or ''\">Coffee</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'name') and object.name\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Note</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.name or ''\">/</td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                    <br>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <p t-if=\"ctx.get('old_assignee_name')\">Bonjour <t t-out=\"ctx['old_assignee_name']\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Bonjour,</p>\n"
+"                    <br>\n"
+"                    <p>\n"
+"                        Le créneau suivant, pour lequel vous avez demandé un échange, a été réassigné\n"
+"                        <t t-if=\"ctx.get('new_assignee_names')\"> à <t t-out=\"ctx['new_assignee_names']\">Marc Demo</t></t>.\n"
+"                    </p>\n"
+"                    <table style=\"margin-left: 30px;\">\n"
+"                        <tr t-if=\"(ctx.get('start_datetime') and ctx.get('end_datetime'))                                   or ctx.get('allocated_hours')                                   or ctx.get('allocated_percentage')\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Date</th>\n"
+"                            <td style=\"padding: 5px;\">\n"
+"                                <span t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\" t-out=\"'%s ⟶ %s' % (                                     ctx['start_datetime'],                                     ctx['end_datetime'],                                 )\">\n"
+"                                    2021-05-31, 8 h 00 ⟶ 2021-05-31, 16 h 00\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_hours')\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_hours']\">4:00</t>h)\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_percentage') and ctx['allocated_percentage'] != '100'\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_percentage']\">50</t>%)\n"
+"                                </span>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"object.role_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Fonction</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.role_id.name or ''\">Barman</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'project_id') and object.project_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Projet</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().project_id.name or ''\">Réunion</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'task_id') and object.task_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Tâche</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().task_id.name or ''\">Chef cuisinier</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'sale_line_id') and object.sale_line_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Ligne de commande client</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().sale_line_id.name or ''\">Café</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'name') and object.name\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Remarque</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.name or ''\">/</td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                    <br>\n"
+"                </div>\n"
+"            "
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_card
+msgid "<i class=\"oi oi-filled ps-1 mt-1 d-touch-none\" data-icon=\"calendar_today\" role=\"img\" aria-label=\"Date\" title=\"Date\"/>"
+msgstr "<i class=\"oi oi-filled ps-1 mt-1 d-touch-none\" data-icon=\"calendar_today\" role=\"img\" aria-label=\"Date\" title=\"Date\"/>"
+
+#. module: planning
+#: model:mail.template,body_html:planning.email_template_slot_single
+msgid ""
+"<style>\n"
+"                    .top_button {\n"
+"                        color: #FFFFFF;\n"
+"                        background-color: #714B67;\n"
+"                        border: solid #714B67;\n"
+"                        flex: 1 1 60%;\n"
+"                    }\n"
+"                    .button_box {\n"
+"                        display: flex;\n"
+"                        flex-wrap: wrap;\n"
+"                        gap: 10px;\n"
+"                        margin: 20px 15px 0px 15px;\n"
+"                    }\n"
+"                </style>\n"
+"                <body><div>\n"
+"                    <p t-if=\"ctx.get('employee_name')\">Dear <t t-out=\"ctx['employee_name']\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Hello,</p>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('open_shift_available')\">We have a new shift opening:</p>\n"
+"                    <p t-else=\"\">You have been assigned the following shift:</p>\n"
+"                    <table style=\"margin-left: 30px;\">\n"
+"                        <tr t-if=\"(ctx.get('start_datetime') and ctx.get('end_datetime'))                                   or ctx.get('allocated_hours')                                   or ctx.get('allocated_percentage')\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Date</th>\n"
+"                            <td style=\"padding: 5px;\">\n"
+"                                <span t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\" t-out=\"'%s ⟶ %s' % (                                     ctx['start_datetime'],                                     ctx['end_datetime'],                                 )\">\n"
+"                                    05/31/2021, 8:00 AM ⟶ 05/31/2021, 4:00 PM\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_hours')\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_hours']\">4:00</t>h)\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_percentage') and ctx['allocated_percentage'] != '100'\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_percentage']\">50</t>%)\n"
+"                                </span>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"object.role_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Role</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.role_id.name or ''\">Bartender</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'project_id') and object.project_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Project</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().project_id.name or ''\">Gathering</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'task_id') and object.task_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Task</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().task_id.name or ''\">Chef</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'sale_line_id') and object.sale_line_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Sales Order Item</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().sale_line_id.name or ''\">Coffee</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'name') and object.name\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Note</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.name or ''\">/</td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                    <div class=\"button_box\">\n"
+"                        <a t-if=\"ctx.get('available_link')\" t-att-href=\"ctx['available_link']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Assign me this shift\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('unavailable_link')\" t-att-href=\"ctx['unavailable_link']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            I am unavailable\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('google_url')\" t-att-href=\"ctx['google_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Add to Google Calendar\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('iCal_url')\" t-att-href=\"ctx['iCal_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Add to iCal/Outlook\n"
+"                        </a>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <t t-if=\"ctx.get('open_shift_available')\">\n"
+"                        <p t-if=\"ctx.get('is_internal_user')\">\n"
+"                            If you are interested and available, please assign yourself to this open shift.\n"
+"                        </p>\n"
+"                        <p t-else=\"\">\n"
+"                            Please contact your manager if you would like to take this shift.\n"
+"                        </p>\n"
+"                    </t>\n"
+"                    <t t-else=\"\">\n"
+"                        <p t-if=\"ctx.get('is_internal_user') and not object.allow_self_unassign\">\n"
+"                            In case the current shift does not suit you, we encourage you to reach out to your colleagues and request to switch shifts. They might be interested in exchanging shifts with you.\n"
+"                        </p>\n"
+"                    </t>\n"
+"                </div>\n"
+"            </body>"
+msgstr ""
+"<style>\n"
+"                    .top_button {\n"
+"                        color: #FFFFFF;\n"
+"                        background-color: #714B67;\n"
+"                        border: solid #714B67;\n"
+"                        flex: 1 1 60%;\n"
+"                    }\n"
+"                    .button_box {\n"
+"                        display: flex;\n"
+"                        flex-wrap: wrap;\n"
+"                        gap: 10px;\n"
+"                        margin: 20px 15px 0px 15px;\n"
+"                    }\n"
+"                </style>\n"
+"                <body><div>\n"
+"                    <p t-if=\"ctx.get('employee_name')\">Bonjour <t t-out=\"ctx['employee_name']\">Anita Oliver</t>,</p>\n"
+"                    <p t-else=\"\">Bonjour,</p>\n"
+"                    <br>\n"
+"                    <p t-if=\"ctx.get('open_shift_available')\">Un nouveau créneau est disponible :</p>\n"
+"                    <p t-else=\"\">Le créneau suivant vous a été assigné :</p>\n"
+"                    <table style=\"margin-left: 30px;\">\n"
+"                        <tr t-if=\"(ctx.get('start_datetime') and ctx.get('end_datetime'))                                   or ctx.get('allocated_hours')                                   or ctx.get('allocated_percentage')\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Date</th>\n"
+"                            <td style=\"padding: 5px;\">\n"
+"                                <span t-if=\"ctx.get('start_datetime') and ctx.get('end_datetime')\" t-out=\"'%s ⟶ %s' % (                                     ctx['start_datetime'],                                     ctx['end_datetime'],                                 )\">\n"
+"                                    2021-05-31, 8 h 00 ⟶ 2021-05-31, 16 h 00\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_hours')\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_hours']\">4:00</t>h)\n"
+"                                </span>\n"
+"                                <span t-if=\"ctx.get('allocated_percentage') and ctx['allocated_percentage'] != '100'\" style=\"opacity: 0.5;\">\n"
+"                                    (<t t-out=\"ctx['allocated_percentage']\">50</t>%)\n"
+"                                </span>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"object.role_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Fonction</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.role_id.name or ''\">Barman</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'project_id') and object.project_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Projet</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().project_id.name or ''\">Réunion</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'task_id') and object.task_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Tâche</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().task_id.name or ''\">Chef cuisinier</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'sale_line_id') and object.sale_line_id\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Ligne de commande client</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.sudo().sale_line_id.name or ''\">Café</td>\n"
+"                        </tr>\n"
+"                        <tr t-if=\"hasattr(object, 'name') and object.name\">\n"
+"                            <th style=\"padding: 5px; text-align: left;\">Remarque</th>\n"
+"                            <td style=\"padding: 5px;\" t-out=\"object.name or ''\">/</td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                    <div class=\"button_box\">\n"
+"                        <a t-if=\"ctx.get('available_link')\" t-att-href=\"ctx['available_link']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            M'assigner ce créneau\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('unavailable_link')\" t-att-href=\"ctx['unavailable_link']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_primary_color or '#FFFFFF') + '; background-color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Je suis indisponible\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('google_url')\" t-att-href=\"ctx['google_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Ajouter à Google Agenda\n"
+"                        </a>\n"
+"                        <a t-if=\"ctx.get('iCal_url')\" t-att-href=\"ctx['iCal_url']\" target=\"_blank\" t-att-style=\"'font-size: 12px; color: ' + (company.email_secondary_color or '#875A7B') + '; padding: 8px 12px 11px; text-decoration: none !important; font-weight: bold;'\">\n"
+"                            Ajouter à iCal/Outlook\n"
+"                        </a>\n"
+"                    </div>\n"
+"                    <br>\n"
+"                    <t t-if=\"ctx.get('open_shift_available')\">\n"
+"                        <p t-if=\"ctx.get('is_internal_user')\">\n"
+"                            Si vous êtes intéressé et disponible, veuillez vous assigner à ce créneau ouvert.\n"
+"                        </p>\n"
+"                        <p t-else=\"\">\n"
+"                            Veuillez contacter votre gestionnaire si vous souhaitez prendre ce créneau.\n"
+"                        </p>\n"
+"                    </t>\n"
+"                    <t t-else=\"\">\n"
+"                        <p t-if=\"ctx.get('is_internal_user') and not object.allow_self_unassign\">\n"
+"                            Si ce créneau ne vous convient pas, nous vous encourageons à contacter vos collègues pour demander un échange de créneaux. Ils pourraient être intéressés à échanger des créneaux avec vous.\n"
+"                        </p>\n"
+"                    </t>\n"
+"                </div>\n"
+"            </body>"
+
+#. module: planning
+#: model:ir.model,name:planning.model_res_groups
+msgid "Access Groups"
+msgstr "Groupes d'accès"
+
+#. module: planning
+#: model:ir.model.fields,help:planning.field_planning_send__note
+msgid "Additional message displayed in the email sent to employees"
+msgstr "Message additionnel affiché dans le courriel envoyé aux employés"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_send_view_form
+msgid "Additional message included in the email sent to your employees"
+msgstr "Message additionnel inclus dans le courriel envoyé à vos employés"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_tree
+msgid "Allocated Hours"
+msgstr "Heures allouées"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Allow employees to request a replacement or remove themselves from shifts when they are unavailable"
+msgstr "Permettre aux employés de demander un remplacement ou de se retirer eux-mêmes des créneaux lorsqu'ils ne sont pas disponibles"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Analytics"
+msgstr "Analytique"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_hooks.js:0
+msgid "Bye-bye, record!"
+msgstr "Au revoir, enregistrement !"
+
+#. module: planning
+#: model:res.groups,comment:planning.group_planning_manager
+msgid "Can manage all shifts, with access to reporting and configuration."
+msgstr "Peut gérer tous les créneaux, avec accès aux rapports et à la configuration."
+
+#. module: planning
+#: model:res.groups,comment:planning.group_planning_user
+msgid "Can view all published shifts, but can only edit shifts assigned to them."
+msgstr "Peut voir tous les créneaux publiés, mais ne peut modifier que les créneaux qui lui sont assignés."
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_form model_terms:ir.ui.view,arch_db:planning.planning_view_form_in_gantt model_terms:ir.ui.view,arch_db:planning.planning_view_tree
+msgid "Cancel Request"
+msgstr "Annuler la demande"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_renderer.js:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Could not undo scheduling"
+msgstr "Impossible d'annuler la planification"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Create new quotations directly from interventions"
+msgstr "Créer de nouvelles soumissions directement depuis les interventions"
+
+#. module: planning
+#: model:ir.model.fields,help:planning.field_res_config_settings__group_field_service_allow_quotations
+msgid "Create new quotations directly from interventions."
+msgstr "Créer de nouvelles soumissions directement depuis les interventions."
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.employee_no_email_list_wizard
+msgid "Define a work email address for the following employees so they will receive the planning."
+msgstr "Définissez une adresse courriel professionnelle pour les employés suivants afin qu'ils reçoivent la planification."
+
+#. module: planning
+#: model_terms:digest.tip,tip_description:planning.digest_tip_planning_0
+msgid "Drag a shift to another day to reschedule it, or to another row to reassign it. Hold <b>Ctrl</b> (or <b>Cmd</b> on Mac) while dragging a shift to duplicate it."
+msgstr "Faites glisser un créneau vers un autre jour pour le replanifier, ou vers une autre ligne pour le réassigner. Maintenez <b>Ctrl</b> (ou <b>Cmd</b> sur Mac) enfoncée en faisant glisser un créneau pour le dupliquer."
+
+#. module: planning
+#: model:mail.template,description:planning.email_template_shift_switch_email
+msgid "Email sent automatically when an employee self-assigns to the unwanted shift of another employee, notifying the person who requested to switch that the shift has been taken"
+msgstr "Courriel envoyé automatiquement lorsqu'un employé s'assigne à un créneau indésirable d'un autre employé, informant la personne ayant demandé le changement que le créneau a été pris"
+
+#. module: planning
+#: model:mail.template,description:planning.email_template_slot_single
+msgid "Email sent automatically when publishing a shift"
+msgstr "Courriel envoyé automatiquement lorsqu'un créneau est publié"
+
+#. module: planning
+#: model:mail.template,description:planning.email_template_planning_planning
+msgid "Email sent automatically when publishing the schedule of your employees"
+msgstr "Courriel envoyé automatiquement lorsque les horaires de vos employés sont publiés"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.employee_no_email_list_wizard
+msgid "Employees with no Work Email"
+msgstr "Employés sans adresse courriel professionnelle"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_res_config_settings__group_field_service_allow_quotations
+msgid "Extra Quotations"
+msgstr "Soumissions supplémentaires"
+
+#. module: planning
+#: model:res.groups,name:planning.group_field_service_allow_quotations
+msgid "Field Service Extra Quotations"
+msgstr "Soumissions supplémentaires pour les services sur site"
+
+#. module: planning
+#: model_terms:ir.actions.act_window,help:planning.planning_action_my_calendar
+msgid "Find here your planning. Assign yourself open shifts that match your roles, or indicate your unavailability."
+msgstr "Retrouvez ici votre planification. Attribuez-vous des créneaux ouverts qui correspondent à vos rôles ou indiquez votre indisponibilité."
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/js/tours/planning.js:0
+msgid "If you are happy with your planning, you can now <b>send</b> it to your employees."
+msgstr "Si vous êtes satisfait de votre planification, vous pouvez maintenant <b>l'envoyer</b> à vos employés."
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Invoice the travel time to the customer's location"
+msgstr "Facturer le temps de déplacement jusqu'à l'emplacement du client"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_planning_planning__is_planning_preview
+msgid "Is Planning Preview"
+msgstr "Aperçu de la planification"
+
+#. module: planning
+#: model:ir.module.module,summary:base.module_planning
+msgid "Manage your employees' schedule"
+msgstr "Gérez l'horaire de vos employés"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_res_config_settings__module_planning_field_service_stock
+msgid "Module Planning Field Service Stock"
+msgstr "Module Planification Services sur Site Inventaire"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_res_config_settings__module_website_planning_field_service
+msgid "Module Website Planning Field Service"
+msgstr "Module Site Web Planification Services sur Site"
+
+#. module: planning
+#: model:ir.actions.act_window,name:planning.planning_action_my_calendar model:ir.actions.act_window,name:planning.planning_action_open_shift
+msgid "My Planning"
+msgstr "Ma planification"
+
+#. module: planning
+#: model_terms:digest.tip,tip_description:planning.digest_tip_planning_1
+msgid "Need several people for the afternoon shift this week? Schedule them all at once ⚡"
+msgstr "Besoin de plusieurs personnes pour le créneau de l'après-midi cette semaine ? Planifiez-les toutes en une seule fois ⚡"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_search_base
+msgid "Needs Attention"
+msgstr "Requiert une attention"
+
+#. module: planning
+#: model:res.groups.privilege,placeholder:planning.res_groups_privilege_planning
+msgid "No"
+msgstr "Non"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/wizard/planning_send.py:0
+msgid "No Email Address for Some Employees"
+msgstr "Aucune adresse courriel pour certains employés"
+
+#. module: planning
+#: model:ir.model.fields,help:planning.field_planning_recurrency__repeat_number
+msgid "No Of Repetitions of the plannings"
+msgstr "Nombre de répétitions des planifications"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Operations"
+msgstr "Opérations"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_form
+msgid "Plan"
+msgstr "Planifier"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/planning_slot.py:0
+msgid "Plan Shift"
+msgstr "Planifier le créneau"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/planning_planning.py:0 model:ir.actions.report,name:planning.report_planning_slot model:ir.model.fields.selection,name:planning.selection__planning_slot__allocation_type__planning model:ir.module.module,shortdesc:base.module_planning model:ir.ui.menu,name:planning.planning_menu_all_planning model:ir.ui.menu,name:planning.planning_menu_my_planning model:ir.ui.menu,name:planning.planning_menu_planning model:ir.ui.menu,name:planning.planning_menu_root model:res.groups.privilege,name:planning.res_groups_privilege_planning model_terms:ir.ui.view,arch_db:planning.hr_employee_view_form_inherit model_terms:ir.ui.view,arch_db:planning.open_shifts_pivot_view model_terms:ir.ui.view,arch_db:planning.planning_view_calendar model_terms:ir.ui.view,arch_db:planning.planning_view_graph model_terms:ir.ui.view,arch_db:planning.planning_view_my_calendar model_terms:ir.ui.view,arch_db:planning.planning_view_pivot model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Planning"
+msgstr "Planification"
+
+#. module: planning
+#: model:ir.actions.act_window,name:planning.planning_report_action_analysis model:ir.ui.menu,name:planning.planning_menu_planning_analysis model_terms:ir.ui.view,arch_db:planning.planning_slot_report_view_graph model_terms:ir.ui.view,arch_db:planning.planning_slot_report_view_pivot
+msgid "Planning Analysis"
+msgstr "Analyse de la planification"
+
+#. module: planning
+#: model:ir.model,name:planning.model_planning_recurrency
+msgid "Planning Recurrence"
+msgstr "Recurrence de la planification"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/planning_planning.py:0 code:addons/planning/models/planning_slot.py:0
+msgid "Planning Report.pdf"
+msgstr "Rapport de planification.pdf"
+
+#. module: planning
+#: model:ir.model,name:planning.model_planning_role model_terms:ir.ui.view,arch_db:planning.planning_role_view_form model_terms:ir.ui.view,arch_db:planning.shifts_template_for_multi_create_in_calendar_view
+msgid "Planning Role"
+msgstr "Rôle de planification"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_role_view_tree
+msgid "Planning Role List"
+msgstr "Liste des rôles de planification"
+
+#. module: planning
+#: model:ir.model,name:planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de la planification"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_planning_analysis_report__slot_id
+msgid "Planning Slot"
+msgstr "Créneau de la planification"
+
+#. module: planning
+#: model:mail.template,name:planning.email_template_planning_planning
+msgid "Planning: New Schedule"
+msgstr "Planification : Nouvelle planification"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.hr_employee_view_form_email
+msgid "Please add a work email for the following employee so that they can receive their planning:"
+msgstr "Veuillez ajouter une adresse courriel professionnelle pour le(s) employé(s) suivant(s) afin qu'ils puissent recevoir leur planification :"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_hooks.js:0
+msgid "Previous week's copied shifts removed"
+msgstr "Créneaux copiés de la semaine précédente supprimés"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_hooks.js:0
+msgid "Previous week's shifts copied"
+msgstr "Créneaux de la semaine précédente copiés"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Provide the customer with an intervention report, collect their signature, and email them a copy"
+msgstr "Fournir au client un rapport d’intervention, recueillir sa signature et lui en envoyer une copie par courriel"
+
+#. module: planning
+#: model:ir.actions.act_window,name:planning.planning_send_action
+msgid "Publish & Send the Schedule"
+msgstr "Publier et envoyer l'horaire"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Quotations"
+msgstr "Soumissions"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_planning_recurrency__slot_ids
+msgid "Related Planning Entries"
+msgstr "Entrées de planification associées"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_form model_terms:ir.ui.view,arch_db:planning.planning_view_form_in_gantt model_terms:ir.ui.view,arch_db:planning.planning_view_tree
+msgid "Remove Myself"
+msgstr "Me retirer"
+
+#. module: planning
+#: model:ir.model.fields.selection,name:planning.selection__res_company__planning_employee_unavailabilities__unassign
+msgid "Remove themselves from shifts"
+msgstr "Se retirer des créneaux"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_search_base
+msgid "Replacement Requests"
+msgstr "Demandes de remplacement"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_form model_terms:ir.ui.view,arch_db:planning.planning_view_form_in_gantt model_terms:ir.ui.view,arch_db:planning.planning_view_tree
+msgid "Request Replacement"
+msgstr "Demander un remplacement"
+
+#. module: planning
+#: model:ir.model.fields.selection,name:planning.selection__res_company__planning_employee_unavailabilities__switch
+msgid "Request a replacement"
+msgstr "Demander un remplacement"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Sales & Billing"
+msgstr "Ventes et facturation"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.employee_no_email_list_wizard
+msgid "Save & Send Schedule"
+msgstr "Enregistrer & Envoyer la planification"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/wizard/planning_send.py:0
+msgid "Schedule sent to your employees"
+msgstr "Planification envoyée à vos employés"
+
+#. module: planning
+#: model:ir.model,name:planning.model_planning_send
+msgid "Send Planning"
+msgstr "Envoyer la planification"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/planning_calendar_controller.xml:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_controller.xml:0
+msgid "Send schedule"
+msgstr "Envoyer la planification"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_res_company__planning_employee_unavailabilities model:ir.model.fields,field_description:planning.field_res_config_settings__planning_employee_unavailabilities model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Shift Changes"
+msgstr "Modifications de créneaux"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shift divided into two"
+msgstr "Créneau divisé en deux"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_renderer.js:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shift partially scheduled"
+msgstr "Créneau partiellement planifié"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_renderer.js:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shift scheduled"
+msgstr "Créneau planifié"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_renderer.js:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shift unscheduled"
+msgstr "Créneau déplanifié"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shifts could not be merged back"
+msgstr "Impossible de fusionner à nouveau les créneaux"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shifts merged back"
+msgstr "Créneaux fusionnés à nouveau"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/wizard/planning_send.py:0
+msgid "Shifts published — employees without a work email were skipped"
+msgstr "Créneaux publiés - les employés sans adresse courriel professionnelle ont été ignorés"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shifts scheduled"
+msgstr "Créneaux planifiés"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Shifts unscheduled"
+msgstr "Créneaux déplanifiés"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_planning_analysis_report__switch_employee_ids
+msgid "Switch Employee"
+msgstr "Remplacer l'employé"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.planning_view_form model_terms:ir.ui.view,arch_db:planning.planning_view_form_in_gantt model_terms:ir.ui.view,arch_db:planning.planning_view_tree
+msgid "Take Shift"
+msgstr "Prendre le créneau"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "This resource is not available for this shift during the selected period."
+msgstr "Cette ressource n'est pas disponible pour ce créneau pendant la période sélectionnée."
+
+#. module: planning
+#: model:digest.tip,name:planning.digest_tip_planning_0
+msgid "Tip: Plan faster"
+msgstr "Astuce : planifiez plus rapidement"
+
+#. module: planning
+#: model:digest.tip,name:planning.digest_tip_planning_1
+msgid "Tip: Quickly schedule multiple shifts"
+msgstr "Astuce : planifiez rapidement plusieurs créneaux"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "Track technicians' locations during work hours and record their locations at shift start and completion"
+msgstr "Suivre la position des techniciens pendant les heures de travail et enregistrer leur position au début et à la fin du créneau"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_renderer.js:0 code:addons/planning/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+msgid "Undo"
+msgstr "Annuler"
+
+#. module: planning
+#. odoo-javascript
+#: code:addons/planning/static/src/components/planning_popover_footer/planning_popover_footer.xml:0 code:addons/planning/static/src/views/planning_calendar/common/planning_calendar_common_popover.xml:0
+msgid "Unschedule"
+msgstr "Déplanifier"
+
+#. module: planning
+#: model:ir.model.fields,help:planning.field_planning_recurrency__repeat_until
+msgid "Up to which date should the plannings be repeated"
+msgstr "Jusqu'à quelle date les planifications doivent-elles être répétées"
+
+#. module: planning
+#. odoo-python
+#: code:addons/planning/models/hr_employee.py:0
+msgid "View Planning"
+msgstr "Voir la planification"
+
+#. module: planning
+#: model:ir.model.fields,field_description:planning.field_res_company__website_planning_field_service
+msgid "Website Planning Field Service"
+msgstr "Site Web Planification Services sur Site"
+
+#. module: planning
+#: model:mail.template,subject:planning.email_template_planning_planning
+msgid "Your planning from {{ format_date(ctx.get('start_datetime')) }} to {{ format_date(ctx.get('end_datetime')) }}"
+msgstr "Votre planification du {{ format_date(ctx.get('start_datetime')) }} au {{ format_date(ctx.get('end_datetime')) }}"
+
+#. module: planning
+#: model_terms:ir.ui.view,arch_db:planning.res_config_settings_view_form
+msgid "days before the shift starts."
+msgstr "jours avant le début du créneau."
+
+#. module: planning
+#: model:ir.model,name:planning.model_planning_calendar_resource
+msgid "planning calendar resource"
+msgstr "planification calendrier ressource"

@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_lazada)\n"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__synchronize_inventory
+msgid "Enable this to automatically sync your Odoo inventory quantities to Lazada. When enabled, product stock levels in Odoo will be pushed to Lazada for FBM (Fulfilled by Merchant) items. This ensures your Lazada listings show accurate stock availability."
+msgstr "Activez cette option pour synchroniser automatiquement vos quantités d’inventaire Odoo avec Lazada. Lorsque cette option est activée, les niveaux d'inventaire des produits dans Odoo seront envoyés vers Lazada pour les articles FBM (Fulfilled by Merchant). Cela garantit que vos annonces Lazada affichent une disponibilité d'inventaire précise."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__manage_fbl_inventory
+msgid "Enable this to track inventory for FBL (Fulfilled by Lazada) items in Odoo. When enabled, stock in the FBL location will be deducted from your available FBM stock. The FBL location is automatically created when you set up the shop."
+msgstr "Activez cette option pour suivre l’inventaire des articles FBL (Fulfilled by Lazada) dans Odoo. Lorsque cette option est activée, l'inventaire de l’emplacement FBL sera déduit de votre inventaire FBM disponible. L’emplacement FBL est automatiquement créé lorsque vous configurez la boutique."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__fbl_location_id
+msgid "FBL Stock Location"
+msgstr "Emplacement d'inventaire FBL"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Lazada FBL Stock - %(shop)s"
+msgstr "Inventaire FBL Lazada - %(shop)s"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0 model:product.template,name:sale_lazada.default_discount_product_product_template
+msgid "Lazada Order Discount"
+msgstr "Rabais de commande Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Order Discount"
+msgstr "Rabais de commande"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_stock_move model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__stock_move_id
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__fbl_location_id
+msgid "The stock location representing inventory managed by Lazada under the FBL (Fulfilled by Lazada) program. This location is automatically created when you set up the shop. Stock moves to this location represent items sent to Lazada warehouses for fulfillment."
+msgstr "L’emplacement d'inventaire représentant l’inventaire géré par Lazada dans le cadre du programme FBL (Fulfilled by Lazada). Cet emplacement est automatiquement créé lorsque vous configurez la boutique. Les mouvements d'inventaire vers cet emplacement représentent les articles envoyés aux entrepôts Lazada pour leur traitement."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_order_item.py:0
+msgid "The stock move must be related to the same sale order line as the Lazada order item."
+msgstr "Le mouvement d'inventaire doit être lié à la même ligne de commande client que l’article de commande Lazada."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_item.py:0
+msgid "This product does not track inventory and can not be synchronized with Lazada."
+msgstr "Ce produit ne suit pas les inventaires et ne peut pas être synchronisé avec Lazada."

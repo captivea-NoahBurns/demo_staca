@@ -1,0 +1,119 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module resource)\n"
+
+#. module: resource
+#: model:ir.model.fields,help:resource.field_resource_calendar__calendar_type model:ir.model.fields,help:resource.field_resource_calendar_attendance__calendar_type
+msgid ""
+"\n"
+"    - Fixed: a weekly attendance pattern that repeats identically every week.\n"
+"    - Variable: attendances set on specific dates rather than a repeating weekly pattern, such as a one-off schedule or a multi-week rotation.\n"
+"    - Undefined: no predefined slots at all. The resource can work whenever it wants, optionally up to an hours target.\n"
+"        "
+msgstr ""
+"\n"
+"    - Fixe : un modèle de présence hebdomadaire qui se répète à l'identique chaque semaine.\n"
+"    - Variable : des présences définies à des dates précises plutôt qu'un modèle hebdomadaire récurrent, comme un horaire ponctuel ou une rotation sur plusieurs semaines.\n"
+"    - Non défini : aucun créneau prédéfini. La ressource peut travailler quand elle le souhaite, éventuellement jusqu'à un objectif d'heures.\n"
+"        "
+
+#. module: resource
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_multi_create_form
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
+msgstr "<i class=\"oi\" data-icon=\"east\" title=\"à\"/>"
+
+#. module: resource
+#. odoo-python
+#: code:addons/resource/models/resource_calendar.py:0
+msgid "Average hours per day must be between 0 and 24."
+msgstr "La moyenne d'heures par jour doit être comprise entre 0 et 24."
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_resource_resource__color
+msgid "Color"
+msgstr "Couleur"
+
+#. module: resource
+#: model:ir.model.fields,help:resource.field_res_users__resource_calendar_id model:ir.model.fields,help:resource.field_resource_mixin__resource_calendar_id model:ir.model.fields,help:resource.field_resource_resource__calendar_id
+msgid "Define the working schedule of the resource. Assign a flexible calendar for fully flexible working hours."
+msgstr "Définissez l'horaire de travail de la ressource. Attribuez un calendrier flexible pour des heures de travail entièrement flexibles."
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_res_company__display_name model:ir.model.fields,field_description:resource.field_res_users__display_name model:ir.model.fields,field_description:resource.field_resource_calendar__display_name model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__display_name model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__display_name model:ir.model.fields,field_description:resource.field_resource_mixin__display_name model:ir.model.fields,field_description:resource.field_resource_resource__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_resource_resource__email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: resource
+#. odoo-python
+#: code:addons/resource/models/resource_calendar.py:0
+msgid "Hours per week must be between 0 and 168."
+msgstr "Le nombre d'heures par semaine doit être compris entre 0 et 168."
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_res_company__id model:ir.model.fields,field_description:resource.field_res_users__id model:ir.model.fields,field_description:resource.field_resource_calendar__id model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__id model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__id model:ir.model.fields,field_description:resource.field_resource_mixin__id model:ir.model.fields,field_description:resource.field_resource_resource__id
+msgid "ID"
+msgstr "ID"
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_resource_calendar__write_uid model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__write_uid model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__write_uid model:ir.model.fields,field_description:resource.field_resource_resource__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_resource_calendar__write_date model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__write_date model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__write_date model:ir.model.fields,field_description:resource.field_resource_resource__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: resource
+#: model:ir.actions.act_window,name:resource.action_resource_material_from_calendar
+msgid "Material Resources"
+msgstr "Ressources matérielles"
+
+#. module: resource
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_tree
+msgid "Preview"
+msgstr "Aperçu"
+
+#. module: resource
+#: model:ir.model.fields,field_description:resource.field_resource_calendar__reference_calendar_id
+msgid "Reference Calendar"
+msgstr "Calendrier de référence"
+
+#. module: resource
+#: model:ir.model.fields,help:resource.field_resource_calendar__reference_calendar_id
+msgid "Reference working hours used to compute the full-time equivalent."
+msgstr "Heures de travail de référence utilisées pour calculer l'équivalent temps plein."
+
+#. module: resource
+#: model:ir.model.fields.selection,name:resource.selection__resource_calendar__calendar_type__undefined
+msgid "Undefined"
+msgstr "Non défini"
+
+#. module: resource
+#. odoo-javascript
+#: code:addons/resource/static/src/views/fields/resource_calendar_hours_by_day/resource_calendar_hours_by_day.js:0 code:addons/resource/static/src/views/fields/resource_calendar_many2one/resource_calendar_many2one.js:0
+msgid "Variable (%(hours)sh on %(days)s days / week)"
+msgstr "Variable (%(hours)sh sur %(days)s jours / semaine)"
+
+#. module: resource
+#. odoo-javascript
+#: code:addons/resource/static/src/views/fields/resource_calendar_hours_by_day/resource_calendar_hours_by_day.js:0
+msgid "Working Hours by Day"
+msgstr "Heures de travail par jour"
+
+#. module: resource
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
+msgid "from company"
+msgstr "de la société"

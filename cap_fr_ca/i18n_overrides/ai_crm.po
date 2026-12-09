@@ -1,0 +1,29 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_crm)\n"
+
+#. module: ai_crm
+#: model:ir.actions.server,ai_tool_description:ai_crm.ir_actions_server_ai_create_lead
+msgid ""
+"## Tool: Create a Lead from the Livechat conversation\n"
+"Use when the customer has provided the required information and you are ready to register the lead."
+msgstr ""
+"## Outil : Créer une piste depuis la conversation clavardage en direct\n"
+"À utiliser lorsque le client a fourni les informations requises et que vous êtes prêt à enregistrer la piste."
+
+#. module: ai_crm
+#: model:ir.actions.server,name:ai_crm.ir_actions_server_ai_create_lead
+msgid "AI Tool: Create Livechat Lead"
+msgstr "Outil IA : créer une piste clavardage en direct"
+
+#. module: ai_crm
+#: model:ir.actions.server,name:ai_crm.ir_actions_server_ai_get_lead_create_available_params
+msgid "AI Tool: Get Livechat Lead creation parameters"
+msgstr "Outil IA : obtenir les paramètres de création d’une piste clavardage en direct"

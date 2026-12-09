@@ -1,0 +1,347 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sign)\n"
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/controllers/main.py:0
+msgid "%(partner)s validated the signature by SMS with the phone number %(phone_number)s."
+msgstr "%(partner)s a validé la signature par texto avec le numéro de téléphone suivant :%(phone_number)s."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_expired
+msgid "<i class=\"oi oi-filled\" data-icon=\"info\"/> Links sent via email expire after a set delay to increase security."
+msgstr "<i class=\"oi oi-filled\" data-icon=\"info\"/> Les liens envoyés par courriel expirent après un délai défini pour augmenter la sécurité."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user
+msgid "<small>SMS Verification: The signatory has confirmed their control of the phone number using a unique code sent by SMS</small>"
+msgstr "<small>Vérification par texto : le signataire a confirmé qu’il contrôle le numéro de téléphone à l’aide d’un code unique envoyé par texto</small>"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_template_mail_refused
+msgid "<strong>Warning</strong> do not forward this email to other people!<br/>"
+msgstr "<strong>Avertissement</strong> ne transmettez pas ce courriel à d'autres personnes !<br/>"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.xml:0
+msgid "A SMS will be sent to the following phone number. Please update it if it's not relevant."
+msgstr "Un texto sera envoyé au numéro de téléphone suivant. Modifiez-le s'il n'est plus exact."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.res_config_settings_view_form
+msgid "Add terms & conditions to the signature request email"
+msgstr "Ajouter des termes et conditions au courriel de demande de signature"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.res_config_settings_view_form
+msgid "Authenticate by SMS"
+msgstr "Authentifier par texto"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_item_role_view_form
+msgid "By Email"
+msgstr "Par courriel"
+
+#. module: sign
+#: model:ir.model.fields,help:sign.field_sign_send_request__cc_partner_ids model:ir.model.fields,help:sign.field_sign_template__cc_partner_ids
+msgid "Contacts in copy will be notified by email once the document is either fully signed or refused."
+msgstr "Les contacts en copie seront notifiés par courriel dès que le document est entièrement signé ou refusé."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.res_config_settings_view_form
+msgid "Deliver one-time codes by SMS to identify signatories when signing a document"
+msgstr "Envoyer des codes à usage unique par texto pour identifier les signataires lors de la signature d'un document"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/delegate_sign_dialog.xml:0 code:addons/sign/static/src/dialogs/sign_refusal_dialog.xml:0 model:ir.model.fields,field_description:sign.field_sign_request_item__signer_email model:ir.model.fields.selection,name:sign.selection__sign_request__send_channel__email model:sign.item.type,name:sign.sign_item_type_email model:sign.item.type,placeholder:sign.sign_item_type_email model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user model_terms:ir.ui.view,arch_db:sign.sign_template_view_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_sign_request__subject
+msgid "Email Subject"
+msgstr "Sujet du courriel"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user
+msgid "Email Verification"
+msgstr "Vérification par courriel"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user
+msgid "Email Verification: The signatory has confirmed control of their email inbox by clicking on a unique link"
+msgstr "Vérification par courriel : le signataire a confirmé qu’il contrôle sa boîte de réception en cliquant sur un lien unique"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/fields/signer_partner_many2one_field.js:0
+msgid "Email saved successfully!"
+msgstr "Courriel enregistré avec succès !"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.xml:0
+msgid "Enter the code received through SMS to complete your signature"
+msgstr "Saisissez le code reçu par texto pour compléter votre signature"
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_certificate_wizard__id model:ir.model.fields,field_description:sign.field_ir_actions_server__id model:ir.model.fields,field_description:sign.field_ir_http__id model:ir.model.fields,field_description:sign.field_mail_activity__id model:ir.model.fields,field_description:sign.field_mail_activity_plan_template__id model:ir.model.fields,field_description:sign.field_mail_activity_schedule__id model:ir.model.fields,field_description:sign.field_mail_activity_type__id model:ir.model.fields,field_description:sign.field_report_sign_green_savings_report__id model:ir.model.fields,field_description:sign.field_res_company__id model:ir.model.fields,field_description:sign.field_res_config_settings__id model:ir.model.fields,field_description:sign.field_res_groups__id model:ir.model.fields,field_description:sign.field_res_partner__id model:ir.model.fields,field_description:sign.field_res_users__id model:ir.model.fields,field_description:sign.field_sign_document__id model:ir.model.fields,field_description:sign.field_sign_item__id model:ir.model.fields,field_description:sign.field_sign_item_option__id model:ir.model.fields,field_description:sign.field_sign_item_radio_set__id model:ir.model.fields,field_description:sign.field_sign_item_role__id model:ir.model.fields,field_description:sign.field_sign_item_type__id model:ir.model.fields,field_description:sign.field_sign_log__id model:ir.model.fields,field_description:sign.field_sign_request__id model:ir.model.fields,field_description:sign.field_sign_request_document__id model:ir.model.fields,field_description:sign.field_sign_request_item__id model:ir.model.fields,field_description:sign.field_sign_request_item_value__id model:ir.model.fields,field_description:sign.field_sign_request_share__id model:ir.model.fields,field_description:sign.field_sign_send_request__id model:ir.model.fields,field_description:sign.field_sign_send_request_signer__id model:ir.model.fields,field_description:sign.field_sign_template__id model:ir.model.fields,field_description:sign.field_sign_template_preview__id model:ir.model.fields,field_description:sign.field_sign_template_tag__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_sign_request_item__is_mail_sent
+msgid "Is Mail Sent"
+msgstr "Le courriel est-il envoyé"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/js/tours/sign.js:0
+msgid "Let's send the request by email."
+msgstr "Envoyons la demande par courriel."
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_sign_request_item__mail_sent_order
+msgid "Mail Sent Order"
+msgstr "Envoyez par courriel l'ordre de signature"
+
+#. module: sign
+#: model:ir.model.fields.selection,name:sign.selection__sign_log__action__update_mail
+msgid "Mail Update"
+msgstr "Mise à jour du courriel"
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_document.py:0
+msgid ""
+"Odoo is a suite of open source business apps\n"
+"that cover all your company needs:\n"
+"CRM, eCommerce, accounting, inventory, point of sale,\n"
+"project management, etc.\n"
+"            "
+msgstr ""
+"Odoo est une suite d’apps open source\n"
+"pour gérer toutes les activités de votre entreprise :\n"
+"CRM, commerce électronique, comptabilité, inventaire, point de vente,\n"
+"gestion de projet, etc.\n"
+"            "
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_request.py:0
+msgid "Please configure senders'(%s) email addresses"
+msgstr "Veuillez configurer les adresses courriel des expéditeurs'(%s)"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.xml:0
+msgid "Re-send SMS"
+msgstr "Renvoyer le texto"
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_item.py:0
+msgid "Read-only can only be applied to items of the following types: 'Text', 'Name', 'Email', 'Phone', 'Company', 'Multiline', 'Date', 'Strikethrough'"
+msgstr "La lecture seule ne peut être appliquée qu’aux éléments des types suivants : Texte, Nom, Courriel, Téléphone, Société, Multiligne, Date, Barré"
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_sign_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.xml:0
+msgid "SMS Sent"
+msgstr "Texto envoyé"
+
+#. module: sign
+#: model:ir.model.fields,field_description:sign.field_sign_request_item__sms_token
+msgid "SMS Token"
+msgstr "Jeton texto"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user
+msgid "SMS Verification"
+msgstr "Vérification par texto"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.xml:0
+msgid "Send SMS"
+msgstr "Envoyer un texto"
+
+#. module: sign
+#: model:ir.actions.server,name:sign.sign_reminder_cron_ir_actions_server
+msgid "Sign: Send mail reminder"
+msgstr "Signature : Envoyer un rappel par courriel"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/js/tours/sign.js:0
+msgid "Since you're the one signing this document, you can do it directly within Odoo.<br>External users can use the link provided by email."
+msgstr "Puisque vous allez signer ce document, vous pouvez le faire directement dans Odoo.<br>Les utilisateurs externes peuvent utiliser le lien fourni par courriel."
+
+#. module: sign
+#: model:ir.model.fields.selection,name:sign.selection__res_company__sign_terms_type__plain
+msgid "Terms in Email"
+msgstr "Conditions générales dans le courriel"
+
+#. module: sign
+#: model:ir.model.fields,help:sign.field_res_company__sign_terms_type model:ir.model.fields,help:sign.field_res_config_settings__sign_terms_type
+msgid ""
+"Terms in Email - The text will be displayed at the bottom of every signature request email.\n"
+"\n"
+"        Terms as Web Page - A link will be pasted at the bottom of every signature request email, leading to your content.\n"
+"        "
+msgstr ""
+"Conditions générales dans le courriel - Le texte sera présent au bas de chaque courriel de demande de signature.\n"
+"\n"
+"Conditions générales en page web - Un lien sera copié au bas de chaque courriel de demande de signature, menant au contenu.\n"
+"        "
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/js/tours/sign.js:0
+msgid "That's it, all done!<br>The document is signed, and a copy has been sent by email to all participants, along with a traceability report."
+msgstr "Ça y est, vous avez fini !<br>Le document est signé et une copie a été envoyée par courriel à tous les participants, ainsi qu'une rapport de traçabilité."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_request_logs_user
+msgid "The final document and this completion history have been sent by email on&amp;nbsp;"
+msgstr "Le document final et cet historique d'achèvement ont été envoyés par courriel sur&amp;nbsp;"
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/res_partner.py:0
+msgid "The mail address of %(partner)s has been updated. The request will be automatically resent."
+msgstr "L'adresse courriel de %(partner)s a été mise à jour. La demande sera automatiquement renvoyée."
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_request.py:0
+msgid "The mail has been sent to contacts in copy: %(contacts)s"
+msgstr "Le courriel a été envoyé aux contacts en copie : %(contacts)s"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/delegate_sign_dialog.xml:0
+msgid "The person you have delegated your signature to has been notified by email."
+msgstr "La personne à qui vous avez délégué votre signature a été informée par courriel."
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_request_item.py:0
+msgid "The signature has been refused by %(name)s with email (%(email)s)."
+msgstr "La signature a été refusée par %(name)s avec le courriel (%(email)s)."
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_request_item.py:0
+msgid "The signature mail has been sent to: "
+msgstr "Le courriel de signature a été envoyé à : "
+
+#. module: sign
+#: model:ir.model.fields,help:sign.field_sign_request_item__is_mail_sent
+msgid "The signature mail has been sent."
+msgstr "Le courriel de signature a été envoyé."
+
+#. module: sign
+#. odoo-python
+#: code:addons/sign/models/sign_request.py:0
+msgid "This email address is already used as a mail alias and cannot be used for signing."
+msgstr "Cette adresse courriel est déjà utilisée comme alias de messagerie et ne peut pas être utilisée pour la signature."
+
+#. module: sign
+#: model:ir.model.fields,help:sign.field_sign_request__reference model:ir.model.fields,help:sign.field_sign_request_item__reference
+msgid "This is how the document will be named in the mail"
+msgstr "Voici comment le document sera nommé dans le courriel"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/fields/ir_action_role_config/ir_action_role_config.js:0 code:addons/sign/static/src/fields/signer_x2many.js:0
+msgid "Type a name or email..."
+msgstr "Tapez un nom ou un courriel..."
+
+#. module: sign
+#: model:ir.model.fields,help:sign.field_ir_actions_server__state model:ir.model.fields,help:sign.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server actions\n"
+msgstr ""
+"Type d’action serveur. Les valeurs suivantes sont disponibles :\n"
+"- \"Update a Record\" : mettre à jour les valeurs d’un enregistrement\n"
+"- \"Create Activity\" : créer une activité (Discussion)\n"
+"- \"Send Courriel\" : publier un message, une note ou envoyer un courriel (Discussion)\n"
+"- \"Send texto\" : envoyer des textos et les consigner sur les documents (Texto)\n"
+"- \"Add/Remove Followers\" : ajouter ou supprimer des abonnés à un enregistrement (Discussion)\n"
+"- \"Create Record\" : créer un nouvel enregistrement avec de nouvelles valeurs\n"
+"- \"Execute Code\" : un bloc de code Python qui sera exécuté\n"
+"- \"Send Webhook Notification\" : envoyer une requête POST vers un système externe, également appelée Webhook\n"
+"- \"Multi Actions\" : définir une action qui déclenche plusieurs autres actions serveur\n"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/sms_signer_dialog.js:0
+msgid "Unable to send the SMS, please contact the sender of the document."
+msgstr "Impossible d'envoyer le texto, contactez l'expéditeur du document."
+
+#. module: sign
+#: model:ir.model.fields.selection,name:sign.selection__sign_item_role__auth_method__sms
+msgid "Unique Code via SMS"
+msgstr "Code unique par texto"
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.sign_send_request_view_form
+msgid "Write email or search contact..."
+msgstr "Écrire un courriel ou chercher un contact..."
+
+#. module: sign
+#: model_terms:ir.ui.view,arch_db:sign.deleted_sign_request
+msgid "You can contact the person who invited you to sign the document by email for help."
+msgstr "Vous pouvez demander de l'aide à la personne qui vous a demandé de signer le document par courriel."
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/thank_you_dialog.js:0
+msgid "You will get the signed document by email."
+msgstr "Vous recevrez le document signé par courriel."
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/thank_you_dialog.js:0
+msgid ""
+"You will get the signed document by email.\n"
+"You may also request a paper copy from the sender."
+msgstr ""
+"Vous recevrez le document signé par courriel.\n"
+"Vous pouvez également demander une copie papier à l’expéditeur."
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/dialogs/public_signer_dialog.xml:0 code:addons/sign/static/src/dialogs/sign_refusal_dialog.xml:0
+msgid "Your email"
+msgstr "Votre courriel"
+
+#. module: sign
+#. odoo-javascript
+#: code:addons/sign/static/src/components/sign_request/document_signable.js:0
+msgid "Your signature was not submitted. Ensure the SMS validation code is correct."
+msgstr "Votre signature n'a pas été soumise. Assurez-vous que le code de validation par texto est correct."

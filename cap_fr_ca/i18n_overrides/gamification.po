@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module gamification)\n"
+
+#. module: gamification
+#: model:ir.model.fields,field_description:gamification.field_gamification_badge__display_name model:ir.model.fields,field_description:gamification.field_gamification_badge_user__display_name model:ir.model.fields,field_description:gamification.field_gamification_badge_user_wizard__display_name model:ir.model.fields,field_description:gamification.field_gamification_challenge__display_name model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__display_name model:ir.model.fields,field_description:gamification.field_gamification_goal__display_name model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__display_name model:ir.model.fields,field_description:gamification.field_gamification_goal_wizard__display_name model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__display_name model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__display_name model:ir.model.fields,field_description:gamification.field_res_users__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: gamification
+#: model:ir.model.fields,field_description:gamification.field_gamification_badge__id model:ir.model.fields,field_description:gamification.field_gamification_badge_user__id model:ir.model.fields,field_description:gamification.field_gamification_badge_user_wizard__id model:ir.model.fields,field_description:gamification.field_gamification_challenge__id model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__id model:ir.model.fields,field_description:gamification.field_gamification_goal__id model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__id model:ir.model.fields,field_description:gamification.field_gamification_goal_wizard__id model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__id model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__id model:ir.model.fields,field_description:gamification.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: gamification
+#: model:ir.model.fields,field_description:gamification.field_gamification_badge__write_uid model:ir.model.fields,field_description:gamification.field_gamification_badge_user__write_uid model:ir.model.fields,field_description:gamification.field_gamification_badge_user_wizard__write_uid model:ir.model.fields,field_description:gamification.field_gamification_challenge__write_uid model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__write_uid model:ir.model.fields,field_description:gamification.field_gamification_goal__write_uid model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__write_uid model:ir.model.fields,field_description:gamification.field_gamification_goal_wizard__write_uid model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__write_uid model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: gamification
+#: model:ir.model.fields,field_description:gamification.field_gamification_badge__write_date model:ir.model.fields,field_description:gamification.field_gamification_badge_user__write_date model:ir.model.fields,field_description:gamification.field_gamification_badge_user_wizard__write_date model:ir.model.fields,field_description:gamification.field_gamification_challenge__write_date model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__write_date model:ir.model.fields,field_description:gamification.field_gamification_goal__write_date model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__write_date model:ir.model.fields,field_description:gamification.field_gamification_goal_wizard__write_date model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__write_date model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"

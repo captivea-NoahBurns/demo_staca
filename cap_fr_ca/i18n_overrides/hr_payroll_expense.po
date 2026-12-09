@@ -1,0 +1,134 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_payroll_expense)\n"
+
+#. module: hr_payroll_expense
+#: model:ir.module.module,description:base.module_hr_payroll_expense
+msgid ""
+"\n"
+"Reimbursement of expenses in Payslips\n"
+"=====================================\n"
+"\n"
+"This application allows you to reimburse expenses in payslips.\n"
+msgstr ""
+"\n"
+"Remboursement des comptes de dépenses dans les talons de paie\n"
+"=====================================\n"
+"Cette application vous permet de rembourser les comptes de dépenses dans les talons de paie.\n"
+
+#. module: hr_payroll_expense
+#: model_terms:ir.ui.view,arch_db:hr_payroll_expense.view_account_payment_register_form_inherit_hr_payroll_expense
+msgid ""
+"<span class=\"fw-bold\">\n"
+"                            The expenses will already be reimbursed in a payslip. Make sure this payment is intended.\n"
+"                        </span>"
+msgstr ""
+"<span class=\"fw-bold\">\n"
+"                            Les dépenses seront automatiquement remboursées sur un talon de paie. Assurez-vous que ce paiement est prévu.\n"
+"                        </span>"
+
+#. module: hr_payroll_expense
+#: model_terms:ir.ui.view,arch_db:hr_payroll_expense.hr_expense_view_form_inherit_payroll
+msgid "<span class=\"o_stat_text\">Payslip</span>"
+msgstr "<span class=\"o_stat_text\">Talon de paie</span>"
+
+#. module: hr_payroll_expense
+#: model:ir.model.fields.selection,name:hr_payroll_expense.selection__hr_expense__payment_mode__payslip_account
+msgid "Employee (Payslip)"
+msgstr "Employé (Talon de paie)"
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid "Expense (\"%(name)s\") was removed from the next payslip."
+msgstr "La dépense (\"%(name)s\") a été supprimée du prochain talon de paie."
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid "Expense (\"%(name)s\") will be added to the next payslip."
+msgstr "La dépense (\"%(name)s\") sera ajoutée au prochain talon de paie."
+
+#. module: hr_payroll_expense
+#: model:ir.module.module,shortdesc:base.module_hr_payroll_expense
+msgid "Expenses in Payslips"
+msgstr "Comptes de dépenses dans les talons de paie"
+
+#. module: hr_payroll_expense
+#: model:ir.model.fields,field_description:hr_payroll_expense.field_account_payment_register__is_already_paid_through_a_payslip
+msgid "Is Already Paid Through A Payslip"
+msgstr "Est déjà payé via un talon de paie"
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/account_move.py:0
+msgid "No debit account found in the '%(rule_name)s' payslip salary rule. Please add a payable debit account to be able to create an accounting entry for the expenses linked to this payslip."
+msgstr "Aucun compte de débit trouvé dans la règle salariale '%(rule_name)s' du talon de paie. Veuillez ajouter un compte de débit payable pour pouvoir créer une écriture comptable pour les dépenses liées à ce talon de paie."
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid "Only approved and posted expenses with payslip reimbursement can be reported in the next payslip."
+msgstr "Seules les comptes de dépenses approuvés et comptabilisés avec remboursement via le talon de paie peuvent être reportés sur le prochain talon de paie."
+
+#. module: hr_payroll_expense
+#: model:ir.model,name:hr_payroll_expense.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0 model:ir.model.fields,field_description:hr_payroll_expense.field_hr_expense__payslip_id
+msgid "Payslip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid "Please add a Salary Rule belonging to Expense Product \"%(name)s\" to report its expenses in the next payslip"
+msgstr "Veuillez ajouter une règle salariale appartenant au produit de comptes de dépenses « %(name)s » pour déclarer ses dépenses dans le prochain talon de paie"
+
+#. module: hr_payroll_expense
+#: model:ir.model.fields,field_description:hr_payroll_expense.field_hr_expense__refund_in_payslip
+msgid "Reimburse In Next Payslip"
+msgstr "Rembourser dans le prochain talon de paie"
+
+#. module: hr_payroll_expense
+#. odoo-javascript
+#: code:addons/hr_payroll_expense/static/src/views/list.xml:0 model_terms:ir.ui.view,arch_db:hr_payroll_expense.hr_expense_view_form_inherit_payroll
+msgid "Remove from Payslip"
+msgstr "Supprimer du talon de paie"
+
+#. module: hr_payroll_expense
+#: model:ir.module.module,summary:base.module_hr_payroll_expense
+msgid "Submit, validate and reinvoice employee expenses"
+msgstr "Soumettre, valider et refacturer les comptes de dépenses des employés"
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid ""
+"You cannot remove an expense from a payslip that has already been validated.\n"
+"Expenses can only be removed from draft or canceled payslips."
+msgstr ""
+"Vous ne pouvez pas supprimer une dépense d'un talon de paie déjà validé.\n"
+"Les dépenses peuvent uniquement être supprimées sur des talons de paie provisoires ou annulés."
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_expense.py:0
+msgid "You do not have permission to add this expense to a payslip."
+msgstr "Vous n'avez pas la permission d'ajouter cette dépense à un talon de paie."
+
+#. module: hr_payroll_expense
+#. odoo-python
+#: code:addons/hr_payroll_expense/models/hr_payslip.py:0
+msgid "You don't have the access rights to link an expense to a payslip. You need to be a payroll officer to do that."
+msgstr "Vous n'avez pas les droits d'accès pour lier une dépense à un talon de paie. Pour ce faire, vous devez être un gestionnaire payroll."

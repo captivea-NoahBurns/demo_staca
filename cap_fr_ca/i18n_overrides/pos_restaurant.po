@@ -1,0 +1,47 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_restaurant)\n"
+
+#. module: pos_restaurant
+#: model:ir.model.fields,field_description:pos_restaurant.field_pos_category__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_config__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_course__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_order__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_order_line__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_order_receipt__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_preset__display_name model:ir.model.fields,field_description:pos_restaurant.field_pos_session__display_name model:ir.model.fields,field_description:pos_restaurant.field_product_template__display_name model:ir.model.fields,field_description:pos_restaurant.field_res_config_settings__display_name model:ir.model.fields,field_description:pos_restaurant.field_restaurant_floor__display_name model:ir.model.fields,field_description:pos_restaurant.field_restaurant_order_course__display_name model:ir.model.fields,field_description:pos_restaurant.field_restaurant_table__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: pos_restaurant
+#: model:ir.model.fields,field_description:pos_restaurant.field_pos_category__id model:ir.model.fields,field_description:pos_restaurant.field_pos_config__id model:ir.model.fields,field_description:pos_restaurant.field_pos_course__id model:ir.model.fields,field_description:pos_restaurant.field_pos_order__id model:ir.model.fields,field_description:pos_restaurant.field_pos_order_line__id model:ir.model.fields,field_description:pos_restaurant.field_pos_order_receipt__id model:ir.model.fields,field_description:pos_restaurant.field_pos_preset__id model:ir.model.fields,field_description:pos_restaurant.field_pos_session__id model:ir.model.fields,field_description:pos_restaurant.field_product_template__id model:ir.model.fields,field_description:pos_restaurant.field_res_config_settings__id model:ir.model.fields,field_description:pos_restaurant.field_restaurant_floor__id model:ir.model.fields,field_description:pos_restaurant.field_restaurant_order_course__id model:ir.model.fields,field_description:pos_restaurant.field_restaurant_table__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_restaurant
+#: model:ir.model.fields,field_description:pos_restaurant.field_pos_course__write_uid model:ir.model.fields,field_description:pos_restaurant.field_restaurant_floor__write_uid model:ir.model.fields,field_description:pos_restaurant.field_restaurant_order_course__write_uid model:ir.model.fields,field_description:pos_restaurant.field_restaurant_table__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: pos_restaurant
+#: model:ir.model.fields,field_description:pos_restaurant.field_pos_course__write_date model:ir.model.fields,field_description:pos_restaurant.field_restaurant_floor__write_date model:ir.model.fields,field_description:pos_restaurant.field_restaurant_order_course__write_date model:ir.model.fields,field_description:pos_restaurant.field_restaurant_table__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: pos_restaurant
+#. odoo-javascript
+#: code:addons/pos_restaurant/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
+msgid "Point of Sale"
+msgstr "Point de vente"
+
+#. module: pos_restaurant
+#: model:ir.model,name:pos_restaurant.model_pos_order_receipt
+msgid "Point of Sale Order Receipt Generator"
+msgstr "Générateur de reçu de commande du point de vente"
+
+#. module: pos_restaurant
+#. odoo-javascript
+#: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
+msgid "discount"
+msgstr "rabais"

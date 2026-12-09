@@ -1,0 +1,67 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_renting)\n"
+
+#. module: sale_renting
+#. odoo-javascript
+#: code:addons/sale_renting/static/src/js/tours/rental.js:0
+msgid "Click here to create a new quotation."
+msgstr "Cliquez ici pour créer une nouvelle soumission."
+
+#. module: sale_renting
+#. odoo-javascript
+#: code:addons/sale_renting/static/src/js/tours/rental.js:0
+msgid "Click here to start filling the quotation."
+msgstr "Cliquez ici pour commencer à remplir la soumission."
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "Grant discounts on sales order lines."
+msgstr "Accorder des rabais sur les lignes de commande."
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "Make your quote attractive by adding header pages, product descriptions and footer pages to your quote."
+msgstr "Rendez votre soumission attrayant en ajoutant des pages d'en-tête, des descriptions de produits et des pages de pied de page à votre soumission."
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "Manage Promotions, Coupons, Loyalty cards, Gift cards & eWallet."
+msgstr "Gérer les promotions, coupons, cartes de fidélité, cartes-cadeaux & e-wallet."
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "PDF Quote builder"
+msgstr "Générateur de soumission PDF"
+
+#. module: sale_renting
+#: model:ir.model.fields.selection,name:sale_renting.selection__sale_order__rental_status__draft model:ir.model.fields.selection,name:sale_renting.selection__sale_rental_report__state__draft model_terms:ir.ui.view,arch_db:sale_renting.sale_order_line_gantt_schedule
+msgid "Quotation"
+msgstr "Soumission"
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "Quotation Templates"
+msgstr "Modèles de soumission"
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.rental_report_search_view model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form model_terms:ir.ui.view,arch_db:sale_renting.sale_order_line_search_schedule
+msgid "Quotations"
+msgstr "Soumissions"
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.res_config_settings_view_form
+msgid "Set multiple prices per product, automated discounts, etc."
+msgstr "Définissez plusieurs prix par produit, des rabais automatiques, etc."
+
+#. module: sale_renting
+#: model_terms:ir.ui.view,arch_db:sale_renting.rental_order_view_tree
+msgid "Total Tax Included"
+msgstr "Total taxes incluses"

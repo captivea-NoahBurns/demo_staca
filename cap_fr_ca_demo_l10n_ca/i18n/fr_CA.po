@@ -1,0 +1,77 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cap_fr_ca_demo_l10n_ca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 19:17+0000\n"
+"PO-Revision-Date: 2026-11-20 19:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.module.module,description:base.module_cap_fr_ca_demo_l10n_ca
+msgid ""
+"\n"
+"Québec French demo setup, Canadian accounting\n"
+"=============================================\n"
+"\n"
+"Installs itself with the Canadian accounting localization on demo databases. Odoo's accounting\n"
+"demo puts the main company on the generic chart of accounts in US dollars: this module reloads it on\n"
+"the Canadian chart (a company in Québec gets the TPS + TVQ taxes, in Canadian dollars) with Odoo's\n"
+"accounting demo for it, then archives the separate \"CA Company\" of the Canadian demo data.\n"
+"\n"
+"Install Accounting (or Invoicing) right after loading the demo data, before the other apps: once\n"
+"their demo data uses the generic chart (Point of Sale payments…), the main company cannot be\n"
+"reloaded. It then stays on the generic chart and \"CA Company\", moved from the Yukon to Québec, is\n"
+"the company to demo Québec taxes with.\n"
+msgstr ""
+"\n"
+"Configuration de démo en français du Québec, comptabilité canadienne\n"
+"=====================================================================\n"
+"\n"
+"S'installe d'elle-même avec la localisation comptable canadienne sur les bases de démo. La démo\n"
+"comptable d'Odoo met la société principale sur le plan comptable générique en dollars américains :\n"
+"ce module la recharge sur le plan comptable canadien (une société au Québec reçoit les taxes TPS +\n"
+"TVQ, en dollars canadiens) avec la démo comptable d'Odoo correspondante, puis archive la\n"
+"« CA Company » distincte des données de démo canadiennes.\n"
+"\n"
+"Installez la Comptabilité (ou la Facturation) juste après avoir chargé les données de démo, avant\n"
+"les autres applications : dès que leurs données de démo utilisent le plan générique (paiements du\n"
+"Point de vente…), la société principale ne peut plus être rechargée. Elle reste alors sur le plan\n"
+"générique, et la « CA Company », déplacée du Yukon au Québec, est la société pour démontrer les\n"
+"taxes du Québec.\n"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.model,name:cap_fr_ca_demo_l10n_ca.model_res_company
+msgid "Company"
+msgstr "Société"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.module.module,summary:base.module_cap_fr_ca_demo_l10n_ca
+msgid ""
+"Demo databases: the main company on the Canadian chart, with Québec taxes"
+msgstr ""
+"Bases de démo : la société principale sur le plan comptable canadien, avec "
+"les taxes du Québec"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_l10n_ca.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_l10n_ca.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: cap_fr_ca_demo_l10n_ca
+#: model:ir.module.module,shortdesc:base.module_cap_fr_ca_demo_l10n_ca
+msgid "Québec French Demo Setup - Canadian Accounting"
+msgstr "Configuration de démo en français du Québec - Comptabilité canadienne"

@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module delivery_starshipit)\n"
+
+#. module: delivery_starshipit
+#: model:ir.module.module,description:base.module_delivery_starshipit
+msgid ""
+"\n"
+"Send your shippings through Starshipit and track them online\n"
+"============================================================\n"
+"\n"
+"Starshipit is the leading provider of integrated shipping and tracking solutions for growing e-commerce businesses.\n"
+"Seamlessly integrating with a large range of couriers and platforms,\n"
+"you can streamline every step of your fulfilment process,\n"
+"reduce handling time and improve customer experience.\n"
+msgstr ""
+"\n"
+"Expédiez vos colis avec Starshipit et suivez-les en ligne\n"
+"============================================================\n"
+"\n"
+"Starshipit est le principal fournisseur de solutions intégrées d'expédition et de suivi pour les entreprises de commerce électronique en pleine croissance.\n"
+"Grâce à une intégration fluide avec un large éventail de transporteurs et de plateformes,\n"
+"vous pouvez simplifier chaque étape de votre processus de préparation et d'expédition des commandes,\n"
+"réduire le temps de traitement et améliorer l'expérience client.\n"
+
+#. module: delivery_starshipit
+#: model:ir.model,name:delivery_starshipit.model_stock_package_type
+msgid "Stock package type"
+msgstr "Type de colis d'inventaire"

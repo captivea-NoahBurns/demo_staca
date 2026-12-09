@@ -1,0 +1,61 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_landed_costs)\n"
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__account_journal_id
+msgid "Account Journal"
+msgstr "Journal des comptes"
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_account_move__display_name model:ir.model.fields,field_description:stock_landed_costs.field_account_move_line__display_name model:ir.model.fields,field_description:stock_landed_costs.field_product_template__display_name model:ir.model.fields,field_description:stock_landed_costs.field_purchase_order_line__display_name model:ir.model.fields,field_description:stock_landed_costs.field_res_company__display_name model:ir.model.fields,field_description:stock_landed_costs.field_res_config_settings__display_name model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__display_name model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost_lines__display_name model:ir.model.fields,field_description:stock_landed_costs.field_stock_move__display_name model:ir.model.fields,field_description:stock_landed_costs.field_stock_valuation_adjustment_lines__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_account_move__id model:ir.model.fields,field_description:stock_landed_costs.field_account_move_line__id model:ir.model.fields,field_description:stock_landed_costs.field_product_template__id model:ir.model.fields,field_description:stock_landed_costs.field_purchase_order_line__id model:ir.model.fields,field_description:stock_landed_costs.field_res_company__id model:ir.model.fields,field_description:stock_landed_costs.field_res_config_settings__id model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__id model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost_lines__id model:ir.model.fields,field_description:stock_landed_costs.field_stock_move__id model:ir.model.fields,field_description:stock_landed_costs.field_stock_valuation_adjustment_lines__id
+msgid "ID"
+msgstr "ID"
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__write_uid model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost_lines__write_uid model:ir.model.fields,field_description:stock_landed_costs.field_stock_valuation_adjustment_lines__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__write_date model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost_lines__write_date model:ir.model.fields,field_description:stock_landed_costs.field_stock_valuation_adjustment_lines__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: stock_landed_costs
+#. odoo-python
+#: code:addons/stock_landed_costs/models/stock_landed_cost.py:0
+msgid "Please configure Stock Expense Account for product: %s."
+msgstr "Veuillez configurer le compte de dépense d'inventaire du produit : %s."
+
+#. module: stock_landed_costs
+#: model:ir.model.fields,field_description:stock_landed_costs.field_stock_landed_cost__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: stock_landed_costs
+#: model:ir.model,name:stock_landed_costs.model_stock_landed_cost
+msgid "Stock Landed Cost"
+msgstr "Coûts logistiques des inventaires"
+
+#. module: stock_landed_costs
+#: model:ir.model,name:stock_landed_costs.model_stock_landed_cost_lines
+msgid "Stock Landed Cost Line"
+msgstr "Ligne de coût logistique d'inventaire"
+
+#. module: stock_landed_costs
+#: model:ir.model,name:stock_landed_costs.model_stock_move model:ir.model.fields,field_description:stock_landed_costs.field_stock_valuation_adjustment_lines__move_id
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"

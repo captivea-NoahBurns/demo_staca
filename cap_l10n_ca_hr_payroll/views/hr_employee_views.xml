@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_employee_view_form" model="ir.ui.view">
+        <field name="name">hr.employee.form.cap.ca.payroll</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr_payroll.payroll_hr_employee_view_form"/>
+        <field name="arch" type="xml">
+            <field name="identification_id" position="attributes">
+                <attribute name="invisible">company_country_code == 'CA'</attribute>
+            </field>
+            <field name="identification_id" position="after">
+                <field name="cap_sin" widget="password" placeholder="123 456 782"
+                       invisible="company_country_code != 'CA'" groups="hr_payroll.group_hr_payroll_user"/>
+            </field>
+            <group name="payroll_group" position="after">
+                <group name="cap_ca_payroll" invisible="company_country_code != 'CA'" groups="hr_payroll.group_hr_payroll_user">
+                    <div colspan="2" class="alert alert-info mb-2" role="status"
+                         invisible="cap_state_id and cap_sin">
+                        To pay this employee, enter their province of employment and their social
+                        insurance number (Private Information tab). Leave the claim amounts empty
+                        until you receive the TD1 forms: the basic personal amounts apply.
+                    </div>
+                    <group name="cap_ca_tax" string="Income Tax">
+                        <field name="company_cap_payroll_state_ids" invisible="1"/>
+                        <field name="cap_state_code" invisible="1"/>
+                        <field name="cap_state_id" options="{'no_create': True, 'no_open': True}"
+                               placeholder="Province of the work address"/>
+                        <field name="cap_federal_claim" placeholder="Basic personal amount" invisible="cap_no_claim"/>
+                        <field name="cap_provincial_claim" placeholder="Basic personal amount" invisible="cap_no_claim"
+                               string="Provincial Claim (TP-1015.3)"/>
+                        <field name="cap_claim_year" invisible="cap_no_claim" options="{'format': false}"/>
+                        <field name="cap_no_claim"/>
+                        <field name="cap_extra_tax_federal"/>
+                        <field name="cap_extra_tax_provincial"/>
+                    </group>
+                    <group name="cap_ca_contributions" string="Contributions and Leave">
+                        <field name="cap_exempt_pension"/>
+                        <field name="cap_exempt_ei"/>
+                        <field name="cap_exempt_qpip" invisible="cap_state_code != 'QC'"/>
+                        <field name="cap_vacation_rate" placeholder="Legal minimum"/>
+                        <field name="cap_overtime_choice" invisible="wage_type != 'hourly'" widget="radio"/>
+                        <field name="cap_bank_percent" invisible="wage_type != 'hourly' or cap_overtime_choice != 'split'"/>
+                    </group>
+                </group>
+            </group>
+        </field>
+    </record>
+</odoo>

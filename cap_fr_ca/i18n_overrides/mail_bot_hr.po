@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mail_bot_hr)\n"
+
+#. module: mail_bot_hr
+#: model:ir.module.module,summary:base.module_mail_bot_hr
+msgid "Bridge module between hr and mailbot."
+msgstr "Module de liaison entre RH et OdooBot."
+
+#. module: mail_bot_hr
+#: model:ir.module.module,shortdesc:base.module_mail_bot_hr
+msgid "OdooBot - HR"
+msgstr "OdooBot - RH"

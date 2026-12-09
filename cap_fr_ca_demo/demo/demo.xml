@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Demo data file: Odoo runs it when this module is installed on a database with demo data,
+         and when demo data is loaded later on (Settings, "module force-demo"). noupdate: not on
+         module upgrades. -->
+    <data noupdate="1">
+        <function model="res.lang" name="_cap_fr_ca_demo_setup"/>
+    </data>
+</odoo>

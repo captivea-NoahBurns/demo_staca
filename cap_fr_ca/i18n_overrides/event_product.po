@@ -1,0 +1,46 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module event_product)\n"
+
+#. module: event_product
+#: model:ir.model.fields,help:event_product.field_event_event_ticket__description model:ir.model.fields,help:event_product.field_event_type_ticket__description
+msgid "A description of the ticket that you want to communicate to your customers."
+msgstr "Description du billet à communiquer à vos clients."
+
+#. module: event_product
+#: model:ir.model,name:event_product.model_event_type_ticket
+msgid "Event Template Ticket"
+msgstr "Modèle de billet d'événement"
+
+#. module: event_product
+#: model:ir.model,name:event_product.model_event_event_ticket
+msgid "Event Ticket"
+msgstr "Billet d'événement"
+
+#. module: event_product
+#: model:ir.model.fields,field_description:event_product.field_product_product__event_ticket_ids
+msgid "Event Tickets"
+msgstr "Billets d'événement"
+
+#. module: event_product
+#. odoo-python
+#: code:addons/event_product/models/product_product.py:0
+msgid "Products linked to an event ticket must have \"%(tracking)s\" set to \"%(event)s\"."
+msgstr "Les produits associés à un billet d’événement doivent avoir \"%(tracking)s\" défini sur \"%(event)s\"."
+
+#. module: event_product
+#: model:ir.model.fields,field_description:event_product.field_event_event_ticket__price model:ir.model.fields,field_description:event_product.field_event_type_ticket__price
+msgid "Ticket Price"
+msgstr "Prix du billet"
+
+#. module: event_product
+#: model:ir.model.fields,field_description:event_product.field_event_event_ticket__total_price_incl
+msgid "Total Price include"
+msgstr "Prix total taxes incluses"

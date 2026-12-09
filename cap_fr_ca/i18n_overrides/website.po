@@ -1,0 +1,3764 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website)\n"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel
+msgid "\" Their team understood our needs from day one. The result was a reliable solution that made our daily work much easier. \""
+msgstr "\" Leur équipe a compris nos besoins dès le premier jour. Le résultat : une solution fiable qui a grandement facilité notre travail au quotidien. \""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel
+msgid "\" We were impressed by their attention to detail. Every step was clear, efficient, and focused on delivering real value. \""
+msgstr "\" Nous avons été impressionnés par leur souci du détail. Chaque étape était claire, efficace et axée sur la création d'une réelle valeur. \""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.view_edit_llms
+msgid ""
+"# Title \n"
+"\n"
+" > Optional description goes here \n"
+"\n"
+" Optional details go here \n"
+"\n"
+" Write the document in markdown language"
+msgstr ""
+"# Titre \n"
+"\n"
+" > Description facultative ici \n"
+"\n"
+" Détails facultatifs ici \n"
+"\n"
+" Rédigez le document en langage Markdown"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/translation/options/attribute_translation_plugin.js:0
+msgid "'Aria label' adds context for people using screen readers."
+msgstr "« Libellé ARIA » ajoute du contexte pour les personnes qui utilisent un lecteur d'écran."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/a11y_new_tab_link.js:0
+msgid "(Open in new tab)"
+msgstr "(Ouvrir dans un nouvel onglet)"
+
+#. module: website
+#: model:website.page,url:website.contactus_thanks
+msgid "/contactus-thank-you"
+msgstr "/contactus-thank-you"
+
+#. module: website
+#: model:website.page,url:website.privacy_policy_page
+msgid "/privacy"
+msgstr "/privacy"
+
+#. module: website
+#: model:website.page,url:website.bs_debug_page
+msgid "/website/demo/bootstrap"
+msgstr "/website/demo/bootstrap"
+
+#. module: website
+#: model:website.page,url:website.color_combinations_debug_page
+msgid "/website/demo/color-combinations"
+msgstr "/website/demo/color-combinations"
+
+#. module: website
+#: model:website.page,url:website.snippets_debug_page
+msgid "/website/demo/snippets"
+msgstr "/website/demo/snippets"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_faq_horizontal
+msgid "<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"oi\" data-icon=\"keyboard_arrow_right\" role=\"img\"/></a>"
+msgstr "<a class=\"o_translate_inline\" href=\"#\">En savoir plus <i class=\"oi\" data-icon=\"keyboard_arrow_right\" role=\"img\"/></a>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_references
+msgid "<a class=\"o_translate_inline\" href=\"#\">See our case studies <i class=\"oi ms-2\" data-icon=\"east\"/></a>"
+msgstr "<a class=\"o_translate_inline\" href=\"#\">Voir nos études de cas <i class=\"oi ms-2\" data-icon=\"east\"/></a>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_image_text_full
+msgid "<a href=\"#\" class=\"btn btn-primary o_translate_inline\">Get started</a>"
+msgstr "<a href=\"#\" class=\"btn btn-primary o_translate_inline\">Commencer</a>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_table_of_content
+msgid ""
+"<a href=\"#table_of_content_heading_1_1\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_0 active\">Intuitive system</a>\n"
+"                        <a href=\"#table_of_content_heading_1_2\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">What you see is what you get</a>\n"
+"                        <a href=\"#table_of_content_heading_1_3\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Customization tool</a>\n"
+"                        <a href=\"#table_of_content_heading_1_4\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_0\">Design features</a>\n"
+"                        <a href=\"#table_of_content_heading_1_5\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Building blocks system</a>\n"
+"                        <a href=\"#table_of_content_heading_1_6\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Bootstrap-Based Templates</a>"
+msgstr ""
+"<a href=\"#table_of_content_heading_1_1\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_0 active\">Système intuitif</a>\n"
+"                        <a href=\"#table_of_content_heading_1_2\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Ce que vous voyez est ce que vous obtenez</a>\n"
+"                        <a href=\"#table_of_content_heading_1_3\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Outil de personnalisation</a>\n"
+"                        <a href=\"#table_of_content_heading_1_4\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_0\">Fonctionnalités de design</a>\n"
+"                        <a href=\"#table_of_content_heading_1_5\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Système de blocs de construction</a>\n"
+"                        <a href=\"#table_of_content_heading_1_6\" class=\"o_translate_inline table_of_content_link list-group-item list-group-item-action py-2 border-0 rounded-0 table_of_content_link_depth_1\">Modèles basés sur Bootstrap</a>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_cover
+msgid "<br/>Sell online easily with a user-friendly platform that streamlines all the steps, including setup, inventory management, and payment processing.<br/>"
+msgstr "<br/>Vendez facilement en ligne grâce à une plateforme intuitive qui simplifie toutes les étapes, y compris l'installation, la gestion des inventaires et le traitement des paiements.<br/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_faq_horizontal
+msgid "<br/>The first step in the onboarding process is <b>account creation</b>. This involves signing up on our platform using your email address or social media accounts. Once you’ve created an account, you will receive a confirmation email with a link to activate your account. Upon activation, you’ll be prompted to complete your profile, which includes setting up your preferences, adding any necessary payment information, and selecting the initial features or modules you wish to use."
+msgstr "<br/>La première étape du processus d'intégration est la <b>création d'un compte</b>. Pour ce faire, il suffit de s'inscrire sur notre plateforme à l'aide de votre adresse courriel ou d'un de vos comptes de réseaux sociaux. Une fois votre compte créé, vous recevrez un courriel de confirmation contenant un lien pour activer votre compte. Lors de l'activation, vous serez invité à compléter votre profil, ce qui inclut la configuration de vos préférences, l'ajout de toute information de paiement nécessaire et la sélection des fonctionnalités ou modules initiaux que vous souhaitez utiliser."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_image_full
+msgid "<font class=\"text-o-color-2\">DISCOVER</font>"
+msgstr "<font class=\"text-o-color-2\">DÉCOUVRIR</font>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_image_text_full
+msgid "<font class=\"text-o-color-2\">WHY CHOOSE US</font>"
+msgstr "<font class=\"text-o-color-2\">POURQUOI NOUS CHOISIR</font>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<i class=\"oi oi-1x oi-fw i-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+msgstr ""
+"<i class=\"oi oi-1x oi-fw i-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"info\"/>\n"
+"                                Supported formats for social share images are PNG, JPG, WEBP, or GIF."
+msgstr ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"info\"/>\n"
+"                                Les formats pris en charge pour les images de partage sur les réseaux sociaux sont PNG, JPG, WEBP ou GIF."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_cta_badge model_terms:ir.ui.view,arch_db:website.s_discovery model_terms:ir.ui.view,arch_db:website.s_empowerment
+msgid "<i class=\"oi oi-fw o_not-animable\" data-icon=\"info\" role=\"img\"/> What's new ?"
+msgstr "<i class=\"oi oi-fw o_not-animable\" data-icon=\"info\" role=\"img\"/> Quoi de neuf ?"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"img\"/>\n"
+"                      yourcompany@example.com\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"phone\" role=\"img\"/>\n"
+"                       +32(0)499 123 456\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"location_on\" role=\"img\"/>\n"
+"                      Brussels, Belgium"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"img\"/>\n"
+"                      yourcompany@example.com\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"phone\" role=\"img\"/>\n"
+"                       +32(0)499 123 456\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"location_on\" role=\"img\"/>\n"
+"                      Bruxelles, Belgique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                        Phone"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                        Téléphone"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"business\" role=\"presentation\"/>\n"
+"                        Office"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"business\" role=\"presentation\"/>\n"
+"                        Bureau"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"img\"/>\n"
+"                          yourcompany@example.com\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"phone\" role=\"img\"/>\n"
+"                          +32(0)499 123 456\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"location_on\" role=\"img\"/>\n"
+"                          Brussels, Belgium"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"img\"/>\n"
+"                          yourcompany@example.com\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"phone\" role=\"img\"/>\n"
+"                          +32(0)499 123 456\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"location_on\" role=\"img\"/>\n"
+"                          Bruxelles, Belgique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                        Email"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                        Courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No customization"
+msgstr "<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  Aucune personnalisation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
+msgstr "<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  Aucune assistance"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  24/7 toll-free support"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Assistance sans frais 24/7"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access all modules"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Accès à tous les modules"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account management"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Gestion de compte"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  All modules &amp; features"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Tous les modules et fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete CRM for any team"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  CRM complet pour toute équipe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email support"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Assistance par courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited customization"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Personnalisation limitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales &amp; marketing for 2"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Ventes et marketing pour 2"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited CRM support"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Assistance CRM illimitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited customization"
+msgstr "<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Personnalisation illimitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"handshake\"/>\n"
+"                            <b>Services</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"handshake\"/>\n"
+"                            <b>Services</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"headphones\"/>\n"
+"                            <b>Help center</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"headphones\"/>\n"
+"                            <b>Centre d'assistance</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"map\"/>\n"
+"                            <b>Guides</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"map\"/>\n"
+"                            <b>Guides</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"newspaper\"/>\n"
+"                            <b>Our blog</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"newspaper\"/>\n"
+"                            <b>Notre blogue</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"sell\"/>\n"
+"                            <b>Products</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"sell\"/>\n"
+"                            <b>Produits</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"star\"/>\n"
+"                            <b>Customers</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"star\"/>\n"
+"                            <b>Clients</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"visibility\"/>\n"
+"                            <b>About us</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"visibility\"/>\n"
+"                            <b>À propos</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-icon=\"calendar_today\"/>\n"
+"                            <b>Events</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-icon=\"calendar_today\"/>\n"
+"                            <b>Événements</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-icon=\"group\"/>\n"
+"                            <b>Partners</b>"
+msgstr ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-icon=\"group\"/>\n"
+"                            <b>Partenaires</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"deployed_code\"/> Free returns"
+msgstr "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"deployed_code\"/> Retours gratuits"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"local_shipping\"/> Express delivery"
+msgstr "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"local_shipping\"/> Livraison express"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"shopping_basket\"/> Pickup in store"
+msgstr "<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"shopping_basket\"/> Cueillette en magasin"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid "<i class=\"s_mega_menu_thumbnails_icon oi oi-filled me-2\" data-icon=\"forum\"/> Contact us"
+msgstr "<i class=\"s_mega_menu_thumbnails_icon oi oi-filled me-2\" data-icon=\"forum\"/> Nous joindre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.bs_debug_view
+msgid "<small id=\"emailHelp\" class=\"form-text text-muted\">We'll never share your email with anyone else.</small>"
+msgstr "<small id=\"emailHelp\" class=\"form-text text-muted\">Nous ne partagerons jamais votre courriel.</small>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid ""
+"<span class=\"badge o_website_theme_colors_preview_label align-self-start mb-2\" style=\"--badge-border-color: #cccccc; --badge-bg: white; --badge-color: black;\">\n"
+"                            UI elements\n"
+"                        </span>"
+msgstr ""
+"<span class=\"badge o_website_theme_colors_preview_label align-self-start mb-2\" style=\"--badge-border-color: #cccccc; --badge-bg: white; --badge-color: black;\">\n"
+"                            Éléments d'interface\n"
+"                        </span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid ""
+"<span class=\"badge text-bg-success\">Success</span>\n"
+"                                    <span class=\"badge text-bg-info\">Info</span>\n"
+"                                    <span class=\"badge text-bg-warning\">Warning</span>\n"
+"                                    <span class=\"badge text-bg-danger\">Error</span>"
+msgstr ""
+"<span class=\"badge text-bg-success\">Succès</span>\n"
+"                                    <span class=\"badge text-bg-info\">Info</span>\n"
+"                                    <span class=\"badge text-bg-warning\">Avertissement</span>\n"
+"                                    <span class=\"badge text-bg-danger\">Erreur</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_list
+msgid "<span class=\"base-fs\">Motion &amp; Animation</span>"
+msgstr "<span class=\"base-fs\">Mouvement et animation</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Next slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Diapositive suivante</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Previous slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Diapositive précédente</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_numbers_list
+msgid ""
+"<span class=\"h2-fs\">4x</span><br/>\n"
+"                        Inventory turnover"
+msgstr ""
+"<span class=\"h2-fs\">4x</span><br/>\n"
+"                        la rotation des inventaires"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_animated_number
+msgid "<span class=\"h2-fs\">Clients</span>"
+msgstr "<span class=\"h2-fs\">Clients</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_carousel_preview_data
+msgid ""
+"<span class=\"o_carousel_arrow oi p-3\" data-icon=\"chevron_backward\"/>\n"
+"                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"o_carousel_arrow oi p-3\" data-icon=\"chevron_backward\"/>\n"
+"                    <span class=\"visually-hidden\">Précédent</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_carousel_preview_data
+msgid ""
+"<span class=\"o_carousel_arrow oi p-3\" data-icon=\"chevron_forward\"/>\n"
+"                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"o_carousel_arrow oi p-3\" data-icon=\"chevron_forward\"/>\n"
+"                    <span class=\"visually-hidden\">Suivant</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
+msgid ""
+"<span class=\"o_carousel_pause_icon oi oi-filled\" data-icon=\"pause\" aria-hidden=\"true\"/>\n"
+"                        <span class=\"visually-hidden\">Pause slides</span>"
+msgstr ""
+"<span class=\"o_carousel_pause_icon oi oi-filled\" data-icon=\"pause\" aria-hidden=\"true\"/>\n"
+"                        <span class=\"visually-hidden\">Mettre les diapositives en pause</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid ""
+"<span class=\"o_carousel_pause_icon oi oi-filled\" data-icon=\"pause\" aria-hidden=\"true\"/>\n"
+"                <span class=\"visually-hidden\">Pause slides</span>"
+msgstr ""
+"<span class=\"o_carousel_pause_icon oi oi-filled\" data-icon=\"pause\" aria-hidden=\"true\"/>\n"
+"                <span class=\"visually-hidden\">Mettre les diapositives en pause</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_bordered_text_template model_terms:ir.ui.view,arch_db:website.s_countdown_text_template
+msgid "<span class=\"o_count_item_nbs d-inline-flex fw-bold\">00</span>"
+msgstr "<span class=\"o_count_item_nbs d-inline-flex fw-bold\">00</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_big_numbers_template
+msgid "<span class=\"o_count_item_nbs fs-3 fw-bold\">00</span>"
+msgstr "<span class=\"o_count_item_nbs fs-3 fw-bold\">00</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_wrapped_numbers_template
+msgid "<span class=\"o_count_item_nbs o_colored_item d-flex justify-content-center align-items-center rounded p-2\">00</span>"
+msgstr "<span class=\"o_count_item_nbs o_colored_item d-flex justify-content-center align-items-center rounded p-2\">00</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_dominoes_template
+msgid ""
+"<span class=\"o_count_item_nbs o_count_item_nbs_split d-inline-flex\">\n"
+"                            <span class=\"o_count_item_nb o_colored_item position-relative rounded py-1 px-2 fs-4 fw-bold\">0</span>\n"
+"                            <span class=\"o_count_item_nb o_colored_item position-relative rounded py-1 px-2 fs-4 fw-bold\">0</span>\n"
+"                        </span>"
+msgstr ""
+"<span class=\"o_count_item_nbs o_count_item_nbs_split d-inline-flex\">\n"
+"                            <span class=\"o_count_item_nb o_colored_item position-relative rounded py-1 px-2 fs-4 fw-bold\">0</span>\n"
+"                            <span class=\"o_count_item_nb o_colored_item position-relative rounded py-1 px-2 fs-4 fw-bold\">0</span>\n"
+"                        </span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  24/7 Support"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Assistance 24/7"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Access all modules"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Accès à tous les modules"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  All modules &amp; features"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Tous les modules et fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Complete CRM for any team"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  CRM complet pour toute équipe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Email support"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Assistance par courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Limited Customization"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Personnalisation limitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  PaaS Access"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Accès PaaS"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited CRM support"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Assistance CRM illimitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited customization"
+msgstr "<span class=\"oi\" data-icon=\"check_circle\"/>  Personnalisation illimitée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_animated_number
+msgid "<span class=\"s_animated_number_value oe_unremovable o_not_editable\" contenteditable=\"false\">0</span>"
+msgstr "<span class=\"s_animated_number_value oe_unremovable o_not_editable\" contenteditable=\"false\">0</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_badge
+msgid ""
+"<span class=\"s_badge badge text-bg-secondary o_animable\" data-name=\"Badge\" data-vxml=\"001\">\n"
+"        <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"folder\"/>Category\n"
+"    </span>"
+msgstr ""
+"<span class=\"s_badge badge text-bg-secondary o_animable\" data-name=\"Badge\" data-vxml=\"001\">\n"
+"        <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"folder\"/>Catégorie\n"
+"    </span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">Courriel à</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                        <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Courriel</span>\n"
+"                                                        <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Votre courriel</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_bordered_text_template model_terms:ir.ui.view,arch_db:website.s_countdown_text_template
+msgid ""
+"<span>\n"
+"                <i class=\"oi\" data-icon=\"schedule\"/> Sale ends in\n"
+"            </span>"
+msgstr ""
+"<span>\n"
+"                <i class=\"oi\" data-icon=\"schedule\"/> Fin de la vente dans\n"
+"            </span>"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0
+msgid "A Contact Number is essential, as WhatsApp chat redirection depends on a valid number."
+msgstr "Un numéro de contact est essentiel, car la redirection vers le clavardage WhatsApp dépend d’un numéro valide."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "AI recommended"
+msgstr "Recommandé par l'IA"
+
+#. module: website
+#: model:ir.model,name:website.model_res_groups
+msgid "Access Groups"
+msgstr "Groupes d'accès"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Accounts created on this website are usable across all other websites"
+msgstr "Les comptes créés sur ce site web sont utilisables sur tous les autres sites web"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/new_content_systray_item.js:0
+msgid "Add a live chat widget"
+msgstr "Ajouter un widget clavardage en direct"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option_plugin.js:0
+msgid "Add a new field after this one"
+msgstr "Ajouter un nouveau champ après celui-ci"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/chart_option.xml:0
+msgid "Add context for people using screen readers."
+msgstr "Ajoutez du contexte pour les personnes qui utilisent un lecteur d'écran."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Add multiple emails separated by commas"
+msgstr "Ajoutez plusieurs adresses courriel séparées par des virgules"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/carousel_option.xml:0
+msgid "Allow your visitors to pause the carousel"
+msgstr "Permettre à vos visiteurs de mettre le carrousel en pause"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Amber"
+msgstr "Ambre"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Amethyst"
+msgstr "Améthyste"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Angular shape, with sharp corners"
+msgstr "Forme angulaire, avec des coins pointus"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Animated Number"
+msgstr "Nombre animé"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/translation/options/attribute_translation_plugin.js:0
+msgid "Aria label"
+msgstr "Libellé ARIA"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/countdown.edit.xml:0
+msgid "As promised, we will offer 4 free tickets to our next summit."
+msgstr "Comme promis, nous offrirons 4 billets gratuits pour notre prochain sommet."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "At least one of these words should match"
+msgstr "Au moins un de ces mots doit correspondre"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Aurora"
+msgstr "Aurore"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Banner Glow"
+msgstr "Bannière lumineuse"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_key_benefits
+msgid "Benefit from tax-free shopping, simplifying your purchase and enhancing your savings without any extra costs."
+msgstr "Bénéficiez d'achats sans taxe, simplifiez vos achats et augmentez votre épargne sans frais supplémentaires."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_big_icons_subtitles model_terms:ir.ui.view,arch_db:website.s_mega_menu_cards model_terms:ir.ui.view,arch_db:website.s_mega_menu_images_subtitles model_terms:ir.ui.view,arch_db:website.template_footer_links
+msgid "Blog"
+msgstr "Blogue"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/new_content_systray_item.js:0
+msgid "Blog Post"
+msgstr "Article de blogue"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Blogs"
+msgstr "Blogues"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Bloom"
+msgstr "Floraison"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Blush"
+msgstr "Rose poudré"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/countdown_option.xml:0
+msgid "Bordered Text"
+msgstr "Texte encadré"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Bronze"
+msgstr "Bronze"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Burgundy"
+msgstr "Bourgogne"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/font/add_font_dialog.xml:0
+msgid "By default, fonts are copied on your website. You can use Google's servers for fonts, but keep in mind it may impact GDPR compliance."
+msgstr "Par défaut, les polices sont copiées sur votre site web. Vous pouvez utiliser les serveurs de Google pour les polices, mais gardez à l'esprit que cela peut influer sur la conformité au RGPD."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, btn, actions, engagement, links, offers, appeal"
+msgstr "CTA, boutons, btn, actions, engagement, liens, offres, attrait"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, btn, actions, engagement, links, offers, appeal, call to action, prompt, interact, trigger"
+msgstr "CTA, boutons, btn, actions, engagement, liens, offres, attrait, appel à l'action, invite, interagir, déclencheur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, btn, actions, engagement, links, offers, appeal, call to action, prompt, interact, trigger, items, checklists, entries, sequences, bullets, points, lists, group, benefits, features, advantages"
+msgstr "CTA, boutons, btn, actions, engagement, liens, offres, attrait, appel à l'action, invite, interagir, déclencheur, éléments, listes de contrôle, entrées, séquences, puces, points, listes, groupe, avantages, fonctionnalités, atouts"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, btn, actions, engagement, links, offers, appeal, call to action, prompt, interact, trigger, mockup"
+msgstr "CTA, boutons, btn, actions, engagement, liens, offres, attrait, appel à l'action, invite, interagir, déclencheur, maquette"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, btn, actions, engagement, links, offers, appeal, call to action, prompt, interact, trigger, mockups"
+msgstr "CTA, boutons, btn, actions, engagement, liens, offres, attrait, appel à l'action, invite, interagir, déclencheur, maquettes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "CTA, buttons, call to action, offers, centered, minimal, conversions, signup, subscribe, join, cards"
+msgstr "CTA, boutons, appel à l'action, offres, centré, minimaliste, conversions, inscription, s'abonner, rejoindre, cartes"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Candy"
+msgstr "Bonbon"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "Card actions"
+msgstr "Actions de la carte"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "Card layout"
+msgstr "Disposition de la carte"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/customize_website_plugin.js:0
+msgid "Changing the theme requires leaving the editor. This will save all your changes. Are you sure you want to proceed? Be aware that changing the theme will reset some layout, color, and style customizations."
+msgstr "Changer de thème nécessite de quitter l'éditeur. Toutes vos modifications seront enregistrées. Voulez-vous vraiment continuer ? Sachez que le changement de thème réinitialisera certaines personnalisations de mise en page, de couleur et de style."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Chart - Text"
+msgstr "Graphique - Texte"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Citron"
+msgstr "Citron"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Clay"
+msgstr "Argile"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_whatsapp/whatsapp_chatbox.xml:0
+msgid "Close chat"
+msgstr "Fermer le clavardage"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Coast"
+msgstr "Côte"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Cobalt"
+msgstr "Cobalt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid "Color preset #"
+msgstr "Préréglage de couleurs #"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_colors_preview_dialog.xml:0
+msgid "Colors Preview"
+msgstr "Aperçu des couleurs"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_colors_option.xml:0
+msgid "Colors preview"
+msgstr "Aperçu des couleurs"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "Combine images and text to highlight key details, using color options to match the card to your design."
+msgstr "Combinez images et texte pour mettre en valeur les détails clés, et utilisez les options de couleur pour adapter la carte à votre design."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_media_list
+msgid "Continue reading <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr "Continuer la lecture <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_font_weight_option.xml:0
+msgid "Controls the text's font weight. \"Auto\" inherits the parent value"
+msgstr "Contrôle l'épaisseur de la police du texte. \"Auto\" hérite de la valeur parente"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Coral"
+msgstr "Corail"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Crimson"
+msgstr "Cramoisi"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Cyan"
+msgstr "Cyan"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Default style, with a mix of rounded and sharp corners"
+msgstr "Style par défaut, avec un mélange de coins arrondis et pointus"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website.py:0
+msgid "Default website changed to %(default_website_name)s."
+msgstr "Le site web par défaut est maintenant %(default_website_name)s."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_table_of_content
+msgid "Design Odoo templates easily with clean HTML and Bootstrap CSS. These templates offer a responsive, mobile-first design, making them simple to customize and perfect for any web project, from corporate sites to personal blogs."
+msgstr "Concevez facilement des modèles Odoo avec du HTML propre et du CSS Bootstrap. Ces modèles offrent un design réactif et adapté aux téléphones portables, ce qui les rend faciles à personnaliser et parfaits pour n'importe quel projet web, qu'il s'agisse d'un site professionnel ou d'un blogue personnel."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Design systems"
+msgstr "Systèmes de design"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_image_text_full
+msgid "Designed to make a difference"
+msgstr "Conçu pour faire la différence"
+
+#. module: website
+#: model:ir.model,name:website.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Digital Marketing"
+msgstr "Marketing numérique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_card_offset model_terms:ir.ui.view,arch_db:website.s_intro_spotlight
+msgid "Discover Now"
+msgstr "Découvrir maintenant"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "Discover all our features and benefits that set us apart from the competition and can boost your business."
+msgstr "Découvrez toutes nos fonctionnalités et tous nos avantages qui nous distinguent de la concurrence et peuvent propulser votre entreprise."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_media_list
+msgid "Discover more <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr "En découvrir plus <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_chart_text model_terms:ir.ui.view,arch_db:website.s_image_text
+msgid "Discover new opportunities"
+msgstr "Découvrez de nouvelles possibilités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_grid
+msgid ""
+"Discover responsibly sourced furniture made with durable materials, designed to bring lasting comfort, natural beauty, and warmth to your home.\n"
+"                        <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>"
+msgstr ""
+"Découvrez des meubles d'origine responsable, fabriqués avec des matériaux durables et conçus pour apporter confort durable, beauté naturelle et chaleur à votre foyer.\n"
+"                        <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_banner_glow
+msgid "Discover what makes our story unique and see how it all comes together."
+msgstr "Découvrez ce qui rend notre histoire unique et voyez comment tout s'assemble."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Documents"
+msgstr "Documents"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Donation Inline"
+msgstr "Don intégré"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/popup_option_plugin.js:0
+msgid "Drag blocks here"
+msgstr "Glissez des blocs ici"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_dropzone
+msgid "Drag blocks into this mega menu"
+msgstr "Glissez des blocs dans ce méga-menu"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/mega_menu_option.xml:0
+msgid "Dropzone"
+msgstr "Zone de dépôt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Duo Images"
+msgstr "Images duo"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_list
+msgid "ECHO"
+msgstr "ECHO"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_timeline
+msgid "Each milestone marks progress and shows how the journey has evolved over time."
+msgstr "Chaque jalon marque un progrès et montre comment le parcours a évolué au fil du temps."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/chart_option.xml:0
+msgid "Edit Chart Data"
+msgstr "Modifier les données du graphique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_color_blocks_2
+msgid "Edit headings and paragraphs <b>directly on the page</b>, then add buttons and links to guide visitors. Fine-tune spacing and alignment, and preview each change on phones, tablets, and desktops before publishing."
+msgstr "Modifiez les titres et les paragraphes <b>directement sur la page</b>, puis ajoutez des boutons et des liens pour guider les visiteurs. Peaufinez l'espacement et l'alignement, et prévisualisez chaque modification sur téléphones, tablettes et ordinateurs avant de publier."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Edit llms.txt"
+msgstr "Modifier llms.txt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Efficiency"
+msgstr "Efficacité"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_features_cards
+msgid "Efficient Solutions"
+msgstr "Solutions efficaces"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Electric"
+msgstr "Électrique"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0 code:addons/website/static/src/builder/plugins/form/form_option.xml:0 model:ir.model.fields,field_description:website.field_website_visitor__email model_terms:ir.ui.view,arch_db:website.s_share model_terms:ir.ui.view,arch_db:website.website_visitor_view_kanban model_terms:ir.ui.view,arch_db:website.website_visitor_view_tree
+msgid "Email"
+msgstr "Courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.bs_debug_view
+msgid "Email address"
+msgstr "Adresse courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Email automation"
+msgstr "Automatisation des courriels"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Ember"
+msgstr "Braise"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Emerald"
+msgstr "Émeraude"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/animated_number_option.xml:0
+msgid "End Value"
+msgstr "Valeur finale"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "End date"
+msgstr "Date de fin"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/bg_blur_option.xml:0
+msgid "Enhance contrast and brightness"
+msgstr "Améliorer le contraste et la luminosité"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_chart model_terms:ir.ui.view,arch_db:website.s_text_image model_terms:ir.ui.view,arch_db:website.s_text_image_full
+msgid "Enhance your experience"
+msgstr "Améliorez votre expérience"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "Enter"
+msgstr "Entrée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_whatsapp
+msgid "Enter Your Message..."
+msgstr "Saisissez votre message..."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.bs_debug_view
+msgid "Enter email"
+msgstr "Saisissez votre courriel"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "Enter email domains (e.g., gmail.com)"
+msgstr "Saisir des domaines de courriel (p. ex. gmail.com)"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "Enter words"
+msgstr "Saisir des mots"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "Enter words for local part of the email"
+msgstr "Saisir des mots pour la partie locale de l'adresse courriel"
+
+#. module: website
+#: model:ir.module.module,summary:base.module_website
+msgid "Enterprise website builder"
+msgstr "Créateur de sites web d'entreprise"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/controllers/main.py:0
+msgid "Error Page %s"
+msgstr "Page d'erreur %s"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/http_error_demo_card.edit.xml:0
+msgid "Error message:"
+msgstr "Message d'erreur :"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_intro_spotlight
+msgid "Every great story deserves its moment in the spotlight. Explore the standout pieces we handpicked and put front and center, each one chosen to capture attention and spark a little curiosity."
+msgstr "Chaque belle histoire mérite son heure de gloire. Explorez les pièces remarquables que nous avons choisies avec soin et mises à l'avant-plan, chacune sélectionnée pour capter l'attention et éveiller un brin de curiosité."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_awards_list
+msgid "Excellence in Design Award"
+msgstr "Prix d'excellence en design"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_intro_spotlight
+msgid "Experience the real innovation"
+msgstr "Découvrez la véritable innovation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_color_blocks_2
+msgid "Explore More"
+msgstr "Explorer davantage"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_cta_badge model_terms:ir.ui.view,arch_db:website.s_discovery model_terms:ir.ui.view,arch_db:website.s_empowerment
+msgid "Explore <i class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+msgstr "Explorer <i class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/ir_ui_view.py:0
+msgid "External ID can not be loaded: %(error)s (website: %(website_id)s)"
+msgstr "L'ID externe ne peut pas être chargé : %(error)s (site web : %(website_id)s)"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_tab_plugin.js:0
+msgid "Extra Bold"
+msgstr "Extra-gras"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_tab_plugin.js:0
+msgid "Extra Light"
+msgstr "Extra-fin"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "FAQ Centered"
+msgstr "FAQ centrée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_list
+msgid "FORM™"
+msgstr "FORM™"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Features Cards"
+msgstr "Cartes de fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Features Image"
+msgstr "Image de fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_features_image
+msgid "First key feature"
+msgstr "Première fonctionnalité clé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_portfolio_s_timeline_images
+msgid "First project"
+msgstr "Premier projet"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/cover_properties_option.xml:0
+msgid "Fit Content"
+msgstr "Contenu ajusté"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_font_weight_option.xml:0
+msgid "Font Weight"
+msgstr "Épaisseur de police"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Forest"
+msgstr "Forêt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Form Bold"
+msgstr "Formulaire audacieux"
+
+#. module: website
+#: model:ir.model.fields,help:website.field_ir_model__website_form_label
+msgid "Form action label. Ex: crm.lead could be 'Send an e-mail' and project.issue could be 'Create an Issue'."
+msgstr "Libellé des actions du formulaire. Ex : crm.lead pourrait être \"Envoyer un courriel\" et project.issue pourrait être \"Créer un problème\"."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_announcement_scroll
+msgid "Free Shipping • Secure payment • Easy Return •"
+msgstr "Livraison gratuite • Paiement sécurisé • Retour facile •"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_faq_collapse_centered
+msgid "Frequently<br/>asked questions"
+msgstr "Foire aux<br/>questions"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.contactus
+msgid "From downtown San Francisco, follow US-101 South and exit at Bayshore Boulevard. Turn left onto Executive Park Blvd, then continue straight until you reach 250 Executive Park Blvd. Parking is available on-site near Suite 3400."
+msgstr "Depuis le centre-ville de San Francisco, suivez l’US-101 vers le sud et prenez la sortie Bayshore Boulevard. Tournez à gauche sur Executive Park Blvd, puis continuez tout droit jusqu’au 250 Executive Park Blvd. Un stationnement est disponible sur place, à proximité de la Suite 3400."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/portal_option.xml:0
+msgid "Gap"
+msgstr "Espacement"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Generate more"
+msgstr "En générer plus"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_option.xml:0
+msgid "Get a"
+msgstr "Obtenez un"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hours_and_place
+msgid "Get directions"
+msgstr "Obtenir l'itinéraire"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hero_maintenance
+msgid "Get updates"
+msgstr "Recevoir les mises à jour"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_launch_countdown
+msgid "Get updates<br/><br/>"
+msgstr "Recevoir les mises à jour<br/><br/>"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/website_auth_form.js:0
+msgid "Go back to the homepage"
+msgstr "Retourner à la page d'accueil"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Google Address Validation"
+msgstr "Validation d'adresse Google"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/services/google_maps_service.js:0
+msgid "Google Maps configuration has changed. Please reload the page for changes to take effect."
+msgstr "La configuration de Google Maps a changé. Veuillez recharger la page pour que les modifications prennent effet."
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_res_config_settings__has_google_analytics
+msgid "Google Tag Manager/Google Analytics"
+msgstr "Google Tag Manager/Google Analytics"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Graphite"
+msgstr "Graphite"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_block
+msgid "Great stories are for everyone even when only written for just one person. If you try to write with a wide, general audience in mind, your story will sound fake and lack emotion. No one will be interested. Write for one person. If it's genuine for the one, it's genuine for the rest."
+msgstr "Les belles histoires s'adressent à tout le monde, même lorsqu'elles sont écrites pour une seule personne. Si vous essayez d'écrire en pensant à un public large et général, votre histoire sonnera faux et manquera d'émotion. Personne ne s'y intéressera. Écrivez pour une seule personne. Si c'est authentique pour elle, ce le sera pour tous les autres."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Grove"
+msgstr "Bosquet"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Grow qualified leads with content, SEO, and paid acquisition."
+msgstr "Augmentez vos pistes qualifiées grâce au contenu, au SEO et à l'acquisition payante."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_avatars model_terms:ir.ui.view,arch_db:website.s_numbers_lite
+msgid "Happy customers"
+msgstr "Clients satisfaits"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_res_config_settings__has_cookie_policy
+msgid "Has Cookie Policy"
+msgstr "A une politique relative aux cookies"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website__header_search_type
+msgid "Header Search Scope"
+msgstr "Portée de la recherche dans l'en-tête"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website__header_search_order_by
+msgid "Header Search Sort"
+msgstr "Tri de la recherche dans l'en-tête"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website__header_search_limit
+msgid "Header Search Suggestions"
+msgstr "Suggestions de recherche de l'en-tête"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Helpful guidance, quick answers, and proactive monitoring ensure issues are resolved fast, with minimal disruption for your team."
+msgstr "Des conseils utiles, des réponses rapides et une surveillance proactive permettent de résoudre les problèmes rapidement, avec un minimum de perturbations pour votre équipe."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Hero About"
+msgstr "Hero À propos"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Hero Maintenance"
+msgstr "Hero Maintenance"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Hero Minimalist"
+msgstr "Hero Minimaliste"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0 model_terms:ir.ui.view,arch_db:website.s_whatsapp
+msgid "Hi there 👋 how can I help you?"
+msgstr "Bonjour 👋 comment puis-je vous aider ?"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/http_error_option.xml:0
+msgid "Hide Error Message"
+msgstr "Masquer le message d'erreur"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Hide Label"
+msgstr "Masquer l'étiquette"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/http_error_option.xml:0
+msgid "Hides an error message."
+msgstr "Masque un message d'erreur."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_key_images
+msgid "Highlight the quality behind every customer project"
+msgstr "Mettez en valeur la qualité derrière chaque projet client"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_image_text_full
+msgid "Highlight what sets you apart. Focus on the value you bring and the problems you solve, and keep the message clear and concise."
+msgstr "Mettez en avant ce qui vous distingue. Concentrez-vous sur la valeur que vous apportez et les problèmes que vous résolvez, et gardez un message clair et concis."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "Highlights Attributes"
+msgstr "Attributs mis en valeur"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_shadow_option.xml:0
+msgid "Horizontal and Vertical offset"
+msgstr "Décalage horizontal et vertical"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Hours and Place"
+msgstr "Heures et lieu"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "How does GTM work?"
+msgstr "Comment fonctionne GTM ?"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form.edit.xml:0
+msgid "I agree to the"
+msgstr "J'accepte les"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_configurator_feature__icon_class
+msgid "Icon Class"
+msgstr "Classe d'icône"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Identifier"
+msgstr "Identifiant"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/dynamic_svg_option.xml:0
+msgid "Illustration Colors"
+msgstr "Couleurs de l'illustration"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Image - Text Full Width"
+msgstr "Image - Texte pleine largeur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Image Features"
+msgstr "Image Fonctionnalités"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/translation_components/translatorInfoDialog.xml:0
+msgid ""
+"In this mode, you can only translate texts or replace some elements (images, documents) with a translated equivalent. To change the structure of the page, you must edit the master page.\n"
+"            Each modification on the master page is automatically applied to all translated versions."
+msgstr ""
+"Dans ce mode, vous pouvez uniquement traduire des textes ou remplacer certains éléments (images, documents) par un équivalent traduit. Pour modifier la structure de la page, vous devez modifier la page principale.\n"
+"            Chaque modification de la page principale est automatiquement appliquée à toutes les versions traduites."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Industry-Specific Award"
+msgstr "Prix spécifique à l'industrie"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_masonry_block_quad_template
+msgid "Innovation<br/>Center"
+msgstr "Centre<br/>d'innovation"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/new_content_systray_item.js:0 code:addons/website/static/src/client_actions/website_preview/website_builder_action.js:0
+msgid "Install modules, unlock the potential of your website."
+msgstr "Installez des modules et libérez le potentiel de votre site web."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Installing Blog..."
+msgstr "Installation du blogue..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Installing Events..."
+msgstr "Installation des événements..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Installing eCommerce..."
+msgstr "Installation du commerce électronique..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Installing eLearning..."
+msgstr "Installation de l'eLearning..."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Integrations"
+msgstr "Intégrations"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Intro Spotlight"
+msgstr "Intro Projecteur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_banner_glow
+msgid "Introducing<br/>Our New Collection"
+msgstr "Découvrez<br/>notre nouvelle collection"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_numbers_grid
+msgid ""
+"Inventory turnover<br/>\n"
+"                        <span class=\"h1-fs\">4x</span>"
+msgstr ""
+"Rotation des inventaires<br/>\n"
+"                        <span class=\"h1-fs\">4x</span>"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Iris"
+msgstr "Iris"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_manifesto
+msgid "Iterations"
+msgstr "Itérations"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0 model_terms:ir.ui.view,arch_db:website.s_whatsapp
+msgid "Jane Doe"
+msgstr "Jane Doe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_launch_countdown
+msgid "Join the waitlist"
+msgstr "Rejoindre la liste d'attente"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_list
+msgid "KINETIC"
+msgstr "KINETIC"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_masonry_block_quad_template
+msgid "Key<br/>Milestone"
+msgstr "Étape<br/>clé"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/res_config_settings.py:0 model:ir.model.fields,field_description:website.field_website__llms_txt model:ir.model.fields,field_description:website.field_website_llms__content model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "LLMs.txt"
+msgstr "LLMs.txt"
+
+#. module: website
+#: model:ir.model,name:website.model_website_llms
+msgid "LLMs.txt Editor"
+msgstr "Éditeur LLMs.txt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "LLMs.txt: This file tells LLMs how your content should be accessed and used. Write it as a plain text, human-readable markdown document."
+msgstr "LLMs.txt : ce fichier indique aux LLM comment votre contenu doit être consulté et utilisé. Rédigez-le comme un document markdown en texte brut, lisible par un humain."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_list
+msgid "LUMEN"
+msgstr "LUMEN"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Lagoon"
+msgstr "Lagon"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Launch Countdown"
+msgstr "Compte à rebours de lancement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "Learn More"
+msgstr "En savoir plus"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hero_minimalist
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_opening_hours_alt
+msgid "Let's get in touch"
+msgstr "Restons en contact"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Lilac"
+msgstr "Lilas"
+
+#. module: website
+#: model:website.configurator.feature,name:website.feature_module_live_chat model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Live Chat"
+msgstr "Clavardage en direct"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/new_content_systray_item.js:0
+msgid "Live Chat Widget"
+msgstr "Widget clavardage en direct"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/website_loader/website_loader.xml:0
+msgid "Loading in progress"
+msgstr "Chargement en cours"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Logo colors"
+msgstr "Couleurs du logo"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Long-term oriented"
+msgstr "Orienté vers le long terme"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Luna"
+msgstr "Luna"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Maintenance"
+msgstr "Maintenance"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/clickable_card_option.xml:0
+msgid "Make the entire card clickable. All inner links will not be accessible by the user."
+msgstr "Rendre toute la carte cliquable. Aucun des liens internes ne sera accessible à l'utilisateur."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Manifesto"
+msgstr "Manifeste"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_option.xml:0
+msgid "Map ID"
+msgstr "ID de carte"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_google_map/google_map.js:0
+msgid "Map Marker"
+msgstr "Marqueur de carte"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Matches domain"
+msgstr "Correspond au domaine"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Max Characters"
+msgstr "Nombre max. de caractères"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Media Feature or Publication"
+msgstr "Article de presse ou publication"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Merlot"
+msgstr "Merlot"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Messaging and visuals that make your offer instantly clear."
+msgstr "Des messages et des visuels qui rendent votre offre immédiatement claire."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_whatsapp/whatsapp_chatbox.xml:0
+msgid "Messaging is not available. Please contact us by another way."
+msgstr "La messagerie n'est pas disponible. Veuillez nous contacter par un autre moyen."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Midnight"
+msgstr "Minuit"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Min Characters"
+msgstr "Nombre min. de caractères"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Mink"
+msgstr "Vison"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Mint"
+msgstr "Menthe"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/views/theme_preview.xml:0 model:ir.model.fields,field_description:website.field_website_visitor__mobile
+msgid "Mobile"
+msgstr "Cellulaire"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_res_config_settings__module_website_livechat
+msgid "Module Website Livechat"
+msgstr "Module de clavardage en direct sur le site web"
+
+#. module: website
+#: model_terms:digest.tip,tip_description:website.digest_tip_website_0
+msgid "Monitor your visitors while they are browsing your website with the Odoo Social app. Engage with them in just a click using a live chat request or a push notification. If they have completed one of your forms, you can send them an SMS, or call them right away while they are browsing your website."
+msgstr "Surveillez vos visiteurs lorsqu'ils naviguent sur votre site web avec l'application Odoo Social. Interagissez avec eux en un seul clic en utilisant une demande de clavardage en direct ou une notification push. S'ils ont rempli l'un de vos formulaires, vous pouvez leur envoyer un texto ou les appeler tout de suite pendant qu'ils naviguent sur votre site web."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "Navigate around the blocks with"
+msgstr "Naviguez entre les blocs avec"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Neon"
+msgstr "Néon"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "New layouts, modern components, and flexible options let you experiment safely, iterate often, and stay ahead competitively online."
+msgstr "De nouvelles mises en page, des composants modernes et des options flexibles vous permettent d'expérimenter en toute sécurité, d'itérer souvent et de garder une longueur d'avance en ligne."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "New page template"
+msgstr "Nouveau modèle de page"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter"
+msgstr "Infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Aside"
+msgstr "Encart infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Benefits"
+msgstr "Avantages de l'infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Block"
+msgstr "Bloc infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Box"
+msgstr "Boîte infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Centered"
+msgstr "Infolettre centrée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Grid"
+msgstr "Grid Infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter Popup"
+msgstr "Popup Infolettre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Newsletter SMS Notifications"
+msgstr "Notifications texto de l'infolettre"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/timeline.edit.xml:0
+msgid "Next Feature"
+msgstr "Fonctionnalité suivante"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery.edit.xml:0 code:addons/website/static/src/interactions/image_lightbox.xml:0 model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Next slide"
+msgstr "Diapositive suivante"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/page_properties.xml:0
+msgid "No links referring to this page have been found. You may delete it."
+msgstr "Aucun lien vers cette page n'a été trouvé. Vous pouvez la supprimer."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Notable Press Mention"
+msgstr "Mention notable dans la presse"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_info
+msgid "Note: To view the website information, enable it from the Style tab in edit mode."
+msgstr "Remarque : pour afficher les informations du site web, activez-les dans l'onglet Style en mode édition."
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_controller_page__notes model:ir.model.fields,field_description:website.field_website_page__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: website
+#: model:ir.model.fields,help:website.field_website__header_search_limit
+msgid "Number of autocomplete suggestions of the header search bar, 0 to disable them."
+msgstr "Nombre de suggestions d'autocomplétion de la barre de recherche de l'en-tête, 0 pour les désactiver."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Numbers Inline"
+msgstr "Chiffres en ligne"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Numbers Lite"
+msgstr "Chiffres Lite"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_portfolio_s_timeline_images
+msgid "OUR PROJECTS"
+msgstr "NOS PROJETS"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_animated_cover
+msgid "OUR SERVICES •"
+msgstr "NOS SERVICES •"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_block_split
+msgid "OUR STORY"
+msgstr "NOTRE HISTOIRE"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_key_images
+msgid "Offer the support your customers need to succeed"
+msgstr "Offrez à vos clients le soutien dont ils ont besoin pour réussir"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Only PDF"
+msgstr "PDF uniquement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_whatsapp
+msgid "Open WhatsApp chat"
+msgstr "Ouvrir la conversation WhatsApp"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Opening Hours Alt"
+msgstr "Heures d'ouverture Alt"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hours_and_place
+msgid "Opening hours"
+msgstr "Heures d'ouverture"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Orbit"
+msgstr "Orbite"
+
+#. module: website
+#: model:ir.model.fields,help:website.field_website__header_search_order_by
+msgid "Order in which the header search bar sorts its results."
+msgstr "Ordre dans lequel la barre de recherche de l'en-tête trie ses résultats."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Organization Certification"
+msgstr "Certification de l'organisation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "Organizes Information"
+msgstr "Organise l'information"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "Our Features"
+msgstr "Nos fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_portfolio_s_title_split
+msgid "Our Projects"
+msgstr "Nos projets"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Our case studies"
+msgstr "Nos études de cas"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Our commitments"
+msgstr "Nos engagements"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_manifesto
+msgid "Our features"
+msgstr "Nos fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hero_minimalist
+msgid "Our story is built on passion, dedication, and a commitment to delivering meaningful experiences through collaboration and innovation."
+msgstr "Notre histoire repose sur la passion, le dévouement et l'engagement à offrir des expériences significatives grâce à la collaboration et à l'innovation."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_block_split model_terms:ir.ui.view,arch_db:website.s_title_split
+msgid "Our story is built on passion, dedication, and a commitment to delivering meaningful experiences. Every step of our journey reflects our values and the vision that continues to drive us forward."
+msgstr "Notre histoire repose sur la passion, le dévouement et l'engagement à offrir des expériences significatives. Chaque étape de notre parcours reflète nos valeurs et la vision qui continue de nous faire avancer."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_block
+msgid "Our story is built on passion, dedication, and a commitment to delivering meaningful experiences. Over time, we have grown through collaboration, innovation, and the trust of those we serve. Every step of our journey reflects our values and the vision that continues to drive us forward."
+msgstr "Notre histoire repose sur la passion, le dévouement et l'engagement à offrir des expériences significatives. Au fil du temps, nous avons grandi grâce à la collaboration, à l'innovation et à la confiance de ceux que nous servons. Chaque étape de notre parcours reflète nos valeurs et la vision qui continue de nous faire avancer."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hero_maintenance
+msgid "Our website is currently under scheduled maintenance to upgrade your experience<br/>using our services. We'll be back online soon with plenty of new features."
+msgstr "Notre site web fait actuellement l'objet d'une maintenance planifiée afin d'améliorer votre expérience<br/>d'utilisation de nos services. Nous serons de retour en ligne bientôt avec plein de nouvelles fonctionnalités."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Outlined"
+msgstr "Contour"
+
+#. module: website
+#: model:ir.model.fields,help:website.field_res_config_settings__cookie_policy_id model:ir.model.fields,help:website.field_website__cookie_policy_id
+msgid "Page used as the Cookie Policy link in the cookies bar."
+msgstr "Page utilisée comme lien vers la politique en matière de cookies dans la barre de cookies."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Paid ads"
+msgstr "Publicités payantes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_timeline_images
+msgid "Pair each milestone with an image to bring the story of your progress to life."
+msgstr "Associez chaque étape clé à une image pour donner vie à l'histoire de votre progression."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/carousel_option.xml:0
+msgid "Pause Button"
+msgstr "Bouton pause"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery.edit.xml:0 code:addons/website/static/src/interactions/carousel/carousel_slider.js:0 model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Pause slides"
+msgstr "Mettre les diapositives en pause"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/social_media_option_plugin.js:0
+msgid "Paypal"
+msgstr "Paypal"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Pine"
+msgstr "Pin"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_api_key_dialog.xml:0
+msgid "Places API (NEW)"
+msgstr "Places API (NEW)"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/carousel/carousel_slider.js:0
+msgid "Play slides"
+msgstr "Lancer les diapositives"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Plum"
+msgstr "Prune"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website_menu.py:0
+msgid "Presence of publishing branding in html content is forbidden"
+msgstr "La présence de balises de publication dans le contenu HTML est interdite"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_key_images
+msgid "Present the results that your customers can expect"
+msgstr "Présentez les résultats auxquels vos clients peuvent s'attendre"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery.edit.xml:0 code:addons/website/static/src/interactions/image_lightbox.xml:0 model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Previous slide"
+msgstr "Diapositive précédente"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Primary Achievement Title"
+msgstr "Titre de la réalisation principale"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Products Grid"
+msgstr "Grille de produits"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Project 1"
+msgstr "Projet 1"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Project 2"
+msgstr "Projet 2"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Project 3"
+msgstr "Projet 3"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Project 4"
+msgstr "Projet 4"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Projects Grid"
+msgstr "Grille de projets"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Projects Grid Minimal"
+msgstr "Grille de projets minimale"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Projects List"
+msgstr "Liste de projets"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Proprietary Patent Granted"
+msgstr "Brevet exclusif obtenu"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Proven excellence"
+msgstr "Excellence éprouvée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "QA &amp; testing"
+msgstr "AQ &amp; tests"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Quality"
+msgstr "Qualité"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/page_properties.xml:0
+msgid "Ready to make these web page(s) disappear into thin air? Are you sure?"
+msgstr "Prêt à faire disparaître cette ou ces pages web dans la nature ? Êtes-vous sûr ?"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Recipient Emails"
+msgstr "Adresses courriel des destinataires"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_awards_list
+msgid "Recognized for excellence and innovation across the industry. Each award reflects our commitment to delivering outstanding results."
+msgstr "Reconnus pour notre excellence et notre innovation dans toute l'industrie. Chaque prix reflète notre engagement à livrer des résultats exceptionnels."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "References Lite"
+msgstr "Références Lite"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "References Tiles"
+msgstr "Références en tuiles"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_manifesto
+msgid "Regular feedback loops and steady refinements turn early ideas into stronger outcomes, improving quality without slowing momentum."
+msgstr "Des boucles de rétroaction régulières et des améliorations constantes transforment les idées initiales en résultats plus solides, en améliorant la qualité sans ralentir l'élan."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/font/add_font_dialog.xml:0
+msgid "Rely on Google servers to serve font"
+msgstr "S'appuyer sur les serveurs Google pour fournir la police"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.cookie_policy
+msgid "Remember information about the preferred look or behavior of the website, such as your preferred language, region or timezone."
+msgstr "Mémoriser les informations sur l'apparence ou le comportement préféré du site web, comme votre langue, votre région ou votre fuseau horaire préférés."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Remove Logo"
+msgstr "Supprimer le logo"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Replace Logo"
+msgstr "Remplacer le logo"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0
+msgid "Replace Media"
+msgstr "Remplacer le média"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_manifesto
+msgid "Responsive support and thoughtful guidance remove blockers when they appear, so people stay focused and confident as they move forward."
+msgstr "Un soutien réactif et des conseils réfléchis éliminent les obstacles dès qu'ils apparaissent, pour que chacun reste concentré et confiant en allant de l'avant."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Restrict File Types"
+msgstr "Restreindre les types de fichiers"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Rose"
+msgstr "Rose"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/chart_option.xml:0
+msgid "Rows"
+msgstr "Lignes"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/chart_option.xml:0
+msgid "Rows × Columns"
+msgstr "Lignes × colonnes"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Ruby"
+msgstr "Rubis"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_title_split
+msgid "SECTION TITLE"
+msgstr "TITRE DE SECTION"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "SEO &amp; content"
+msgstr "SEO &amp; contenu"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.js:0
+msgid "SVG images are not supported. Please select a PNG, JPG, WEBP, or GIF"
+msgstr "Les images SVG ne sont pas prises en charge. Veuillez sélectionner un fichier PNG, JPG, WEBP ou GIF"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Saffron"
+msgstr "Safran"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Sage"
+msgstr "Sauge"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/countdown.edit.xml:0 model_terms:ir.ui.view,arch_db:website.s_countdown
+msgid "Sale begins in:"
+msgstr "La vente commence dans :"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Seafoam"
+msgstr "Écume de mer"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview model_terms:ir.ui.view,arch_db:website.website_search_box_input
+msgid "Search..."
+msgstr "Rechercher..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Searching your images..."
+msgstr "Recherche de vos images..."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_image_features
+msgid "Second key feature"
+msgstr "Deuxième fonctionnalité clé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_portfolio_s_timeline_images
+msgid "Second project"
+msgstr "Deuxième projet"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Secondary Recognition Name"
+msgstr "Nom de la reconnaissance secondaire"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Secure defaults, controlled permissions, and reliable hosting features protect your content, users, and data from threats common everywhere."
+msgstr "Des paramètres par défaut sécurisés, des autorisations contrôlées et des fonctions d'hébergement fiables protègent votre contenu, vos utilisateurs et vos données contre les menaces les plus courantes."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Security"
+msgstr "Sécurité"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_template
+msgid "See All <i class=\"oi ms-2\" data-icon=\"east\" role=\"img\"/>"
+msgstr "Tout voir <i class=\"oi ms-2\" data-icon=\"east\" role=\"img\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Select your custom cookie policy page"
+msgstr "Sélectionnez votre page personnalisée de politique en matière de cookies"
+
+#. module: website
+#: model:website.configurator.feature,description:website.feature_module_shop
+msgid "Sell more with an eCommerce"
+msgstr "Vendez plus avec un commerce électronique"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_tab_plugin.js:0
+msgid "Semi Bold"
+msgstr "Semi-gras"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_whatsapp/whatsapp_chatbox.xml:0
+msgid "Send message"
+msgstr "Envoyer le message"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form.edit.xml:0
+msgid "Separate email addresses with a comma."
+msgstr "Séparez les adresses courriel par une virgule."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Services Grid"
+msgstr "Grille de services"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Services Pack"
+msgstr "Forfait de services"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Shape of the corners of the icons used across the website"
+msgstr "Forme des coins des icônes utilisées sur l'ensemble du site web"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Sharp"
+msgstr "Angles vifs"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_grid
+msgid "Shop today and unlock an exclusive discount!"
+msgstr "Commandez aujourd’hui pour bénéficier d’un rabais exclusive !"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0
+msgid "Show CTA"
+msgstr "Afficher l'appel à l'action"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/whatsapp_option.xml:0
+msgid "Show Notification"
+msgstr "Afficher la notification"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Showcase Square"
+msgstr "Présentation carrée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_key_images
+msgid "Showcase the expertise that supports your services"
+msgstr "Présentez l'expertise qui soutient vos services"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Slate"
+msgstr "Ardoise"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/carousel_option_plugin.js:0
+msgid "Slide %(itemIndex)s of %(total)s"
+msgstr "Diapositive %(itemIndex)s sur %(total)s"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery_option_plugin.js:0 code:addons/website/static/src/interactions/image_popup.js:0 code:addons/website/static/src/snippets/s_image_gallery/gallery.js:0
+msgid "Slide %(itemPosition)s of %(total)s"
+msgstr "Diapositive %(itemPosition)s sur %(total)s"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Slide 1 of 3"
+msgstr "Diapositive 1 sur 3"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Slide 2 of 3"
+msgstr "Diapositive 2 sur 3"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "Slide 3 of 3"
+msgstr "Diapositive 3 sur 3"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Smart automation and streamlined content tools help you publish faster, reduce manual work, and focus on customers today."
+msgstr "Une automatisation intelligente et des outils de contenu simplifiés vous aident à publier plus vite, à réduire le travail manuel et à vous concentrer sur vos clients dès aujourd'hui."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_odoo_menu
+msgid "Smartphones"
+msgstr "Téléphones intelligents"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_advanced_option.xml:0
+msgid "Softer shape, with fully rounded corners"
+msgstr "Forme plus douce, avec des coins entièrement arrondis"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Software Delivery"
+msgstr "Livraison de logiciels"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_projects_grid_minimal
+msgid "Some of the latest projects we had the pleasure to work on"
+msgstr "Quelques-uns des derniers projets sur lesquels nous avons eu le plaisir de travailler"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_launch_countdown
+msgid "Something exciting is on the horizon, and we can't wait to share it with you.<br/>Sign up now to be the first to know when we launch."
+msgstr "Quelque chose d'emballant se prépare, et nous avons hâte de vous le dévoiler.<br/>Inscrivez-vous dès maintenant pour être le premier informé de notre lancement."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "Space"
+msgstr "Espace"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid
+msgid "Stable systems, tested processes, and clear ownership keep your website dependable during peaks, updates, and everyday usage."
+msgstr "Des systèmes stables, des processus éprouvés et des responsabilités claires assurent la fiabilité de votre site web lors des pointes d'achalandage, des mises à jour et de l'utilisation quotidienne."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/animated_number_option.xml:0
+msgid "Start / End"
+msgstr "Début / fin"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_whatsapp
+msgid "Start Conversation"
+msgstr "Démarrer la conversation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_banner
+msgid "Start Now <span class=\"oi ms-2\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "Commencer maintenant <span class=\"oi ms-2\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/animated_number_option.xml:0
+msgid "Start Value"
+msgstr "Valeur de départ"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "Start date"
+msgstr "Date de début"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_grid_avatars
+msgid "Start saving  <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+msgstr "Commencer à économiser  <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_chart_text
+msgid "Steady year-over-year growth driven by continuous product improvements."
+msgstr "Une croissance constante d'année en année, portée par l'amélioration continue des produits."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Steel"
+msgstr "Acier"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Stone"
+msgstr "Pierre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Straightforward rates<br/>for clients seeking complete financial clarity."
+msgstr "Des tarifs simples<br/>pour les clients qui recherchent une transparence financière totale."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_achievements_list
+msgid "Strategic Partnership Milestone"
+msgstr "Étape clé d'un partenariat stratégique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Strategic planning<br/>for businesses focused on sustainable growth."
+msgstr "Une planification stratégique<br/>pour les entreprises axées sur une croissance durable."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/views/theme_preview_form.js:0
+msgid "Switch themes, stay on trend."
+msgstr "Changez de thème, restez dans le coup."
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_controller_page__technical_usage model:ir.model.fields,field_description:website.field_website_page__technical_usage
+msgid "Technical Usage"
+msgstr "Utilisation technique"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/ir_ui_view.py:0
+msgid "Template not found: '%(error)s' (website: %(website_id)s)"
+msgstr "Modèle introuvable : '%(error)s' (site web : %(website_id)s)"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form.edit.xml:0
+msgid "Terms & Conditions"
+msgstr "Conditions générales"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_utility_1_s_title_split
+msgid "Terms &amp; Conditions"
+msgstr "Conditions générales"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Terra"
+msgstr "Terra"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Text - Chart"
+msgstr "Texte - Graphique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Text - Image Full Width"
+msgstr "Texte - Image pleine largeur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Text Bold"
+msgstr "Texte en gras"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid "Text Input"
+msgstr "Saisie de texte"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Text Split"
+msgstr "Texte scindé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_card_offset
+msgid "The Future of Innovation"
+msgstr "L'avenir de l'innovation"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_website_form/form.js:0
+msgid "The following file(s) have invalid type: %(fileNames)s. Allowed type(s): %(allowedMimeTypesLabels)s."
+msgstr "Le ou les fichiers suivants ont un type non valide : %(fileNames)s. Type(s) autorisé(s) : %(allowedMimeTypesLabels)s."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_timeline
+msgid "The latest entry celebrates recent growth and points toward the next chapter."
+msgstr "La dernière entrée célèbre la croissance récente et annonce le prochain chapitre."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "The logo must be an image (PNG, JPEG, GIF, WEBP or SVG)."
+msgstr "Le logo doit être une image (PNG, JPEG, GIF, WEBP ou SVG)."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "The maximum number of characters allowed."
+msgstr "Le nombre maximal de caractères autorisés."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "The minimum number of characters required."
+msgstr "Le nombre minimal de caractères requis."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Theme preview"
+msgstr "Aperçu du thème"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website_visitor.py:0
+msgid "There are no contact and/or no email linked to this visitor."
+msgstr "Il n'y a pas de contact et/ou de courriel associé à ce visiteur."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Thinking..."
+msgstr "Réflexion en cours..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_website_form/form.js:0
+msgid "This field must contain one of the keyword(s): '%s'"
+msgstr "Ce champ doit contenir l'un des mots-clés suivants : '%s'"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_website_form/form.js:0
+msgid "This field must have one of these email domain(s): %s."
+msgstr "Ce champ doit correspondre à l'un de ces domaines de courriel : %s."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_website_form/form.js:0
+msgid "This field must not include the keyword(s): '%s'"
+msgstr "Ce champ ne doit pas inclure les mots-clés suivants : '%s'"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_font_weight_option.js:0
+msgid "This font is missing font weight"
+msgstr "Il manque une graisse à cette police"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/controllers/form.py:0
+msgid "This form cannot be submitted. Please contact the website administrator."
+msgstr "Ce formulaire ne peut pas être soumis. Veuillez contacter l'administrateur du site web."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid "This is how text and"
+msgstr "Voici à quoi ressembleront le texte et les"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/parallax_option.xml:0
+msgid "This option may limit the position feature on certain parts of the image."
+msgstr "Cette option peut limiter la fonction de positionnement sur certaines parties de l'image."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/http_error_demo_card.edit.xml:0
+msgid "This will provide technical details about the error encountered by the user."
+msgstr "Cela fournira des détails techniques sur l'erreur rencontrée par l'utilisateur."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Tide"
+msgstr "Marée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "Title Split"
+msgstr "Titre scindé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_awards_list
+msgid "Top Industry Recognition 2022 &amp; 2024"
+msgstr "Meilleure reconnaissance de l'industrie 2022 &amp; 2024"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Track your users, using Google Analytics or Google Tag Manager"
+msgstr "Suivez vos utilisateurs à l'aide de Google Analytics ou de Google Tag Manager"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+msgid "Translation may differ from original content. Click on \"Edit/Translate\" to see most recent changes."
+msgstr "La traduction peut différer du contenu original. Cliquez sur « Modifier/Traduire » pour voir les modifications les plus récentes."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Transparent pricing"
+msgstr "Tarification transparente"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_references_tiles
+msgid "Trusted by<br/><font style=\"color: rgb(125, 125, 125);\">World leaders</font>"
+msgstr "Ils nous font confiance<br/><font style=\"color: rgb(125, 125, 125);\">Des leaders mondiaux</font>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "Turn the entire card into a clickable link, or add a clear call to action guiding visitors to key details."
+msgstr "Transformez toute la carte en lien cliquable, ou ajoutez un appel à l'action clair pour guider les visiteurs vers les informations essentielles."
+
+#. module: website
+#: model:ir.model.fields,help:website.field_website__header_search_type
+msgid "Type of records the header search bar searches within."
+msgstr "Type d'enregistrements dans lesquels la barre de recherche de l'en-tête effectue sa recherche."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "UI/UX design"
+msgstr "Design UI/UX"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/visibility_option.xml:0
+msgid "UTM Campaign"
+msgstr "Campagne UTM"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/visibility_option.xml:0
+msgid "UTM Medium"
+msgstr "Support UTM"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/visibility_option.xml:0
+msgid "UTM Source"
+msgstr "Source UTM"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "Unwavering dedication<br/>for partners seeking a trusted ally."
+msgstr "Un dévouement sans faille<br/>pour les partenaires à la recherche d'un allié de confiance."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/font/add_font_dialog.xml:0
+msgid "Upload a zip with multiple weights for best results."
+msgstr "Téléversez un fichier zip contenant plusieurs graisses pour de meilleurs résultats."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Upload your"
+msgstr "Téléversez votre"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_page_properties__url_in_website_default_lang
+msgid "Url In Website Default Lang"
+msgstr "URL dans la langue par défaut du site web"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_menu__manual_url
+msgid "Url defined by user"
+msgstr "URL définie par l'utilisateur"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/edit_menu.xml:0
+msgid "Url or Email"
+msgstr "Url ou courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Use Google Places API to validate addresses"
+msgstr "Utiliser l'API Google Places pour valider les adresses"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_groups
+msgid "Utility"
+msgstr "Utilitaire"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_website_form/form.js:0
+msgid "Value of this field does not lie within character limit.(Min: %(minChars)s, Max: %(maxChars)s)"
+msgstr "La valeur de ce champ ne respecte pas la limite de caractères. (Min : %(minChars)s, Max : %(maxChars)s)"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Velvet"
+msgstr "Velours"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_carousel_cards
+msgid "View More"
+msgstr "Voir plus"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "Violet"
+msgstr "Violet"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hours_and_place
+msgid "Visit Us"
+msgstr "Venez nous voir"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.external_snippets
+msgid "Waiting List"
+msgstr "Liste d'attente"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_hero_minimalist
+msgid "We bring our expertise, shaping brands with purpose and precision."
+msgstr "Nous mettons notre expertise à votre service pour façonner des marques avec intention et précision."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "We capture your visitors' attention and help them quickly understand the value of your product."
+msgstr "Nous captons l'attention de vos visiteurs et les aidons à comprendre rapidement la valeur de votre produit."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "We clearly showcase the main benefits and unique aspects of your product."
+msgstr "Nous présentons clairement les principaux avantages et les aspects uniques de votre produit."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_features_cards
+msgid "We deliver results that exceed expectations, ensuring your project is completed on time and within budget while maintaining the highest level of quality and efficiency."
+msgstr "Nous livrons des résultats qui dépassent les attentes, en veillant à ce que votre projet soit réalisé dans les délais et le budget, tout en maintenant le plus haut niveau de qualité et d'efficacité."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/page_properties.xml:0
+msgid "We found"
+msgstr "Nous avons trouvé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_about_bold
+msgid "We help organizations turn goals into clear strategies, dependable solutions, and consistent execution that delivers measurable results. By combining industry knowledge, proven processes, and continuous improvement, we ensure every engagement creates lasting value."
+msgstr "Nous aidons les organisations à transformer leurs objectifs en stratégies claires, en solutions fiables et en une exécution constante qui produit des résultats mesurables. En combinant la connaissance de l'industrie, des processus éprouvés et l'amélioration continue, nous veillons à ce que chaque mandat crée une valeur durable."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_bento_features
+msgid "We know each project is different but here is a list of what you can expect by working with our team of experts.<br/>We promise we'll craft something great together."
+msgstr "Nous savons que chaque projet est différent, mais voici une liste de ce à quoi vous pouvez vous attendre en travaillant avec notre équipe d'experts.<br/>Nous vous promettons de créer ensemble quelque chose de formidable."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_grid model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "We offer a wide range of services to meet your needs."
+msgstr "Nous offrons une vaste gamme de services pour répondre à vos besoins."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "We organize and present key information effectively, increasing the likelihood of turning your visitors into customers."
+msgstr "Nous organisons et présentons efficacement les informations clés, ce qui augmente les chances de transformer vos visiteurs en clients."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.contactus model_terms:ir.ui.view,arch_db:website.s_faq_list
+msgid "We provide 24/7 support through various channels, including live chat, email, and phone, to assist with any queries."
+msgstr "Nous fournissons une assistance 24 heures sur 24 et 7 jours sur 7 via différents canaux : clavardage en direct, courriel et téléphone, afin de répondre à toutes les questions."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_showcase_square
+msgid "We structure and categorize information efficiently for easy access and understanding."
+msgstr "Nous structurons et catégorisons l'information de manière efficace pour en faciliter l'accès et la compréhension."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_about_bold
+msgid "We support clients across planning, implementation, and ongoing operations—delivering reliable service, accountable teams, and outcomes they can track."
+msgstr "Nous accompagnons nos clients dans la planification, la mise en œuvre et les opérations courantes, en offrant un service fiable, des équipes responsables et des résultats mesurables."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_banner_contained
+msgid "We unite diverse perspectives, shared passion, and relentless drive. By fostering a collaborative environment, we empower our team to turn ambitious ideas into extraordinary realities."
+msgstr "Nous réunissons des points de vue variés, une passion commune et une détermination sans relâche. En favorisant un environnement collaboratif, nous permettons à notre équipe de transformer des idées ambitieuses en réalisations extraordinaires."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_launch_countdown
+msgid "We're coming soon!"
+msgstr "Nous arrivons bientôt !"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Web apps"
+msgstr "Applications Web"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_services_pack
+msgid "Web design"
+msgstr "Conception Web"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_res_config_settings__module_website_address_autocomplete
+msgid "Website Address Autocomplete"
+msgstr "Autocomplétion des adresses du site web"
+
+#. module: website
+#: model:ir.model,name:website.model_website_structured_data_mixin
+msgid "Website Structured Data Mixin"
+msgstr "Mixin de données structurées du site web"
+
+#. module: website
+#: model:ir.model,name:website.model_website_trackable_mixin
+msgid "Website Trackable Mixin"
+msgstr "Mixin de suivi du site web"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_font_weight_option.js:0
+msgid "Weight for \"Bold\" in the text toolbar. Unless Font Weight is \"Auto\", only equal or heavier values are available."
+msgstr "Graisse pour « Gras » dans la barre d'outils de texte. Sauf si la graisse de police est « Auto », seules les valeurs égales ou plus épaisses sont disponibles."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/theme/theme_font_weight_option.xml:0
+msgid "Weight for \"Light\" in the text toolbar. Unless Font Weight is \"Auto\", only equal or lighter values are available."
+msgstr "Graisse pour « Léger » dans la barre d'outils de texte. Sauf si la graisse de police est « Auto », seules les valeurs égales ou plus fines sont disponibles."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "What positioning?"
+msgstr "Quel positionnement ?"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_option.xml:0 code:addons/website/static/src/builder/plugins/options/map_option.xml:0
+msgid "Write down your address or a GPS position"
+msgstr "Saisissez votre adresse ou une position GPS"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/website_auth_form.js:0
+msgid "You are already logged in."
+msgstr "Vous êtes déjà connecté."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/interactions/website_auth_form.js:0
+msgid "You are already signed in."
+msgstr "Vous êtes déjà connecté."
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/res_users.py:0 model:ir.model.constraint,message:website.constraint_res_users_login_key
+msgid "You can not have two users with the same login!"
+msgstr "Vous ne pouvez pas avoir deux utilisateurs avec le même identifiant !"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_accordion
+msgid "You can reach our customer support team by emailing info@yourcompany.example.com, calling +1 555-555-5556, or using the live chat on our website. Our dedicated team is available 24/7 to assist with any inquiries or issues."
+msgstr "Contactez notre équipe d'assistance client en envoyant un courriel à info@yourcompany.example.com, appelez le +1 555-555-5556, ou utilisez le clavardage en direct sur notre site web. Notre équipe est disponible 24 heures sur 24 et 7 jours sur 7 pour répondre à toutes vos questions."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/card_image_option_plugin.js:0
+msgid "You cannot duplicate this image."
+msgstr "Vous ne pouvez pas dupliquer cette image."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/floating_blocks/floating_blocks_block_option_plugin.js:0 code:addons/website/static/src/builder/plugins/options/ecomm_categories_showcase_option_plugin.js:0 code:addons/website/static/src/builder/plugins/options/timeline_list_option_plugin.js:0 code:addons/website/static/src/builder/plugins/options/timeline_option_plugin.js:0 code:addons/website/static/src/builder/plugins/timeline_images_option_plugin.js:0
+msgid "You cannot remove the last item."
+msgstr "Vous ne pouvez pas supprimer le dernier élément."
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website.py:0
+msgid "You don't have the necessary access rights to use the website configurator."
+msgstr "Vous ne disposez pas des droits d'accès nécessaires pour utiliser le configurateur de site web."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_searchbar
+msgid "You will get results from blog posts, products, etc"
+msgstr "Vous obtiendrez des résultats à partir des articles de blogue, des produits, etc."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.edit.js:0
+msgid "Your Email"
+msgstr "Votre courriel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_about_bold
+msgid "Your trusted partner in navigating today's challenges. <font style=\"color: rgb(125, 125, 125);\">We provide reliable service and proven expertise.</font>"
+msgstr "Votre partenaire de confiance pour relever les défis d'aujourd'hui. <font style=\"color: rgb(125, 125, 125);\">Nous offrons un service fiable et une expertise éprouvée.</font>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_text_bold
+msgid "Your trusted partner in navigating today's challenges. We provide reliable service and proven expertise."
+msgstr "Votre partenaire de confiance pour relever les défis d'aujourd'hui. Nous offrons un service fiable et une expertise éprouvée."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "a blog"
+msgstr "un blogue"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "achievements, awards, recognitions, certifications, press, records, milestones, honors, two columns, lists, stats, numbers, accomplishments, highlights"
+msgstr "réalisations, prix, reconnaissances, certifications, presse, records, étapes clés, distinctions, deux colonnes, listes, statistiques, chiffres, accomplissements, faits saillants"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_whatsapp/whatsapp_chatbox.xml:0
+msgid "agent"
+msgstr "agent"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.js:0
+msgid "an eCommerce"
+msgstr "un commerce électronique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "awards, achievements, prizes, honors, recognition, lists, accomplishments"
+msgstr "prix, réalisations, récompenses, distinctions, reconnaissance, listes, accomplissements"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "banners, announcements, scrolling text, trust indicators, info bar, site-wide banner, minimal design, trendy, bold, presentation"
+msgstr "bannières, annonces, texte défilant, indicateurs de confiance, barre d'information, bannière globale, design minimaliste, tendance, audacieux, présentation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "block, blogs, posts, ecommerce, catalogs, feed, items, entries, entry, collections"
+msgstr "bloc, blogues, publications, commerce électronique, catalogues, fil, articles, entrées, entrée, collections"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "bold, bold text, paragraph, statement, large text, tagline, typography, impactful, mission statement, quotes, big text"
+msgstr "gras, texte en gras, paragraphe, déclaration, grand texte, slogan, typographie, percutant, énoncé de mission, citations, gros texte"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "cards, shop, grids, avatars, columns, carts, products, ecommerce, categories, highlights, pictures, photos, illustration, media, visuals, intro, home, coupons, codes, descriptions, rounded, cards, call to action, cta, marketing, showcase, mosaic, collages, arrangement, collections, visual-grid"
+msgstr "cartes, boutique, grilles, avatars, colonnes, paniers, produits, commerce électronique, catégories, faits saillants, images, photos, illustration, média, visuels, intro, accueil, coupons, codes, descriptions, arrondi, cartes, appel à l'action, cta, marketing, présentation, mosaïque, collages, disposition, collections, grille visuelle"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "cards, shop, grids, columns, carts, products, ecommerce, categories, highlights, pictures, photos, illustration, media, visuals, intro, home, coupons, codes, descriptions, rounded, cards, call to action, cta, marketing, showcase, mosaic, collages, arrangement, collections, visual-grid"
+msgstr "cartes, boutique, grilles, colonnes, paniers, produits, commerce électronique, catégories, faits saillants, images, photos, illustration, média, visuels, intro, accueil, coupons, codes, descriptions, arrondi, cartes, appel à l'action, cta, marketing, présentation, mosaïque, collages, disposition, collections, grille visuelle"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery.edit.xml:0 code:addons/website/static/src/interactions/image_lightbox.xml:0 code:addons/website/static/src/snippets/s_dynamic_snippet_carousel/000.xml:0 model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "carousel"
+msgstr "carrousel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "cite, slogan, tagline, mantra, catchphrases, statements, sayings, comments, mission, citations, maxim, quotes, principle, ethos, values"
+msgstr "citer, slogan, devise, mantra, formules accrocheuses, déclarations, dictons, commentaires, mission, citations, maxime, citations, principe, éthique, valeurs"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "cite, testimonials, endorsements, reviews, feedback, statements, references, sayings, comments, appreciations, citations, carousels"
+msgstr "citer, témoignages, recommandations, avis, commentaires, déclarations, références, dictons, remarques, appréciations, citations, carrousels"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "columns, gallery, galleries, pictures, photos, media, text, content, albums, showcase, visuals, portfolios, arrangement, collections, visual-grid, split, alignment, added value"
+msgstr "colonnes, galerie, galeries, images, photos, média, texte, contenu, albums, présentation, visuels, portfolios, disposition, collections, grille visuelle, scindé, alignement, valeur ajoutée"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "coming soon, countdowns, launch, waitlist, timer, days hours minutes seconds, social media, teaser, pre-launch, fullscreen, dark"
+msgstr "bientôt disponible, comptes à rebours, lancement, liste d'attente, minuterie, jours heures minutes secondes, médias sociaux, teaser, prélancement, plein écran, sombre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "common answers, common questions, faqs, QA, collapse, expandable, toggle, collapsible, hide-show, movement, information, images, pictures, photos, illustration, media, visual"
+msgstr "réponses courantes, questions fréquentes, FAQ, QA, réduire, extensible, basculer, repliable, masquer-afficher, mouvement, information, images, photos, illustration, média, visuel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "comparisons, price, pricing plans, engage, call to action, cta, boxes, shop, tables, carts, products, costs, charges, fees, tariffs, prices, expenses"
+msgstr "comparaisons, prix, forfaits, engager, appel à l'action, cta, boîtes, boutique, tableaux, paniers, produits, coûts, frais, honoraires, tarifs, prix, dépenses"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "consent, confirmations, restriction, adult, eligibility, validation"
+msgstr "consentement, confirmations, restriction, adulte, admissibilité, validation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "contacts, collect, submission, input, fields, questionnaire, survey, registration, request"
+msgstr "contacts, collecte, soumission, saisie, champs, questionnaire, sondage, inscription, demande"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "contacts, collect, submission, input, fields, questionnaire, survey, registration, request, images, pictures, photos, illustration, media, visual"
+msgstr "contacts, collecte, soumission, saisie, champs, questionnaire, sondage, inscription, demande, images, photos, illustration, média, visuel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "contacts, collect, submission, input, fields, questionnaire, survey, registration, request, images, pictures, photos, illustration, media, visual, company, companies, organization, address, phone, email, location, get-in-touch"
+msgstr "contacts, collecte, soumission, saisie, champs, questionnaire, sondage, inscription, demande, images, photos, illustration, média, visuel, entreprise, entreprises, organisation, adresse, téléphone, courriel, emplacement, nous joindre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "contacts, collect, submission, input, fields, questionnaire, survey, registration, request, images, pictures, photos, illustration, media, visual, get-in-touch"
+msgstr "contacts, collecte, soumission, saisie, champs, questionnaire, sondage, inscription, demande, images, photos, illustration, média, visuel, nous joindre"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, articles, story, stories, combination, graphs, tables, diagrams, line, plot, bars, metrics, figures, data-visualization, statistics, stats, analytics, infographic, report"
+msgstr "contenu, articles, histoire, histoires, combinaison, graphiques, tableaux, diagrammes, ligne, tracé, barres, indicateurs, chiffres, visualisation de données, statistiques, stats, analytique, infographie, rapport"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, articles, story, stories, combination, graphs, tables, diagrams, pie, doughnut, plot, bars, metrics, figures, data-visualization, statistics, stats, analytics, infographic, report"
+msgstr "contenu, articles, histoire, histoires, combinaison, graphiques, tableaux, diagrammes, secteurs, anneau, tracé, barres, indicateurs, chiffres, visualisation de données, statistiques, stats, analytique, infographie, rapport"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, paragraph, articles, body, descriptions, information"
+msgstr "contenu, paragraphe, articles, corps, descriptions, information"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, connections, covers, shape, backgrounds, images, headings, heroes, light, experience, parallax"
+msgstr "contenu, images, photos, connexions, couvertures, forme, arrière-plans, images, titres, héros, lumière, expérience, parallaxe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, engage, call to action, cta, boxes, showcase"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, engager, appel à l'action, cta, boîtes, présentation"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, full width, fullwidth, bleed, grids"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, pleine largeur, pleine-largeur, fond perdu, grilles"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, heading, headline"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, titre, manchette"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, more, hexagon, geometric"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, plus, hexagone, géométrique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, network, relationships, interactions, connectivity, collaborations"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, réseau, relations, interactions, connectivité, collaborations"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, showcase, announcements, reveal"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, présentation, annonces, dévoilement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, trendy, pattern, design"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, tendance, motif, design"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, trendy, pattern, design, shape, geometric, patterned"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, tendance, motif, design, forme, géométrique, à motifs"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, trendy, pattern, design, shape, geometric, patterned, contrast"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, tendance, motif, design, forme, géométrique, à motifs, contraste"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, articles, story, stories, combination, trendy, pattern, design, shape, geometric, patterned, contrast, collages, arrangement, gallery, galleries, creative, mosaic"
+msgstr "contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, tendance, motif, design, forme, géométrique, à motifs, contraste, collages, disposition, galerie, galeries, créatif, mosaïque"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "content, pictures, photos, illustration, media, visual, focus, in-depth, analysis, more, contacts, detailed, mockup, explore, insight"
+msgstr "contenu, images, photos, illustration, média, visuel, focus, approfondi, analyse, plus, contacts, détaillé, maquette, explorer, aperçu"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "cta, whatsapp, social, e-commerce, selling-points, prompt, forms, chatbots, call-to-action, assistants, assistance, customers, 24, 7, support, talk"
+msgstr "cta, whatsapp, social, commerce électronique, arguments de vente, invite, formulaires, agents conversationnels, appel à l'action, assistants, assistance, clients, 24, 7, soutien, parler"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "customers, clients, sponsors, partners, logos, brands, supporters, collaborators, associations, trusted, references, tiles"
+msgstr "clients, clientèle, commanditaires, partenaires, logos, marques, supporteurs, collaborateurs, associations, confiance, références, tuiles"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "descriptions, containers, layouts, structures, multi-columns, modules, boxes"
+msgstr "descriptions, conteneurs, mises en page, structures, multicolonnes, modules, boîtes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "descriptions, containers, layouts, structures, multi-columns, modules, boxes, content, pictures, photos, illustration, media, visual, articles, story, stories, combination, showcase, announcements, reveal"
+msgstr "descriptions, conteneurs, mises en page, structures, multicolonnes, modules, boîtes, contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, présentation, annonces, dévoilement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "descriptions, containers, layouts, structures, multi-columns, modules, boxes, content, pictures, photos, illustration, media, visual, articles, story, stories, combination, showcase, announcements, reveal, trendy, design, shape, geometric, engage, call to action, cta, buttons"
+msgstr "descriptions, conteneurs, mises en page, structures, multicolonnes, modules, boîtes, contenu, images, photos, illustration, média, visuel, articles, histoire, histoires, combinaison, présentation, annonces, dévoilement, tendance, design, forme, géométrique, engager, appel à l'action, cta, boutons"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/carousel_slides_option.xml:0 code:addons/website/static/src/builder/plugins/options/clickable_card_option.xml:0 code:addons/website/static/src/builder/plugins/options/countdown_option.xml:0
+msgid "e.g. /page or URL"
+msgstr "p. ex. /page ou URL"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_option.xml:0
+msgid "e.g. DEMO_MAP_ID"
+msgstr "p. ex. DEMO_MAP_ID"
+
+#. module: website
+#: model:ir.ui.menu,name:website.menu_website_dashboard model_terms:ir.ui.view,arch_db:website.snippets
+msgid "eCommerce"
+msgstr "Commerce électronique"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/controllers/form.py:0
+msgid "email"
+msgstr "courriel"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_field_option.js:0
+msgid "example"
+msgstr "exemple"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "features, benefits, highlights, bento, bento grid, commitments, promises, values, goals, cards"
+msgstr "fonctionnalités, avantages, faits saillants, bento, grille bento, engagements, promesses, valeurs, objectifs, cartes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "features, benefits, highlights, cards, photo cards, image cards, grids, two columns, product features, services, quality"
+msgstr "fonctionnalités, avantages, faits saillants, cartes, cartes photo, cartes image, grilles, deux colonnes, fonctionnalités du produit, services, qualité"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "features, highlights, images, showcase, split layout, icon list, checklists, bullet points, product features, benefits, descriptions, photos, key features"
+msgstr "fonctionnalités, faits saillants, images, présentation, mise en page scindée, liste d'icônes, listes de contrôle, puces, fonctionnalités du produit, avantages, descriptions, photos, fonctionnalités clés"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "features, icons, benefits, product features, split layout, images, icon list, advantages, highlights, product showcase, 4 features"
+msgstr "fonctionnalités, icônes, avantages, fonctionnalités du produit, mise en page scindée, images, liste d'icônes, atouts, faits saillants, présentation de produit, 4 fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "four sections, columns, grids, divisions, split, segments, pictures, illustration, media, photos, tiles, arrangement, gallery, galleries, images-grid, mixed, collections, stacking, visual-grid, showcase, visuals, portfolios, thumbnails, engage, call to action, cta, showcase"
+msgstr "quatre sections, colonnes, grilles, divisions, scindé, segments, images, illustration, média, photos, tuiles, disposition, galerie, galeries, grille d'images, mixte, collections, empilement, grille visuelle, présentation, visuels, portfolios, vignettes, engager, appel à l'action, cta, présentation"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/google_maps_option/google_maps_option.xml:0
+msgid "from your Google Cloud console."
+msgstr "depuis votre console Google Cloud."
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.cookie_policy
+msgid ""
+"frontend_lang (Odoo)<br/>\n"
+"                                            tz (Odoo)"
+msgstr ""
+"frontend_lang (Odoo)<br/>\n"
+"                                            tz (Odoo)"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "gallery, galleries, carousels, pictures, photos, albums, showcase, visuals, portfolios, thumbnails, slideshow"
+msgstr "galerie, galeries, carrousels, images, photos, albums, présentation, visuels, portfolios, vignettes, diaporama"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "gallery, galleries, carousels, slider, slideshow, pictures, photos, image-slider, rotating, swipe, transition, media-carousel, movement"
+msgstr "galerie, galeries, carrousels, curseur, diaporama, images, photos, défilement d'images, rotation, balayage, transition, carrousel de médias, mouvement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "gallery, galleries, carousels, slider, slideshow, pictures, photos, image-slider, rotating, swipe, transition, media-carousel, movement, cta, engagement, call to action"
+msgstr "galerie, galeries, carrousels, curseur, diaporama, images, photos, défilement d'images, rotation, balayage, transition, carrousel de médias, mouvement, cta, engagement, appel à l'action"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "glow, intro, heroes, headline, headers, banners, products, promo, backgrounds, pictures, photos, highlights, shop, call to action, shape, gradient"
+msgstr "lueur, intro, héros, titre, en-têtes, bannières, produits, promo, arrière-plans, images, photos, faits saillants, boutique, appel à l'action, forme, dégradé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "graphs, tables, diagrams, pie, plot, bars, metrics, figures, data-visualization, statistics, stats, analytics, infographic, skills, report"
+msgstr "graphiques, tableaux, diagrammes, secteurs, tracé, barres, indicateurs, chiffres, visualisation de données, statistiques, stats, analytique, infographie, compétences, rapport"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "grids, gallery, galleries, pictures, photos, albums, showcase, visuals, portfolios, mosaic, collages, arrangement, collections, visual-grid"
+msgstr "grilles, galerie, galeries, images, photos, albums, présentation, visuels, portfolios, mosaïque, collages, disposition, collections, grille visuelle"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "grids, gallery, galleries, pictures, photos, media, text, content, albums, showcase, visuals, portfolios, mosaic, collages, arrangement, collections, visual-grid, split, alignment"
+msgstr "grilles, galerie, galeries, images, photos, média, texte, contenu, albums, présentation, visuels, portfolios, mosaïque, collages, disposition, collections, grille visuelle, scindé, alignement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "headers, introduction, home, content, introduction, overview, spotlight, presentation, welcome, context, descriptions, primary, highlights, lead"
+msgstr "en-têtes, introduction, accueil, contenu, introduction, aperçu, projecteur, présentation, bienvenue, contexte, descriptions, principal, faits saillants, accroche"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heading, h1, headline, headers, main, top, captions, introductory, principal, key"
+msgstr "titre, h1, manchette, en-têtes, principal, haut, légendes, introductif, principal, clé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heading, headline, headers, split, split text, split content, two columns, descriptions, intro, section header, typography, large text"
+msgstr "titre, manchette, en-têtes, scindé, texte scindé, contenu scindé, deux colonnes, descriptions, intro, en-tête de section, typographie, grand texte"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "headline, headers, content, pictures, photos, illustration, media, visual, articles, combination, trendy, pattern, design, bold, impactful, vibrant, standout"
+msgstr "titre, en-têtes, contenu, images, photos, illustration, média, visuel, articles, combinaison, tendance, motif, design, gras, percutant, vibrant, remarquable"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "headline, headers, content, pictures, photos, illustration, media, visual, combination"
+msgstr "titre, en-têtes, contenu, images, photos, illustration, média, visuel, combinaison"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, animation, animated, cards, float, stacked, promo, categories, ecommerce, shop"
+msgstr "héros, animation, animé, cartes, flottant, empilé, promo, catégories, commerce électronique, boutique"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, banners, pictures, photos, covers, shape, background image, fullscreen, headline, intro, landing page, impactful"
+msgstr "héros, bannières, images, photos, couvertures, forme, image d'arrière-plan, plein écran, titre, intro, page d'accueil, percutant"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, categories, ecommerce, shop, illustration, buy, photos, shop, products, grids, pictures"
+msgstr "héros, catégories, commerce électronique, boutique, illustration, acheter, photos, boutique, produits, grilles, images"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, headline, headers, centered, maintenance, under maintenance, coming soon, fullscreen, social media, status page, offline, temporary"
+msgstr "héros, titre, en-têtes, centré, maintenance, en maintenance, bientôt disponible, plein écran, médias sociaux, page d'état, hors ligne, temporaire"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, headline, headers, intro, home, landing page, animated, movement, marquee, scrolling text, avatars, social proof, background image, immersive, covers"
+msgstr "héros, titre, en-têtes, intro, accueil, page d'accueil, animé, mouvement, défilement, texte défilant, avatars, preuve sociale, image d'arrière-plan, immersif, couvertures"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, headline, headers, introduction, home, pictures, photos, about page, company, companies, story, stories, history, brands, mission, statement"
+msgstr "héros, titre, en-têtes, introduction, accueil, images, photos, page à propos, entreprise, entreprises, histoire, histoires, historique, marques, mission, énoncé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, branding, intro, home, showcase, spotlight, lead, welcome, announcements, splash, top, main"
+msgstr "héros, jumbotron, titre, en-têtes, image de marque, intro, accueil, présentation, projecteur, accroche, bienvenue, annonces, page de démarrage, haut, principal"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, branding, intro, home, showcase, spotlight, main, landing, presentation, top, splash, parallax"
+msgstr "héros, jumbotron, titre, en-têtes, image de marque, intro, accueil, présentation, projecteur, principal, page d'accueil, présentation, haut, page de démarrage, parallaxe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, intro, home, content, descriptions, primary, highlights, lead"
+msgstr "héros, jumbotron, titre, en-têtes, intro, accueil, contenu, descriptions, principal, faits saillants, accroche"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, banners, call to action, cta, buttons, highlights, showcase, spotlight, sober, trendy, design, pictures, photos, illustration, visual, descriptions, containers, layouts, products, buy"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, bannières, appel à l'action, cta, boutons, faits saillants, présentation, projecteur, sobre, tendance, design, images, photos, illustration, visuel, descriptions, conteneurs, mises en page, produits, acheter"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, introduction, overview, spotlight, presentation, welcome, context, descriptions, primary, highlights, lead"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, introduction, aperçu, projecteur, présentation, bienvenue, contexte, descriptions, principal, faits saillants, accroche"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, introduction, overview, spotlight, presentation, welcome, context, descriptions, primary, highlights, lead, CTA, promote, promotion"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, introduction, aperçu, projecteur, présentation, bienvenue, contexte, descriptions, principal, faits saillants, accroche, CTA, promouvoir, promotion"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, introduction, overview, spotlight, presentation, welcome, context, descriptions, primary, highlights, lead, discover, exploration, reveal"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, introduction, aperçu, projecteur, présentation, bienvenue, contexte, descriptions, principal, faits saillants, accroche, découvrir, exploration, dévoilement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, introduction, overview, spotlight, presentation, welcome, context, descriptions, primary, highlights, lead, journey, skills, expertises, experts, accomplishments, knowledge"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, introduction, aperçu, projecteur, présentation, bienvenue, contexte, descriptions, principal, faits saillants, accroche, parcours, compétences, expertises, experts, accomplissements, connaissances"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, pictures, photos, illustration, media, visual, articles, combination, trendy, pattern, design"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, images, photos, illustration, média, visuel, articles, combinaison, tendance, motif, design"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, introduction, home, content, pictures, photos, illustration, media, visual, articles, combination, trendy, pattern, design, centered"
+msgstr "héros, jumbotron, titre, en-têtes, introduction, accueil, contenu, images, photos, illustration, média, visuel, articles, combinaison, tendance, motif, design, centré"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, shop, carts, products, ecommerce, pictures, photos, illustration, media, visual, intro, home, content, descriptions, call to action, cta, minimalist, marketing"
+msgstr "héros, jumbotron, titre, en-têtes, boutique, paniers, produits, commerce électronique, images, photos, illustration, média, visuel, intro, accueil, contenu, descriptions, appel à l'action, cta, minimaliste, marketing"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, jumbotron, headline, headers, shop, carts, products, ecommerce, pictures, photos, illustration, media, visual, intro, home, content, descriptions, rounded, cards, call to action, cta, minimalist, marketing"
+msgstr "héros, jumbotron, titre, en-têtes, boutique, paniers, produits, commerce électronique, images, photos, illustration, média, visuel, intro, accueil, contenu, descriptions, arrondi, cartes, appel à l'action, cta, minimaliste, marketing"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, minimalist, headline, headers, introduction, home, pictures, photos, split layout, two column, large image, tagline, landing page"
+msgstr "héros, minimaliste, titre, en-têtes, introduction, accueil, images, photos, mise en page scindée, deux colonnes, grande image, slogan, page d'accueil"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "heroes, splash, fullscreen, images, backgrounds, headline, headers, branding, intro, home, showcase, spotlight, main, landing, presentation, top, covers, immersive, visual, impactful"
+msgstr "héros, page de démarrage, plein écran, images, arrière-plans, titre, en-têtes, image de marque, intro, accueil, présentation, projecteur, principal, page d'accueil, présentation, haut, couvertures, immersif, visuel, percutant"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "history, story, stories, events, milestones, chronology, sequence, progression, achievements"
+msgstr "historique, histoire, histoires, événements, étapes clés, chronologie, séquence, progression, réalisations"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "history, story, stories, events, milestones, chronology, sequence, progression, achievements, changelogs, updates, announcements, recent, latest"
+msgstr "historique, histoire, histoires, événements, étapes clés, chronologie, séquence, progression, réalisations, journaux des modifications, mises à jour, annonces, récent, dernières nouveautés"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "history, story, stories, events, milestones, chronology, sequence, progression, achievements, changelogs, updates, announcements, recent, latest, pictures, photos, illustration, media, visual"
+msgstr "historique, histoire, histoires, événements, étapes clés, chronologie, séquence, progression, réalisations, journaux des modifications, mises à jour, annonces, récent, dernières nouveautés, images, photos, illustration, média, visuel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "journey, exploration, travel, outdoor, excitement, quest, start, onboarding, discovery, discoveries, thrill"
+msgstr "parcours, exploration, voyage, plein air, enthousiasme, quête, début, intégration, découverte, découvertes, frisson"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid "links"
+msgstr "liens"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "logos, brands, clients, partners, sponsors, customers, trust, social proof, trusted by"
+msgstr "logos, marques, clients, partenaires, commanditaires, clientèle, confiance, preuve sociale, ils nous font confiance"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "manifesto, mission, vision, values, principles, core values, core principles, numbered list, commitment, beliefs, statement"
+msgstr "manifeste, mission, vision, valeurs, principes, valeurs fondamentales, principes fondamentaux, liste numérotée, engagement, convictions, énoncé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "masonry, grids, columns, pictures, photos, albums, showcase, visuals, portfolios, mosaic, collages, arrangement, collections, visual-grid"
+msgstr "maçonnerie, grilles, colonnes, images, photos, albums, présentation, visuels, portfolios, mosaïque, collages, disposition, collections, grille visuelle"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "menus, pricing plans, shop, tables, carts, products, costs, charges, fees, rates, prices, expenses"
+msgstr "menus, forfaits, boutique, tableaux, paniers, produits, coûts, frais, honoraires, tarifs, prix, dépenses"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "menus, pricing plans, shop, tables, carts, products, costs, charges, fees, rates, prices, expenses, columns"
+msgstr "menus, forfaits, boutique, tableaux, paniers, produits, coûts, frais, honoraires, tarifs, prix, dépenses, colonnes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "navigation, index, outline, chapters, sections, overview, menus, tabs"
+msgstr "navigation, index, plan, chapitres, sections, aperçu, menus, onglets"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/page_properties.xml:0
+msgid "occurrences linking to the selected page(s); before proceeding with deletion, make sure you update or remove all those links so your customers don't run into a 404 error page."
+msgstr "occurrences de liens vers la ou les pages sélectionnées ; avant de procéder à la suppression, assurez-vous de mettre à jour ou de supprimer tous ces liens afin que vos clients ne tombent pas sur une page d'erreur 404."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "or"
+msgstr "ou"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+msgid "or the arrow keys. Select with"
+msgstr "ou les touches fléchées. Sélectionnez avec"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "organization, company, companies, person, people, columns, members, staffs, profiles, bios, roles, personnel, crew"
+msgstr "organisation, entreprise, entreprises, personne, personnes, colonnes, membres, personnel, profils, biographies, rôles, effectifs, équipe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "organization, company, companies, person, people, members, staffs, profiles, bios, roles, personnel, crew, patterned"
+msgstr "organisation, entreprise, entreprises, personne, personnes, membres, personnel, profils, biographies, rôles, effectifs, équipe, à motifs"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "organization, company, companies, person, people, members, staffs, profiles, bios, roles, personnel, crew, patterned, trendy"
+msgstr "organisation, entreprise, entreprises, personne, personnes, membres, personnel, profils, biographies, rôles, effectifs, équipe, à motifs, tendance"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "organization, company, companies, person, people, members, staffs, profiles, bios, roles, personnel, crew, patterned, trendy, social"
+msgstr "organisation, entreprise, entreprises, personne, personnes, membres, personnel, profils, biographies, rôles, effectifs, équipe, à motifs, tendance, social"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "organization, structure, person, people, teams, name, role, position, images, portrait, photos, employees, shapes"
+msgstr "organisation, structure, personne, personnes, équipes, nom, rôle, poste, images, portrait, photos, employés, formes"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "paragraph, descriptions, information, split, split text, split content, story, stories, typography, two columns, minimal, narrative, editorial"
+msgstr "paragraphe, descriptions, information, scindé, texte scindé, contenu scindé, histoire, histoires, typographie, deux colonnes, minimal, narratif, éditorial"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "pictures, photos, illustration, media, visual, start, launch, commencement, initiation, opening, kick-off, kickoff, beginning, events, parallax"
+msgstr "images, photos, illustration, média, visuel, début, lancement, commencement, initiation, ouverture, coup d'envoi, lancement, commencement, événements, parallaxe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "pictures, photos, illustration, media, visual, two images, side by side, duo, gallery, galleries, photography, two columns, before after, comparisons"
+msgstr "images, photos, illustration, média, visuel, deux images, côte à côte, duo, galerie, galeries, photographie, deux colonnes, avant après, comparaisons"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "positioning"
+msgstr "positionnement"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "pricing plans, promotion, price, feature-comparison, side-by-side, evaluation, competitive, overview"
+msgstr "forfaits, promotion, prix, comparaison de fonctionnalités, côte à côte, évaluation, concurrentiel, aperçu"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "process, progression, guides, workflow, sequence, instructions, stages, procedure, roadmap"
+msgstr "processus, progression, guides, flux de travail, séquence, instructions, étapes, procédure, feuille de route"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "projects, lists, portfolios, showcase, work, case studies, collections, typography, agency, agencies, creative, clients, work list"
+msgstr "projets, listes, portfolios, présentation, travail, études de cas, collections, typographie, agence, agences, créatif, clients, liste de travaux"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "projects, portfolios, showcase, gallery, galleries, images, images-grid, collections, visual-grid, work, case studies, minimal, two columns, creative"
+msgstr "projets, portfolios, présentation, galerie, galeries, images, grille d'images, collections, grille visuelle, travail, études de cas, minimal, deux colonnes, créatif"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "projects, portfolios, showcase, gallery, galleries, images, images-grid, collections, visual-grid, work, case studies, mixed layout, creative"
+msgstr "projets, portfolios, présentation, galerie, galeries, images, grille d'images, collections, grille visuelle, travail, études de cas, mise en page mixte, créatif"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "promotion, characteristics, quality, highlights, specs, advantages, functionalities, exhibit, details, capabilities, attributes, promotion"
+msgstr "promotion, caractéristiques, qualité, faits saillants, spécifications, avantages, fonctionnalités, exposition, détails, capacités, attributs, promotion"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "promotion, characteristics, quality, highlights, specs, advantages, functionalities, exhibit, details, capabilities, attributes, promotion, headline, content, overview, spotlight"
+msgstr "promotion, caractéristiques, qualité, faits saillants, spécifications, avantages, fonctionnalités, exposition, détails, capacités, attributs, promotion, titre, contenu, aperçu, projecteur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "promotion, characteristics, quality, highlights, specs, advantages, functionalities, exhibit, details, capabilities, attributes, promotion, presentation, demos, features"
+msgstr "promotion, caractéristiques, qualité, faits saillants, spécifications, avantages, fonctionnalités, exposition, détails, capacités, attributs, promotion, présentation, démos, fonctionnalités"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "promotion, characteristics, quality, highlights, specs, advantages, functionalities, features, exhibit, details, capabilities, attributes, promotion, headline, content, overview, spotlight"
+msgstr "promotion, caractéristiques, qualité, faits saillants, spécifications, avantages, fonctionnalités, fonctions, exposition, détails, capacités, attributs, promotion, titre, contenu, aperçu, projecteur"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "questions, answers, common answers, common questions, faqs, help, support, information, knowledge, guides, troubleshooting, assistance, QA, terms of services"
+msgstr "questions, réponses, réponses courantes, questions fréquentes, FAQ, aide, soutien, information, connaissances, guides, dépannage, assistance, QA, conditions de service"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "questions, answers, common answers, common questions, faqs, help, support, information, knowledge, guides, troubleshooting, assistance, columns, QA"
+msgstr "questions, réponses, réponses courantes, questions fréquentes, FAQ, aide, soutien, information, connaissances, guides, dépannage, assistance, colonnes, QA"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "reveal, showcase, launch, presentation, announcements, content, pictures, photos, illustration, media, visual, articles, combination"
+msgstr "dévoilement, présentation, lancement, présentation, annonces, contenu, images, photos, illustration, média, visuel, articles, combinaison"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "reveal, showcase, launch, presentation, announcements, content, pictures, photos, illustration, media, visual, combination"
+msgstr "dévoilement, présentation, lancement, présentation, annonces, contenu, images, photos, illustration, média, visuel, combinaison"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "scrolling, depth, effect, backgrounds, layer, visual, movement, parallax"
+msgstr "défilement, profondeur, effet, arrière-plans, calque, visuel, mouvement, parallaxe"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "services, features, grids, images, three columns, overview"
+msgstr "services, fonctionnalités, grilles, images, trois colonnes, aperçu"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "services, icons, features, characteristics, specs, advantages, functionalities, exhibit, details, capabilities, attributes, promotion, overview, specifications"
+msgstr "services, icônes, fonctionnalités, caractéristiques, spécifications, avantages, fonctions, exposition, détails, capacités, attributs, promotion, aperçu, spécifications"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "services, offers, package, features, lists, catalogs, agency, agencies, deliverables, skills, expertise"
+msgstr "services, offres, forfait, fonctionnalités, listes, catalogues, agence, agences, livrables, compétences, expertise"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "shop, carts, products, categories, ecommerce, e-commerce, cards, trendy, columns, layouts, pictures, photos, illustration, media, visual"
+msgstr "boutique, paniers, produits, catégories, commerce électronique, commerce en ligne, cartes, tendance, colonnes, mises en page, images, photos, illustration, média, visuel"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "shop, group, lists, cards, carts, products, inventory, ecommerce, catalogs, merchandise, goods"
+msgstr "boutique, groupe, listes, cartes, paniers, produits, inventaire, commerce électronique, catalogues, marchandises, biens"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/image_gallery.edit.xml:0 code:addons/website/static/src/interactions/image_lightbox.xml:0 code:addons/website/static/src/snippets/s_dynamic_snippet_carousel/000.xml:0 model_terms:ir.ui.view,arch_db:website.s_carousel model_terms:ir.ui.view,arch_db:website.s_carousel_cards model_terms:ir.ui.view,arch_db:website.s_carousel_intro model_terms:ir.ui.view,arch_db:website.s_image_gallery model_terms:ir.ui.view,arch_db:website.s_quotes_carousel model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
+msgid "slide"
+msgstr "diapositive"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "spotlight, intro, hero, headline, header, grid, gallery, pictures, photos, media, showcase, feature, focus, center stage, reveal, collection, product, call to action, cta, button"
+msgstr "projecteur, intro, héros, titre, en-tête, grille, galerie, images, photos, média, présentation, fonctionnalité, focus, avant-plan, dévoilement, collection, produit, appel à l'action, cta, bouton"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, performance, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, performance, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, performance, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results, analytics, summaries, summary"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, performance, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats, analytique, résumés, résumé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, skills, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, compétences, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, skills, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results, analytics, cta, call to action, buttons"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, compétences, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats, analytique, cta, appel à l'action, boutons"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, skills, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results, analytics, summaries, summary"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, compétences, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats, analytique, résumés, résumé"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, dashboards, analytics, highlights, figures, skills, achievements, benchmarks, milestones, indicators, data, measurements, reports, trends, results, analytics, summaries, summary, large-figures, prominent, standout"
+msgstr "statistiques, stats, KPI, métriques, tableaux de bord, analyses, faits saillants, chiffres, compétences, réalisations, points de référence, jalons, indicateurs, données, mesures, rapports, tendances, résultats, analytique, résumés, résumé, grands-chiffres, proéminent, remarquable"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "statistics, stats, KPIs, metrics, highlights, figures, achievements, milestones, data, results, trends, counts, counters, compact, simple"
+msgstr "statistiques, stats, KPI, métriques, faits saillants, chiffres, réalisations, jalons, données, résultats, tendances, comptes, compteurs, compact, simple"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "store, locator, maps, address, hours, opening hours, directions, location, visit us, find us, contacts"
+msgstr "magasin, localisateur, cartes, adresse, heures, heures d'ouverture, itinéraire, emplacement, visitez-nous, trouvez-nous, contacts"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.snippets
+msgid "stores, buttons, engagement, appeal, mockup, text, content, pictures, photos, illustration, media, visual, articles, story, stories"
+msgstr "magasins, boutons, engagement, attrait, maquette, texte, contenu, images, photos, illustration, médias, visuel, articles, histoire, histoires"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.theme_colors_preview
+msgid "will look with this color preset."
+msgstr "apparaîtront avec ce préréglage de couleurs."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "with a"
+msgstr "avec un"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_portfolio_s_announcement_scroll
+msgid "— FREELANCER"
+msgstr "— PIGISTE"

@@ -1,0 +1,38 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_enterprise)\n"
+
+#. module: project_enterprise
+#: model:ir.module.module,summary:base.module_project_enterprise
+msgid "Bridge module for project and enterprise"
+msgstr "Module de liaison entre project et enterprise"
+
+#. module: project_enterprise
+#. odoo-javascript
+#: code:addons/project_enterprise/static/src/views/task_gantt/task_gantt_renderer.js:0
+msgid "Effortlessly schedule all your tasks at once. They will be automatically planned, considering the allocated time, employee workload, contractual hours, and time off."
+msgstr "Planifiez toutes vos tâches en une seule fois, sans effort. Elles seront planifiées automatiquement en tenant compte du temps alloué, de la charge de travail des employés, des heures contractuelles et des congés."
+
+#. module: project_enterprise
+#. odoo-javascript
+#: code:addons/project_enterprise/static/src/views/task_gantt/task_gantt_renderer.js:0
+msgid "No tasks found. Let's create one!"
+msgstr "Aucune tâche trouvée. Créons-en une !"
+
+#. module: project_enterprise
+#. odoo-python
+#: code:addons/project_enterprise/models/project_task.py:0 model_terms:ir.ui.view,arch_db:project_enterprise.project_project_view_gantt model_terms:ir.ui.view,arch_db:project_enterprise.project_task_view_gantt model_terms:ir.ui.view,arch_db:project_enterprise.project_task_view_gantt_inherited_project_sharing_task
+msgid "Planning"
+msgstr "Planification"
+
+#. module: project_enterprise
+#: model:ir.module.module,shortdesc:base.module_project_enterprise
+msgid "Project Enterprise"
+msgstr "Projet entreprise"

@@ -1,0 +1,40 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mail_mobile)\n"
+
+#. module: mail_mobile
+#: model:ir.model.fields,help:mail_mobile.field_res_config_settings__disable_redirect_firebase_dynamic_link
+msgid "Check this if dynamic mobile-app detection links cause problems for your installation. This will stop the automatic wrapping of links inside outbound emails. The links will always open in a normal browser, even for users who have the Android/iOS app installed."
+msgstr "Cochez cette case si les liens de détection d'applications mobiles dynamiques causent des problèmes pour votre installation. Cela arrêtera l'habillage automatique des liens dans les courriels sortants. Les liens s'ouvriront toujours dans un navigateur normal, même pour les utilisateurs qui ont installé l'application Android/iOS."
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_mail_thread
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: mail_mobile
+#: model_terms:ir.ui.view,arch_db:mail_mobile.res_config_settings_view_form
+msgid "If disabled, you won't be able to open external URL's in the Android/iOS mobile app (e.g. \"View Task\" button in email)."
+msgstr "Si cette option est désactivée, vous ne pourrez pas ouvrir d'URLs externes dans l'application mobile Android/iOS (par exemple, le bouton \"Afficher la tâche\" dans le courriel)."
+
+#. module: mail_mobile
+#: model:ir.module.module,shortdesc:base.module_mail_mobile
+msgid "Mail Mobile"
+msgstr "Courriel mobile"
+
+#. module: mail_mobile
+#: model_terms:ir.ui.view,arch_db:mail_mobile.res_config_settings_view_form
+msgid "Mobile"
+msgstr "Cellulaire"
+
+#. module: mail_mobile
+#: model:ir.module.module,summary:base.module_mail_mobile
+msgid "Provides push notification and redirection to the mobile app."
+msgstr "Fournit les notifications push et la redirection vers l'application mobile."

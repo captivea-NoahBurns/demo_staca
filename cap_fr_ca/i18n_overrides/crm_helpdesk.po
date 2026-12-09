@@ -1,0 +1,97 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module crm_helpdesk)\n"
+
+#. module: crm_helpdesk
+#: model:ir.module.module,description:base.module_crm_helpdesk
+msgid ""
+"\n"
+"Convert business inquiries that have ended up in the Helpdesk pipeline by mistake,\n"
+"or generate a ticket from a business inquiry\n"
+msgstr ""
+"\n"
+"Convertir les demandes commerciales qui se sont retrouvées par erreur dans le pipeline d'Assistance,\n"
+"ou générer un billet à partir d’une demande commerciale\n"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/helpdesk_ticket_to_lead.py:0
+msgid "An archived ticket cannot be converted into a lead."
+msgstr "Un billet archivé ne peut pas être converti en piste."
+
+#. module: crm_helpdesk
+#: model:ir.model,name:crm_helpdesk.model_helpdesk_ticket_to_lead model_terms:ir.ui.view,arch_db:crm_helpdesk.helpdesk_ticket_to_lead_view_form
+msgid "Convert Ticket to Lead"
+msgstr "Convertir le billet en piste"
+
+#. module: crm_helpdesk
+#: model:ir.module.module,summary:base.module_crm_helpdesk
+msgid "Convert Tickets from/to Leads"
+msgstr "Convertir les billets depuis/vers des pistes"
+
+#. module: crm_helpdesk
+#: model:ir.actions.act_window,name:crm_helpdesk.crm_lead_convert2ticket_action model_terms:ir.ui.view,arch_db:crm_helpdesk.crm_lead_convert2ticket_view_form model_terms:ir.ui.view,arch_db:crm_helpdesk.crm_lead_view_form
+msgid "Convert to Ticket"
+msgstr "Convertir en billet"
+
+#. module: crm_helpdesk
+#: model_terms:ir.ui.view,arch_db:crm_helpdesk.crm_lead_convert2ticket_view_form
+msgid "Create Ticket"
+msgstr "Créer un billet"
+
+#. module: crm_helpdesk
+#: model:ir.model,website_form_label:crm_helpdesk.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: crm_helpdesk
+#: model:ir.model,name:crm_helpdesk.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: crm_helpdesk
+#: model:ir.model,name:crm_helpdesk.model_crm_lead_convert2ticket
+msgid "Lead convert to Ticket"
+msgstr "Convertir une piste en billet"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/crm_lead_convert2ticket.py:0
+msgid "Lead converted into ticket %s"
+msgstr "Piste convertie en billet %s"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/helpdesk_ticket_to_lead.py:0
+msgid "This lead has been created from ticket: %s"
+msgstr "Cette piste a été créée à partir du billet : %s"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/helpdesk_ticket_to_lead.py:0
+msgid "This opportunity has been created from ticket: %s"
+msgstr "Cette opportunité a été créée à partir du billet :  %s"
+
+#. module: crm_helpdesk
+#: model:ir.model.fields,field_description:crm_helpdesk.field_helpdesk_ticket_to_lead__ticket_id
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/helpdesk_ticket_to_lead.py:0
+msgid "Ticket Converted"
+msgstr "Billet converti"
+
+#. module: crm_helpdesk
+#. odoo-python
+#: code:addons/crm_helpdesk/wizard/crm_lead_convert2ticket.py:0
+msgid "Ticket Created"
+msgstr "Billet créé"

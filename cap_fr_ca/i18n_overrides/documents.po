@@ -1,0 +1,124 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module documents)\n"
+
+#. module: documents
+#: model_terms:ir.ui.view,arch_db:documents.content_email
+msgid "<text x=\"50\" y=\"21\" text-anchor=\"middle\">EMAIL</text>"
+msgstr "<text x=\"50\" y=\"21\" text-anchor=\"middle\">COURRIEL</text>"
+
+#. module: documents
+#: model_terms:ir.ui.view,arch_db:documents.documents_sharing_view_form
+msgid "Add people or email addresses"
+msgstr "Ajouter des personnes ou des adresses courriel"
+
+#. module: documents
+#: model_terms:digest.tip,tip_description:documents.digest_tip_documents_0
+msgid "An easy way to process incoming mails is to configure your scanner to send PDFs to"
+msgstr "Un moyen simple de traiter les courriels entrants consiste à configurer votre scanner pour envoyer des PDF à"
+
+#. module: documents
+#: model_terms:digest.tip,tip_description:documents.digest_tip_documents_0
+msgid "An easy way to process incoming mails is to configure your scanner to send PDFs to your folder email. Scanned files will appear automatically in your folder. Then, process your documents in bulk with the split tool: launch user defined actions, request a signature, convert to vendor bills with AI, etc."
+msgstr "Une manière simple de traiter les courriels entrants consiste à configurer votre scanner pour envoyer des PDF à l’adresse courriel de votre dossier. Les fichiers numérisés apparaîtront automatiquement dans votre dossier. Ensuite, traitez vos documents en masse avec l’outil de séparation : lancez des actions définies par l’utilisateur, demandez une signature, convertissez-les en factures fournisseurs avec l’IA, etc."
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/models/documents_document.py:0
+msgid "Email"
+msgstr "Courriel"
+
+#. module: documents
+#: model:ir.model.fields,field_description:documents.field_documents_document__alias_email
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: documents
+#: model:ir.model,name:documents.model_mail_thread
+msgid "Email Thread"
+msgstr "Fil de courriels"
+
+#. module: documents
+#. odoo-javascript
+#: code:addons/documents/static/src/components/documents_details_panel/documents_details_panel.xml:0
+msgid "Email alias"
+msgstr "Alias de courriel"
+
+#. module: documents
+#: model:ir.model.fields,help:documents.field_documents_document__alias_domain
+msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
+msgstr "Domaine du courriel e.g. 'example.com' dans 'odoo@example.com'"
+
+#. module: documents
+#: model:ir.actions.act_window,name:documents.mail_alias_action
+msgid "Email links"
+msgstr "Liens par courriel"
+
+#. module: documents
+#: model:documents.document,name:documents.document_finance_invoices_email_folder
+msgid "Invoice Email"
+msgstr "Courriel de facture"
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/models/documents_document.py:0
+msgid "Mail: %s"
+msgstr "Courriel : %s"
+
+#. module: documents
+#. odoo-javascript
+#: code:addons/documents/static/src/views/helper/documents_action_helper.xml:0
+msgid "Or send emails to"
+msgstr "Ou envoyez des courriels à"
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/wizard/documents_sharing.py:0
+msgid "Please fill in the missing email addresses."
+msgstr "Veuillez remplir les adresses courriel manquantes."
+
+#. module: documents
+#. odoo-javascript
+#: code:addons/documents/static/src/views/activity/documents_activity_controller.js:0
+msgid "Reminder emails have been sent."
+msgstr "Les courriels de rappel ont été envoyés."
+
+#. module: documents
+#: model:ir.model.fields,field_description:documents.field_documents_document__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/wizard/documents_sharing.py:0
+msgid "Skipped %(count)s (no email)"
+msgstr "%(count)s ignoré(s) (aucune adresse courriel)"
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/wizard/documents_sharing.py:0
+msgid "Some emails are missing"
+msgstr "Certaines adresses courriel sont manquantes"
+
+#. module: documents
+#: model:ir.model.fields,help:documents.field_documents_document__alias_name
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "Le nom de l'alias, par exemple 'carrières' pour récupérer les courriels de <carrières@example.odoo.com>"
+
+#. module: documents
+#: model_terms:ir.actions.act_window,help:documents.mail_activity_type_action_document
+msgid "Those represent the different categories of things you have to do (e.g. \"Call\" or \"Send email\")."
+msgstr "Cela représente les différentes catégories de choses que vous devez faire (par exemple \"Appeler\" ou \"Envoyer un courriel\")."
+
+#. module: documents
+#. odoo-python
+#: code:addons/documents/models/documents_document.py:0
+msgid "email"
+msgstr "courriel"

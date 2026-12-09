@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.txt
+!requirements.txt
+tools/flagged_fr_CA.po
+tools/report.csv
+*:Zone.Identifier

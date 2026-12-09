@@ -1,0 +1,22 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module appointment_hr_recruitment)\n"
+
+#. module: appointment_hr_recruitment
+#: model_terms:ir.ui.view,arch_db:appointment_hr_recruitment.appointment_applicant_link_expired
+msgid ""
+"If you believe this is a mistake or have questions, feel free to reply to the\n"
+"                    original email or contact the recruitment team directly."
+msgstr "Si vous pensez qu’il s’agit d’une erreur ou si vous avez des questions, n’hésitez pas à répondre au courriel d’origine ou à contacter directement l’équipe de recrutement."
+
+#. module: appointment_hr_recruitment
+#: model:mail.template,description:appointment_hr_recruitment.email_template_data_applicant_schedule_interview
+msgid "Send this email when you want to schedule an interview with an applicant"
+msgstr "Envoyez ce courriel lorsque vous souhaitez planifier un entretien avec un candidat"

@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_online_payment)\n"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "<i class=\"oi me-2\" data-icon=\"lock\"/>Payment secured · Don't close this window"
+msgstr "<i class=\"oi me-2\" data-icon=\"lock\"/>Paiement sécurisé · Ne fermez pas cette fenêtre"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "<span class=\"text-500\">Order</span>"
+msgstr "<span class=\"text-500\">Commande</span>"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "<span class=\"text-500\">Total</span>"
+msgstr "<span class=\"text-500\">Total</span>"
+
+#. module: pos_online_payment
+#. odoo-python
+#: code:addons/pos_online_payment/controllers/payment_portal.py:0
+msgid "It looks like a payment for this order is already being processed — maybe from this device, maybe from another. If you continue, you risk to pay the order twice. Only continue if you're sure the earlier attempt was abandoned."
+msgstr "Il semble qu'un paiement pour cette commande soit déjà en cours de traitement — peut-être depuis cet appareil, peut-être depuis un autre. Si vous continuez, vous risquez de payer la commande deux fois. Ne continuez que si vous êtes certain que la tentative précédente a été abandonnée."
+
+#. module: pos_online_payment
+#. odoo-python
+#: code:addons/pos_online_payment/models/pos_payment_method.py:0
+msgid "Online Payment Transfer"
+msgstr "Transfert de paiement en ligne"
+
+#. module: pos_online_payment
+#. odoo-python
+#: code:addons/pos_online_payment/models/pos_payment_method.py:0
+msgid "POS Receivable Transfer"
+msgstr "Transfert des comptes clients PdV"
+
+#. module: pos_online_payment
+#. odoo-javascript
+#: code:addons/pos_online_payment/static/src/app/utils/order_payment_validation.js:0
+msgid "Please ensure you have a customer with an email address on this order."
+msgstr "Veuillez vous assurer qu'un client avec une adresse courriel est défini sur cette commande."
+
+#. module: pos_online_payment
+#: model:ir.module.module,shortdesc:base.module_pos_online_payment
+msgid "Point of Sale online payment"
+msgstr "Paiement en ligne au Point de vente"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "Skip <i class=\"oi ms-1\" data-icon=\"east\"/>"
+msgstr "Passer <i class=\"oi ms-1\" data-icon=\"east\"/>"
+
+#. module: pos_online_payment
+#. odoo-python
+#: code:addons/pos_online_payment/models/pos_payment_method.py:0
+msgid "Transfer Online payment %(account_name)s => %(pos_receivable_name)s"
+msgstr "Transfert du paiement en ligne %(account_name)s => %(pos_receivable_name)s"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid ""
+"You should receive an email confirming your payment within a few minutes.<br/>\n"
+"                        Don't hesitate to contact us if you don't receive it."
+msgstr ""
+"Vous devriez recevoir un courriel confirmant votre paiement d'ici quelques minutes.<br/>\n"
+"                        N'hésitez pas à nous contacter si vous ne le recevez pas."

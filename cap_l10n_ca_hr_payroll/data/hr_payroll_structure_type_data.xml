@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="structure_type_employee_ca" model="hr.payroll.structure.type">
+        <field name="name">Canada: Employee</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="default_schedule_pay">bi-weekly</field>
+        <field name="wage_type">monthly</field>
+        <field name="default_work_entry_type_id" ref="work_entry_type_attendance"/>
+        <field name="default_resource_calendar_id" eval="ref('resource.resource_calendar_std', raise_if_not_found=False)"/>
+    </record>
+</odoo>

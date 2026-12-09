@@ -1,0 +1,84 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module knowledge)\n"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_account_management
+msgid "<font class=\"text-600\">Email</font>"
+msgstr "<font class=\"text-600\">Courriel</font>"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_company_newsletter
+msgid "<span style=\"font-weight: bolder;\">Company Newsletter</span>: <font class=\"text-400\">Month</font>"
+msgstr "<span style=\"font-weight: bolder;\">Infolettre d'entreprise </span>: <font class=\"text-400\">Mois</font>"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_sales_playbook
+msgid "<strong><font class=\"text-o-color-2\">PRO TIP</font></strong>: From a lead, use the book button in the chatter to find this article and autocomplete your email with this template."
+msgstr "<strong><font class=\"text-o-color-2\">CONSEIL PRO</font></strong> : À partir d'une piste, utilisez le bouton livre dans le chatter pour trouver cet article et complétez automatiquement votre courriel avec ce modèle."
+
+#. module: knowledge
+#: model_terms:ir.ui.view,arch_db:knowledge.knowledge_invite_view_form
+msgid "Add people or email addresses"
+msgstr "Ajouter des personnes ou des adresses courriel"
+
+#. module: knowledge
+#: model:knowledge.article,template_name:knowledge.knowledge_article_template_company_newsletter
+msgid "Company Newsletter"
+msgstr "Infolettre de la société"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_sales_playbook
+msgid "Email:"
+msgstr "Courriel :"
+
+#. module: knowledge
+#: model:knowledge.article,template_description:knowledge.knowledge_article_template_sprint_calendar
+msgid "Manage your team schedule for the upcoming sprint."
+msgstr "Gérez la planification de votre équipe pour le sprint à venir."
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_sales_playbook
+msgid ""
+"Nth <strong>Q</strong>uarter of the fiscal year.<br>\n"
+"                            <em>E.g. Q4 starts on Oct. 1 and ends on Dec. 31.</em>"
+msgstr ""
+"Nième <strong>Q</strong>uarter (Trimestre) de l'exercice financier.<br>\n"
+"                            <em>Par ex. Q4 commence le 1er octobre et se termine le 31 décembre.</em>"
+
+#. module: knowledge
+#: model:ir.model.fields,field_description:knowledge.field_knowledge_article__message_has_sms_error model:ir.model.fields,field_description:knowledge.field_knowledge_article_thread__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: knowledge
+#. odoo-javascript
+#: code:addons/knowledge/static/src/components/item_calendar_props_dialog/item_calendar_props_dialog.xml:0
+msgid "Show Weekends?"
+msgstr "Afficher les fins de semaine ?"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_company_newsletter
+msgid "The tickets to participate to Odoo Experience 23 are now available and they are cheaper if you book them now!"
+msgstr "Les billets pour participer à Odoo Experience 23 sont maintenant disponibles et ils sont moins chers si vous les réservez maintenant !"
+
+#. module: knowledge
+#: model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_company_newsletter
+msgid ""
+"Welcome to the last edition of the MyCompany Newsletter!<br>\n"
+"                We are very excited to share with you the hottest updates and news! 🤩"
+msgstr ""
+"Bienvenue à la dernière édition de l'infolettre de MyCompany !<br>\n"
+"                Nous sommes très heureux de partager avec vous les mises à jour et les nouvelles les plus récentes ! 🤩"
+
+#. module: knowledge
+#: model:knowledge.article,template_name:knowledge.knowledge_article_template_shared_todos_write_the_next_newsletter model_terms:knowledge.article,template_body:knowledge.knowledge_article_template_shared_todos_write_the_next_newsletter
+msgid "Write the next Newsletter"
+msgstr "Écrire la nouvelle infolettre"

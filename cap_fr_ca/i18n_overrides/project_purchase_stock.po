@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_purchase_stock)\n"
+
+#. module: project_purchase_stock
+#: model:ir.module.module,shortdesc:base.module_project_purchase_stock
+msgid "Project - Purchase - Stock"
+msgstr "Projet - Achats - Inventaire"
+
+#. module: project_purchase_stock
+#: model:ir.model,name:project_purchase_stock.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "Ligne de bon de commande"
+
+#. module: project_purchase_stock
+#: model:ir.model,name:project_purchase_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: project_purchase_stock
+#: model:ir.model,name:project_purchase_stock.model_stock_rule
+msgid "Stock Rule"
+msgstr "Règle d'inventaire"

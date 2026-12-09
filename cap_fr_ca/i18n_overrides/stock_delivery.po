@@ -1,0 +1,171 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_delivery)\n"
+
+#. module: stock_delivery
+#. odoo-python
+#: code:addons/stock_delivery/wizard/stock_package_label_layout.py:0
+msgid "%(weight_name)s: %(weight)s %(uom)s"
+msgstr "%(weight_name)s : %(weight)s %(uom)s"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.view_picking_type_form_delivery
+msgid "<i class=\"oi pe-1\" data-icon=\"arrow_forward\"/>Configure Carrier Labels"
+msgstr "<i class=\"oi pe-1\" data-icon=\"arrow_forward\"/>Configurer les étiquettes de transporteur"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.view_picking_type_form_delivery
+msgid "<i class=\"oi pe-1\" data-icon=\"arrow_forward\"/>Configure Export Documents"
+msgstr "<i class=\"oi pe-1\" data-icon=\"arrow_forward\"/>Configurer les documents d'exportation"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.pay_on_delivery_form
+msgid "A payment totaling"
+msgstr "Un paiement totalisant"
+
+#. module: stock_delivery
+#: model:ir.model.fields,help:stock_delivery.field_stock_picking_type__batch_max_weight
+msgid ""
+"A transfer will not be automatically added to batches that will exceed this weight if the transfer is added to it.\n"
+"Leave this value as '0' if no weight limit."
+msgstr ""
+"Un transfert ne sera pas ajouté automatiquement aux lots qui dépasseraient ce poids si le transfert y était ajouté.\n"
+"Laissez cette valeur à « 0 » s'il n'y a pas de limite de poids."
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.view_picking_type_form_delivery
+msgid "All"
+msgstr "Tous"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__amount_to_collect
+msgid "Amount To Collect"
+msgstr "Montant à percevoir"
+
+#. module: stock_delivery
+#: model:ir.model.fields,help:stock_delivery.field_stock_picking_type__batch_group_by_carrier
+msgid "Automatically group batches by carriers"
+msgstr "Regrouper automatiquement les lots par transporteurs"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_stock_picking_batch
+msgid "Batch Transfer"
+msgstr "Transfert par lot"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_product_label_layout
+msgid "Choose the sheet layout to print the labels"
+msgstr "Choisissez la mise en page de la feuille pour imprimer les étiquettes"
+
+#. module: stock_delivery
+#. odoo-python
+#: code:addons/stock_delivery/models/stock_picking.py:0
+msgid "Collect Payment"
+msgstr "Percevoir le paiement"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.pay_on_delivery_form
+msgid "Confirm Payment"
+msgstr "Confirmer le paiement"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: stock_delivery
+#: model:ir.module.module,shortdesc:base.module_stock_delivery
+msgid "Delivery - Stock"
+msgstr "Livraison - Inventaire"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_stock_picking_type__batch_max_weight
+msgid "Maximum weight"
+msgstr "Poids maximal"
+
+#. module: stock_delivery
+#: model:ir.model.fields,field_description:stock_delivery.field_pay_on_delivery__order_ids
+msgid "Order"
+msgstr "Commande"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_pay_on_delivery model_terms:ir.ui.view,arch_db:stock_delivery.pay_on_delivery_form
+msgid "Pay on Delivery"
+msgstr "Paiement à la livraison"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_stock_package_label_layout
+msgid "Prepare Package Labels"
+msgstr "Préparer les étiquettes de colis"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Mouvements de produit (Ligne de mouvement d'inventaire)"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: stock_delivery
+#: model:ir.model,name:stock_delivery.model_stock_package_type
+msgid "Stock package type"
+msgstr "Type de colis d'inventaire"
+
+#. module: stock_delivery
+#. odoo-python
+#: code:addons/stock_delivery/wizard/pay_on_delivery.py:0
+msgid "These transfers are for orders that are paid on delivery, and the amounts still due are in different currencies. Validate the transfers one currency at a time to collect them."
+msgstr "Ces transferts concernent des commandes payées à la livraison, et les montants restant dus sont dans des devises différentes. Validez les transferts une devise à la fois pour les percevoir."
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.package_zpl_label_delivery
+msgid "^FO310,200^A0N,44,33^FH^FD"
+msgstr "^FO310,200^A0N,44,33^FH^FD"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.barcode_alternative_label
+msgid "^FO35,180^A0N,15^FH^FDHS:"
+msgstr "^FO35,180^A0N,15^FH^FDSH :"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.barcode_normal_label
+msgid "^FO35,220^A0N,15^FH^FDHS:"
+msgstr "^FO35,220^A0N,15^FH^FDSH :"
+
+#. module: stock_delivery
+#: model_terms:ir.ui.view,arch_db:stock_delivery.pay_on_delivery_form
+msgid ""
+"must be collected for\n"
+"                the delivery of the following orders:"
+msgstr ""
+"doit être perçu pour\n"
+"                la livraison des commandes suivantes :"

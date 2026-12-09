@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_timesheet_calendar)\n"
+
+#. module: helpdesk_timesheet_calendar
+#: model:ir.module.module,summary:base.module_helpdesk_timesheet_calendar
+msgid "Assign calendar event suggestions linked to a Helpdesk ticket to its project"
+msgstr "Attribuer à son projet les suggestions d'événements du calendrier liées à un billet d'assistance"

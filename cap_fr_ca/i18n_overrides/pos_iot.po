@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_iot)\n"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/test_iot_printer.js:0
+msgid "Failed to print the test receipt on the printer %s"
+msgstr "Échec de l’impression du reçu de test sur l’imprimante %s"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/test_iot_printer.js:0
+msgid "Test receipt printed"
+msgstr "Reçu de test imprimé"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/printer/iot_printer.js:0
+msgid ""
+"The IoT Box is connected, but the receipt printer isn't. In order to continue, ensure your printer is connected:\n"
+"\n"
+"1/ for USB printers, check the cable between the IoT Box and the receipt printer\n"
+"2/ for network printers, ensure the printer is connected to the internet."
+msgstr ""
+"L'IoT Box est connectée, mais l’imprimante reçu ne l’est pas. Pour continuer, assurez-vous que votre imprimante est connectée :\n"
+"\n"
+"1/ pour les imprimantes USB, vérifiez le câble entre la IoT Box et l’imprimante reçu\n"
+"2/ pour les imprimantes réseau, assurez-vous que l’imprimante est connectée à internet."

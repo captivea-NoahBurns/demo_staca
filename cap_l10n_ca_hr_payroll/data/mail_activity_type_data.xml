@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="mail_activity_type_payrun_validation" model="mail.activity.type">
+        <field name="name">Pay Run to Validate</field>
+        <field name="summary">Check and validate the pay run</field>
+        <field name="icon">attach_money</field>
+        <field name="res_model">hr.payslip.run</field>
+        <field name="delay_count" eval="1"/>
+        <field name="sequence" eval="100"/>
+    </record>
+</odoo>

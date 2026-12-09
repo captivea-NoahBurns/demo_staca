@@ -1,0 +1,60 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mrp_workorder_hr_account)\n"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.module.module,summary:base.module_mrp_workorder_hr_account
+msgid "Analytic cost of employee work in manufacturing"
+msgstr "Coût analytique du travail des employés en fabrication"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,help:mrp_workorder_hr_account.field_mrp_report__unit_employee_cost
+msgid "Employee cost per unit produced (in product UoM) of manufacturing order"
+msgstr "Coût de l'employé par unité produite (dans l'UdM du produit) de l'ordre de fabrication"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.module.module,shortdesc:base.module_mrp_workorder_hr_account
+msgid "Employees cost registration on production"
+msgstr "Enregistrement du coût des employés sur la production"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,field_description:mrp_workorder_hr_account.field_mrp_report__expected_operation_cost_unit
+msgid "Expected Operation Cost / Unit"
+msgstr "Coût prévu de l'opération / unité"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,help:mrp_workorder_hr_account.field_mrp_report__expected_operation_cost_unit
+msgid "Expected work center and employee cost per unit"
+msgstr "Coût prévu du poste de travail et des employés par unité"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,field_description:mrp_workorder_hr_account.field_mrp_report__unit_employee_cost
+msgid "Total Employee Cost / Unit"
+msgstr "Coût total des employés / unité"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,field_description:mrp_workorder_hr_account.field_mrp_report__operation_cost
+msgid "Total Operation Cost"
+msgstr "Coût total de l'opération"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,field_description:mrp_workorder_hr_account.field_mrp_report__unit_operation_cost
+msgid "Total Operation Cost / Unit"
+msgstr "Coût total de l'opération / unité"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,help:mrp_workorder_hr_account.field_mrp_report__operation_cost
+msgid "Total work center and employee cost for manufacturing order"
+msgstr "Coût total du poste de travail et des employés pour l'ordre de fabrication"
+
+#. module: mrp_workorder_hr_account
+#: model:ir.model.fields,help:mrp_workorder_hr_account.field_mrp_report__unit_operation_cost
+msgid "Work center and employee cost per unit produced (in product UoM) of manufacturing order"
+msgstr "Coût du poste de travail et des employés par unité produite (dans l'UdM du produit) de l'ordre de fabrication"

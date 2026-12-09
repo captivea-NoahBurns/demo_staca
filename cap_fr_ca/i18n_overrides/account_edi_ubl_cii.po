@@ -1,0 +1,300 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_edi_ubl_cii)\n"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__ae
+msgid "AE - Vat Reverse Charge"
+msgstr "AE - Autoliquidation taxe"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9923
+msgid "Albania VAT"
+msgstr "Taxe Albanie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9922
+msgid "Andorra VAT"
+msgstr "Taxe Andorre"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__b
+msgid "B - Transferred (VAT), In Italy"
+msgstr "B - (Taxe) Transférée, en Italie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9924
+msgid "Bosnia and Herzegovina VAT"
+msgstr "Taxe Bosnie-Herzégovine"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9926
+msgid "Bulgaria VAT"
+msgstr "Taxe Bulgarie"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve a partner corresponding to '%s' with the same VAT and country. A new partner was created."
+msgstr "Impossible de trouver un partenaire correspondant à '%s' avec le même numéro de taxe et le même pays. Un nouveau partenaire a été créé."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve a partner corresponding to '%s' with the same VAT. A new partner was created."
+msgstr "Impossible de récupérer un partenaire correspondant à '%s' avec la même taxe. Un nouveau partenaire a été créé."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve partner with details: Name: %(name)s, Vat: %(vat)s, Phone: %(phone)s, Email: %(email)s"
+msgstr "Impossible de récupérer le partenaire avec les informations suivantes : Nom : %(name)s, taxe : %(vat)s, Téléphone : %(phone)s, Courriel : %(email)s"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9934
+msgid "Croatia VAT"
+msgstr "Taxe Croatie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9928
+msgid "Cyprus VAT"
+msgstr "Taxe Chypre"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9929
+msgid "Czech Republic VAT"
+msgstr "Taxe République tchèque"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0 code:addons/account_edi_ubl_cii/models/account_edi_ubl.py:0
+msgid "Discount"
+msgstr "Rabais"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__e
+msgid "E - Exempt from Tax"
+msgstr "E - Exonération de taxe"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__em
+msgid "Electronic mail"
+msgstr "Courriel"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9931
+msgid "Estonia VAT"
+msgstr "Taxe Estonie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__0213
+msgid "Finland VAT"
+msgstr "Taxe Finlande"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9957
+msgid "France VAT"
+msgstr "Taxe France"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__g
+msgid "G - Free export item, VAT not charged"
+msgstr "G - Exportation de bien gratuit, taxe non perçue"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_ubl.py:0
+msgid "General discount"
+msgstr "Rabais global"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9930
+msgid "Germany VAT"
+msgstr "Taxe Allemagne"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9933
+msgid "Greece VAT"
+msgstr "Taxe Grèce"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9910
+msgid "Hungary VAT"
+msgstr "Taxe Hongrie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9935
+msgid "Ireland VAT"
+msgstr "Taxe Irlande"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9939
+msgid "Latvia VAT"
+msgstr "Taxe Lettonie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9936
+msgid "Liechtenstein VAT"
+msgstr "Taxe Liechtenstein"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9937
+msgid "Lithuania VAT"
+msgstr "Taxe Lituanie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9938
+msgid "Luxembourg VAT"
+msgstr "Taxe Luxembourg"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9942
+msgid "Macedonia VAT"
+msgstr "Taxe Macédoine"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9943
+msgid "Malta VAT"
+msgstr "Taxe Malte"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9940
+msgid "Monaco VAT"
+msgstr "Taxe Monaco"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9941
+msgid "Montenegro VAT"
+msgstr "Taxe Monténégro"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9944
+msgid "Netherlands VAT"
+msgstr "Taxe Pays-Bas"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Please fill in partner's VAT or Peppol Address."
+msgstr "Veuillez compléter le numéro de taxe ou l'adresse Peppol du partenaire."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Please fill in your company's VAT or Peppol Address to generate a complete XML file."
+msgstr "Veuillez remplir le numéro de taxe ou l'adresse Peppol de votre entreprise pour générer un fichier XML complet."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9945
+msgid "Poland VAT"
+msgstr "Taxe Pologne"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9946
+msgid "Portugal VAT"
+msgstr "Taxe Portugal"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9947
+msgid "Romania VAT"
+msgstr "Taxe Roumanie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9951
+msgid "San Marino VAT"
+msgstr "Taxe Saint-Marin"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9948
+msgid "Serbia VAT"
+msgstr "Taxe Serbie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9950
+msgid "Slovakia VAT"
+msgstr "Taxe Slovaquie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9949
+msgid "Slovenia VAT"
+msgstr "Taxe Slovénie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9920
+msgid "Spain VAT"
+msgstr "Taxe Espagne"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9955
+msgid "Sweden VAT"
+msgstr "Taxe Suède"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_account_tax__ubl_cii_tax_category_code
+msgid "The VAT category code used for electronic invoicing purposes."
+msgstr "Code de la catégorie de taxe utilisé pour la facturation électronique."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid "The VAT number of the supplier does not seem to be valid. It should be of the form: NO179728982MVA."
+msgstr "Le numéro de taxe du fournisseur ne semble pas valide. Il devrait être de la forme : NO179728982MVA."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_ubl_cen_en16931.py:0
+msgid "The VAT of the %s should be prefixed with its country code."
+msgstr "La taxe de %s doit être précédée du code du pays."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_account_tax__ubl_cii_tax_exemption_reason_code
+msgid "The reason why the amount is exempted from VAT or why no VAT is being charged, used for electronic invoicing purposes."
+msgstr "La raison pour laquelle le montant est exonéré de la taxe ou pour laquelle aucune taxe n'est facturée, utilisée à des fins de facturation électronique."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9952
+msgid "Turkey VAT"
+msgstr "Taxe Turquie"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_tax__ubl_cii_available_tax_category_codes
+msgid "Ubl Cii Available Tax Category Codes"
+msgstr "Codes de catégorie de taxe UBL CII disponibles"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_tax__ubl_cii_available_tax_exemption_reason_codes
+msgid "Ubl Cii Available Tax Exemption Reason Codes"
+msgstr "Codes de motif d'exonération de taxe UBL CII disponibles"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9932
+msgid "United Kingdom VAT"
+msgstr "Taxe Royaume-Uni"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_exemption_reason_code__vatex-eu-o
+msgid "VATEX-EU-O - Not subject to VAT"
+msgstr "VATEX-EU-O - Non assujetti à la taxe"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_exemption_reason_code__vatex-fr-cgi261d-3
+msgid "VATEX-FR-CGI261D-3 - Exempt based on 3° of article 261 D of the Code Général des Impôts (CGI ; General tax code) Exonération de TVA - Article 261 D-3° du Code Général des Impôts"
+msgstr "VATEX-FR-CGI261D-3 - exonéré sur la base du 3° de l’article 261 D du Code Général des Impôts (CGI ; code général des impôts) exonération de taxe - article 261 D-3° du Code Général des Impôts"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__routing_scheme__9953
+msgid "Vatican VAT"
+msgstr "Taxe Vatican"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_cii_facturx.py:0
+msgid "You should include at least one tax per invoice line. [BR-CO-04]-Each Invoice line (BG-25) shall be categorized with an Invoiced item VAT category code (BT-151)."
+msgstr "Vous devez inclure au moins une taxe par ligne de facture. [BR-CO-04]-Chaque ligne de facture (BG-25) doit être classée avec un code de la catégorie de taxe de l'article facturé (BT-151)."

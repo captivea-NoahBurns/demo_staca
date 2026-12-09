@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_sale_delivery)\n"
+
+#. module: pos_sale_delivery
+#: model:ir.model.fields,field_description:pos_sale_delivery.field_pos_order__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: pos_sale_delivery
+#: model:ir.model.fields,field_description:pos_sale_delivery.field_pos_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_sale_delivery
+#: model:ir.module.module,shortdesc:base.module_pos_sale_delivery
+msgid "POS - Sales Delivery"
+msgstr "PdV - Livraison des ventes"
+
+#. module: pos_sale_delivery
+#: model:ir.model,name:pos_sale_delivery.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Commande du point de vente"
+
+#. module: pos_sale_delivery
+#. odoo-python
+#: code:addons/pos_sale_delivery/models/pos_order.py:0
+msgid "The order was settled in the Point of Sale."
+msgstr "La commande a été réglée au point de vente."

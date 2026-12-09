@@ -1,0 +1,150 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cap_fr_ca_demo_ai
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 19:17+0000\n"
+"PO-Revision-Date: 2026-11-20 19:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.module.module,description:base.module_cap_fr_ca_demo_ai
+msgid ""
+"\n"
+"Québec French demo setup, AI demo data\n"
+"======================================\n"
+"\n"
+"Installs itself with Demo Data AI (cap_DemoDataAI). When the demo company is in Canada:\n"
+"\n"
+"- the company is created in Québec (province field on the company wizard) and gets the Canadian\n"
+"  chart of accounts with the TPS + TVQ taxes, in Canadian dollars;\n"
+"- French (CA) is activated and becomes the language of the users, new contacts and the generated\n"
+"  Canadian contacts, on Montréal time;\n"
+"- the AI is asked for Québec French text, Québec addresses, postal codes and phone numbers.\n"
+"\n"
+"With \"Payroll (Québec)\" checked (Canadian demos), the Québec payroll (cap_l10n_ca_hr_payroll) is\n"
+"installed and the last step gives every generated employee a pay type and rate, timesheets to\n"
+"the hourly ones and the last three bi-weekly pay runs.\n"
+"\n"
+"For every demo, the text of the prospect's website (home page and a few pages such as \"about\" or\n"
+"\"services\") is given to the AI, so the generated company, products and customers match what the\n"
+"prospect actually does.\n"
+msgstr ""
+"\n"
+"Configuration de démo en français du Québec, données de démo par IA\n"
+"===================================================================\n"
+"\n"
+"S'installe d'elle-même avec Demo Data AI (cap_DemoDataAI). Quand la société de démo est au Canada :\n"
+"\n"
+"- la société est créée au Québec (champ Province dans l'assistant de création de société) et reçoit\n"
+"  le plan comptable canadien avec les taxes TPS + TVQ, en dollars canadiens;\n"
+"- le français (CA) est activé et devient la langue des utilisateurs, des nouveaux contacts et des\n"
+"  contacts canadiens générés, à l'heure de Montréal;\n"
+"- l'IA reçoit la consigne d'écrire en français du Québec, avec des adresses, codes postaux et\n"
+"  numéros de téléphone du Québec.\n"
+"\n"
+"Avec « Paie (Québec) » cochée (démos canadiennes), la paie du Québec (cap_l10n_ca_hr_payroll) est\n"
+"installée et la dernière étape donne à chaque employé généré un mode et un taux de rémunération,\n"
+"des feuilles de temps aux employés à l'heure et les trois derniers lots de paie aux 2 semaines.\n"
+"\n"
+"Pour chaque démo, le texte du site Web du client potentiel (page d'accueil et quelques pages comme\n"
+"« À propos » ou « Services ») est donné à l'IA, pour que la société, les produits et les clients\n"
+"générés correspondent à ce que fait réellement le client potentiel.\n"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.module.module,summary:base.module_cap_fr_ca_demo_ai
+msgid ""
+"AI demo data (Demo Data AI) for Québec prospects: Québec French, Québec "
+"taxes, facts from the prospect website"
+msgstr ""
+"Données de démo par IA (Demo Data AI) pour les clients potentiels du Québec "
+": français du Québec, taxes du Québec, faits tirés du site Web du client"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model,name:cap_fr_ca_demo_ai.model_module_load_action
+msgid "An action to generate demo data for a module"
+msgstr "Action de génération de données de démo pour un module"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model,name:cap_fr_ca_demo_ai.model_res_company
+msgid "Company"
+msgstr "Société"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data__display_name
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data_wizard__display_name
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_module_load_action__display_name
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model,name:cap_fr_ca_demo_ai.model_demo_data
+msgid "Generate Demo data and load it to the database"
+msgstr "Génération de données de démo et chargement dans la base"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data__id
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data_wizard__id
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_module_load_action__id
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,help:cap_fr_ca_demo_ai.field_demo_data_wizard__state_id
+msgid ""
+"Province of the company created; Québec by default for Canada (Québec "
+"taxes)."
+msgstr ""
+"Province de la société créée; Québec par défaut pour le Canada (taxes du "
+"Québec)."
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.module.module,shortdesc:base.module_cap_fr_ca_demo_ai
+msgid "Québec French Demo Setup - AI Demo Data"
+msgstr "Configuration de démo en français du Québec - Données de démo par IA"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data_wizard__state_id
+msgid "State"
+msgstr "Province"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,help:cap_fr_ca_demo_ai.field_demo_data__cap_website_text
+msgid "Text of the company website given to the AI, read once."
+msgstr "Texte du site Web de la société donné à l'IA, lu une seule fois."
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data__cap_website_text
+msgid "Website Text"
+msgstr "Texte du site Web"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model,name:cap_fr_ca_demo_ai.model_demo_data_wizard
+msgid "Wizard to create company"
+msgstr "Assistant de création de société"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,field_description:cap_fr_ca_demo_ai.field_demo_data__cap_payroll
+msgid "Payroll (Québec)"
+msgstr "Paie (Québec)"
+
+#. module: cap_fr_ca_demo_ai
+#: model:ir.model.fields,help:cap_fr_ca_demo_ai.field_demo_data__cap_payroll
+msgid ""
+"Québec payroll (Odoo Payroll): a pay type and rate for every generated "
+"employee, timesheets for the hourly ones and the last three bi-weekly pay "
+"runs. Canadian demos only."
+msgstr ""
+"Paie du Québec (Paie d'Odoo) : un mode et un taux de rémunération pour chaque "
+"employé généré, des feuilles de temps pour les employés à l'heure et les "
+"trois derniers lots de paie aux 2 semaines. Démos canadiennes seulement."

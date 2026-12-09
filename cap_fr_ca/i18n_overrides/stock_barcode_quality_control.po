@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_barcode_quality_control)\n"
+
+#. module: stock_barcode_quality_control
+#: model:ir.model,name:stock_barcode_quality_control.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Mouvements de produits (ligne de mouvement d'inventaire)"

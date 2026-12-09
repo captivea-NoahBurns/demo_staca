@@ -1,0 +1,40 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module planning_field_service_sale_stock)\n"
+
+#. module: planning_field_service_sale_stock
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_stock.action_planning_vehicle_warehouse
+msgid "Assign vehicles to technicians to track stock usage"
+msgstr "Assigner des véhicules aux techniciens pour suivre l’utilisation de l'inventaire"
+
+#. module: planning_field_service_sale_stock
+#: model:ir.model,name:planning_field_service_sale_stock.model_field_service_stock_tracking_line
+msgid "Lines for Field Service Stock Tracking"
+msgstr "Lignes pour le suivi de l'inventaire des services sur site"
+
+#. module: planning_field_service_sale_stock
+#: model:ir.model,name:planning_field_service_sale_stock.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de planification"
+
+#. module: planning_field_service_sale_stock
+#: model:ir.model,name:planning_field_service_sale_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: planning_field_service_sale_stock
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_stock.res_config_settings_view_form_inherit_vehicle
+msgid "Stock by Vehicle"
+msgstr "Inventaire par véhicule"
+
+#. module: planning_field_service_sale_stock
+#: model:ir.model,name:planning_field_service_sale_stock.model_field_service_stock_tracking model_terms:ir.ui.view,arch_db:planning_field_service_sale_stock.field_service_stock_tracking_line_line_view_form model_terms:ir.ui.view,arch_db:planning_field_service_sale_stock.field_service_stock_tracking_line_view_form
+msgid "Track Stock"
+msgstr "Suivre l'inventaire"

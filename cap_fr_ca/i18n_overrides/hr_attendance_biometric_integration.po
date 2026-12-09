@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_attendance_biometric_integration)\n"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi du texto"

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Companies already on the Canadian chart when the module is installed -->
+    <function model="account.chart.template" name="_load_payroll_accounts">
+        <value eval="[]"/>
+        <value>ca_2023</value>
+        <value model="res.company" eval="obj().search([('chart_template', '=', 'ca_2023')])"/>
+    </function>
+</odoo>

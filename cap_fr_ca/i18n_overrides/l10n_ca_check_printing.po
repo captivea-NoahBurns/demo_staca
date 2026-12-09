@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module l10n_ca_check_printing)\n"
+
+#. module: l10n_ca_check_printing
+#: model_terms:ir.ui.view,arch_db:l10n_ca_check_printing.ckca_stub
+msgid "Discount"
+msgstr "Rabais"

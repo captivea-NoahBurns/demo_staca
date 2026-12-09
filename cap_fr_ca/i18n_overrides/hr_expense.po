@@ -1,0 +1,447 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_expense)\n"
+
+#. module: hr_expense
+#: model:ir.module.module,description:base.module_hr_expense
+msgid ""
+"\n"
+"Manage expenses by Employees\n"
+"============================\n"
+"\n"
+"This application allows you to manage your employees' daily expenses. It gives you access to your employees’ fee notes and give you the right to complete and validate or refuse the notes. After validation it creates an invoice for the employee.\n"
+"Employee can encode their own expenses and the validation flow puts it automatically in the accounting after validation by managers.\n"
+"\n"
+"\n"
+"The whole flow is implemented as:\n"
+"---------------------------------\n"
+"* Draft expense\n"
+"* Submitted by the employee to his manager\n"
+"* Approved by his manager\n"
+"* Validation by the accountant and accounting entries creation\n"
+"\n"
+"This module also uses analytic accounting and is compatible with the invoice on timesheet module so that you are able to automatically re-invoice your customers' expenses if your work by project.\n"
+msgstr ""
+"\n"
+"Gérer les comptes de dépenses des employés\n"
+"====================================\n"
+"\n"
+"Cette application vous permet de gérer les dépenses quotidiennes de vos employés. Elle vous donne accès aux comptes de dépenses de vos employés et vous permet de les compléter, de les valider ou de les refuser. Après validation, elle crée une facture pour l'employé.\n"
+"Les employés peuvent saisir leurs propres dépenses et le processus de validation les enregistre automatiquement en comptabilité après leur validation par les responsables.\n"
+"\n"
+"\n"
+"Le processus complet se déroule comme suit :\n"
+"--------------------------------------------\n"
+"* Compte de dépenses en brouillon\n"
+"* Soumission par l'employé à son responsable\n"
+"* Approbation par son responsable\n"
+"* Validation par le comptable et création des écritures comptables\n"
+"\n"
+"Ce module utilise également la comptabilité analytique et est compatible avec le module de facturation des feuilles de temps, afin de vous permettre de refacturer automatiquement les dépenses à vos clients si vous travaillez par projet.\n"
+
+#. module: hr_expense
+#: model:ir.model.fields,help:hr_expense.field_hr_expense__has_existing_bill
+msgid ""
+" - When a bill already exists, the payment will use the supplier payable account so it can be matched with the bill.\n"
+"                 - When no bill exists, the payment will be recorded directly on the expense account, as usual.\n"
+"            "
+msgstr ""
+"- Lorsqu’une facture fournisseur existe déjà, le paiement utilisera le compte fournisseur créditeur afin qu’il puisse être rapproché avec la facture fournisseur.\n"
+"- Lorsqu’aucune facture fournisseur n’existe, le paiement sera enregistré directement sur le compte de charges, comme d’habitude.\n"
+"            "
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
+msgid "<span class=\"text-muted\" invisible=\"standard_price\">Per expense</span>"
+msgstr "<span class=\"text-muted\" invisible=\"standard_price\">Par compte de dépenses</span>"
+
+#. module: hr_expense
+#: model:ir.model.fields,help:hr_expense.field_hr_expense__account_id
+msgid ""
+"An expense account is expected for employee paid expenses and company paid expenses without a matched bill.\n"
+"For company paid expenses with a matched bill, the account needs to be the payable account of the bill."
+msgstr ""
+"Un compte de charges est requis pour les comptes de dépenses payés par l’employé ainsi que pour les dépenses payées par l’entreprise sans facture correspondante.\n"
+"Pour les dépenses payées par l’entreprise avec une facture correspondante, le compte doit être le compte fournisseur de la facture."
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/views/expense_form_view.js:0
+msgid ""
+"An expense with the same product, amount, and date already exists.\n"
+"Are you sure you want to submit this one as well?"
+msgstr ""
+"Un compte de dépenses avec le même produit, le même montant et la même date existe déjà.\n"
+"Êtes-vous sûr de vouloir soumettre également celle-ci ?"
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Click on all expenses"
+msgstr "Cliquez sur tous les comptes de dépenses"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "Create expenses from incoming emails"
+msgstr "Créer des dépenses provenant des courriels entrants"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_account_analytic_account__display_name model:ir.model.fields,field_description:hr_expense.field_account_analytic_applicability__display_name model:ir.model.fields,field_description:hr_expense.field_account_journal__display_name model:ir.model.fields,field_description:hr_expense.field_account_move__display_name model:ir.model.fields,field_description:hr_expense.field_account_move_line__display_name model:ir.model.fields,field_description:hr_expense.field_account_payment__display_name model:ir.model.fields,field_description:hr_expense.field_account_payment_register__display_name model:ir.model.fields,field_description:hr_expense.field_account_tax__display_name model:ir.model.fields,field_description:hr_expense.field_hr_department__display_name model:ir.model.fields,field_description:hr_expense.field_hr_employee__display_name model:ir.model.fields,field_description:hr_expense.field_hr_employee_public__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense_approve_duplicate__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense_product_job_position_limit__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense_refuse_wizard__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__display_name model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__display_name model:ir.model.fields,field_description:hr_expense.field_ir_actions_report__display_name model:ir.model.fields,field_description:hr_expense.field_ir_attachment__display_name model:ir.model.fields,field_description:hr_expense.field_product_product__display_name model:ir.model.fields,field_description:hr_expense.field_product_template__display_name model:ir.model.fields,field_description:hr_expense.field_res_company__display_name model:ir.model.fields,field_description:hr_expense.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: hr_expense
+#: model_terms:digest.tip,tip_description:hr_expense.digest_tip_hr_expense_0
+msgid "Do not keep your expense tickets in your pockets any longer. Just snap a picture of your receipt and let Odoo digitalizes it for you. The OCR and Artificial Intelligence will fill the data automatically."
+msgstr "Ne gardez plus vos reçus dans vos poches. Prenez simplement une photo de votre reçu et laissez Odoo le numériser pour vous. L'OCR et l'Intelligence Artificielle rempliront les données automatiquement."
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/views/expense_form_view.js:0
+msgid "Duplicate Expense found"
+msgstr "Compte de dépenses en double détectée"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_account_bank_statement_line__existing_expense_ids model:ir.model.fields,field_description:hr_expense.field_account_move__existing_expense_ids
+msgid "Existing Expense"
+msgstr "Compte de dépenses existant"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.account_journal_dashboard_kanban_view_inherit_expense
+msgid "Expense Bills"
+msgstr "Factures fournisseurs des comptes de dépenses"
+
+#. module: hr_expense
+#: model:ir.model,name:hr_expense.model_hr_expense_product_job_position_limit
+msgid "Expense Product Limit by Job Position"
+msgstr "Plafond du produit de compte de dépenses par poste"
+
+#. module: hr_expense
+#: model:ir.actions.act_window,name:hr_expense.hr_expense_product model:ir.ui.menu,name:hr_expense.menu_hr_product model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
+msgid "Expense Products"
+msgstr "Produits de compte de dépenses"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/account_journal.py:0
+msgid "Expense linked moves"
+msgstr "Écritures comptables liées au compte de dépenses"
+
+#. module: hr_expense
+#: model_terms:ir.actions.act_window,help:hr_expense.hr_expense_product
+msgid "Expense products can be reinvoiced to your customers."
+msgstr "Les produits de comptes de dépenses peuvent être refacturés aux clients."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Expenses similar to %(other_expense_name)s"
+msgstr "Comptes de dépenses similaires à %(other_expense_name)s"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_account_invoice_filter_inherit_expense
+msgid "Expenses to post"
+msgstr "Comptes de dépenses à comptabiliser"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Failed to send mails for submitted expenses. No valid email was found for the company"
+msgstr "Échec de l'envoi des courriels pour les dépenses soumises. Aucun courriel valide n'a été trouvé pour l'entreprise"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense
+msgid "Flight Ticket"
+msgstr "Billet de vol"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Go to expense(s)"
+msgstr "Accéder aux comptes de dépenses"
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Go to the Settings tab to configure the expense approver."
+msgstr "Accédez à l’onglet Paramètres pour configurer l’approbateur des comptes de dépenses."
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__has_expense_job_position_limit
+msgid "Has Expense Job Position Limit"
+msgstr "Possède un plafond de comptes de dépenses par poste"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_account_tax__hr_expense_ids
+msgid "Hr Expense"
+msgstr "Comptes de dépenses RH"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_account_analytic_account__id model:ir.model.fields,field_description:hr_expense.field_account_analytic_applicability__id model:ir.model.fields,field_description:hr_expense.field_account_journal__id model:ir.model.fields,field_description:hr_expense.field_account_move__id model:ir.model.fields,field_description:hr_expense.field_account_move_line__id model:ir.model.fields,field_description:hr_expense.field_account_payment__id model:ir.model.fields,field_description:hr_expense.field_account_payment_register__id model:ir.model.fields,field_description:hr_expense.field_account_tax__id model:ir.model.fields,field_description:hr_expense.field_hr_department__id model:ir.model.fields,field_description:hr_expense.field_hr_employee__id model:ir.model.fields,field_description:hr_expense.field_hr_employee_public__id model:ir.model.fields,field_description:hr_expense.field_hr_expense__id model:ir.model.fields,field_description:hr_expense.field_hr_expense_approve_duplicate__id model:ir.model.fields,field_description:hr_expense.field_hr_expense_product_job_position_limit__id model:ir.model.fields,field_description:hr_expense.field_hr_expense_refuse_wizard__id model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__id model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__id model:ir.model.fields,field_description:hr_expense.field_ir_actions_report__id model:ir.model.fields,field_description:hr_expense.field_ir_attachment__id model:ir.model.fields,field_description:hr_expense.field_product_product__id model:ir.model.fields,field_description:hr_expense.field_product_template__id model:ir.model.fields,field_description:hr_expense.field_res_company__id model:ir.model.fields,field_description:hr_expense.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__tax_ids
+msgid "Included taxes"
+msgstr "Taxes incluses"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "Incoming Emails"
+msgstr "Courriels entrants"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_account_invoice_filter_inherit_expense
+msgid "Invoices from an expense, approved but not posted yet"
+msgstr "Factures issues de comptes de dépenses approuvés mais pas encore comptabilisés"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__is_expense_exceeding_job_position_limit
+msgid "Is Expense Exceeding Job Position Limit"
+msgstr "Est un compte de dépenses qui dépasse le plafond du poste"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__is_own_expense
+msgid "Is Own Expense"
+msgstr "Est un compte de dépenses personnelle"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__write_uid model:ir.model.fields,field_description:hr_expense.field_hr_expense_approve_duplicate__write_uid model:ir.model.fields,field_description:hr_expense.field_hr_expense_product_job_position_limit__write_uid model:ir.model.fields,field_description:hr_expense.field_hr_expense_refuse_wizard__write_uid model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__write_uid model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__write_date model:ir.model.fields,field_description:hr_expense.field_hr_expense_approve_duplicate__write_date model:ir.model.fields,field_description:hr_expense.field_hr_expense_product_job_position_limit__write_date model:ir.model.fields,field_description:hr_expense.field_hr_expense_refuse_wizard__write_date model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__write_date model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_res_config_settings__hr_expense_use_mailgateway
+msgid "Let your employees record expenses by email"
+msgstr "Laisser vos employés enregistrer des dépenses par courriel"
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Managers can inspect and select expenses from here."
+msgstr "Les responsables peuvent consulter et sélectionner les comptes de dépenses ici."
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Managers can inspect expenses from here."
+msgstr "Les responsables peuvent consulter les comptes de dépenses ici."
+
+#. module: hr_expense
+#: model_terms:ir.actions.act_window,help:hr_expense.hr_expense_product
+msgid "No expense products found. Let's create one!"
+msgstr "Aucun produit de compte de dépenses trouvé. Créons-en un !"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__split_expense_count
+msgid "Number of Split Expenses"
+msgstr "Nombre de comptes de dépenses fractionnés"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense_product_job_position_limit.py:0
+msgid "Only one generic expense limit can be defined per product."
+msgstr "Un seul plafond générique de comptes de dépenses peut être défini par produit."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Only submitted expenses exceeding a job position limit can be capped."
+msgstr "Seules les comptes de dépenses soumis dépassant le plafond d’un poste peuvent être plafonnées."
+
+#. module: hr_expense
+#: model_terms:product.template,description:hr_expense.expense_product_communication_product_template
+msgid "Phone bills, postage, etc."
+msgstr "Factures de téléphone, frais d'expédition, etc."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Please specify if the expenses were paid by the company, reimbursed to the employee directly, or in a payslip."
+msgstr "Veuillez préciser si les dépenses ont été payées par l’entreprise, remboursées directement à l’employé ou via un talon de paie."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "Refund employees via their payslips."
+msgstr "Rembourser les employés sur leur talon de paie."
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_res_config_settings__module_hr_payroll_expense
+msgid "Reimburse Expenses in Payslip"
+msgstr "Rembourser les dépenses sur le talon de paie"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "Reimburse in Payslip"
+msgstr "Rembourser sur le talon de paie"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Select the expense approver."
+msgstr "Sélectionnez l’approbateur des comptes de dépenses."
+
+#. module: hr_expense
+#: model:ir.model.fields,help:hr_expense.field_hr_employee__expense_manager_id
+msgid ""
+"Select the user responsible for approving \"Expenses\" of this employee.\n"
+"If empty, the approval is done by the department manager (if they are an expense approver), otherwise by the employee's manager. If there is none, the expense is auto-validated."
+msgstr ""
+"Sélectionnez l’utilisateur chargé d’approuver les \"Comptes de dépenses\" de cet employé.\n"
+"Si ce champ est vide, l’approbation est effectuée par le responsable du département (s’il est approbateur des comptes de dépenses), sinon par le responsable de l’employé. En l’absence de responsable, le compte de dépenses est validé automatiquement."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "Send an email to this email alias with the receipt in attachment to create an expense in one click. If the first word of the mail subject contains the product's internal reference or the product name, the corresponding product will automatically be set. Type the expense amount in the mail subject to set it on the expense too."
+msgstr "Envoyez un courriel à cet alias avec le reçu en pièce jointe pour créer un compte de dépenses en un clic. Si le premier mot de l’objet du courriel contient la référence interne ou le nom du produit, le produit correspondant sera automatiquement défini. Saisissez également le montant du compte de dépenses dans l’objet du courriel afin qu’il soit automatiquement renseigné sur le compte de dépenses."
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
+msgid "Set an expense approver for this employee."
+msgstr "Définissez un approbateur des comptes de dépenses pour cet employé."
+
+#. module: hr_expense
+#. odoo-javascript
+#: code:addons/hr_expense/static/src/views/expense_form_view.js:0
+msgid "Submit Expense"
+msgstr "Soumettre le compte de dépenses"
+
+#. module: hr_expense
+#: model:ir.module.module,summary:base.module_hr_expense
+msgid "Submit, validate and reinvoice employee expenses"
+msgstr "Soumettre, valider et refacturer les comptes de dépenses des employés"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_move_list_expense
+msgid "Tax Excluded"
+msgstr "Avant taxes"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
+msgid "Taxes included"
+msgstr "Taxes incluses"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/res_company.py:0
+msgid "The employee expense journal must be a purchase journal."
+msgstr "Le journal des comptes de dépenses des employés doit être un journal d'achats."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
+msgid "The first word of the email subject did not correspond to any product code. You'll have to set the product manually on the expense."
+msgstr "Le premier mot de l’objet du courriel ne correspond à aucun code produit. Définissez le produit manuellement sur le compte de dépenses."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
+msgid "The following approved expenses have similar employee, amount and product than some expenses of this report. Please verify this report does not contain duplicates."
+msgstr "Les comptes de dépenses approuvés suivants concernent un employé, un montant et un produit similaires à certains comptes de dépenses de ce rapport. Veuillez vérifier que ce rapport ne contient pas de doublons."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid ""
+"The vendor is required for expenses using SEPA Credit Transfer as the payment method.\n"
+"Please set a vendor on the expenses."
+msgstr ""
+"Un fournisseur est requis pour les comptes de dépenses dont le mode de paiement est le virement SEPA.\n"
+"Veuillez définir un fournisseur sur les comptes de dépenses."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/product_product.py:0
+msgid "There are draft expenses linked to this product. Updating the product cost will change expense amounts. Make sure it is what you want to do."
+msgstr "Il existe des comptes de dépenses en brouillon liés à ce produit. La mise à jour du coût du produit modifiera les montants des comptes de dépenses. Assurez-vous qu’il s’agit bien de l’action souhaitée."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
+msgid "This expense exceeds the limit of"
+msgstr "Ce compte de dépenses dépasse le plafond de"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "Tip: try sending receipts by email"
+msgstr "Astuce : envoyer les justificatifs par courriel"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__untaxed_amount
+msgid "Total Untaxed Amount"
+msgstr "Montant total avant taxes"
+
+#. module: hr_expense
+#: model:ir.model.fields,field_description:hr_expense.field_hr_expense__untaxed_amount_currency
+msgid "Total Untaxed Amount In Currency"
+msgstr "Montant total avant taxes dans la devise"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense
+msgid "Untaxed Amount"
+msgstr "Montant avant taxes"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
+msgid "When the cost of an expense product is different than 0, then the user                                             using this product won't be able to change the amount of the expense,                                             only the quantity. Use a cost different than 0 for expense products funded by                                             the company at fixed cost like allowances for mileage, per diem, accommodation                                             or meal."
+msgstr ""
+"Lorsque le coût d’un produit de compte de dépenses est différent de 0, l’utilisateur utilisant ce produit ne pourra modifier que la quantité du compte de dépenses, et non son montant.\n"
+"Utilisez un coût différent de 0 pour les produits de compte de dépenses pris en charge par l’entreprise à coût fixe, comme les indemnités kilométriques, les indemnités journalières, l’hébergement ou les repas."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "You can't add an attachment to an expense once it has been approved."
+msgstr "Vous ne pouvez pas ajouter de pièce jointe à un compte de dépenses une fois qu'il a été approuvé."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "You can't create move for employee-paid expenses belonging to different companies at the same time"
+msgstr "Vous ne pouvez pas créer simultanément des écritures comptables pour des comptes de dépenses payés par des employés appartenant à différentes sociétés"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/ir_attachment.py:0
+msgid "You can't delete attachments from an expense once it has been submitted."
+msgstr "Vous ne pouvez pas supprimer les pièces jointes d'un compte de dépenses une fois qu'il a été soumis."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "You cannot cancel an expense linked to a journal entry"
+msgstr "Vous ne pouvez pas annuler un compte de dépenses lié à une écriture comptable"
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "You cannot reset to draft an expense linked to a journal entry."
+msgstr "Vous ne pouvez pas remettre en brouillon un compte de dépenses lié à une écriture comptable."
+
+#. module: hr_expense
+#. odoo-python
+#: code:addons/hr_expense/models/hr_expense.py:0
+msgid "You don't have the access rights to modify this expense."
+msgstr "Vous n'avez pas les droits d'accès pour modifier ce compte de dépenses."
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
+msgid "for this expense. You may not be fully reimbursed!"
+msgstr "pour ce compte de dépenses. Vous pourriez ne pas être intégralement remboursé !"

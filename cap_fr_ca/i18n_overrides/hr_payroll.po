@@ -1,0 +1,1379 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_payroll)\n"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_employee__payslips_count model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__payslip_count model:ir.model.fields,field_description:hr_payroll.field_hr_version__payslips_count
+msgid "# Payslips"
+msgstr "# Talons de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_rule.py:0
+msgid ""
+"%(error_type)s\n"
+"- Employee: %(employee)s\n"
+"- Version: %(version)s\n"
+"- Payslip: %(payslip)s\n"
+"- Salary rule: %(name)s (%(code)s)\n"
+"- Error: %(error_message)s"
+msgstr ""
+"%(error_type)s\n"
+"- Employé : %(employee)s\n"
+"- Version : %(version)s\n"
+"- Talon de paie : %(payslip)s\n"
+"- Règle salariale : %(name)s (%(code)s)\n"
+"- Erreur : %(error_message)s"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "%s payslips selected"
+msgstr "%s talons de paie sélectionnés"
+
+#. module: hr_payroll
+#: model:ir.actions.report,print_report_name:hr_payroll.action_report_light_payslip model:ir.actions.report,print_report_name:hr_payroll.action_report_payslip
+msgid "'Payslip - %s' % (object.name)"
+msgstr "'Talon de paie - %s' % (object.name)"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip__state
+msgid ""
+"* When the payslip is created the status is 'Draft'\n"
+"                \n"
+"* If the payslip is confirmed then status is set to 'Done'.\n"
+"                \n"
+"* When the user cancels a payslip, the status is 'Canceled'."
+msgstr ""
+"* Lors de la création du talon de paie, le statut est \"Brouillon\".\n"
+"                \n"
+"* Si le talon de paie est confirmé, le statut devient \"Terminé\".\n"
+"                \n"
+"* Lorsque l’utilisateur annule un talon de paie, le statut devient \"Annulé\"."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_form
+msgid ""
+"<span class=\"o_stat_text\">Payslips</span>\n"
+"                            <span class=\"o_stat_value\">New</span>"
+msgstr ""
+"<span class=\"o_stat_text\">Talons de paie</span>\n"
+"                            <span class=\"o_stat_value\">Nouveau</span>"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_correction_wizard_form
+msgid "<span invisible=\"is_multi_payslip\"> payslip has</span><span invisible=\"not is_multi_payslip\"> payslips have</span>"
+msgstr "<span invisible=\"is_multi_payslip\"> talon de paie a</span><span invisible=\"not is_multi_payslip\"> talons de paie ont</span>"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payroll_salary_increase_form_view
+msgid "<span>payslips have been affected by this past salary increase and may need to be corrected.</span>"
+msgstr "<span>talons de paie ont été affectés par cette augmentation de salaire passée et pourraient devoir être corrigés.</span>"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.report_payslip
+msgid "<strong class=\"me-2\">Email:</strong>"
+msgstr "<strong class=\"me-2\">Courriel :</strong>"
+
+#. module: hr_payroll
+#: model_terms:web_tour.tour,rainbow_man_message:hr_payroll.payroll_tours
+msgid "<strong>Congrats, Your first payslip is now finished. It's time for you to explore the Payroll app by yourself.</strong>"
+msgstr "<strong>Félicitations, votre premier talon de paie est maintenant terminé. Il est temps pour vous d'explorer l'application Paie par vous-même.</strong>"
+
+#. module: hr_payroll
+#: model:mail.template,body_html:hr_payroll.mail_template_new_payslip
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0px auto;\"><tbody>\n"
+"    <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">\n"
+"        Dear <t t-out=\"object.employee_id.name\"></t>, a new payslip is available for you.<br><br>\n"
+"        Please find the PDF in your employee portal.<br><br>\n"
+"        Have a nice day,<br>\n"
+"        The HR Team\n"
+"    </td></tr>\n"
+"</tbody></table>\n"
+"            "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0px auto;\"><tbody>\n"
+"    <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">\n"
+"        Bonjour <t t-out=\"object.employee_id.name\"></t>, un nouveau talon de paie est disponible.<br><br>\n"
+"        Vous trouverez le PDF sur votre portail employé.<br><br>\n"
+"        Bonne journée,<br>\n"
+"        L'équipe RH\n"
+"    </td></tr>\n"
+"</tbody></table>\n"
+"            "
+
+#. module: hr_payroll
+#: model_terms:ir.actions.act_window,help:hr_payroll.action_hr_payslip_run
+msgid "A Pay Run is a batch of individual payslips processed together for a specific pay period, including wages, taxes, and deductions.<br><br>"
+msgstr "Un lot de paie est un ensemble de talons de paie individuelles traitées ensemble pour une période de paie spécifique, incluant salaires, taxes et déductions.<br><br>"
+
+#. module: hr_payroll
+#: model_terms:ir.actions.act_window,help:hr_payroll.hr_salary_attachment_action
+msgid ""
+"A Payslip Adjustment is a recurring amount of money defined on the\n"
+"                employee and used in every payslip on an amount of time.<br>\n"
+"                Ex. Money recovery, Child support, Assessment of salary, ...<br><br>"
+msgstr ""
+"Un ajustement de talon de paie est un montant récurrent défini pour\n"
+"                l'employé et utilisé sur chaque talon de paie pendant une période donnée.<br>\n"
+"                Ex. Récupération de sommes, pension alimentaire, ajustement salarial, ...<br><br>"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_rule.py:0
+msgid "A Salary Input rule must be available on the employee or on the payslip, otherwise it can never receive a value (rule %(code)s)."
+msgstr "Une règle de saisie salariale doit être disponible sur l'employé ou sur le talon de paie, sinon elle ne pourra jamais recevoir de valeur (règle %(code)s)."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "A payslip adjustment has been created"
+msgstr "Un ajustement de talon de paie a été créé"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0 model:hr.payroll.warning,description:hr_payroll.hr_payroll_warning_leaves_not_validated
+msgid "A time off overlapping this payslip period is not validated."
+msgstr "Un congé chevauchant la période de ce talon de paie n'est pas validé."
+
+#. module: hr_payroll
+#: model:ir.actions.server,name:hr_payroll.action_add_salary_adjustments
+msgid "Add Payslip Adjustments"
+msgstr "Ajouter des ajustements de talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0
+msgid "Add Payslip to Pay Run"
+msgstr "Ajouter un talon de paie au lot de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_form
+msgid "Add a note on the printed payslip."
+msgstr "Ajouter une note sur le talon de paie imprimé."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_structure__ytd_computation model:ir.model.fields,help:hr_payroll.field_hr_payslip__ytd_computation
+msgid "Adds a column in the payslip that shows the accumulated amount paid for different rules during the year"
+msgstr "Permet d'ajouter une colonne dans le talon de paie qui indique le montant cumulé payé pour les différentes règles au cours de l'année"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_salary_increase__affected_payslip_count
+msgid "Affected Payslip Count"
+msgstr "Nombre de talons de paie concernés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_salary_increase__affected_payslip_ids
+msgid "Affected Payslips"
+msgstr "Talons de paie concernés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__email_alert_days
+msgid "After these many days from the warning date, an alert email will be sent."
+msgstr "Un courriel d’alerte sera envoyé après ce nombre de jours suivant la date d’avertissement."
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/dashboard/dashboard_empty_screen/dashboard_empty_screen.xml:0
+msgid "All Payslips"
+msgstr "Tous les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_attachment__amount model:ir.model.fields,help:hr_payroll.field_hr_salary_attachment_generate_multi_wizard__amount
+msgid "Amount to pay each payslip."
+msgstr "Montant à payer à chaque talon de paie."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.report_payslip
+msgid "August 2023 Payslip"
+msgstr "Talon de paie août 2023"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__input_selected_by_default
+msgid "Automatically add an input line for this rule on new payslips, prefilled with the default value."
+msgstr "Ajouter automatiquement une ligne de saisie pour cette règle sur les nouveaux talons de paie, préremplie avec la valeur par défaut."
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_salary_rule__input_usage_payslip
+msgid "Available on Payslip"
+msgstr "Disponible sur le talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__block_payslips
+msgid "Block Payslips"
+msgstr "Bloquer les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__block_payslips
+msgid "Blocks the payslip while validating, if warning"
+msgstr "Bloque le talon de paie lors de la validation s’il y a un avertissement"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Canceled Slip"
+msgstr "Talon de paie annulé"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Cannot cancel a payslip that is validated."
+msgstr "Impossible d’annuler un talon de paie validé."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Cannot mark payslip as paid if not confirmed."
+msgstr "Impossible de marquer le talon de paie comme payé s'il n'est pas confirmé."
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,button_name:hr_payroll.hr_payroll_warning_off_cycle_payslips model:hr.payroll.warning,button_name:hr_payroll.hr_payroll_warning_payslip_overdue
+msgid "Checkout Payslips"
+msgstr "Consulter les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_correction_wizard__correction_choice
+msgid "Choose whether to correct only the selected payslip or all payslips affected by the changes in this version."
+msgstr "Choisissez s’il faut corriger uniquement le talon de paie sélectionné ou tous les talons de paie affectés par les changements dans cette version."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_correction_wizard_form
+msgid "Choose whether to correct this payslip, only revert it or keep it as it is"
+msgstr "Choisissez si vous souhaitez corriger ce talon de paie, simplement l’annuler ou la conserver telle quelle"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/js/tours/hr_payroll.js:0
+msgid "Click on Payroll to manage your employee's <strong>Work Entries</strong>, <strong>Contracts</strong> and <strong>Payslips</strong>."
+msgstr "Cliquez sur paie pour gérer les <strong>prestations</strong>, les <strong>contrats</strong> et les <strong>talons de paie</strong> de vos employés."
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/js/tours/hr_payroll.js:0
+msgid "Click on the <strong>Payslip</strong>."
+msgstr "Cliquez sur la <strong>talon de paie</strong>."
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_leave__payslip_state__done
+msgid "Computed in current payslip"
+msgstr "Calculé dans le talon de paie actuelle"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.base_document_layout_payroll_action
+msgid "Configure Payslip Layout"
+msgstr "Configurer la mise en page de talon de paie"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_configure_payslip_layout
+msgid "Configure your payslip layout"
+msgstr "Configurez la mise en page de votre talon de paie"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/js/tours/hr_payroll.js:0
+msgid "Confirm the <strong>Payslip</strong>."
+msgstr "Confirmez la <strong>talon de paie</strong>."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Correct Payslip"
+msgstr "Corriger le talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_payslip_correction_wizard__correction_choice__multi
+msgid "Correct all affected payslips"
+msgstr "Corriger tous les talons de paie concernés"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_leave_view_tree_to_defer
+msgid "Correct related payslips"
+msgstr "Corriger les talons de paie associés"
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_payslip_correction_wizard__correction_choice__single
+msgid "Correct this payslip only"
+msgstr "Corriger uniquement ce talon de paie"
+
+#. module: hr_payroll
+#: model:ir.actions.server,name:hr_payroll.action_new_salary_attachment
+msgid "Create Payslip Adjustment"
+msgstr "Créer un ajustement de talon de paie"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payslip_action_helper/payslip_action_helper.xml:0
+msgid "Create a Payslip"
+msgstr "Créer un talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.actions.act_window,help:hr_payroll.hr_salary_attachment_action
+msgid "Create a Payslip Adjustment"
+msgstr "Créer un ajustement de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__credit_note
+msgid "Credit Note"
+msgstr "Note de crédit"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Credit Notes"
+msgstr "Notes de crédit"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_configure_payslip_layout
+msgid "Customize your payslip style."
+msgstr "Personnalisez le style de votre talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_attachment__date_end
+msgid "Date at which this payslip adjustment has been set as completed."
+msgstr "Date à laquelle cet ajustement de talon de paie a été marqué comme terminé."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_attachment__is_recurring
+msgid "Define if the amount must be repeated on every payslip until a specific date."
+msgstr "Définir si le montant doit être répété sur chaque talon de paie jusqu'à une date précise."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.res_config_settings_view_form
+msgid "Define when payslips are printed and sent to employees"
+msgstr "Définir le moment où les talons de paie sont imprimés et envoyés aux employés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__closing_on
+msgid ""
+"Defines the reference date used to compute when the warning becomes due.\n"
+"\n"
+"- Today: Uses the current date as the reference point, so the warning stays a fixed distance away.\n"
+"- Next Payslip: Uses the payrun closing date as the reference point.\n"
+"- Contract Start / Contract End: Uses the employee's contract start or end date as the reference point.\n"
+"- End of Month / Quarter / Year: Uses the end of the current month / quarter / year as the reference point.\n"
+"- Payroll Start Date: Uses the payroll start date as the reference point.\n"
+"\n"
+"The warning date is then calculated by applying the Offset (Days) to this reference."
+msgstr ""
+"Définit la date de référence utilisée pour calculer l'échéance de l'avertissement.\n"
+"\n"
+"- Aujourd'hui : utilise la date actuelle comme référence, de sorte que l'avertissement reste à une distance fixe.\n"
+"- Prochain talon de paie : utilise la date de clôture du lot de paie comme référence.\n"
+"- Début du contrat / Fin du contrat : utilise la date de début ou de fin du contrat de l'employé comme référence.\n"
+"- Fin du mois / trimestre / année : utilise la fin du mois / trimestre / année en cours comme référence.\n"
+"- Date de début de la paie : utilise la date de début de la paie comme référence.\n"
+"\n"
+"La date de l'avertissement est ensuite calculée en appliquant le décalage (jours) à cette référence."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip__struct_id model:ir.model.fields,help:hr_payroll.field_hr_payslip_input__struct_id model:ir.model.fields,help:hr_payroll.field_hr_payslip_line__struct_id
+msgid "Defines the rules that have to be applied to this payslip, according to the contract chosen. If the contract is empty, this field isn't mandatory anymore and all the valid rules of the structures of the employee's contracts will be applied."
+msgstr "Définit les règles qui doivent être appliquées à ce talon de paie, selon le contrat choisi. Si le contrat est vide, ce champ n'est plus obligatoire et toutes les règles valides des structures des contrats de l'employé seront appliquées."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_generate_multi_wizard_view_form model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_form
+msgid "Description shown on the payslip"
+msgstr "Description affichée sur le talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_tree
+msgid "Detach the payslip from the pay run to send it to the Off-Cycle"
+msgstr "Séparez le talon de paie du lot pour l’envoyer en hors-cycle"
+
+#. module: hr_payroll
+#: model:res.groups,name:hr_payroll.group_payslip_display
+msgid "Display payslip PDF"
+msgstr "Afficher le PDF du talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_correction_wizard_form
+msgid "Do you want to correct this payslip or only revert it?"
+msgstr "Voulez-vous corriger ce talon de paie ou simplement l'annuler ?"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_correction_wizard_form
+msgid "Do you want to correct those payslips or only revert them?"
+msgstr "Voulez-vous corriger ces talons de paie ou simplement les annuler ?"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Done Slip"
+msgstr "Talon de paie terminé"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid ""
+"Draft PDFs will be generated for all payslips and attached in their chatter.\n"
+"Are you sure you want to proceed?"
+msgstr ""
+"Des PDF brouillons seront générés pour tous les talons de paie et joints à leur chatter.\n"
+"Êtes-vous sûr de vouloir continuer ?"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Draft Slip"
+msgstr "Talon de paie brouillon"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payrun_start_warning/payrun_start_warning.xml:0
+msgid "Draft payslips can still be generated. As long as they are in draft, they will auto-update along your validations."
+msgstr "Les talons de paie en brouillon peuvent encore être générés. Tant qu'ils restent en brouillon, ils sont automatiquement mis à jour au fil de vos validations."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0 model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_duplicate_payslips
+msgid "Duplicate Payslips"
+msgstr "Dupliquer les talons de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Duplicate payslips"
+msgstr "Dupliquer les talons de paie"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_warning_duplicate_payslips
+msgid "Duplicate payslips."
+msgstr "Talons de paie en double."
+
+#. module: hr_payroll
+#. odoo-javascript
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0 code:addons/hr_payroll/static/src/core/web/avatar_card/payroll_avatar_card.xml:0
+msgid "Edit Payslip Adjustment"
+msgstr "Modifier l'ajustement de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__email_alert_days
+msgid "Email Alert"
+msgstr "Alerte par courriel"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__email_message
+msgid "Email Message"
+msgstr "Courriel"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__email_visibility_type_id
+msgid "Email To"
+msgstr "Envoyer par courriel à"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.action_hr_payslip_new model:ir.actions.act_window,name:hr_payroll.action_view_hr_payslip_month_form
+msgid "Employee Payslips"
+msgstr "Talons de paie de l'employé"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__empty_payslips
+msgid "Empty Payslips"
+msgstr "Talons de paie vides"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_employee_view_kanban
+msgid "Every payslip"
+msgstr "Chaque talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip__payment_report
+msgid "Export .csv file related to this payslip"
+msgstr "Exporter le fichier .csv relatif à ce talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "Fix missing or incorrect employee data before finalizing payslips."
+msgstr "Corrigez les données manquantes ou incorrectes des employés avant de finaliser les talons de paie."
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.action_hr_salary_attachment_generate_multi_wizard
+msgid "Generate Multiple Payslip Adjustments"
+msgstr "Générer plusieurs ajustements de talon de paie"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payrun_start_warning/payrun_start_warning.xml:0
+msgid "Generate Payslips"
+msgstr "Générer les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model,name:hr_payroll.model_hr_salary_attachment_generate_multi_wizard
+msgid "Generate payslip adjustments for multiple employees"
+msgstr "Générer des ajustements de talon de paie pour plusieurs employés"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/wizard/hr_salary_attachment_generate_multi_wizard.py:0
+msgid "Generated Payslip Adjustments"
+msgstr "Ajustements de talon de paie générés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__has_done_payslip
+msgid "Has Done Payslip"
+msgstr "A effectué le talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payroll_headcount_line_view_tree
+msgid "Headcount's Employees"
+msgstr "Effectif employé"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_headcount.py:0
+msgid "Headcount's employees"
+msgstr "Effectif employé"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_line__hide_amount model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__hide_amount
+msgid "Hide the base amount of this salary rule in the payslip."
+msgstr "Masquer le montant de base de cette règle salariale sur le talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_base_document_layout__id model:ir.model.fields,field_description:hr_payroll.field_hr_contract_salary_benefit__id model:ir.model.fields,field_description:hr_payroll.field_hr_contract_salary_benefit_type__id model:ir.model.fields,field_description:hr_payroll.field_hr_employee__id model:ir.model.fields,field_description:hr_payroll.field_hr_employee_type__id model:ir.model.fields,field_description:hr_payroll.field_hr_leave__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_declaration_mixin__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_employee_declaration__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_headcount__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_headcount_line__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_headcount_working_rate__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_payment_report_wizard__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_salary_increase__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_set_schedule_wizard__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_structure__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_structure_type__id model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_correction_wizard__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_input__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_line__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_worked_days__id model:ir.model.fields,field_description:hr_payroll.field_hr_rule_parameter__id model:ir.model.fields,field_description:hr_payroll.field_hr_rule_parameter_value__id model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__id model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment_generate_multi_wizard__id model:ir.model.fields,field_description:hr_payroll.field_hr_salary_rule__id model:ir.model.fields,field_description:hr_payroll.field_hr_salary_rule_category__id model:ir.model.fields,field_description:hr_payroll.field_hr_salary_rule_section__id model:ir.model.fields,field_description:hr_payroll.field_hr_time_rule__id model:ir.model.fields,field_description:hr_payroll.field_hr_version__id model:ir.model.fields,field_description:hr_payroll.field_hr_work_entry_type__id model:ir.model.fields,field_description:hr_payroll.field_mail_activity__id model:ir.model.fields,field_description:hr_payroll.field_mail_activity_type__id model:ir.model.fields,field_description:hr_payroll.field_mail_message__id model:ir.model.fields,field_description:hr_payroll.field_payroll_config_settings__id model:ir.model.fields,field_description:hr_payroll.field_report_hr_payroll_contribution_register__id model:ir.model.fields,field_description:hr_payroll.field_res_company__id model:ir.model.fields,field_description:hr_payroll.field_res_config_settings__id model:ir.model.fields,field_description:hr_payroll.field_res_country__id model:ir.model.fields,field_description:hr_payroll.field_res_groups__id model:ir.model.fields,field_description:hr_payroll.field_resource_calendar_attendance__id model:ir.model.fields,field_description:hr_payroll.field_resource_calendar_leaves__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_employee_type__payroll_auto_post
+msgid "If checked, the payslips will be automatically created and validated when the closing date is reached."
+msgstr "Si cette case est cochée, les talons de paie seront automatiquement créés et validés lorsque la date de clôture sera atteinte."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_work_entry_type__display_hours
+msgid "If checked, the worked hours will be displayed in the payslip worked days lines."
+msgstr "Si cette option est cochée, les heures travaillées seront affichées dans les lignes des jours travaillés du talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip__credit_note
+msgid "Indicates this payslip has a refund of another"
+msgstr "Indique que ce talon de paie est le remboursement d'une autre"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_input__user_instructions model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__user_instructions model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_rule_form
+msgid "Instructions for the user to fill in the input value of this salary rule on the payslip."
+msgstr "Instructions permettant à l'utilisateur de renseigner la valeur de saisie de cette règle salariale sur le talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__is_correction_payslip
+msgid "Is Correction Payslip"
+msgstr "Est un talon de paie de correction"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_warning__is_email_message_empty
+msgid "Is Email Message Empty"
+msgstr "Message du courriel est vide"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__is_refund_payslip
+msgid "Is Refund payslip"
+msgstr "Est un talon de paie de remboursement"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payroll_warning_view_form
+msgid "Keep empty for no email alerts"
+msgstr "Laisser vide pour ne recevoir aucune alerte par courriel"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_leaves_to_defer
+msgid "Leaves deferred to next month should correct payslips"
+msgstr "Les congés reportés au mois suivant doivent corriger les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__input_usage_payslip
+msgid "Let this rule be used as a payslip input, either entered manually on the payslip, or fed by a salary adjustment of the employee. The entered value is available to every rule computation of the structure as inputs['<code>']."
+msgstr "Permet d'utiliser cette règle comme entrée de talon de paie, saisie manuellement sur le talon de paie ou alimentée par un ajustement salarial de l'employé. La valeur saisie est disponible pour chaque calcul de règle de la structure sous la forme inputs['<code>']."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payroll_salary_increase_form_view
+msgid "Manage Payslips"
+msgstr "Gérer les talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_correction_wizard__is_multi_payslip
+msgid "Multiple Payslips"
+msgstr "Talons de paie multiples"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_structure__payslip_name
+msgid "Name to be set on a payslip. Example: 'End of the year bonus'. If not set, the default value is 'Salary Slip'"
+msgstr "Nom à indiquer sur un talon de paie. Exemple: 'Bonus de fin d'année'. S'il n'est pas défini, la valeur par défaut est 'Salaire'"
+
+#. module: hr_payroll
+#. odoo-javascript
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0 code:addons/hr_payroll/static/src/core/web/avatar_card/payroll_avatar_card.xml:0
+msgid "New Payslip Adjustment"
+msgstr "Nouvel ajustement de talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_employee.py:0
+msgid "New Payslips"
+msgstr "Nouveaux talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_payroll_warning__closing_on__next_payslip
+msgid "Next Payslip"
+msgstr "Prochain talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "No Computed Payslips"
+msgstr "Aucun talon de paie calculé"
+
+#. module: hr_payroll
+#: model_terms:ir.actions.act_window,help:hr_payroll.hr_salary_attachment_action
+msgid "No Payslip Adjustment ?"
+msgstr "Aucun ajustement de talon de paie ?"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payslip_action_helper/payslip_action_helper.xml:0
+msgid "No Payslips."
+msgstr "Aucun talon de paie."
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payslip_action_helper/payslip_action_helper.xml:0
+msgid "No payslips for this pay run."
+msgstr "Aucun talon de paie pour ce traitement de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0
+msgid "No rule with code %(code)s is available for adjustments in the structures of %(structure_type)s: this adjustment will have no effect on the payslips of %(employee)s."
+msgstr "Aucune règle portant le code %(code)s n'est disponible pour les ajustements dans les structures de %(structure_type)s : cet ajustement n'aura aucun effet sur les talons de paie de %(employee)s."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_employee__holidays model:ir.model.fields,help:hr_payroll.field_hr_version__holidays
+msgid "Number of days of paid leaves the employee gets per year."
+msgstr "Nombre de jours de vacances dont bénéficie l'employé par an."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__warning_offset_days
+msgid ""
+"Number of days used to compute the warning date based on the selected 'Closing On' rule.\n"
+"\n"
+"- For contract start/end: the warning will trigger this many days before the contract start or end dates.\n"
+"- For next payslip: the offset is applied before or after the payrun closing date."
+msgstr ""
+"Nombre de jours utilisés pour calculer la date de l'avertissement à partir de la règle 'Clôture le' sélectionnée.\n"
+"\n"
+"- Pour le début/la fin du contrat : l'avertissement se déclenche ce nombre de jours avant les dates de début ou de fin du contrat.\n"
+"- Pour le prochain talon de paie : le décalage s'applique avant ou après la date de clôture du lot de paie."
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/js/tours/hr_payroll.js:0
+msgid "On the smartbutton, you can find all the <strong>Payslips</strong> included in the Batch."
+msgstr "Sur ce bouton, vous trouverez toutes les <strong>talons de paie</strong> comprises dans le lot."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__display_on_model
+msgid "Only Employee, Version, Timeoff request and Payslip are supported models."
+msgstr "Seuls les modèles Employé, Version, Demande de congé et Talon de paie sont pris en charge."
+
+#. module: hr_payroll
+#: model:ir.model.constraint,message:hr_payroll.constraint_hr_salary_attachment_check_amount model:ir.model.constraint,message:hr_payroll.constraint_hr_salary_attachment_generate_multi_wizard_check_amount
+msgid "Oops! Let’s keep the payslip amount strictly positive. We want to deduct money from our employee’s payslip, not add to it!"
+msgstr "Oups ! Gardons le montant du talon de paie strictement positif. Nous voulons déduire de l’argent du talon de paie de notre employé, pas en ajouter !"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Oops! Only draft and cancelled payslips can be deleted without causing any chaos. We can't take back our dedicated employees' hard-earned cash!"
+msgstr "Oups ! Seuls les talons de paie en brouillon ou annulés peuvent être supprimés sans risque de problème. On ne peut pas reprendre l’argent durement gagné de nos employés dévoués !"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__origin_payslip_id
+msgid "Origin Payslip"
+msgstr "Talon de paie d’origine"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_off_cycle_payslips
+msgid "Outdated Payslips"
+msgstr "Talons de paie obsolètes"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "PDFs are generated and sent by email"
+msgstr "Les PDF sont générés et envoyés par courriel"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Paid Slip"
+msgstr "Talon de paie payé"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.action_hr_payroll_open_pay_run
+msgid "Pay Run Payslips"
+msgstr "Talons de paie du lot"
+
+#. module: hr_payroll
+#: model:ir.model,name:hr_payroll.model_hr_payslip model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_input__payslip_id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_line__slip_id model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_worked_days__payslip_id
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.contribution_register
+msgid "PaySlip Lines by Contribution Register"
+msgstr "Lignes du talon de paie par registre de contribution"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.contribution_register
+msgid "PaySlip Name"
+msgstr "Nom du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_payment_report_wizard__effective_date
+msgid "Payment Entry Date: the banking day on which you intend the payslip batch to be settled."
+msgstr "Date d’exécution du paiement : le jour bancaire où vous prévoyez de régler le lot de talons de paie."
+
+#. module: hr_payroll
+#: model:mail.template,name:hr_payroll.mail_template_new_payslip
+msgid "Payroll: New Payslip"
+msgstr "Paie : Nouveau talon de paie"
+
+#. module: hr_payroll
+#: model:ir.actions.server,name:hr_payroll.ir_cron_send_payroll_warning_email_alert_ir_actions_server
+msgid "Payroll: Warning Email Alert"
+msgstr "Paie : alerte d’avertissement par courriel"
+
+#. module: hr_payroll
+#. odoo-javascript
+#. odoo-python
+#: code:addons/hr_payroll/controllers/main.py:0 code:addons/hr_payroll/models/hr_payslip.py:0 code:addons/hr_payroll/static/src/views/payslip_run_new_dropdown/payslip_run_new_dropdown.xml:0 model:ir.actions.report,name:hr_payroll.action_report_payslip model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_payment_report_wizard__payslip_ids model:ir.ui.menu,name:hr_payroll.hr_payroll_report_payslip_menu model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_input_view_search_report model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_line_view_search_report model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_work_days_view_search_report model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_rule_form model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_form
+msgid "Payslip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Payslip 'Date From' must be earlier than 'Date To'."
+msgstr "La date de début du talon de paie doit être antérieure à la date de fin."
+
+#. module: hr_payroll
+#: model:ir.actions.report,name:hr_payroll.action_report_light_payslip
+msgid "Payslip (Light)"
+msgstr "Talon de paie (Light)"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0 model:ir.actions.act_window,name:hr_payroll.action_hr_salary_attachment_new model:ir.actions.act_window,name:hr_payroll.hr_salary_attachment_action model:ir.actions.server,name:hr_payroll.action_salary_attachment_form model:ir.model,name:hr_payroll.model_hr_salary_attachment model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_form model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_kanban model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_tree_employee_trends
+msgid "Payslip Adjustment"
+msgstr "Ajustement de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_employee__salary_attachment_count
+msgid "Payslip Adjustment Count"
+msgstr "Nombre d'ajustements de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__salary_attachment_count
+msgid "Payslip Adjustment count"
+msgstr "Nombre d'ajustements de talon de paie"
+
+#. module: hr_payroll
+#. odoo-javascript
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0 code:addons/hr_payroll/static/src/core/web/avatar_card/payroll_avatar_card.xml:0 model:ir.actions.act_window,name:hr_payroll.hr_salary_attachment_action_view_employee model:ir.model.fields,field_description:hr_payroll.field_hr_employee__salary_attachment_ids model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__salary_attachment_ids model:ir.ui.menu,name:hr_payroll.hr_menu_salary_attachments model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_pivot model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_tree model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_form model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_form
+msgid "Payslip Adjustments"
+msgstr "Ajustements de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment_generate_multi_wizard__amount
+msgid "Payslip Amount"
+msgstr "Montant du talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0 model:ir.model.fields.selection,name:hr_payroll.selection__hr_payroll_salary_increase__state__correction model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_correction_wizard_form
+msgid "Payslip Correction"
+msgstr "Correction du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model,name:hr_payroll.model_hr_payslip_correction_wizard
+msgid "Payslip Correction Wizard"
+msgstr "Assistant de correction de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_employee__payslip_count model:ir.model.fields,field_description:hr_payroll.field_hr_leave__payslip_count model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_correction_wizard__payslip_count model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__payslip_count
+msgid "Payslip Count"
+msgstr "Nombre de talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__description model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment_generate_multi_wizard__description
+msgid "Payslip Description"
+msgstr "Description du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model,name:hr_payroll.model_hr_payslip_input
+msgid "Payslip Input"
+msgstr "Entrée du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__input_line_ids
+msgid "Payslip Inputs"
+msgstr "Entrées du talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_form
+msgid "Payslip Language"
+msgstr "Langue du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model,name:hr_payroll.model_hr_payslip_line
+msgid "Payslip Line"
+msgstr "Ligne du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__line_ids model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_line_view_list_report model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_line_view_search_report
+msgid "Payslip Lines"
+msgstr "Lignes du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.hr_payslip_line_action_report
+msgid "Payslip Lines Report"
+msgstr "Rapport des lignes de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_structure__payslip_name model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__name
+msgid "Payslip Name"
+msgstr "Nom de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.hr_payslip_input_action_report
+msgid "Payslip Other Inputs Report"
+msgstr "Rapport des autres entrées de talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_payment_report_wizard__payslip_run_id
+msgid "Payslip Run"
+msgstr "Exécution du talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_leave__payslip_state
+msgid "Payslip State"
+msgstr "Statut du talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Payslip Status"
+msgstr "Statut Talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_work_days_view_search_report
+msgid "Payslip Work Days"
+msgstr "Jours travaillés sur talon de paie"
+
+#. module: hr_payroll
+#: model:ir.actions.act_window,name:hr_payroll.hr_payslip_work_days_action_report
+msgid "Payslip Work Days Lines Report"
+msgstr "Rapport des lignes jours travaillés sur talon de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Payslip created by %(user)s"
+msgstr "Talon de paie créé par %(user)s"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Payslip created from the pay run %(payrun)s by %(user)s"
+msgstr "Talon de paie créé à partir du lot de paie %(payrun)s par %(user)s"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Payslip for the month is already validated."
+msgstr "Le talon de paie du mois est déjà validé."
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_payslip_payrun_period_mismatch
+msgid "Payslip period does not match payrun"
+msgstr "La période du talon de paie ne correspond pas au cycle de paie"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_warning_payslip_payrun_period_mismatch
+msgid "Payslip period mismatch."
+msgstr "Incohérence de la période du talon de paie."
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_warning_payslip_period_mismatch
+msgid "Payslip periods mismatch pay schedule."
+msgstr "Les périodes des talons de paie ne correspondent pas au calendrier de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_leave__payslip_state__blocked
+msgid "Payslip to be corrected"
+msgstr "Talon de paie à corriger"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,description:hr_payroll.hr_payroll_warning_no_running_contract
+msgid "Payslip without active contract."
+msgstr "Talon de paie sans contrat actif."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_leave.py:0 code:addons/hr_payroll/models/hr_salary_attachment.py:0 model:ir.actions.act_window,name:hr_payroll.act_hr_employee_payslip_list model:ir.model.fields,field_description:hr_payroll.field_hr_employee__slip_ids model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_correction_wizard__payslip_ids model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__slip_ids model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__payslip_ids model:ir.ui.menu,name:hr_payroll.menu_hr_payroll_employee_payslips model:ir.ui.menu,name:hr_payroll.menu_hr_payroll_payslips model:ir.ui.menu,name:hr_payroll.menu_hr_payslip_line_action_report model_terms:ir.ui.view,arch_db:hr_payroll.hr_leave_view_form_inherit model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_form model_terms:ir.ui.view,arch_db:hr_payroll.payroll_hr_employee_view_form model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_pivot model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_tree
+msgid "Payslips"
+msgstr "Talons de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Payslips Correction"
+msgstr "Correction des talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__payslip_generate_and_send_trigger model:ir.model.fields,field_description:hr_payroll.field_res_company__payslip_generate_and_send_trigger model:ir.model.fields,field_description:hr_payroll.field_res_config_settings__payslip_generate_and_send_trigger
+msgid "Payslips Generate and Send Trigger"
+msgstr "Déclencheur de génération et d’envoi des talons de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__payslips_with_errors
+msgid "Payslips With Errors"
+msgstr "Talons de paie avec erreurs"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_payslip_period_mismatch
+msgid "Payslips With Period Mismatch"
+msgstr "Talons de paie avec une période incohérente"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__payslips_with_warnings
+msgid "Payslips With Warnings"
+msgstr "Talons de paie avec avertissements"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_payslip_zero_or_negative_net
+msgid "Payslips With Zero or Negative Net"
+msgstr "Talons de paie avec un net nul ou négatif"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_no_running_contract
+msgid "Payslips Without Running Contract"
+msgstr "Talons de paie sans contrat en cours"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0
+msgid "Payslips for this contract period have already been validated and not yet refunded. Please refund the related payslips before modifying the contract dates."
+msgstr "Les talons de paie de cette période contractuelle ont déjà été validées mais pas encore remboursées. Veuillez rembourser les talons de paie concernés avant de modifier les dates du contrat."
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,name:hr_payroll.hr_payroll_warning_payslip_overdue
+msgid "Payslips overdue for payments"
+msgstr "Talons de paie en retard de paiement"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_payment_report_wizard__unpaid_payslips
+msgid "Payslips to Include"
+msgstr "Talons de paie à inclure"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.res_config_settings_view_form
+msgid "Postpone time off after payslip validation"
+msgstr "Report du congé après validation du talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Re-compute Payslips"
+msgstr "Recalculer les talons de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_form
+msgid "Recompute the payslip lines only, not the worked days / input lines"
+msgstr "Recalculer uniquement les lignes du talon de paie, pas les jours travaillés / lignes de saisie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Refund Payslip"
+msgstr "Talon de paie de remboursement"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "Related Payslip"
+msgstr "Talon de paie associé"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__related_payslip_ids model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_form
+msgid "Related Payslips"
+msgstr "Talons de paie associés"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Related payslip adjustment has been closed"
+msgstr "L'ajustement de talon de paie associé a été clôturé"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Related payslip adjustment has been closed since the creation of this payslip"
+msgstr "L'ajustement de talon de paie associé a été clôturé depuis la création de ce talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__related_payslip_count
+msgid "Related payslip count"
+msgstr "Nombre de talons de paie associés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip__ignore_worked_day_lines
+msgid "Remove worked days and their corresponding remuneration from the payslips computation"
+msgstr "Supprimer les jours travaillés et leur rémunération correspondante du calcul des talons de paie"
+
+#. module: hr_payroll
+#: model:hr.payroll.warning,button_name:hr_payroll.hr_payroll_warning_payrun_before_first_pay
+msgid "Review Payslips"
+msgstr "Vérifier les talons de paie"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Review employee to validate payslip."
+msgstr "Vérifier l'employé pour valider le talon de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Review employees and time offs to generate payslips."
+msgstr "Vérifier les employés et les congés pour générer les talons de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__message_has_sms_error model:ir.model.fields,field_description:hr_payroll.field_hr_payslip_run__message_has_sms_error model:ir.model.fields,field_description:hr_payroll.field_hr_rule_parameter__message_has_sms_error model:ir.model.fields,field_description:hr_payroll.field_hr_salary_attachment__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_attachment_view_search
+msgid "Search Payslip Adjustment"
+msgstr "Rechercher un ajustement de talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_line_view_search_report
+msgid "Search Payslip Lines"
+msgstr "Rechercher des lignes de talons de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_input_view_search_report
+msgid "Search Payslip Other Input"
+msgstr "Recherche d’autres entrées de talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payslip_work_days_view_search_report
+msgid "Search Payslip Work Days"
+msgstr "Rechercher les jours travaillés sur le talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_filter
+msgid "Search Payslips"
+msgstr "Rechercher dans les talons de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payroll_warning_view_form
+msgid ""
+"Select to which recipient the email alert will be sent to.\n"
+"                                             For:\n"
+"                                             - Assistant: Email will be sent to Payroll Assistants, Officers and Administrators\n"
+"                                             - Officers: Email will be sent to Payroll Officers and Administrators"
+msgstr ""
+"Sélectionnez le destinataire auquel l'alerte par courriel sera envoyée.\n"
+"Pour :\n"
+"- Assistant : le courriel sera envoyé aux assistants, responsables et administrateurs de la paie\n"
+"- Responsables : le courriel sera envoyé aux responsables et administrateurs de la paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Send by email"
+msgstr "Envoyer par courriel"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.res_config_settings_view_form
+msgid "Send payslips to employees"
+msgstr "Envoyer les talons de paie aux employés"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_attachment__allow_out_payment
+msgid "Sending fake invoices with a fraudulent account number is a common phishing practice. To protect yourself, always verify new bank account numbers, preferably by calling the vendor, as phishing usually happens when their emails are compromised. Once verified, you can activate the ability to send money."
+msgstr "L'envoi de fausses factures avec un numéro de compte frauduleux est une pratique de phishing courante. Pour vous protéger, vérifiez toujours les nouveaux numéros de compte bancaire, de préférence en appelant le fournisseur, car le phishing survient généralement lorsque ses courriels sont compromis. Une fois la vérification effectuée, vous pouvez activer la possibilité d'envoyer de l'argent."
+
+#. module: hr_payroll
+#: model:mail.template,description:hr_payroll.mail_template_new_payslip
+msgid "Sent to employee to notify them about their new payslip"
+msgstr "Envoyé à l'employé pour l'informer de son nouveau talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__round_of_computation
+msgid "Some rules results can depend on the result of rules of other payslips. (i.e. Withholding tax exemption). Set this value to make sure that required values are computed before this one. Note that the lowest values have the highest priority."
+msgstr "Les résultats de certaines règles peuvent dépendre de ceux des règles d'autres talons de paie (p. ex. exonération de précompte professionnel). Définissez cette valeur pour vous assurer que les valeurs nécessaires sont calculées en premier. Notez que les valeurs les plus faibles ont la priorité la plus élevée."
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/components/payslip_action_helper/payslip_action_helper.xml:0
+msgid ""
+"The Payslip is the computation of the pay based on a period of time for an employee.\n"
+"                        It computes the Net salary according to the Salary Rules you've defined in the configuration."
+msgstr ""
+"Le talon de paie correspond au calcul de la rémunération d’un employé sur une période donnée.\n"
+"Elle calcule le salaire net selon les règles salariales définies dans la configuration."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_line__display_in_pdf_extra_info model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__display_in_pdf_extra_info
+msgid "The amount of the rule will appear in an \"Additional Information\" section of the payslip."
+msgstr "Le montant de la règle apparaîtra dans une section « Informations complémentaires » du talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_correction_wizard__employee_ids
+msgid "The employee for whom the payslip correction is being made."
+msgstr "L’employé pour lequel la correction du talon de paie est effectué."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0
+msgid "The payslip adjustment you're trying to remove is still running. You can't delete unless you change it to completed or cancelled."
+msgstr "L'ajustement de talon de paie que vous essayez de supprimer est toujours en cours. Vous ne pouvez pas le supprimer tant que vous ne l'avez pas marqué comme terminé ou annulé."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "The payslips should be in Draft or Waiting state."
+msgstr "Les talons de paie doivent être en brouillon ou en attente."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "The selected payslips should be linked to the same batch"
+msgstr "Les talons de paie sélectionnés doivent être liés au même lot"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0
+msgid "The total amount to pay is higher than the total remaining amount of the selected payslip adjustments."
+msgstr "Le montant total à payer est supérieur au montant total restant des ajustements de talon de paie sélectionnés."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_rule_category__parent_id
+msgid "The totals of the rules of this category are also added to its parent category (and its ancestors) during the payslip computation."
+msgstr "Les totaux des règles de cette catégorie sont également ajoutés à sa catégorie parente (et à ses ancêtres) lors du calcul du talon de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "There is no valid payslip (validated and net wage > 0) to generate the file."
+msgstr "Aucun talon de paie valide (validé et salaire net > 0) pour générer le fichier."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "There should be at least one payslip to generate the file."
+msgstr "Il faut au moins un talon de paie pour générer le fichier."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid ""
+"This is a corrected payslip.\n"
+"Find the correction under this name: %(payslip)s"
+msgstr ""
+"Ceci est un talon de paie corrigé.\n"
+"Retrouvez la correction sous ce nom : %(payslip)s"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid ""
+"This is a refunded payslip.\n"
+"Find the refund under this name: %(payslip)s"
+msgstr ""
+"Il s'agit d'un talon de paie remboursé.\n"
+"Retrouvez le remboursement sous ce nom : %(payslip)s"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_warning__email_message
+msgid "This message body will be sent as an email."
+msgstr "Le corps de ce message sera envoyé par courriel."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_payment_report_wizard__include_unpaid
+msgid "This option is to allow for including other payslips in the same payment."
+msgstr "Cette option permet d’inclure d’autres talons de paie dans le même paiement."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "This payslip has been manually edited by %(user)s:"
+msgstr "Ce talon de paie a été modifié manuellement par %(user)s :"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.report_payslip
+msgid "This payslip is draft. This is not a legal document."
+msgstr "Ce talon de paie est en brouillon. Ceci n’est pas un document légal."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "This payslip is not validated. This is not a legal document."
+msgstr "Ce talon de paie n'est pas validé. Ce n'est pas un document légal."
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "This will create a new pay run with reverted and corrected payslips. Are you sure you want to proceed?"
+msgstr "Cela créera un nouveau lot de paie avec les talons de paie annulés et corrigés. Voulez-vous vraiment continuer ?"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.view_hr_payslip_tree
+msgid "This will detach the selected payslip(s) from the pay run and send them to Off-Cycle. Are you sure?"
+msgstr "Cela détachera les talons de paie sélectionnés du lot de paie et les déplacera dans les paies hors cycle. Êtes-vous sûr ?"
+
+#. module: hr_payroll
+#: model:ir.model.fields.selection,name:hr_payroll.selection__hr_leave__payslip_state__normal
+msgid "To compute in next payslip"
+msgstr "À calculer dans le prochain talon de paie"
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payroll_payment_report_wizard__unpaid_payslips_description
+msgid "Unpaid Payslips Description"
+msgstr "Description des talons de paie impayés"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payroll_warning.py:0
+msgid "Update Payslip"
+msgstr "Mettre à jour le talon de paie"
+
+#. module: hr_payroll
+#: model_terms:ir.ui.view,arch_db:hr_payroll.hr_salary_rule_form
+msgid "Usable as payslip input or salary adjustment; the value is exposed to rule computations as inputs['code']."
+msgstr "Utilisable comme entrée de talon de paie ou ajustement salarial ; la valeur est accessible aux calculs des règles sous la forme inputs['code']."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__appears_on_employee_cost_dashboard
+msgid "Used to compute the employer cost of a payslip."
+msgstr "Utilisé pour calculer le coût employeur d’un talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payslip_line__appears_on_payslip model:ir.model.fields,help:hr_payroll.field_hr_salary_rule__appears_on_payslip
+msgid "Used to display the salary rule on payslip."
+msgstr "Utilisé pour montrer la règle salariale sur le talon de paie."
+
+#. module: hr_payroll
+#: model:res.groups,comment:hr_payroll.group_hr_payroll_user
+msgid "User can manage all contracts, work entries and create payslips."
+msgstr "L'utilisateur peut gérer tous les contrats, les prestations et créer des talons de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0
+msgid "View Payslips to Refund"
+msgstr "Voir les talons de paie à rembourser"
+
+#. module: hr_payroll
+#: model:ir.model.fields,help:hr_payroll.field_hr_payroll_structure__use_worked_day_lines model:ir.model.fields,help:hr_payroll.field_hr_payslip__struct_use_worked_day_lines model:ir.model.fields,help:hr_payroll.field_hr_payslip_run__use_worked_day_lines
+msgid "Worked days won't be computed/displayed in payslips."
+msgstr "Les jours travaillés ne seront pas calculés/affichés sur les talons de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "You can only correct payslips that have been paid."
+msgstr "Vous ne pouvez corriger que les talons de paie qui ont été payés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "You can only re-compute payslips in a pay run that is in draft or ready state."
+msgstr "Vous ne pouvez recalculer les talons de paie que dans un lot de paie à l'état Brouillon ou Prêt."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0
+msgid "You can't archive a version with validated payslips."
+msgstr "Vous ne pouvez pas archiver une version avec des talons de paie validés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "You can't confirm cancelled payslips."
+msgstr "Vous ne pouvez pas confirmer des talons de paie annulés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "You can't delete a pay run with payslips if they are not draft or cancelled."
+msgstr "Vous ne pouvez pas supprimer un lot de paie contenant des talons de paie s'ils ne sont pas en brouillon ou annulés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_version.py:0
+msgid "You can't delete a version with validated payslips."
+msgstr "Vous ne pouvez pas supprimer une version avec des talons de paie validés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "You can't validate a payslip linked to an archived version."
+msgstr "Vous ne pouvez pas valider un talon de paie lié à une version archivée."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "You cannot cancel the payment if the payslip has not been paid."
+msgstr "Vous ne pouvez pas annuler le paiement si le talon de paie n'a pas été réglé."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_salary_attachment.py:0
+msgid "You cannot delete a payslip adjustment that is linked to a payslip!"
+msgstr "Vous ne pouvez pas supprimer un ajustement de talon de paie lié à un talon de paie !"
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "You cannot reset a pay run to draft if some of the payslips have already been paid."
+msgstr "Vous ne pouvez pas remettre un lot de paie en brouillon si certains talons de paie ont déjà été payés."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip.py:0
+msgid "You do not have sufficient permissions to validate payslips."
+msgstr "Vous ne disposez pas des autorisations suffisantes pour valider les talons de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_run.py:0
+msgid "You must have employee records in the payrun to generate payslip(s)."
+msgstr "Vous devez avoir des fiches employés dans le traitement de paie pour générer des talons de paie."
+
+#. module: hr_payroll
+#. odoo-python
+#: code:addons/hr_payroll/models/hr_payslip_line.py:0
+msgid "You must set a contract to create a payslip line."
+msgstr "Vous devez définir un contrat pour créer une ligne de talon de paie."
+
+#. module: hr_payroll
+#: model:ir.model.fields,field_description:hr_payroll.field_hr_payslip__done_date
+msgid "payslip confirmation Date"
+msgstr "Date de validation du talon de paie"
+
+#. module: hr_payroll
+#. odoo-javascript
+#: code:addons/hr_payroll/static/src/js/version_update_dialog.xml:0
+msgid "payslips that you will need to correct"
+msgstr "talons de paie que vous devrez corriger"
+
+#. module: hr_payroll
+#: model:mail.template,subject:hr_payroll.mail_template_new_payslip
+msgid "{{ object.employee_id.name }}, a new payslip is available for you"
+msgstr "{{ object.employee_id.name }}, un nouveau talon de paie est disponible pour vous"

@@ -1,0 +1,75 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_helpdesk)\n"
+
+#. module: website_helpdesk
+#: model:website.page,url:website_helpdesk.aboutus_page
+msgid "/your-ticket-has-been-submitted"
+msgstr "/your-ticket-has-been-submitted"
+
+#. module: website_helpdesk
+#: model_terms:ir.ui.view,arch_db:website_helpdesk.team_form_186 model_terms:ir.ui.view,arch_db:website_helpdesk.ticket_submit_form
+msgid ""
+"<span class=\"s_website_form_label_content\">Email Address</span>\n"
+"                                            <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Adresse courriel</span>\n"
+"                                            <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: website_helpdesk
+#: model:ir.module.module,description:base.module_website_helpdesk model:ir.module.module,summary:base.module_website_helpdesk
+msgid "Bridge module for helpdesk modules using the website."
+msgstr "Module de liaison pour les modules d'assistance utilisant le site Web."
+
+#. module: website_helpdesk
+#: model:ir.model,website_form_label:website_helpdesk.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: website_helpdesk
+#. odoo-javascript
+#: code:addons/website_helpdesk/static/src/js/website_helpdesk_form_editor.edit.js:0
+msgid "Email Address"
+msgstr "Adresse courriel"
+
+#. module: website_helpdesk
+#: model:ir.model,name:website_helpdesk.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: website_helpdesk
+#: model_terms:ir.ui.view,arch_db:website_helpdesk.team_form_186 model_terms:ir.ui.view,arch_db:website_helpdesk.ticket_submit_form
+msgid "Submit Ticket"
+msgstr "Soumettre un billet"
+
+#. module: website_helpdesk
+#: model_terms:ir.ui.view,arch_db:website_helpdesk.team model_terms:ir.ui.view,arch_db:website_helpdesk.team_form_186 model_terms:ir.ui.view,arch_db:website_helpdesk.ticket_submit_form
+msgid "Submit a Ticket"
+msgstr "Soumettre un billet"
+
+#. module: website_helpdesk
+#: model_terms:ir.ui.view,arch_db:website_helpdesk.ticket_submited
+msgid "Ticket #"
+msgstr "Billet #"
+
+#. module: website_helpdesk
+#: model:website.page,name:website_helpdesk.aboutus_page
+msgid "Ticket Received"
+msgstr "Billet reçu"
+
+#. module: website_helpdesk
+#: model:ir.module.module,shortdesc:base.module_website_helpdesk
+msgid "Website Helpdesk"
+msgstr "Site Web Assistance"
+
+#. module: website_helpdesk
+#: model_terms:ir.ui.view,arch_db:website_helpdesk.ticket_submited
+msgid "Your ticket has been sent."
+msgstr "Votre billet a été envoyé."

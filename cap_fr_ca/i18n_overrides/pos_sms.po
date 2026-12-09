@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_sms)\n"
+
+#. module: pos_sms
+#: model:sms.template,name:pos_sms.sms_template_data_point_of_sale
+msgid "POS: Sent Order Confirmation via Text"
+msgstr "PdV : envoyer la confirmation de commande par texto"
+
+#. module: pos_sms
+#: model:ir.model.fields,help:pos_sms.field_pos_config__sms_receipt_template_id model:ir.model.fields,help:pos_sms.field_res_config_settings__pos_sms_receipt_template_id
+msgid "SMS will be sent to the customer based on this template"
+msgstr "Le texto sera envoyé au client sur la base de ce modèle."
+
+#. module: pos_sms
+#: model:ir.model.fields,field_description:pos_sms.field_pos_config__sms_receipt_template_id model:ir.model.fields,field_description:pos_sms.field_res_config_settings__pos_sms_receipt_template_id
+msgid "Sms Receipt template"
+msgstr "Modèle de reçu texto"

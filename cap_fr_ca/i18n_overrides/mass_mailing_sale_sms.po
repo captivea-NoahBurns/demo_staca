@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mass_mailing_sale_sms)\n"
+
+#. module: mass_mailing_sale_sms
+#: model:ir.model.fields.selection,name:mass_mailing_sale_sms.selection__utm_campaign__ab_testing_sms_winner_selection__sale_quotation_count
+msgid "Quotations"
+msgstr "Soumissions"
+
+#. module: mass_mailing_sale_sms
+#: model:ir.model.fields,field_description:mass_mailing_sale_sms.field_utm_campaign__ab_testing_sms_winner_selection
+msgid "SMS Winner Selection"
+msgstr "Sélection du gagnant par texto"

@@ -1,0 +1,91 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cap_fr_ca_demo
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 19:17+0000\n"
+"PO-Revision-Date: 2026-11-20 19:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cap_fr_ca_demo
+#: model:ir.module.module,description:base.module_cap_fr_ca_demo
+msgid ""
+"\n"
+"Québec French demo setup\n"
+"========================\n"
+"\n"
+"For demo databases only (databases loaded with demo data): activates French (CA), switches the\n"
+"users and contacts that are in English to it, makes it the default language of new contacts and\n"
+"users, and the default language of the websites. Apps installed afterwards follow the same default.\n"
+"Users and records Odoo's demo data puts in Brussels time are moved to Montréal time, also\n"
+"when apps installed later bring them back.\n"
+"Odoo's demo contacts, products, employees, leads, projects and tickets get Québec names,\n"
+"addresses and phone numbers (values someone changed are kept).\n"
+"Runs when the module is installed on a demo database, or when demo data is loaded later.\n"
+"\n"
+"While Accounting is not installed yet, the main company is also moved to Montréal (Québec,\n"
+"Canada), so installing Accounting brings the Canadian localization instead of the US one; the\n"
+"Canadian accounting demo setup then puts the main company on the Canadian chart of accounts.\n"
+"\n"
+"Combined with *Québec French Terminology* (cap_fr_ca), a new demo database is in Québec French\n"
+"from the first login. A database without demo data is left untouched.\n"
+msgstr ""
+"\n"
+"Configuration de démo en français du Québec\n"
+"============================================\n"
+"\n"
+"Pour les bases de démo seulement (bases chargées avec les données de démo) : active le français (CA),\n"
+"y bascule les utilisateurs et les contacts qui sont en anglais, en fait la langue par défaut des\n"
+"nouveaux contacts et utilisateurs, et la langue par défaut des sites Web. Les applications installées\n"
+"ensuite suivent la même valeur par défaut.\n"
+"Les utilisateurs et les enregistrements que les données de démo d'Odoo mettent à l'heure de Bruxelles\n"
+"passent à l'heure de Montréal, aussi quand des applications installées plus tard les y remettent.\n"
+"Les contacts, produits, employés, pistes, projets et billets de démo d'Odoo reçoivent des noms,\n"
+"adresses et numéros de téléphone du Québec (les valeurs modifiées par quelqu'un sont conservées).\n"
+"S'exécute à l'installation du module sur une base de démo, ou quand les données de démo sont\n"
+"chargées plus tard.\n"
+"\n"
+"Tant que la Comptabilité n'est pas installée, la société principale est aussi déplacée à Montréal\n"
+"(Québec, Canada) : l'installation de la Comptabilité apporte alors la localisation canadienne au\n"
+"lieu de l'américaine, et la configuration de démo pour la comptabilité canadienne met ensuite la\n"
+"société principale sur le plan comptable canadien.\n"
+"\n"
+"Avec *Terminologie française du Québec* (cap_fr_ca), une nouvelle base de démo est en français du\n"
+"Québec dès la première connexion. Une base sans données de démo n'est pas modifiée.\n"
+
+#. module: cap_fr_ca_demo
+#: model:ir.module.module,summary:base.module_cap_fr_ca_demo
+msgid ""
+"Demo databases in Québec: Québec French, Québec contacts and products, a "
+"Québec company"
+msgstr ""
+"Bases de démo au Québec : français du Québec, contacts et produits "
+"québécois, une société au Québec"
+
+#. module: cap_fr_ca_demo
+#: model:ir.model.fields,field_description:cap_fr_ca_demo.field_res_lang__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: cap_fr_ca_demo
+#: model:ir.model.fields,field_description:cap_fr_ca_demo.field_res_lang__id
+msgid "ID"
+msgstr "ID"
+
+#. module: cap_fr_ca_demo
+#: model:ir.model,name:cap_fr_ca_demo.model_res_lang
+msgid "Language"
+msgstr "Langue"
+
+#. module: cap_fr_ca_demo
+#: model:ir.module.module,shortdesc:base.module_cap_fr_ca_demo
+msgid "Québec French Demo Setup"
+msgstr "Configuration de démo en français du Québec"

@@ -1,0 +1,6 @@
+beautifulsoup4
+cairosvg
+mistralai==2.10
+pdfkit
+phonenumbers
+requests

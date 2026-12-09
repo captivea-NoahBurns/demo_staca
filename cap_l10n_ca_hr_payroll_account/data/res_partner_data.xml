@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="res_partner_cra" model="res.partner">
+        <field name="name">Canada Revenue Agency</field>
+        <field name="is_company" eval="True"/>
+        <field name="country_id" ref="base.ca"/>
+        <field name="website">https://www.canada.ca/en/revenue-agency.html</field>
+    </record>
+    <record id="res_partner_revenu_quebec" model="res.partner">
+        <field name="name">Revenu Québec</field>
+        <field name="is_company" eval="True"/>
+        <field name="country_id" ref="base.ca"/>
+        <field name="state_id" ref="base.state_ca_qc"/>
+        <field name="website">https://www.revenuquebec.ca</field>
+    </record>
+</odoo>

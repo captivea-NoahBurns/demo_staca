@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module cloud_storage_migration)\n"
+
+#. module: cloud_storage_migration
+#: model:ir.model.fields,help:cloud_storage_migration.field_cloud_storage_migration_report__message_to_migrate
+msgid "Indicates whether attachments linked to mail messages for this model are scheduled for cloud storage migration"
+msgstr "Indique si les pièces jointes liées aux messages courriel pour ce modèle sont planifiées pour la migration vers le stockage cloud"
+
+#. module: cloud_storage_migration
+#: model:ir.model.fields,help:cloud_storage_migration.field_cloud_storage_migration_report__message_max_size
+msgid "Size in megabytes of the largest attachment linked to mail messages for this model"
+msgstr "Taille en mégaoctets de la pièce jointe la plus volumineuse liée aux messages courriel pour ce modèle"
+
+#. module: cloud_storage_migration
+#: model:ir.model.fields,help:cloud_storage_migration.field_cloud_storage_migration_report__message_count
+msgid "Total number of attachments linked to mail messages for this model"
+msgstr "Nombre total de pièces jointes liées aux messages courriel pour ce modèle"
+
+#. module: cloud_storage_migration
+#: model:ir.model.fields,help:cloud_storage_migration.field_cloud_storage_migration_report__message_sum_size
+msgid "Total size in megabytes of all attachments linked to mail messages for this model"
+msgstr "Taille totale en mégaoctets de toutes les pièces jointes liées aux messages courriel pour ce modèle"
