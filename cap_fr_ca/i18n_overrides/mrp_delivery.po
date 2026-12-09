@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mrp_delivery)\n"
+
+#. module: mrp_delivery
+#: model:ir.module.module,summary:base.module_mrp_delivery
+msgid "Carrier with kits"
+msgstr "Transporteur avec kits"
+
+#. module: mrp_delivery
+#: model:ir.module.module,shortdesc:base.module_mrp_delivery
+msgid "Delivery and MRP Management"
+msgstr "Gestion de la livraison et de la MRP"
+
+#. module: mrp_delivery
+#: model:ir.model,name:mrp_delivery.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Mouvements de produit (Ligne de mouvement d'inventaire)"

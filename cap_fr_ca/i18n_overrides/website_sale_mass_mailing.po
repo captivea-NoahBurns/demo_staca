@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_sale_mass_mailing)\n"
+
+#. module: website_sale_mass_mailing
+#: model:ir.module.module,shortdesc:base.module_website_sale_mass_mailing
+msgid "Checkout Newsletter"
+msgstr "Infolettre lors du paiement"
+
+#. module: website_sale_mass_mailing
+#: model:ir.model.fields,field_description:website_sale_mass_mailing.field_res_config_settings__is_newsletter_enabled
+msgid "Is Newsletter Enabled"
+msgstr "Infolettre activée"
+
+#. module: website_sale_mass_mailing
+#: model:ir.module.module,summary:base.module_website_sale_mass_mailing
+msgid "Let new customers sign up for a newsletter during checkout"
+msgstr "Permettre aux nouveaux clients de s'abonner à une infolettre lors du paiement"
+
+#. module: website_sale_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_sale_mass_mailing.res_config_settings_view_form
+msgid "Newsletter"
+msgstr "Infolettre"
+
+#. module: website_sale_mass_mailing
+#: model:ir.model.fields,field_description:website_sale_mass_mailing.field_res_config_settings__newsletter_id model:ir.model.fields,field_description:website_sale_mass_mailing.field_website__newsletter_id
+msgid "Newsletter List"
+msgstr "Liste Infolettre"
+
+#. module: website_sale_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_sale_mass_mailing.res_config_settings_view_form
+msgid "Show a checkbox to sign up for the selected newsletter to guest users"
+msgstr "Afficher une case à cocher permettant aux utilisateurs invités de s'inscrire à l'infolettre sélectionnée."
+
+#. module: website_sale_mass_mailing
+#: model_terms:ir.ui.view,arch_db:website_sale_mass_mailing.newsletter
+msgid "Subscribe to our newsletter for updates and exclusive offers."
+msgstr "Abonnez-vous à notre infolettre pour des mises à jour et des offres exclusives."

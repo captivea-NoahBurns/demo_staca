@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_barcodelookup)\n"
+
+#. module: pos_barcodelookup
+#: model:ir.module.module,shortdesc:base.module_pos_barcodelookup
+msgid "POS - Barcode Lookup"
+msgstr "PdV - Recherche de codes-barres"
+
+#. module: pos_barcodelookup
+#: model:ir.module.module,summary:base.module_pos_barcodelookup
+msgid "This module enables product creation by scanning barcodes with a camera, utilizing the Barcode Lookup API Key."
+msgstr "Ce module permet de créer des produits en scannant des codes-barres avec une caméra, à l'aide de la clé API Barcode Lookup."

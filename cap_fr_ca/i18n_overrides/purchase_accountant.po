@@ -1,0 +1,130 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module purchase_accountant)\n"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.res_config_settings_view_form
+msgid "Accounts used by the inventory valuation report to accrue the value of goods received but not billed yet, or billed but not received yet."
+msgstr "Comptes utilisés par le rapport de valorisation de l'inventaire pour comptabiliser par régularisation la valeur des biens reçus mais pas encore facturés, ou facturés mais pas encore reçus."
+
+#. module: purchase_accountant
+#. odoo-python
+#: code:addons/purchase_accountant/models/purchase_order.py:0 model:ir.model.fields,field_description:purchase_accountant.field_purchase_order__accrual_move_ids model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_view_form
+msgid "Accrual Entries"
+msgstr "Écritures de régularisation"
+
+#. module: purchase_accountant
+#: model:ir.model.fields,field_description:purchase_accountant.field_purchase_order__accrual_move_count
+msgid "Accrual Move Count"
+msgstr "Nombre d'écritures de régularisation"
+
+#. module: purchase_accountant
+#. odoo-python
+#: code:addons/purchase_accountant/models/purchase_order_line.py:0
+msgid "Accrued Expense Entry"
+msgstr "Écriture des charges à payer"
+
+#. module: purchase_accountant
+#: model:ir.model.fields,field_description:purchase_accountant.field_res_config_settings__account_billed_not_received_id
+msgid "Billed Not Received Account"
+msgstr "Compte des produits facturés non reçus"
+
+#. module: purchase_accountant
+#: model:ir.model.fields,field_description:purchase_accountant.field_res_config_settings__account_billed_not_received_active
+msgid "Billed Not Received Account Active"
+msgstr "Compte des produits facturés non reçus actif"
+
+#. module: purchase_accountant
+#: model:ir.actions.act_window,name:purchase_accountant.purchase_order_line_accrual_bill_to_receive_action model:ir.ui.menu,name:purchase_accountant.menu_purchase_order_line_accrual_bill_to_receives_action
+msgid "Bills To Receive"
+msgstr "Factures fournisseurs à recevoir"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.res_config_settings_view_form
+msgid "Bills to Receive"
+msgstr "Factures fournisseurs à recevoir"
+
+#. module: purchase_accountant
+#: model:ir.model.fields,field_description:purchase_accountant.field_res_config_settings__account_bills_to_receive_id
+msgid "Bills to Receive Account"
+msgstr "Compte des factures fournisseurs à recevoir"
+
+#. module: purchase_accountant
+#: model:ir.model.fields,field_description:purchase_accountant.field_res_config_settings__account_bills_to_receive_active
+msgid "Bills to Receive Account Active"
+msgstr "Compte des factures fournisseurs à recevoir actif"
+
+#. module: purchase_accountant
+#: model:ir.module.module,summary:base.module_purchase_accountant
+msgid "Bridge between Purchase and Accounting"
+msgstr "Liaison entre Achats et Comptabilité"
+
+#. module: purchase_accountant
+#: model:ir.model,name:purchase_accountant.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: purchase_accountant
+#. odoo-python
+#: code:addons/purchase_accountant/models/purchase_order_line.py:0
+msgid "Create Billed not Received Entry"
+msgstr "Créer une écriture des produits facturés non reçus"
+
+#. module: purchase_accountant
+#. odoo-python
+#: code:addons/purchase_accountant/models/purchase_order_line.py:0
+msgid "Create Bills to Receive Entry"
+msgstr "Créer une écriture des factures fournisseurs à recevoir"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_line_view_search
+msgid "Only non-storable goods lines"
+msgstr "Uniquement les lignes de biens non stockables"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_line_view_search
+msgid "Only storable goods lines"
+msgstr "Uniquement les lignes de biens stockables"
+
+#. module: purchase_accountant
+#: model:ir.module.module,shortdesc:base.module_purchase_accountant
+msgid "Purchase Accounting"
+msgstr "Comptabilité des achats"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.res_config_settings_view_form
+msgid "Purchase Accruals:"
+msgstr "Régularisations des achats :"
+
+#. module: purchase_accountant
+#: model:ir.model,name:purchase_accountant.model_purchase_order
+msgid "Purchase Order"
+msgstr "Bon de commande"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_line_view_list
+msgid "Total"
+msgstr "Total"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_line_view_search
+msgid "Tracked Goods"
+msgstr "Biens suivis"
+
+#. module: purchase_accountant
+#: model_terms:ir.ui.view,arch_db:purchase_accountant.purchase_order_line_view_search
+msgid "Untracked Goods"
+msgstr "Biens non suivis"
+
+#. module: purchase_accountant
+#. odoo-python
+#: code:addons/purchase_accountant/models/purchase_order.py:0
+msgid "id"
+msgstr "id"

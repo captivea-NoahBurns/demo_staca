@@ -1,0 +1,65 @@
+# Keeps cap_DemoDataAI/ and requirements.txt in step with Demo Data AI, which stays its own
+# repository (Riss-Group/DemoDataAI, branch v20-main). Nightly at 06:17 UTC, or Actions › Sync
+# Demo Data AI › Run workflow.
+# Secret DEMODATAAI_TOKEN: fine-grained token, resource owner Riss-Group, repository DemoDataAI only,
+# "Contents: read-only". Without it the run skips. Repositories created from this template carry
+# this file but never run the job.
+name: Sync Demo Data AI
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: github.repository == 'Riss-Group/DemoDataQuebec'
+    runs-on: ubuntu-latest
+    env:
+      HAS_TOKEN: ${{ secrets.DEMODATAAI_TOKEN != '' }}
+    steps:
+      - name: Check the token
+        if: env.HAS_TOKEN != 'true'
+        run: |
+          echo "::notice::Secret DEMODATAAI_TOKEN is not set, Demo Data AI not refreshed"
+
+      - name: Check out this repository
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: repo
+
+      - name: Check out Demo Data AI
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: Riss-Group/DemoDataAI
+          ref: v20-main
+          token: ${{ secrets.DEMODATAAI_TOKEN }}
+          path: demodataai
+
+      - name: Copy Demo Data AI
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          rsync -a --delete --exclude '__pycache__' demodataai/cap_DemoDataAI/ repo/cap_DemoDataAI/
+          # Python libraries Odoo.sh installs: Demo Data AI's, plus the HTML parser of cap_fr_ca_demo_ai
+          { cat demodataai/requirements.txt; printf '\nbeautifulsoup4\nrequests\n'; } \
+            | sed 's/[[:space:]]*$//' | grep -v '^$' | sort -u > repo/requirements.txt
+
+      - name: Commit and push
+        if: env.HAS_TOKEN == 'true'
+        working-directory: repo
+        run: |
+          git add -A cap_DemoDataAI requirements.txt
+          if git diff --cached --quiet; then
+            echo "Demo Data AI already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "[IMP] cap_DemoDataAI: update from Riss-Group/DemoDataAI@$(git -C ../demodataai rev-parse --short HEAD)"
+          git push

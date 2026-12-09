@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Payroll register and year to date: pivots of the lines of the Canadian payslips -->
+    <record id="hr_payslip_line_view_search_cap_ca" model="ir.ui.view">
+        <field name="name">hr.payslip.line.search.cap.ca.payroll</field>
+        <field name="model">hr.payslip.line</field>
+        <field name="mode">primary</field>
+        <field name="priority" eval="100"/>
+        <field name="arch" type="xml">
+            <search string="Payroll Lines">
+                <field name="employee_id"/>
+                <field name="payslip_run_id" string="Pay Run"/>
+                <field name="salary_rule_id"/>
+                <filter name="done" string="Validated or Paid" domain="[('slip_id.state', 'in', ('validated', 'paid'))]"/>
+                <filter name="paid" string="Paid" domain="[('slip_id.state', '=', 'paid')]"/>
+                <separator/>
+                <filter name="paid_date" string="Payment Date" date="cap_ca_paid_date" default_period="year"/>
+                <separator/>
+                <filter name="earnings" string="Earnings" domain="[('cap_ca_section', 'in', ('earnings', 'benefits'))]"/>
+                <filter name="deductions" string="Deductions" domain="[('cap_ca_section', '=', 'deductions')]"/>
+                <filter name="employer" string="Employer Contributions" domain="[('cap_ca_section', '=', 'employer')]"/>
+                <filter name="totals" string="Gross and Net" domain="[('cap_ca_section', '=', 'totals')]"/>
+                <group>
+                    <filter name="group_employee" string="Employee" context="{'group_by': 'employee_id'}"/>
+                    <filter name="group_run" string="Pay Run" context="{'group_by': 'payslip_run_id'}"/>
+                    <filter name="group_section" string="Section" context="{'group_by': 'cap_ca_section'}"/>
+                    <filter name="group_rule" string="Salary Rule" context="{'group_by': 'salary_rule_id'}"/>
+                    <filter name="group_department" string="Department" context="{'group_by': 'department_id'}"/>
+                    <filter name="group_month" string="Payment Month" context="{'group_by': 'cap_ca_paid_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="hr_payslip_line_view_pivot_cap_ca_register" model="ir.ui.view">
+        <field name="name">hr.payslip.line.pivot.cap.ca.register</field>
+        <field name="model">hr.payslip.line</field>
+        <field name="mode">primary</field>
+        <field name="priority" eval="100"/>
+        <field name="arch" type="xml">
+            <pivot string="Payroll Register" sample="1">
+                <field name="payslip_run_id" type="row"/>
+                <field name="employee_id" type="row"/>
+                <field name="cap_ca_section" type="col"/>
+                <field name="salary_rule_id" type="col"/>
+                <field name="cap_ca_amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="hr_payslip_line_view_pivot_cap_ca_ytd" model="ir.ui.view">
+        <field name="name">hr.payslip.line.pivot.cap.ca.ytd</field>
+        <field name="model">hr.payslip.line</field>
+        <field name="mode">primary</field>
+        <field name="priority" eval="100"/>
+        <field name="arch" type="xml">
+            <pivot string="Year to Date" sample="1">
+                <field name="employee_id" type="row"/>
+                <field name="cap_ca_section" type="col"/>
+                <field name="salary_rule_id" type="col"/>
+                <field name="cap_ca_amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="hr_payslip_line_view_list_cap_ca" model="ir.ui.view">
+        <field name="name">hr.payslip.line.list.cap.ca.payroll</field>
+        <field name="model">hr.payslip.line</field>
+        <field name="mode">primary</field>
+        <field name="priority" eval="100"/>
+        <field name="arch" type="xml">
+            <list string="Payroll Lines" create="0" edit="0" delete="0">
+                <field name="cap_ca_paid_date"/>
+                <field name="payslip_run_id" string="Pay Run"/>
+                <field name="employee_id" widget="many2one_avatar_employee"/>
+                <field name="slip_id"/>
+                <field name="cap_ca_section"/>
+                <field name="salary_rule_id"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="cap_ca_amount" sum="Total"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_payroll_register" model="ir.actions.act_window">
+        <field name="name">Payroll Register</field>
+        <field name="res_model">hr.payslip.line</field>
+        <field name="path">payroll-register</field>
+        <field name="view_mode">pivot,list</field>
+        <field name="search_view_id" ref="hr_payslip_line_view_search_cap_ca"/>
+        <field name="domain">[('struct_id.cap_state_id', '!=', False), ('cap_ca_section', '!=', 'other'), ('total', '!=', 0)]</field>
+        <field name="context">{'search_default_done': 1, 'search_default_paid_date': 1}</field>
+        <field name="view_ids" eval="[Command.clear(),
+            Command.create({'view_mode': 'pivot', 'view_id': ref('hr_payslip_line_view_pivot_cap_ca_register')}),
+            Command.create({'view_mode': 'list', 'view_id': ref('hr_payslip_line_view_list_cap_ca')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No validated payslip yet</p>
+            <p>The lines of the validated and paid payslips of the Canadian pay runs: earnings, deductions and employer contributions by employee and pay run.</p>
+        </field>
+    </record>
+
+    <record id="action_payroll_ytd" model="ir.actions.act_window">
+        <field name="name">Year to Date</field>
+        <field name="res_model">hr.payslip.line</field>
+        <field name="path">payroll-year-to-date</field>
+        <field name="view_mode">pivot,list</field>
+        <field name="search_view_id" ref="hr_payslip_line_view_search_cap_ca"/>
+        <field name="domain">[('struct_id.cap_state_id', '!=', False), ('cap_ca_section', '!=', 'other'), ('total', '!=', 0)]</field>
+        <field name="context">{'search_default_done': 1, 'search_default_paid_date': 1}</field>
+        <field name="view_ids" eval="[Command.clear(),
+            Command.create({'view_mode': 'pivot', 'view_id': ref('hr_payslip_line_view_pivot_cap_ca_ytd')}),
+            Command.create({'view_mode': 'list', 'view_id': ref('hr_payslip_line_view_list_cap_ca')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No validated payslip this year yet</p>
+            <p>Each employee's totals for the year, by payment date.</p>
+        </field>
+    </record>
+
+    <!-- Comparison of two pay runs -->
+    <record id="cap_ca_payrun_comparison_view_form" model="ir.ui.view">
+        <field name="name">cap.ca.payrun.comparison.form</field>
+        <field name="model">cap.ca.payrun.comparison</field>
+        <field name="arch" type="xml">
+            <form string="Compare Pay Runs">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="run_a_id" options="{'no_create': True}"/>
+                            <field name="run_b_id" options="{'no_create': True}"/>
+                        </group>
+                        <group>
+                            <field name="only_differences"/>
+                        </group>
+                    </group>
+                    <field name="line_ids">
+                        <list decoration-danger="difference &lt; 0" decoration-success="difference &gt; 0">
+                            <field name="employee_id"/>
+                            <field name="name"/>
+                            <field name="section"/>
+                            <field name="amount_a"/>
+                            <field name="amount_b"/>
+                            <field name="difference"/>
+                            <field name="difference_percent"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_payrun_comparison" model="ir.actions.act_window">
+        <field name="name">Compare Pay Runs</field>
+        <field name="res_model">cap.ca.payrun.comparison</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="menu_payroll_register" name="Payroll Register" parent="hr_payroll.menu_hr_payroll_report"
+              action="action_payroll_register" sequence="1" groups="hr_payroll.group_hr_payroll_user"/>
+    <menuitem id="menu_payroll_ytd" name="Year to Date" parent="hr_payroll.menu_hr_payroll_report"
+              action="action_payroll_ytd" sequence="2" groups="hr_payroll.group_hr_payroll_user"/>
+    <menuitem id="menu_payrun_comparison" name="Compare Pay Runs" parent="hr_payroll.menu_hr_payroll_report"
+              action="action_payrun_comparison" sequence="3" groups="hr_payroll.group_hr_payroll_user"/>
+</odoo>

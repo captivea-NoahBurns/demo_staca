@@ -1,0 +1,49 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_debit_note)\n"
+
+#. module: account_debit_note
+#: model:ir.module.module,description:base.module_account_debit_note
+msgid ""
+"\n"
+"In a lot of countries, a debit note is used as an increase of the amounts of an existing invoice\n"
+"or in some specific cases to cancel a credit note.\n"
+"It is like a regular invoice, but we need to keep track of the link with the original invoice.\n"
+"The wizard used is similar as the one for the credit note.\n"
+msgstr ""
+"\n"
+"Dans de nombreux pays, une note de débit est utilisée pour augmenter les montants d’une facture existante\n"
+"ou, dans certains cas spécifiques, pour annuler une note de crédit.\n"
+"Elle fonctionne comme une facture classique, mais nous devons conserver le lien avec la facture d’origine.\n"
+"L’assistant utilisé est similaire à celui de la note de crédit.\n"
+
+#. module: account_debit_note
+#: model_terms:ir.ui.view,arch_db:account_debit_note.view_move_form_debit
+msgid ""
+"<span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'out_invoice'\">Invoice</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'in_invoice'\">Vendor Bill</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'out_refund'\">Credit Note</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'in_refund'\">Refund</span>"
+msgstr ""
+"<span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'out_invoice'\">Facture</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'in_invoice'\">Facture fournisseur</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'out_refund'\">Note de crédit</span>\n"
+"                        <span class=\"o_stat_text\" invisible=\"debit_origin_move_type != 'in_refund'\">Remboursement</span>"
+
+#. module: account_debit_note
+#: model:ir.model.fields,help:account_debit_note.field_account_debit_note__copy_lines
+msgid "In case you need to do corrections for every line, it can be in handy to copy them.  We won't copy them for debit notes from credit notes. "
+msgstr "Au cas où vous auriez besoin de faire des corrections pour chaque ligne, il peut être utile de les copier. Nous ne les copierons pas pour les notes de débit des notes de crédit. "
+
+#. module: account_debit_note
+#. odoo-python
+#: code:addons/account_debit_note/wizard/account_debit_note.py:0
+msgid "You can make a debit note only for a Customer Invoice, a Customer Credit Note, a Vendor Bill or a Vendor Credit Note."
+msgstr "Vous pouvez uniquement établir une note de débit pour une facture client, une note de crédit client, une facture fournisseur ou une note de crédit fournisseur."

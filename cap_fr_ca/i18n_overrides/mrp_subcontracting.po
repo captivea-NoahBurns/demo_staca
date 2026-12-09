@@ -1,0 +1,47 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mrp_subcontracting)\n"
+
+#. module: mrp_subcontracting
+#. odoo-python
+#: code:addons/mrp_subcontracting/models/stock_location.py:0
+msgid "In order to manage stock accurately, subcontracting locations must be type Internal, linked to the appropriate company."
+msgstr "Afin de gérer l'inventaire avec exactitude, les emplacements de sous-traitance doivent être de type Interne et liés à l'entreprise adéquate."
+
+#. module: mrp_subcontracting
+#. odoo-python
+#: code:addons/mrp_subcontracting/models/stock_move.py:0
+msgid "Portal users cannot create a stock move with a state 'Done' or change the current state to 'Done'."
+msgstr "Les utilisateurs du portail ne peuvent pas créer un mouvement d'inventaire avec un état 'Terminé' ou changer le statut actuel en 'Terminé'."
+
+#. module: mrp_subcontracting
+#: model:ir.model,name:mrp_subcontracting.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Mouvements de produit (Ligne de mouvement d'inventaire)"
+
+#. module: mrp_subcontracting
+#: model:ir.model,name:mrp_subcontracting.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: mrp_subcontracting
+#: model:ir.model.fields,field_description:mrp_subcontracting.field_res_partner__picking_ids model:ir.model.fields,field_description:mrp_subcontracting.field_res_users__picking_ids
+msgid "Stock Pickings for which the Partner is the subcontractor"
+msgstr "Transferts d'inventaire pour lesquels le partenaire est le sous-traitant"
+
+#. module: mrp_subcontracting
+#: model:ir.model,name:mrp_subcontracting.model_stock_rule
+msgid "Stock Rule"
+msgstr "Règle d'inventaire"
+
+#. module: mrp_subcontracting
+#: model:ir.model.fields,help:mrp_subcontracting.field_res_partner__property_stock_subcontractor model:ir.model.fields,help:mrp_subcontracting.field_res_users__property_stock_subcontractor
+msgid "The stock location used as source and destination when sending        goods to this contact during a subcontracting process."
+msgstr "L'emplacement d'inventaire utilisé comme source et destination lorsqu'on envoie les biens à ce contact durant le processus de sous-traitance."

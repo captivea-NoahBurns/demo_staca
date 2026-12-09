@@ -1,0 +1,122 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_work_entry)\n"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_time_rule_view_form
+msgid ""
+"<span class=\"o_form_label\" invisible=\"threshold_operator == 'less_than'\">Set Excess to <sup class=\"d-print-none text-info p-1 ms-1\" data-tooltip=\"You can define a time type that will be created to count the amount of time in excess.\">?</sup></span>\n"
+"                                <span class=\"o_form_label\" invisible=\"threshold_operator != 'less_than'\">Set Deficit to <sup class=\"d-print-none text-info p-1 ms-1\" data-tooltip=\"You can define a time type that will be created to count the amount of time missing to fulfill the condition.\">?</sup></span>"
+msgstr ""
+"<span class=\"o_form_label\" invisible=\"threshold_operator == 'less_than'\">Mettre l'excédent dans <sup class=\"d-print-none text-info p-1 ms-1\" data-tooltip=\"Vous pouvez définir un type de temps qui sera créé pour compter le temps en excédent.\">?</sup></span>\n"
+"                                <span class=\"o_form_label\" invisible=\"threshold_operator != 'less_than'\">Mettre le déficit dans <sup class=\"d-print-none text-info p-1 ms-1\" data-tooltip=\"Vous pouvez définir un type de temps qui sera créé pour compter le temps manquant pour remplir la condition.\">?</sup></span>"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
+msgid ""
+"<span class=\"o_wrap_label\">\n"
+"                                <span class=\"o_form_label oe_edit_only\">Availability</span>\n"
+"                                <span class=\"o_form_label o_form_label_readonly oe_read_only\">Availability</span>\n"
+"                            </span>"
+msgstr ""
+"<span class=\"o_wrap_label\">\n"
+"                                <span class=\"o_form_label oe_edit_only\">Disponibilité</span>\n"
+"                                <span class=\"o_form_label o_form_label_readonly oe_read_only\">Disponibilité</span>\n"
+"                            </span>"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
+msgid "<span class=\"text-muted fst-italic\">Define how this time type affects payslips and salary computation.</span>"
+msgstr "<span class=\"text-muted fst-italic\">Définissez comment ce type de temps affecte les talons de paie et le calcul du salaire.</span>"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_ge_work_entry_type_additional_leave
+msgid "Additional Paid Leave"
+msgstr "Vacances supplémentaire"
+
+#. module: hr_work_entry
+#: model:ir.actions.act_window,name:hr_work_entry.hr_time_rule_action
+msgid "Automatic Rules"
+msgstr "Règles automatiques"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_work_accident_guaranteed_monthly
+msgid "Guaranteed monthly wage accident"
+msgstr "Salaire mensuel garanti - accident"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.au_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.bd_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.be_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.ch_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.fr_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.generic_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.hk_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.id_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.in_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.iq_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.it_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.jo_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.ke_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.lt_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.lu_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.ma_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.mx_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.my_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.nl_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.om_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.ph_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.pk_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.pl_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.ro_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.sa_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.sk_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.tr_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.uae_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.us_work_entry_type_sick_leave model:hr.work.entry.type,name:hr_work_entry.uz_work_entry_type_sick_leave
+msgid "Guaranteed monthly wage illness"
+msgstr "Salaire mensuel garanti - maladie"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_guaranteed_wage_interrupted_day_illness
+msgid "Guaranteed wage interrupted day illness"
+msgstr "Salaire garanti - journée interrompue pour maladie"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_work_incapacity_first_week
+msgid "Guaranteed weekly wage illness"
+msgstr "Salaire hebdomadaire garanti - maladie"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_work_accident_first_week
+msgid "Guaranteed weekly wage industrial accident"
+msgstr "Salaire hebdomadaire garanti - accident du travail"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_kw_work_entry_type_paid_leave
+msgid "Kuwait: Paid Leave"
+msgstr "Koweït : Vacances"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.za_work_entry_type_legal_leave
+msgid "Paid Time Off"
+msgstr "Vacances"
+
+#. module: hr_work_entry
+#: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry_type__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur de livraison texto"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_ae_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_eg_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_hk_work_entry_type_weekend model:hr.work.entry.type,name:hr_work_entry.l10n_sa_work_entry_type_weekend
+msgid "Weekend"
+msgstr "Fin de semaine"
+
+#. module: hr_work_entry
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
+msgid "e.g. Paid Time Off, Sick Leave, Work From Home"
+msgstr "ex. Vacances, Congé maladie, Télétravail"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.lb_work_entry_type_compensatory
+msgid "Compensatory Rest"
+msgstr "Repos compensatoire"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_public_holiday_variable_schedule
+msgid "Public holiday pay (variable schedule)"
+msgstr "Indemnité de jour férié (horaire variable)"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.lb_work_entry_type_sick_leave
+msgid "Sick Leave (Full Pay)"
+msgstr "Congé de maladie (plein salaire)"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_lb_work_entry_type_sick_leave_half
+msgid "Sick Leave (Half Pay)"
+msgstr "Congé de maladie (demi-salaire)"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_lb_work_entry_type_overtime_public_holiday
+msgid "Work on a Public Holiday"
+msgstr "Travail un jour férié"

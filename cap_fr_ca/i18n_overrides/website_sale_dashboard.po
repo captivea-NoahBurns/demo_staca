@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_sale_dashboard)\n"
+
+#. module: website_sale_dashboard
+#: model:ir.model,name:website_sale_dashboard.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: website_sale_dashboard
+#: model:ir.module.module,summary:base.module_website_sale_dashboard
+msgid "Get a new dashboard view in the Website App"
+msgstr "Obtenir une nouvelle vue tableau de bord dans l'application Site Web"
+
+#. module: website_sale_dashboard
+#: model:ir.module.module,shortdesc:base.module_website_sale_dashboard
+msgid "Website Sales Dashboard"
+msgstr "Tableau de bord des ventes du site Web"
+
+#. module: website_sale_dashboard
+#: model:ir.actions.act_window,name:website_sale_dashboard.sale_dashboard
+msgid "eCommerce Dashboard"
+msgstr "Tableau de bord commerce électronique"

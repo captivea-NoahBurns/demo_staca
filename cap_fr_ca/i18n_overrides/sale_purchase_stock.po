@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_purchase_stock)\n"
+
+#. module: sale_purchase_stock
+#: model:ir.module.module,shortdesc:base.module_sale_purchase_stock
+msgid "MTO Sale <-> Purchase"
+msgstr "MTO Ventes <-> Achats"
+
+#. module: sale_purchase_stock
+#: model:ir.module.module,summary:base.module_sale_purchase_stock
+msgid "SO/PO relation in case of MTO"
+msgstr "Relation commande client/bon de commande en cas de MTO"
+
+#. module: sale_purchase_stock
+#: model:ir.model,name:sale_purchase_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: sale_purchase_stock
+#: model:ir.model,name:sale_purchase_stock.model_stock_rule
+msgid "Stock Rule"
+msgstr "Règle d'inventaire"

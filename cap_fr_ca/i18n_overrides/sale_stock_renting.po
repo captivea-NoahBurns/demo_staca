@@ -1,0 +1,41 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_stock_renting)\n"
+
+#. module: sale_stock_renting
+#: model:ir.model.fields,field_description:sale_stock_renting.field_rental_order_wizard__has_lines_missing_stock
+msgid "Has lines whose products have insufficient stock"
+msgstr "A des lignes dont les produits ont un inventaire insuffisant"
+
+#. module: sale_stock_renting
+#. odoo-python
+#: code:addons/sale_stock_renting/models/sale_order_line.py:0
+msgid ""
+"Not enough %(product)s in stock.\n"
+"%(reserved_qty)s reserved but only %(stock_qty)s in stock."
+msgstr ""
+"Pas assez de %(product)s en inventaire.\n"
+"%(reserved_qty)s réservés mais seulement %(stock_qty)s en inventaire."
+
+#. module: sale_stock_renting
+#: model:ir.model,name:sale_stock_renting.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: sale_stock_renting
+#: model:ir.model.fields,help:sale_stock_renting.field_res_company__rental_loc_id
+msgid "This technical location serves as stock for products currently in rental. This location is internal because products in rental are still considered as company assets."
+msgstr "Cet emplacement technique sert d'inventaire pour les produits actuellement en location. Cet emplacement est interne, car les produits loués sont toujours considérés comme des actifs de l'entreprise."
+
+#. module: sale_stock_renting
+#. odoo-python
+#: code:addons/sale_stock_renting/models/sale_order_line.py:0
+msgid "You cannot change the product of lines linked to stock moves."
+msgstr "Vous ne pouvez pas changer le produit de lignes liées à des mouvements d'inventaire."

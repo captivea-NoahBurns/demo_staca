@@ -1,0 +1,46 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module payment_sepa_direct_debit)\n"
+
+#. module: payment_sepa_direct_debit
+#: model:ir.model.fields.selection,name:payment_sepa_direct_debit.selection__payment_provider__custom_mode__sepa_direct_debit model:payment.method,name:payment_sepa_direct_debit.payment_method_sepa_direct_debit
+msgid "SEPA Direct Debit"
+msgstr "Débit préautorisé SEPA"
+
+#. module: payment_sepa_direct_debit
+#: model:account.payment.method,name:payment_sepa_direct_debit.account_payment_method_sepa_direct_debit
+msgid "SEPA Direct Debit (provider)"
+msgstr "Débit préautorisé SEPA (fournisseur)"
+
+#. module: payment_sepa_direct_debit
+#: model:ir.model.fields,field_description:payment_sepa_direct_debit.field_payment_token__sdd_mandate_id model_terms:ir.ui.view,arch_db:payment_sepa_direct_debit.payment_token_form
+msgid "SEPA Direct Debit Mandate"
+msgstr "Mandat de débit préautorisé SEPA"
+
+#. module: payment_sepa_direct_debit
+#: model:ir.actions.server,name:payment_sepa_direct_debit.cron_auto_confirm_paid_sepa_txs_ir_actions_server
+msgid "SEPA Direct Debit: Confirm paid transactions"
+msgstr "Débit préautorisé SEPA : Confirmer les transactions payées"
+
+#. module: payment_sepa_direct_debit
+#: model:mail.template,name:payment_sepa_direct_debit.mail_template_sepa_notify_validation
+msgid "SEPA Direct Debit: Validation Notification"
+msgstr "Débit préautorisé SEPA : Notification de validation"
+
+#. module: payment_sepa_direct_debit
+#: model:mail.template,subject:payment_sepa_direct_debit.mail_template_sepa_notify_validation
+msgid "Your SEPA Direct Debit Mandate with {{ object.company_id.name }}"
+msgstr "Votre mandat de débit préautorisé SEPA avec {{ object.company_id.name }}"
+
+#. module: payment_sepa_direct_debit
+#. odoo-python
+#: code:addons/payment_sepa_direct_debit/models/payment_provider.py:0
+msgid "Your company must have a creditor identifier in order to issue a SEPA Direct Debit payment request. It can be set in Accounting settings."
+msgstr "Votre entreprise doit disposer d'un identifiant créancier afin d'émettre une demande de paiement par débit préautorisé SEPA. Il peut être défini dans les paramètres de comptabilité."

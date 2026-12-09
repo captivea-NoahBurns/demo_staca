@@ -1,0 +1,40 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module delivery_fedex_certified)\n"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Email Notifications"
+msgstr "Notifications par courriel"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid "FedEx Certified - Email Notifications"
+msgstr "FedEx Certified - Notifications par courriel"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__sms
+msgid "SMS"
+msgstr "Texto"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_stock_package_type
+msgid "Stock package type"
+msgstr "Type de colis en inventaire"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid "When enabled, the customer will receive email notifications from FedEx about this shipment (when an email address is configured on the customer)"
+msgstr "Lorsque cette option est activée, le client recevra des notifications par courriel de FedEx concernant cette expédition (si une adresse courriel est configurée pour le client)"

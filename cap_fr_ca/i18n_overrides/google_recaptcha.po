@@ -1,0 +1,24 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module google_recaptcha)\n"
+
+#. module: google_recaptcha
+#: model:ir.module.module,description:base.module_google_recaptcha
+msgid ""
+"\n"
+"This module implements reCaptchaV3 so that you can prevent bot spam on your public modules.\n"
+msgstr ""
+"\n"
+"Ce module implémente reCaptchaV3 afin de prévenir le pourriel des robots sur vos modules publics.\n"
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "Protect your forms from spam and abuse. If no keys are provided, no checks will be done."
+msgstr "Protégez vos formulaires contre le pourriel et les abus. Si aucune clé n’est fournie, aucune vérification ne sera effectuée."

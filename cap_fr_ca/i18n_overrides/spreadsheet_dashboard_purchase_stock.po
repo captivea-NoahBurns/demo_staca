@@ -1,0 +1,80 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_dashboard_purchase_stock)\n"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0
+msgid "% On Time Deliveries by Vendor"
+msgstr "% de livraisons à temps par fournisseur"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0
+msgid "Average Product Purchased Cost by Confirmation Week"
+msgstr "Coût d'achat moyen des produits par semaine de confirmation"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0
+msgid "Order Date"
+msgstr "Date de commande"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0
+msgid "Purchase Value by Confirmation Date"
+msgstr "Valeur des achats par date de confirmation"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_purchase_stock model:ir.module.module,summary:base.module_spreadsheet_dashboard_purchase_stock
+msgid "Spreadsheet"
+msgstr "Feuille de calcul"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_purchase_stock
+msgid "Spreadsheet dashboard for purchases"
+msgstr "Tableau de bord sous forme de feuille de calcul pour les achats"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0 code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_sample_dashboard.json:0
+msgid "Top Late Receipts"
+msgstr "Principales réceptions en retard"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0
+msgid "Top Purchase Orders by Buyer"
+msgstr "Principaux bons de commande par acheteur"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0 code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_sample_dashboard.json:0
+msgid "Top Purchase Orders by Value"
+msgstr "Principaux bons de commande par valeur"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0 code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_sample_dashboard.json:0
+msgid "Top Purchased Products"
+msgstr "Principaux produits achetés"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0 code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_sample_dashboard.json:0
+msgid "Top Vendors by Amount"
+msgstr "Principaux fournisseurs par montant"
+
+#. module: spreadsheet_dashboard_purchase_stock
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_dashboard.json:0 code:addons/spreadsheet_dashboard_purchase_stock/data/files/purchase_and_vendors_sample_dashboard.json:0
+msgid "Top Vendors by Lead Time in Days"
+msgstr "Principaux fournisseurs par délai en jours"

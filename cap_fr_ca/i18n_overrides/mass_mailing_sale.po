@@ -1,0 +1,68 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mass_mailing_sale)\n"
+
+#. module: mass_mailing_sale
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sale.mailing_mailing_view_form
+msgid "<span class=\"o_stat_text\">Revenues</span>"
+msgstr "<span class=\"o_stat_text\">Revenus</span>"
+
+#. module: mass_mailing_sale
+#: model:ir.module.module,summary:base.module_mass_mailing_sale
+msgid "Add sale order UTM info on mass mailing"
+msgstr "Ajouter les informations UTM des commandes client aux envois massifs"
+
+#. module: mass_mailing_sale
+#: model:ir.model.fields,field_description:mass_mailing_sale.field_mailing_mailing__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: mass_mailing_sale
+#: model:ir.model,name:mass_mailing_sale.model_mailing_mailing
+msgid "Mass Mailing"
+msgstr "Marketing par courriel"
+
+#. module: mass_mailing_sale
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sale
+msgid "Mass mailing on sale orders"
+msgstr "Envois massifs sur les commandes client"
+
+#. module: mass_mailing_sale
+#. odoo-python
+#: code:addons/mass_mailing_sale/models/mailing_mailing.py:0
+msgid "No Quotations yet!"
+msgstr "Pas encore de soumissions !"
+
+#. module: mass_mailing_sale
+#. odoo-python
+#: code:addons/mass_mailing_sale/models/mailing_mailing.py:0
+msgid "QUOTATIONS"
+msgstr "SOUMISSIONS"
+
+#. module: mass_mailing_sale
+#: model:ir.model.fields,field_description:mass_mailing_sale.field_mailing_mailing__sale_quotation_count
+msgid "Quotation Count"
+msgstr "Nombre de soumission"
+
+#. module: mass_mailing_sale
+#: model:ir.model.fields.selection,name:mass_mailing_sale.selection__utm_campaign__ab_testing_winner_selection__sale_quotation_count model_terms:ir.ui.view,arch_db:mass_mailing_sale.mailing_mailing_view_form
+msgid "Quotations"
+msgstr "Soumissions"
+
+#. module: mass_mailing_sale
+#. odoo-python
+#: code:addons/mass_mailing_sale/models/mailing_mailing.py:0
+msgid "Quotations will appear here once your customers add products to their Carts or when your sales reps assign this mailing."
+msgstr "Les soumissions apparaîtront ici une fois que vos clients auront ajouté des produits à leur panier ou lorsque vos vendeurs auront attribué cet envoi massif."
+
+#. module: mass_mailing_sale
+#: model:ir.model.fields,help:mass_mailing_sale.field_utm_campaign__ab_testing_winner_selection
+msgid "Selection to determine the winner mailing that will be sent."
+msgstr "Sélection pour déterminer l'envoi massif gagnant qui sera envoyé."

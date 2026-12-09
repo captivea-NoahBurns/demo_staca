@@ -1,0 +1,21 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module survey_crm)\n"
+
+#. module: survey_crm
+#. odoo-python
+#: code:addons/survey_crm/models/templates/survey_survey.py:0
+msgid "Let's start with a basic question. What's your email address?"
+msgstr "Commençons par une question simple. Quelle est votre adresse courriel ?"
+
+#. module: survey_crm
+#: model:survey.question,title:survey_crm.lead_qualification_question_3
+msgid "Your email:"
+msgstr "Votre courriel :"

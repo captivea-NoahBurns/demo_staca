@@ -1,0 +1,57 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module l10n_ca_payment_cpa005)\n"
+
+#. module: l10n_ca_payment_cpa005
+#: model_terms:ir.ui.view,arch_db:l10n_ca_payment_cpa005.cpa005_pad_mandate_form
+msgid "<strong>Email:</strong>"
+msgstr "<strong>Courriel :</strong>"
+
+#. module: l10n_ca_payment_cpa005
+#. odoo-python
+#: code:addons/l10n_ca_payment_cpa005/wizard/account_payment_register.py:0
+msgid "CPA 005 Direct Debit operates in CAD or USD."
+msgstr "Le débit préautorisé CPA 005 fonctionne en CAD ou en USD."
+
+#. module: l10n_ca_payment_cpa005
+#: model:ir.model,name:l10n_ca_payment_cpa005.model_account_direct_debit_mandate
+msgid "Direct Debit Mandate"
+msgstr "Mandat de débit préautorisé"
+
+#. module: l10n_ca_payment_cpa005
+#: model:mail.template,description:l10n_ca_payment_cpa005.email_template_cpa005_pad_mandate
+msgid "Email requesting the customer to sign the PAD agreement attached"
+msgstr "Courriel demandant au client de signer l’accord de DPA joint"
+
+#. module: l10n_ca_payment_cpa005
+#. odoo-python
+#: code:addons/l10n_ca_payment_cpa005/models/account_batch_payment.py:0
+msgid "Some due (collection) dates are outside the window allowed by CPA 005."
+msgstr "Certaines dates d’échéance (de débit préautorisé) sont en dehors de la période autorisée par la norme CPA 005."
+
+#. module: l10n_ca_payment_cpa005
+#: model_terms:ir.ui.view,arch_db:l10n_ca_payment_cpa005.cpa005_pad_mandate_form
+msgid "calendar days prior to the withdrawal."
+msgstr "jours civils avant le débit préautorisé."
+
+#. module: l10n_ca_payment_cpa005
+#: model_terms:ir.ui.view,arch_db:l10n_ca_payment_cpa005.cpa005_pad_mandate_form
+msgid ""
+"to debit the bank account\n"
+"                                identified above for the amounts specified on any outstanding Invoices or Sales Orders linked to your account.\n"
+"                                Debits will occur automatically on the due date specified on each document, or the next business day. You confirm\n"
+"                                you have authority over this account. If no end date is specified, you will have to contact us to stop its use.\n"
+"                                Delivery of the individual Invoice or Sales Order via email at least"
+msgstr ""
+"à débiter le compte bancaire\n"
+"                                indiqué ci-dessus des montants figurant sur les factures ou commandes clients impayées associées à votre compte.\n"
+"                                Les débits seront effectués automatiquement à la date d'échéance indiquée sur chaque document ou le jour ouvrable suivant. Vous confirmez\n"
+"                                être habilité à utiliser ce compte. Si aucune date de fin n'est précisée, vous devrez nous contacter pour mettre fin à son utilisation.\n"
+"                                L'envoi de chaque facture ou commande client par courriel au moins"

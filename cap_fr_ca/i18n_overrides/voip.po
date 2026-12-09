@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module voip)\n"
+
+#. module: voip
+#: model:ir.model.fields,field_description:voip.field_iap_account__id model:ir.model.fields,field_description:voip.field_ir_config_parameter__id model:ir.model.fields,field_description:voip.field_ir_http__id model:ir.model.fields,field_description:voip.field_ir_qweb__id model:ir.model.fields,field_description:voip.field_mail_activity__id model:ir.model.fields,field_description:voip.field_mail_activity_schedule__id model:ir.model.fields,field_description:voip.field_mail_call_artifact__id model:ir.model.fields,field_description:voip.field_res_country__id model:ir.model.fields,field_description:voip.field_res_partner__id model:ir.model.fields,field_description:voip.field_res_users__id model:ir.model.fields,field_description:voip.field_res_users_settings__id model:ir.model.fields,field_description:voip.field_voip_activity_mixin__id model:ir.model.fields,field_description:voip.field_voip_call__id model:ir.model.fields,field_description:voip.field_voip_call_cost_line__id model:ir.model.fields,field_description:voip.field_voip_call_flow__id model:ir.model.fields,field_description:voip.field_voip_call_flow_member_mixin__id model:ir.model.fields,field_description:voip.field_voip_call_group__id model:ir.model.fields,field_description:voip.field_voip_call_leg__id model:ir.model.fields,field_description:voip.field_voip_conversation__id model:ir.model.fields,field_description:voip.field_voip_did_number__id model:ir.model.fields,field_description:voip.field_voip_did_number_request__id model:ir.model.fields,field_description:voip.field_voip_did_number_request_wizard__id model:ir.model.fields,field_description:voip.field_voip_did_number_search_result_line__id model:ir.model.fields,field_description:voip.field_voip_did_number_search_wizard__id model:ir.model.fields,field_description:voip.field_voip_extension__id model:ir.model.fields,field_description:voip.field_voip_extension_destination_mixin__id model:ir.model.fields,field_description:voip.field_voip_ivr__id model:ir.model.fields,field_description:voip.field_voip_ivr_option__id model:ir.model.fields,field_description:voip.field_voip_music_on_hold__id model:ir.model.fields,field_description:voip.field_voip_music_on_hold_track__id model:ir.model.fields,field_description:voip.field_voip_pbx_destination_mixin__id model:ir.model.fields,field_description:voip.field_voip_pbx_service__id model:ir.model.fields,field_description:voip.field_voip_phone_country_mixin__id model:ir.model.fields,field_description:voip.field_voip_phone_service_event__id model:ir.model.fields,field_description:voip.field_voip_provider__id model:ir.model.fields,field_description:voip.field_voip_queue__id model:ir.model.fields,field_description:voip.field_voip_queue_agent__id model:ir.model.fields,field_description:voip.field_voip_requirement__id model:ir.model.fields,field_description:voip.field_voip_requirement_group__id model:ir.model.fields,field_description:voip.field_voip_sound__id model:ir.model.fields,field_description:voip.field_voip_time_condition__id model:ir.model.fields,field_description:voip.field_voip_time_condition_period__id model:ir.model.fields,field_description:voip.field_voip_voicemail__id model:ir.model.fields,field_description:voip.field_voip_voicemail_message__id
+msgid "ID"
+msgstr "ID"
+
+#. module: voip
+#: model:ir.model.fields,field_description:voip.field_voip_call__message_has_sms_error model:ir.model.fields,field_description:voip.field_voip_did_number__message_has_sms_error model:ir.model.fields,field_description:voip.field_voip_did_number_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: voip
+#. odoo-javascript
+#: code:addons/voip/static/src/softphone/action_list.js:0
+msgid "Send Email"
+msgstr "Envoyer le courriel"
+
+#. module: voip
+#. odoo-javascript
+#: code:addons/voip/static/src/softphone/action_list.js:0
+msgid "Send an e-mail"
+msgstr "Envoyer un courriel"
+
+#. module: voip
+#: model:ir.model.fields,help:voip.field_res_partner__t9_name model:ir.model.fields,help:voip.field_res_users__t9_name
+msgid ""
+"The partner's name, encoded as the digits that correspond to the letters on an old cell phone keypad.\n"
+"Useful for searching for partners based on this field.\n"
+"Spaces are preserved, characters that can't be encoded are replaced with an 'x'.\n"
+"T9 stands for Text on 9 keys, it comes from the name of the original technology on old cell phones."
+msgstr ""
+"Nom du partenaire, encodé sous forme de chiffres correspondant aux lettres sur un ancien clavier de téléphone cellulaire.\n"
+"Utile pour rechercher des partenaires à partir de ce champ.\n"
+"Les espaces sont conservés, les caractères non encodables sont remplacés par un \"x\".\n"
+"T9 signifie \"Text on 9 keys\", du nom de la technologie utilisée sur les anciens téléphones portables."

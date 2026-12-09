@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_marketing_automation_website_sale)\n"
+
+#. module: ai_marketing_automation_website_sale
+#: model:ir.module.module,summary:base.module_ai_marketing_automation_website_sale
+msgid "Add eCommerce rules to the AI generator context"
+msgstr "Ajouter les règles commerce électronique au contexte du générateur IA"

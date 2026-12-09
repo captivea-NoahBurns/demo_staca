@@ -1,0 +1,54 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_dashboard_im_livechat)\n"
+
+#. module: spreadsheet_dashboard_im_livechat
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_ongoing_dashboard.json:0 code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_sample_ongoing_dashboard.json:0
+msgid "Chart"
+msgstr "Graphique"
+
+#. module: spreadsheet_dashboard_im_livechat
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_im_livechat.spreadsheet_dashboard_livechat
+msgid "Live Chat"
+msgstr "Clavardage en direct"
+
+#. module: spreadsheet_dashboard_im_livechat
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_im_livechat.spreadsheet_dashboard_livechat_ongoing
+msgid "Live Chat - Ongoing Sessions"
+msgstr "Clavardage en direct – Sessions en cours"
+
+#. module: spreadsheet_dashboard_im_livechat
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_ongoing_dashboard.json:0
+msgid "Map"
+msgstr "Carte"
+
+#. module: spreadsheet_dashboard_im_livechat
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_im_livechat model:ir.module.module,summary:base.module_spreadsheet_dashboard_im_livechat
+msgid "Spreadsheet"
+msgstr "Feuille de calcul"
+
+#. module: spreadsheet_dashboard_im_livechat
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_im_livechat
+msgid "Spreadsheet dashboard for live chat"
+msgstr "Tableau de bord de feuille de calcul pour le clavardage en direct"
+
+#. module: spreadsheet_dashboard_im_livechat
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_ongoing_dashboard.json:0 code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_sample_ongoing_dashboard.json:0
+msgid "Top"
+msgstr "Top"
+
+#. module: spreadsheet_dashboard_im_livechat
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_dashboard.json:0 code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_ongoing_dashboard.json:0 code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_sample_dashboard.json:0 code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_sample_ongoing_dashboard.json:0
+msgid "Top Chatbot Answers"
+msgstr "Top réponses de l'agent conversationnel"

@@ -1,0 +1,133 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_timesheet_enterprise)\n"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid "%(uom)s billable"
+msgstr "%(uom)s facturables"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid ""
+"%(uom)s billable in %(month)s\n"
+"Click to filter"
+msgstr ""
+"%(uom)s facturables en %(month)s\n"
+"Cliquez pour filtrer"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid "%(uom)s worked"
+msgstr "%(uom)s travaillées"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid "%(uom)s worked in %(month)s"
+msgstr "%(uom)s travaillées en %(month)s"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_hr_employee__billable_time_target model_terms:ir.ui.view,arch_db:sale_timesheet_enterprise.view_edit_billable_time_target_update_form
+msgid "Billable Target"
+msgstr "Objectif facturable"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.ui.menu,name:sale_timesheet_enterprise.hr_timesheet_menu_employee_configuration
+msgid "Billable Time"
+msgstr "Temps facturable"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_res_config_settings__timesheet_show_leaderboard
+msgid "Billable Time Leaderboard"
+msgstr "Classement du temps facturable"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_res_config_settings__timesheet_show_rates
+msgid "Billable Time Targets"
+msgstr "Objectifs de temps facturable"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid "Billing rate"
+msgstr "Taux de facturation"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/timesheet_kpi_leaderboard_header/timesheet_kpi_leaderboard_header.js:0
+msgid "Billing rate in %(month)s (%(billableTime)s / %(billableTimeTarget)s %(uom)s billable)"
+msgstr "Taux de facturation en %(month)s (%(billableTime)s / %(billableTimeTarget)s %(uom)s facturables)"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/employee_chat/employee_chat.xml:0
+msgid "Chat"
+msgstr "Clavarder"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.module.module,summary:base.module_sale_timesheet_enterprise
+msgid "Configure timesheet invoicing"
+msgstr "Configurer la facturation des feuilles de temps"
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/employee_chat/employee_chat.xml:0
+msgid "Discuss"
+msgstr "Discussion"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.ui.menu,name:sale_timesheet_enterprise.hr_timesheet_menu_employee model:ir.ui.menu,name:sale_timesheet_enterprise.hr_timesheet_menu_employee_billable_time_target
+msgid "Employee Targets"
+msgstr "Objectifs des employés"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_edit_billable_time_target__mobile_phone
+msgid "Mobile Phone"
+msgstr "Cellulaire"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_edit_billable_time_target__billable_time_target model_terms:ir.ui.view,arch_db:sale_timesheet_enterprise.sale_timesheet_employee_list_inherit
+msgid "Monthly Billable Target"
+msgstr "Objectif facturable mensuel"
+
+#. module: sale_timesheet_enterprise
+#: model_terms:ir.ui.view,arch_db:sale_timesheet_enterprise.res_config_settings_view_form
+msgid "Motivate employees with a shared leaderboard based on their billable time."
+msgstr "Motivez vos employés avec un classement partagé basé sur leur temps facturable."
+
+#. module: sale_timesheet_enterprise
+#. odoo-javascript
+#: code:addons/sale_timesheet_enterprise/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No time recorded."
+msgstr "Aucun temps enregistré."
+
+#. module: sale_timesheet_enterprise
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet_enterprise
+msgid "Sales Timesheet: Invoicing"
+msgstr "Feuilles de temps des ventes : facturation"
+
+#. module: sale_timesheet_enterprise
+#: model_terms:ir.ui.view,arch_db:sale_timesheet_enterprise.res_config_settings_view_form
+msgid "Set a billable time target for each employee. Their billable time is highlighted when they fall below their target."
+msgstr "Définissez un objectif de temps facturable pour chaque employé. Leur temps facturable est mis en évidence lorsqu'il est inférieur à leur objectif."
+
+#. module: sale_timesheet_enterprise
+#: model_terms:ir.ui.view,arch_db:sale_timesheet_enterprise.res_config_settings_view_form
+msgid "Set employee targets"
+msgstr "Définir les objectifs des employés"
+
+#. module: sale_timesheet_enterprise
+#: model:ir.model.fields,field_description:sale_timesheet_enterprise.field_edit_billable_time_target__work_email
+msgid "Work Email"
+msgstr "Adresse courriel professionnelle"

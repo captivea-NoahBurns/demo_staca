@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module analytic)\n"
+
+#. module: analytic
+#: model:ir.model.fields,field_description:analytic.field_account_analytic_account__display_name model:ir.model.fields,field_description:analytic.field_account_analytic_applicability__display_name model:ir.model.fields,field_description:analytic.field_account_analytic_distribution_model__display_name model:ir.model.fields,field_description:analytic.field_account_analytic_line__display_name model:ir.model.fields,field_description:analytic.field_account_analytic_plan__display_name model:ir.model.fields,field_description:analytic.field_analytic_mixin__display_name model:ir.model.fields,field_description:analytic.field_analytic_plan_fields_mixin__display_name model:ir.model.fields,field_description:analytic.field_ir_config_parameter__display_name model:ir.model.fields,field_description:analytic.field_res_config_settings__display_name model:ir.model.fields,field_description:analytic.field_res_groups__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: analytic
+#: model:ir.model.fields,field_description:analytic.field_account_analytic_account__id model:ir.model.fields,field_description:analytic.field_account_analytic_applicability__id model:ir.model.fields,field_description:analytic.field_account_analytic_distribution_model__id model:ir.model.fields,field_description:analytic.field_account_analytic_line__id model:ir.model.fields,field_description:analytic.field_account_analytic_plan__id model:ir.model.fields,field_description:analytic.field_analytic_mixin__id model:ir.model.fields,field_description:analytic.field_analytic_plan_fields_mixin__id model:ir.model.fields,field_description:analytic.field_ir_config_parameter__id model:ir.model.fields,field_description:analytic.field_res_config_settings__id model:ir.model.fields,field_description:analytic.field_res_groups__id
+msgid "ID"
+msgstr "ID"
+
+#. module: analytic
+#: model:ir.model.fields,field_description:analytic.field_account_analytic_account__write_uid model:ir.model.fields,field_description:analytic.field_account_analytic_applicability__write_uid model:ir.model.fields,field_description:analytic.field_account_analytic_distribution_model__write_uid model:ir.model.fields,field_description:analytic.field_account_analytic_line__write_uid model:ir.model.fields,field_description:analytic.field_account_analytic_plan__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: analytic
+#: model:ir.model.fields,field_description:analytic.field_account_analytic_account__write_date model:ir.model.fields,field_description:analytic.field_account_analytic_applicability__write_date model:ir.model.fields,field_description:analytic.field_account_analytic_distribution_model__write_date model:ir.model.fields,field_description:analytic.field_account_analytic_line__write_date model:ir.model.fields,field_description:analytic.field_account_analytic_plan__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: analytic
+#. odoo-python
+#: code:addons/analytic/models/analytic_mixin.py:0
+msgid "Wrong analytic distribution format"
+msgstr "Format de distribution analytique incorrect"

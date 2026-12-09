@@ -1,0 +1,60 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_mail_plugin)\n"
+
+#. module: helpdesk_mail_plugin
+#: model:ir.module.module,summary:base.module_helpdesk_mail_plugin
+msgid "Convert emails to Helpdesk Tickets."
+msgstr "Convertir les courriels en billets d'assistance."
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Could not create the ticket"
+msgstr "Impossible de créer le billet"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Email already logged on the ticket"
+msgstr "Courriel déjà enregistré sur le billet"
+
+#. module: helpdesk_mail_plugin
+#: model:ir.module.module,description:base.module_helpdesk_mail_plugin
+msgid ""
+"Integrate helpdesk with your mailbox.\n"
+"                   Turn emails received in your mailbox into Tickets and log their content as internal notes."
+msgstr ""
+"Intégrez l'Assistance à votre boîte mail.\n"
+"                   Transformez les courriels reçus dans votre boîte mail en billets et enregistrez leur contenu sous forme de notes internes."
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Log the email on the ticket"
+msgstr "Enregistrer le courriel sur le billet"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Search Tickets"
+msgstr "Rechercher des billets"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Tickets"
+msgstr "Billets"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Tickets (%s)"
+msgstr "Billets (%s)"

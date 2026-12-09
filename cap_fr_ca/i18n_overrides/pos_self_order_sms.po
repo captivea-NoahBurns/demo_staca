@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_self_order_sms)\n"
+
+#. module: pos_self_order_sms
+#: model_terms:ir.ui.view,arch_db:pos_self_order_sms.view_pos_preset_form_inherit_pos_self_order_sms
+msgid "SMS Confirmation"
+msgstr "Confirmation par texto"
+
+#. module: pos_self_order_sms
+#: model:ir.model.fields,field_description:pos_self_order_sms.field_pos_preset__sms_receipt_template_id
+msgid "SMS Receipt Template"
+msgstr "Modèle de reçu texto"
+
+#. module: pos_self_order_sms
+#: model:ir.model.fields,help:pos_self_order_sms.field_pos_preset__sms_receipt_template_id
+msgid "SMS template used to send the order confirmation to the customer after a successful self order."
+msgstr "Modèle de texto utilisé pour envoyer la confirmation de commande au client après une commande en libre-service réussie."

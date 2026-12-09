@@ -1,0 +1,534 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module crm)\n"
+
+#. module: crm
+#: model:mail.template,body_html:crm.mail_template_demo_crm_lead
+msgid ""
+"<t>\n"
+"Hi <t t-out=\"object.partner_id and object.partner_id.name or ''\">Acme Corporation</t>,<br><br>\n"
+"Welcome to <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t>.\n"
+"It's great to meet you! Now that you're on board, you'll discover what <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t> has to offer. My name is <t t-out=\"object.user_id.name or ''\">Marc Demo</t> and I'll help you get the most out of Odoo. Could we plan a quick demo soon?<br>\n"
+"Feel free to reach out at any time!<br><br>\n"
+"Best,<br>\n"
+"<t t-if=\"object.user_id\">\n"
+"    <b><t t-out=\"object.user_id.name or ''\">Marc Demo</t></b>\n"
+"    <br>Email: <t t-out=\"object.user_id.email or ''\">mark.brown23@example.com</t>\n"
+"    <br>Phone: <t t-out=\"object.user_id.phone or ''\">+1 650-123-4567</t>\n"
+"</t>\n"
+"<t t-else=\"\">\n"
+"    <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t>\n"
+"</t>\n"
+"        </t>"
+msgstr ""
+"<t>\n"
+"Bonjour <t t-out=\"object.partner_id and object.partner_id.name or ''\">Acme Corporation</t>,<br><br>\n"
+"Bienvenue chez <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t>.\n"
+"Ravi de faire votre connaissance ! Maintenant que vous nous avez rejoints, vous allez découvrir tout ce que <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t> a à vous offrir. Je m'appelle <t t-out=\"object.user_id.name or ''\">Marc Demo</t> et je vous aiderai à tirer le meilleur parti d'Odoo. Pourrions-nous planifier une courte démonstration prochainement ?<br>\n"
+"N'hésitez pas à me contacter à tout moment !<br><br>\n"
+"Cordialement,<br>\n"
+"<t t-if=\"object.user_id\">\n"
+"    <b><t t-out=\"object.user_id.name or ''\">Marc Demo</t></b>\n"
+"    <br>Courriel: <t t-out=\"object.user_id.email or ''\">mark.brown23@example.com</t>\n"
+"    <br>Phone: <t t-out=\"object.user_id.phone or ''\">+1 650-123-4567</t>\n"
+"</t>\n"
+"<t t-else=\"\">\n"
+"    <t t-out=\"object.company_id.name or ''\">My Company (San Francisco)</t>\n"
+"</t>\n"
+"        </t>"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.sales_team_form_view_in_crm
+msgid "Accept Emails From"
+msgstr "Accepter les courriels de"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_team__alias_contact
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_team__alias_full_name
+msgid "Alias Email"
+msgstr "Courriel de l'alias"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.quick_create_opportunity_form
+msgid "Contact Email"
+msgstr "Courriel du contact"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Le compteur du nombre de courriels rebondis pour ce contact"
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/components/promote_mail_plugins_dialog/promote_mail_plugins_dialog.xml:0
+msgid "Create Contacts, Leads, Tickets, Projects and Tasks."
+msgstr "Créez des contacts, des pistes, des billets, des projets et des tâches."
+
+#. module: crm
+#: model_terms:digest.tip,tip_description:crm.digest_tip_crm_0
+msgid "Did you know emails sent to"
+msgstr "Saviez-vous que les courriels envoyés à"
+
+#. module: crm
+#: model_terms:digest.tip,tip_description:crm.digest_tip_crm_0
+msgid "Did you know emails sent to a Sales Team alias generate opportunities in your pipeline?"
+msgstr "Saviez-vous que les courriels envoyés à l'alias d'une équipe commerciale génèrent des opportunités dans votre pipeline ?"
+
+#. module: crm
+#: model_terms:digest.tip,tip_description:crm.digest_tip_crm_4
+msgid "Did you know you can search a company by name or VAT number to instantly fill in all its data? Odoo autocompletes everything for you: logo, address, company size, business information, social media accounts, etc."
+msgstr "Saviez-vous que vous pouvez chercher le nom ou le numéro de taxe d'une société pour instantanément charger ses données ? Odoo complète automatiquement toutes les infos pour vous : logo, adresse, taille d'entreprise, infos sur la société, réseaux sociaux, etc."
+
+#. module: crm
+#: model:ir.model,name:crm.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_calendar_event__display_name model:ir.model.fields,field_description:crm.field_crm_activity_report__display_name model:ir.model.fields,field_description:crm.field_crm_lead2opportunity_partner_mass__display_name model:ir.model.fields,field_description:crm.field_crm_lead__display_name model:ir.model.fields,field_description:crm.field_crm_lead_lost__display_name model:ir.model.fields,field_description:crm.field_crm_lead_pls_update__display_name model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency__display_name model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency_field__display_name model:ir.model.fields,field_description:crm.field_crm_lost_reason__display_name model:ir.model.fields,field_description:crm.field_crm_merge_opportunity__display_name model:ir.model.fields,field_description:crm.field_crm_recurring_plan__display_name model:ir.model.fields,field_description:crm.field_crm_stage__display_name model:ir.model.fields,field_description:crm.field_crm_team__display_name model:ir.model.fields,field_description:crm.field_crm_team_member__display_name model:ir.model.fields,field_description:crm.field_digest_digest__display_name model:ir.model.fields,field_description:crm.field_discuss_channel__display_name model:ir.model.fields,field_description:crm.field_ir_config_parameter__display_name model:ir.model.fields,field_description:crm.field_mail_activity__display_name model:ir.model.fields,field_description:crm.field_res_config_settings__display_name model:ir.model.fields,field_description:crm.field_res_groups__display_name model:ir.model.fields,field_description:crm.field_res_partner__display_name model:ir.model.fields,field_description:crm.field_res_users__display_name model:ir.model.fields,field_description:crm.field_utm_campaign__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__email_from model_terms:ir.ui.view,arch_db:crm.crm_case_tree_view_oppor model_terms:ir.ui.view,arch_db:crm.crm_lead_view_form
+msgid "Email"
+msgstr "Courriel"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_team__alias_email model_terms:ir.ui.view,arch_db:crm.sales_team_form_view_in_crm
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__email_domain_criterion
+msgid "Email Domain Criterion"
+msgstr "Critère du domaine du courriel"
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/components/lead_generation_dropdown/lead_generation_dropdown.js:0
+msgid "Email Marketing"
+msgstr "Marketing par courriel"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__email_state
+msgid "Email Quality"
+msgstr "Qualité du courriel"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_team__alias_domain
+msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
+msgstr "Domaine du courriel e.g. 'example.com' dans 'odoo@example.com'"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.crm_lead_merge_summary
+msgid "Email:"
+msgstr "Courriel :"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_res_config_settings__module_crm_iap_enrich
+msgid "Enrich your leads automatically with company data based on their email address."
+msgstr "Enrichir vos pistes automatiquement avec des données sur l'entreprise basées sur l'adresse courriel."
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.res_config_settings_view_form
+msgid "Enrich your leads with company data based on their email addresses"
+msgstr "Enrichir vos pistes avec des données sur l'entreprise en fonction de leur adresse courriel."
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_calendar_event__id model:ir.model.fields,field_description:crm.field_crm_activity_report__id model:ir.model.fields,field_description:crm.field_crm_lead2opportunity_partner_mass__id model:ir.model.fields,field_description:crm.field_crm_lead__id model:ir.model.fields,field_description:crm.field_crm_lead_lost__id model:ir.model.fields,field_description:crm.field_crm_lead_pls_update__id model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency__id model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency_field__id model:ir.model.fields,field_description:crm.field_crm_lost_reason__id model:ir.model.fields,field_description:crm.field_crm_merge_opportunity__id model:ir.model.fields,field_description:crm.field_crm_recurring_plan__id model:ir.model.fields,field_description:crm.field_crm_stage__id model:ir.model.fields,field_description:crm.field_crm_team__id model:ir.model.fields,field_description:crm.field_crm_team_member__id model:ir.model.fields,field_description:crm.field_digest_digest__id model:ir.model.fields,field_description:crm.field_discuss_channel__id model:ir.model.fields,field_description:crm.field_ir_config_parameter__id model:ir.model.fields,field_description:crm.field_mail_activity__id model:ir.model.fields,field_description:crm.field_res_config_settings__id model:ir.model.fields,field_description:crm.field_res_groups__id model:ir.model.fields,field_description:crm.field_res_partner__id model:ir.model.fields,field_description:crm.field_res_users__id model:ir.model.fields,field_description:crm.field_utm_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__is_blacklisted model:ir.model.fields,help:crm.field_crm_lead__partner_is_blacklisted
+msgid "If the email address is on the blacklist, the contact won't receive mass mailing anymore, from any list"
+msgstr "Si l'adresse courriel est sur liste noire, le contact ne recevra plus de massmails d'aucune liste"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__phone_sanitized_blacklisted
+msgid "If the sanitized phone number is on the blacklist, the contact won't receive mass mailing sms anymore, from any list"
+msgstr "Si le numéro de téléphone nettoyé est sur liste noire, le contact ne recevra plus de campagnes de courriel, d'aucunes listes."
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__phone_blacklisted
+msgid "Indicates if a blacklisted sanitized phone number is a phone number. Helps distinguish which number is blacklisted             when there is both a mobile and phone field in a model."
+msgstr "Indique si un numéro de téléphone nettoyé et sur liste noire est un numéro de téléphone cellulaire. Aide à distinguer quel numéro est sur liste noire quand il y a à la fois un champ portable et un champ téléphone fixe dans un modèle."
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead2opportunity_partner_mass__write_uid model:ir.model.fields,field_description:crm.field_crm_lead__write_uid model:ir.model.fields,field_description:crm.field_crm_lead_lost__write_uid model:ir.model.fields,field_description:crm.field_crm_lead_pls_update__write_uid model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency__write_uid model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency_field__write_uid model:ir.model.fields,field_description:crm.field_crm_lost_reason__write_uid model:ir.model.fields,field_description:crm.field_crm_merge_opportunity__write_uid model:ir.model.fields,field_description:crm.field_crm_recurring_plan__write_uid model:ir.model.fields,field_description:crm.field_crm_stage__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead2opportunity_partner_mass__write_date model:ir.model.fields,field_description:crm.field_crm_lead__write_date model:ir.model.fields,field_description:crm.field_crm_lead_lost__write_date model:ir.model.fields,field_description:crm.field_crm_lead_pls_update__write_date model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency__write_date model:ir.model.fields,field_description:crm.field_crm_lead_scoring_frequency_field__write_date model:ir.model.fields,field_description:crm.field_crm_lost_reason__write_date model:ir.model.fields,field_description:crm.field_crm_merge_opportunity__write_date model:ir.model.fields,field_description:crm.field_crm_recurring_plan__write_date model:ir.model.fields,field_description:crm.field_crm_stage__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__partner_id
+msgid "Linked partner (optional). Usually created when converting the lead. You can find a partner by its Name, TIN, Email or Internal Reference."
+msgstr "Partenaire lié (optionnel). Généralement créé en convertissant la piste. Vous pouvez trouver un partenaire par son Nom, TIN, courriel ou Référence Interne."
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__email_normalized
+msgid "Normalized Email"
+msgstr "Courriel normalisé"
+
+#. module: crm
+#: model:crm.lost.reason,name:crm.lost_reason_3
+msgid "Not enough stock"
+msgstr "Pas assez d'inventaire"
+
+#. module: crm
+#: model:ir.module.module,description:base.module_crm
+msgid ""
+"Odoo CRM\n"
+"--------\n"
+"\n"
+"Boost sales productivity, improve win rates, grow revenue with the Odoo\n"
+"<a href=\"https://www.odoo.com/app/crm\">Open Source CRM</a>.\n"
+"\n"
+"Manage your sales funnel with no effort. Attract leads, follow-up on phone\n"
+"calls and meetings. Analyse the quality of your leads to make informed\n"
+"decisions and save time by integrating emails directly into the application.\n"
+"\n"
+"Your Sales Funnel, The Way You Like It\n"
+"--------------------------------------\n"
+"\n"
+"Track your opportunities pipeline with the revolutionary kanban view. Work\n"
+"inside your sales funnel and get instant visual information about next actions,\n"
+"new messages, top opportunities and expected revenues.\n"
+"\n"
+"Lead Management Made Easy\n"
+"-------------------------\n"
+"\n"
+"Create leads automatically from incoming emails. Analyse leads efficiency and\n"
+"compare performance by campaigns, channels or Sales Team.\n"
+"\n"
+"Find duplicates, merge leads and assign them to the right salesperson in one\n"
+"operation. Spend less time on administration and more time on qualifying leads.\n"
+"\n"
+"Organize Your Opportunities\n"
+"---------------------------\n"
+"\n"
+"Get your opportunities organized to stay focused on the best deals. Manage all\n"
+"your customer interactions from the opportunity like emails, phone calls,\n"
+"internal notes, meetings and quotations.\n"
+"\n"
+"Follow opportunities that interest you to get notified upon specific events:\n"
+"deal won or lost, stage changed, new customer demand, etc.\n"
+"\n"
+"Email Integration and Automation\n"
+"--------------------------------\n"
+"\n"
+"Work with the email applications you already use every day. Whether your\n"
+"company uses Microsoft Outlook or Gmail, no one needs to change the way they\n"
+"work, so everyone stays productive.\n"
+"\n"
+"Route, sort and filter incoming emails automatically. Odoo CRM handles incoming\n"
+"emails and route them to the right opportunities or Sales Team. New leads are\n"
+"created on the fly and interested salespersons are notified automatically.\n"
+"\n"
+"Collaborative Agenda\n"
+"--------------------\n"
+"\n"
+"Schedule your meetings and phone calls using the integrated calendar. You can\n"
+"see your agenda and your colleagues' in one view. As a manager, it's easy to\n"
+"see what your team is busy with.\n"
+"\n"
+"Lead Automation and Marketing Campaigns\n"
+"---------------------------------------\n"
+"\n"
+"Drive performance by automating tasks with Odoo <a href=\"https://www.odoo.com/app/crm\">CRM</a>.\n"
+"\n"
+"Use our marketing campaigns to automate lead acquisition, follow ups and\n"
+"promotions. Define automation rules (e.g. ask a salesperson to call, send an\n"
+"email, ...) based on triggers (no activity since 20 days, answered a\n"
+"promotional email, etc.)\n"
+"\n"
+"Optimize campaigns from lead to close, on every channel. Make smarter decisions\n"
+"about where to invest and show the impact of your marketing activities on your\n"
+"company's bottom line.\n"
+"\n"
+"Customize Your Sales Cycle\n"
+"--------------------------\n"
+"\n"
+"Customize your sales cycle by configuring sales stages that perfectly fit your\n"
+"sales approach. Control statistics to get accurate forecasts to improve your\n"
+"sales performance at every stage of your customer relationship.\n"
+"\n"
+"Drive Engagement with Gamification\n"
+"----------------------------------\n"
+"\n"
+"### Leverage your team's natural desire for competition\n"
+"\n"
+"Reinforce good habits and improve win rates with real-time recognition and\n"
+"rewards inspired by [game mechanics](http://en.wikipedia.org/wiki/Gamification).\n"
+"Align Sales Teams around clear business objectives with challenges, personal\n"
+"objectives and team leader boards.\n"
+"\n"
+"### Leaderboards\n"
+"\n"
+"Promote leaders and competition amongst Sales Team with performance ratios.\n"
+"\n"
+"### Personal Objectives\n"
+"\n"
+"Assign clear goals to users to align them with the company objectives.\n"
+"\n"
+"### Team Targets\n"
+"\n"
+"Compare revenues with forecasts and budgets in real time.\n"
+"\n"
+msgstr ""
+"Odoo CRM\n"
+"--------\n"
+"\n"
+"Boostez la productivité commerciale, améliorez les taux de réussite, augmentez le chiffre d'affaires avec le CRM\n"
+"<a href=\"https://www.odoo.com/app/crm\">Open Source</a> d'Odoo.\n"
+"\n"
+"Gérez votre funnel de vente sans effort. Attirez des pistes, assurez le suivi des appels\n"
+"téléphoniques et des réunions. Analysez la qualité de vos pistes pour prendre des décisions\n"
+"éclairées et gagner du temps en intégrant les courriels directement dans l'application.\n"
+"\n"
+"Votre funnel de vente, comme vous l'aimez\n"
+"--------------------------------------\n"
+"\n"
+"Suivez le pipeline de vos opportunités grâce à une vue kanban révolutionnaire. Travaillez\n"
+"dans votre funnel de vente et obtenez des informations visuelles instantanées sur les prochaines actions,\n"
+"les nouveaux messages, les meilleures opportunités et les revenus attendus.\n"
+"\n"
+"La gestion des pistes en toute simplicité\n"
+"-------------------------\n"
+"\n"
+"Créez automatiquement des pistes à partir des courriels entrants. Analysez l'efficacité des pistes et\n"
+"comparez les performances par campagnes, canaux ou équipe commerciale.\n"
+"\n"
+"Trouvez les doublons, fusionnez les pistes et assignez-les au bon vendeur en une seule\n"
+"opération. Passez moins de temps sur l'administration et plus de temps à qualifier les pistes.\n"
+"\n"
+"Organisez vos opportunités\n"
+"---------------------------\n"
+"\n"
+"Organisez vos opportunités pour rester concentré sur les meilleures affaires. Gérez toutes\n"
+"vos interactions clients depuis l'opportunité comme les courriels, appels téléphoniques,\n"
+"notes internes, réunions et soumissions.\n"
+"\n"
+"Suivez les opportunités qui vous intéressent pour être notifié lors d'événements spécifiques :\n"
+"affaire gagnée ou perdue, étape modifiée, nouvelle demande client, etc.\n"
+"\n"
+"Intégration et automatisation des courriels\n"
+"--------------------------------\n"
+"\n"
+"Travaillez avec les applications de messagerie que vous utilisez déjà tous les jours. Que votre\n"
+"entreprise utilise Microsoft Outlook ou Gmail, personne n'a besoin de changer sa façon de\n"
+"travailler pour reste productif.\n"
+"\n"
+"Acheminez, triez et filtrez automatiquement les courriels entrants. Odoo CRM gère les courriels\n"
+"entrants et les achemine vers les bonnes opportunités ou équipes commerciales. De nouvelles pistes sont\n"
+"créées à la volée et les vendeurs sont notifiés automatiquement.\n"
+"\n"
+"Agenda collaboratif\n"
+"--------------------\n"
+"\n"
+"Planifiez vos réunions et appels téléphoniques avec le calendrier intégré. Vous pouvez\n"
+"voir votre agenda et celui de vos collègues dans une seule vue. En tant que manager, il est facile de\n"
+"voir ce qui occupe votre équipe.\n"
+"\n"
+"Automatisation des pistes et campagnes marketing\n"
+"---------------------------------------\n"
+"\n"
+"Améliorez les performances en automatisant les tâches avec Odoo <a href=\"https://www.odoo.com/app/crm\">CRM</a>.\n"
+"\n"
+"Utilisez nos campagnes marketing pour automatiser l'acquisition de pistes, les suivis et\n"
+"les promotions. Définissez des règles d'automatisation (par ex. demander à un vendeur d'appeler, envoyer un courriel, ...) sur la base de déclencheurs (aucune activité depuis 20 jours, réponse à un courriel promotionnel, etc.)\n"
+"\n"
+"Optimisez les campagnes de la piste à la conclusion, sur chaque canal. Prenez des décisions plus intelligentes\n"
+"sur les investissements à réaliser et montrez l'impact de vos activités marketing sur les\n"
+"résultats de votre entreprise.\n"
+"\n"
+"Personnalisez votre cycle de vente\n"
+"--------------------------\n"
+"\n"
+"Personnalisez votre cycle de vente en configurant des étapes commerciales parfaitement adaptées à votre\n"
+"approche commerciale. Contrôlez les statistiques pour obtenir des prévisions précises afin d'améliorer vos\n"
+"performances commerciales à chaque étape de votre relation client.\n"
+"\n"
+"Stimulez l'engagement grâce à la gamification\n"
+"----------------------------------\n"
+"\n"
+"### Exploitez le désir naturel de compétition de votre équipe\n"
+"\n"
+"Renforcez les bonnes habitudes et améliorez les taux de réussite grâce à la reconnaissance en temps réel et à\n"
+"des récompenses inspirées des [mécaniques de jeu](http://en.wikipedia.org/wiki/Gamification).\n"
+"Alignez les équipes commerciales autour d'objectifs commerciaux clairs avec des défis, des objectifs\n"
+"personnels et des classements d'équipe.\n"
+"\n"
+"### Classements\n"
+"\n"
+"Mettez en avant les leaders et la compétition entre les équipes commerciales avec des ratios de performance.\n"
+"\n"
+"### Objectifs personnels\n"
+"\n"
+"Assignez des objectifs clairs aux utilisateurs pour les aligner sur les objectifs de l'entreprise.\n"
+"\n"
+"### Objectifs d'équipe\n"
+"\n"
+"Comparez les revenus avec les prévisions et les budgets en temps réel.\n"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__partner_email_update
+msgid "Partner Email will Update"
+msgstr "Le courriel du partenaire sera mis à jour"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_team__alias_contact
+msgid ""
+"Policy to post a message on the document using the mailgateway.\n"
+"- everyone: everyone can post\n"
+"- partners: only authenticated partners\n"
+"- followers: only followers of the related document or members of following channels\n"
+msgstr ""
+"Politique de publication d'un message sur le document via la passerelle de courriels.\n"
+"- tout le monde : tout le monde peut publier\n"
+"- partenaires : seulement les partenaires authentifiés\n"
+"- abonnés : seulement les abonnés aux canaux suivis\n"
+
+#. module: crm
+#: model:ir.model.fields,field_description:crm.field_crm_lead__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/components/promote_mail_plugins_dialog/promote_mail_plugins_dialog.xml:0
+msgid "Save emails and attachments directly to Odoo."
+msgstr "Enregistrez les courriels et les pièces jointes directement dans Odoo."
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/components/lead_generation_dropdown/lead_generation_dropdown.js:0
+msgid "Send an email and get leads from replies"
+msgstr "Envoyer un courriel et générer des pistes à partir des réponses"
+
+#. module: crm
+#: model:ir.actions.act_window,name:crm.action_lead_mail_compose model:ir.actions.act_window,name:crm.action_lead_mass_mail
+msgid "Send email"
+msgstr "Envoyer un courriel"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_team__alias_id
+msgid "The email address associated with this channel. New emails received will automatically create new leads assigned to the channel."
+msgstr "L'adresse courriel associée a cette équipe commerciale. Les nouveaux courriels reçus vont automatiquement générer de nouvelles opportunités affiliés à l'équipe commerciale."
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_team__alias_model_id
+msgid "The model (Odoo Document Kind) to which this alias corresponds. Any incoming email that does not reply to an existing record will cause the creation of a new record of this model (e.g. a Project Task)"
+msgstr "Le modèle (type de document Odoo) auquel correspond cet alias. Chaque courriel entrant ne correspondant pas à un enregistrement existant entraînera la création d'un nouvel enregistrement de ce modèle (par ex. une tâche d'un projet)"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_team__alias_name
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "Le nom de l'alias, par exemple 'carrières' pour récupérer les courriels de <carrières@example.odoo.com>"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.crm_lead_view_form
+msgid "This email is blacklisted for mass mailings. Click to unblacklist."
+msgstr "Cette adresse courriel est sur liste noire. Cliquez pour l'enlever de la liste noire."
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__email_normalized
+msgid "This field is used to search on email address as the primary email field can contain more than strictly an email address."
+msgstr "Ce champ est utilisé pour rechercher un courriel étant donné que le champ courriel primaire peut contenir plus que strictement un courriel."
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__medium_id
+msgid "This is the method of delivery, e.g. Postcard, Email, or Banner Ad"
+msgstr "Le mode de livraison, par ex. carte postale, courriel ou bannière publicitaire"
+
+#. module: crm
+#: model:ir.model.fields,help:crm.field_crm_lead__source_id
+msgid "This is the source of the link, e.g. Search Engine, another domain, or name of email list"
+msgstr "La source du lien, par ex. moteur de recherche, domaine externe ou nom de la liste d'adresses courriel"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.crm_lead_view_form
+msgid "This phone number is blacklisted for SMS Marketing. Click to unblacklist."
+msgstr "Ce numéro de téléphone est sur liste noire pour le marketing par texto. Cliquez pour l'enlever de la liste noire."
+
+#. module: crm
+#: model:digest.tip,name:crm.digest_tip_crm_0 model_terms:digest.tip,tip_description:crm.digest_tip_crm_0
+msgid "Tip: Convert incoming emails into opportunities"
+msgstr "Astuce : Convertissez les courriels entrants en opportunités"
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/components/promote_mail_plugins_dialog/promote_mail_plugins_dialog.xml:0
+msgid "Tired of copy-pasting emails?"
+msgstr "Fatigué de copier-coller des courriels ?"
+
+#. module: crm
+#: model_terms:digest.tip,tip_description:crm.digest_tip_crm_0
+msgid "Try sending an email"
+msgstr "Essayez d'envoyer un courriel"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.view_crm_case_opportunities_filter
+msgid "Unread Messages"
+msgstr "Messages non lus"
+
+#. module: crm
+#: model_terms:ir.ui.view,arch_db:crm.crm_action_helper
+msgid "Use the <i>New</i> button, or send an email to"
+msgstr "Utilisez le bouton <i>Nouveau</i> ou envoyez un courriel à"
+
+#. module: crm
+#. odoo-python
+#: code:addons/crm/models/crm_lead.py:0
+msgid "Use the <i>New</i> button, or send an email to %(email_link)s to test the email gateway."
+msgstr "Utilisez le bouton <i>Nouveau</i> ou envoyez un courriel à %(email_link)s pour tester la passerelle de messagerie."
+
+#. module: crm
+#: model_terms:ir.actions.act_window,help:crm.crm_case_form_view_salesteams_opportunity
+msgid ""
+"You will be able to plan meetings and phone calls from\n"
+"                    opportunities, convert them into quotations, attach related\n"
+"                    documents, track all discussions, and much more."
+msgstr ""
+"Vous serez en mesure de planifier des réunions et des appels provenant\n"
+" d'opportunités, de les convertir en soumissions, de joindre des documents\n"
+" connexes, de suivre toutes les discussions et bien plus encore."
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.xml:0
+msgid "email address"
+msgstr "adresse courriel"
+
+#. module: crm
+#. odoo-python
+#: code:addons/crm/models/crm_lead.py:0
+msgid "incoming email"
+msgstr "courriel entrant"
+
+#. module: crm
+#: model_terms:digest.tip,tip_description:crm.digest_tip_crm_0
+msgid "to your CRM. This email address is configurable by sales team members."
+msgstr "à votre CRM. Cette adresse courriel est configurable par membre d'équipe commerciale."
+
+#. module: crm
+#. odoo-javascript
+#: code:addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.xml:0
+msgid "valid email address"
+msgstr "adresse courriel valide"

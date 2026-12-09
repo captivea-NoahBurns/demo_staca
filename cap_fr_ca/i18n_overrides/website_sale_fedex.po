@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_sale_fedex)\n"
+
+#. module: website_sale_fedex
+#: model:ir.model.fields,help:website_sale_fedex.field_delivery_carrier__fedex_use_locations
+msgid "Allows the ecommerce user to choose a pick-up point as delivery address."
+msgstr "Permet à l'utilisateur du commerce électronique de choisir un point de dépôt comme adresse de livraison."

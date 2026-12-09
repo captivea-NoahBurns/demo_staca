@@ -1,0 +1,35 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module product_margin)\n"
+
+#. module: product_margin
+#: model:ir.model.fields,field_description:product_margin.field_product_margin__display_name model:ir.model.fields,field_description:product_margin.field_product_product__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: product_margin
+#: model:ir.model.fields,field_description:product_margin.field_product_margin__id model:ir.model.fields,field_description:product_margin.field_product_product__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_margin
+#: model:ir.model.fields,field_description:product_margin.field_product_margin__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: product_margin
+#: model:ir.model.fields,field_description:product_margin.field_product_margin__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: product_margin
+#: model:ir.model.fields,field_description:product_margin.field_product_margin__to_date
+msgid "To"
+msgstr "Au"

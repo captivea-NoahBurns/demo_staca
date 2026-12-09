@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Non-cash taxable benefits: in the tax and contribution bases, not in the gross or the net -->
+    <record id="category_benefit" model="hr.salary.rule.category">
+        <field name="name">Taxable Benefits</field>
+        <field name="code">BEN</field>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <!-- Vacation pay accrued on each pay: paid later, when the employee takes vacation -->
+    <record id="category_vacation_accrual" model="hr.salary.rule.category">
+        <field name="name">Vacation Pay Accrued</field>
+        <field name="code">VAC_ACC</field>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+</odoo>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_payslip" inherit_id="hr_payroll.report_payslip">
+        <div id="employee_id" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </div>
+        <div id="employee_id" position="after">
+            <div id="cap_ca_employee_number" t-if="o.struct_id.cap_state_id and o.employee_id.registration_number">
+                <strong class="me-2">Employee Number:</strong>
+                <span t-field="o.employee_id.registration_number"/>
+            </div>
+        </div>
+        <div id="pay_period" position="after">
+            <div id="cap_ca_payment_date" t-if="o.struct_id.cap_state_id and o.paid_date">
+                <strong class="me-2">Payment Date:</strong>
+                <span t-field="o.paid_date"/>
+            </div>
+        </div>
+        <th id="work_days_header_name" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </th>
+        <th id="work_days_header_name" position="after">
+            <th id="cap_ca_work_days_header_name" t-if="o.struct_id.cap_state_id">Time Worked and Time Off</th>
+        </th>
+        <!-- Canada: the time table shows hours and days; the pay is in the earnings (the amounts
+             of the time off and holidays of hourly employees are not hours x rate) -->
+        <th id="work_days_header_amount" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </th>
+        <td id="worked_days_amount" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </td>
+        <td id="worked_days_total_amount" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </td>
+        <th id="work_days_header_ytd" position="attributes">
+            <attribute name="t-if">o.ytd_computation and not is_correction and not o.struct_id.cap_state_id</attribute>
+        </th>
+        <td id="worked_days_ytd" position="attributes">
+            <attribute name="t-if">o.ytd_computation and not is_correction and not o.struct_id.cap_state_id</attribute>
+        </td>
+        <td id="worked_days_total_ytd" position="attributes">
+            <attribute name="t-if">o.ytd_computation and not is_correction and not o.struct_id.cap_state_id</attribute>
+        </td>
+        <div id="payslip_lines_table" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id or is_correction</attribute>
+        </div>
+        <!-- Canada: the vacation balance is in the vacation box (on a correction, it would be a difference) -->
+        <xpath expr="//t[@t-call='hr_payroll.report_payslip_extra_info']" position="attributes">
+            <attribute name="t-if">not o.struct_id.cap_state_id</attribute>
+        </xpath>
+        <div id="payslip_lines_table" position="after">
+            <div id="cap_ca_stub" t-if="o.struct_id.cap_state_id and not is_correction" style="font-size: 0.9em;">
+                <t t-set="stub" t-value="o._cap_ca_stub()"/>
+                <t t-set="cap_ca_sections" t-value="{section['key']: section for section in stub['sections']}"/>
+                <div class="row" style="page-break-inside: avoid;">
+                    <div class="col-6">
+                        <t t-foreach="('earnings', 'benefits')" t-as="key">
+                            <t t-set="section" t-value="cap_ca_sections.get(key)"/>
+                            <t t-if="section" t-call="cap_l10n_ca_hr_payroll.report_payslip_cap_ca_section"/>
+                        </t>
+                    </div>
+                    <div class="col-6">
+                        <table class="table table-sm o_cap_ca_stub_totals">
+                            <thead>
+                                <tr><th/><th class="text-end">Period</th><th class="text-end">Year to Date</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Gross Pay</td>
+                                    <td class="text-end"><span t-out="stub['gross'][0]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                    <td class="text-end"><span t-out="stub['gross'][1]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Deductions</td>
+                                    <td class="text-end"><span t-out="stub['deductions'][0]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                    <td class="text-end"><span t-out="stub['deductions'][1]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                                <tr class="fw-bold">
+                                    <td>Net Pay</td>
+                                    <td class="text-end"><span t-out="stub['net'][0]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                    <td class="text-end"><span t-out="stub['net'][1]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="row" style="page-break-inside: avoid;">
+                    <div t-foreach="('deductions', 'employer')" t-as="key" class="col-6">
+                        <t t-set="section" t-value="cap_ca_sections.get(key)"/>
+                        <t t-if="section" t-call="cap_l10n_ca_hr_payroll.report_payslip_cap_ca_section"/>
+                    </div>
+                </div>
+                <div class="row" style="page-break-inside: avoid;">
+                    <div class="col-6">
+                        <table class="table table-sm o_cap_ca_stub_vacation" t-if="stub['vacation']">
+                            <thead>
+                                <tr>
+                                    <th>Vacation Pay (<span t-out="stub['vacation']['rate']" t-options="{'widget': 'float', 'precision': 2}"/> %)</th>
+                                    <th class="text-end">Period</th>
+                                    <th class="text-end">Year to Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Accrued</td>
+                                    <td class="text-end"><span t-out="stub['vacation']['accrued'][0]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                    <td class="text-end"><span t-out="stub['vacation']['accrued'][1]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Paid (Vacation Taken)</td>
+                                    <td class="text-end"><span t-out="stub['vacation']['taken'][0]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                    <td class="text-end"><span t-out="stub['vacation']['taken'][1]" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                                <tr class="fw-bold">
+                                    <td>Balance</td>
+                                    <td/>
+                                    <td class="text-end"><span t-out="stub['vacation']['balance']" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-6">
+                        <table class="table table-sm o_cap_ca_stub_hour_bank" t-if="stub['hour_bank'] and any(stub['hour_bank'].values())">
+                            <thead>
+                                <tr><th>Hour Bank</th><th class="text-end">Hours</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr t-if="stub['hour_bank']['banked']">
+                                    <td>Added from Overtime</td>
+                                    <td class="text-end" t-out="stub['hour_bank']['banked']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                </tr>
+                                <tr t-if="stub['hour_bank']['taken']">
+                                    <td>Taken from the Bank</td>
+                                    <td class="text-end" t-out="stub['hour_bank']['taken']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                </tr>
+                                <tr class="fw-bold">
+                                    <td>Balance</td>
+                                    <td class="text-end" t-out="stub['hour_bank']['balance']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <!-- One section of the Canadian pay stub (earnings, deductions...): its lines, period and year to date -->
+    <template id="report_payslip_cap_ca_section">
+        <table class="table table-sm table-borderless o_cap_ca_stub_lines" t-att-data-section="section['key']">
+            <thead class="o_black_border">
+                <tr>
+                    <th t-if="section['key'] == 'earnings'">Earnings</th>
+                    <th t-elif="section['key'] == 'benefits'">Taxable Benefits</th>
+                    <th t-elif="section['key'] == 'deductions'">Deductions</th>
+                    <th t-else="">Employer Contributions</th>
+                    <th class="text-end">Period</th>
+                    <th class="text-end">Year to Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr t-foreach="section['lines']" t-as="row" t-att-data-code="row['code']">
+                    <td t-out="row['name']"/>
+                    <td class="text-end text-nowrap"><span t-out="row['total']" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                    <td class="text-end text-nowrap"><span t-out="row['ytd']" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                </tr>
+                <tr class="fw-bold" t-if="len(section['lines']) &gt; 1">
+                    <td>Total</td>
+                    <td class="text-end text-nowrap"><span t-out="section['total']" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                    <td class="text-end text-nowrap"><span t-out="section['ytd']" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+</odoo>

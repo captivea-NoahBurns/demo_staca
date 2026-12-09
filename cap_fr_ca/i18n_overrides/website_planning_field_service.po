@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_planning_field_service)\n"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Email Address</span>"
+msgstr "<span class=\"s_website_form_label_content\">Adresse courriel</span>"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Email Address"
+msgstr "Adresse courriel"
+
+#. module: website_planning_field_service
+#: model:ir.model,name:website_planning_field_service.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de planification"

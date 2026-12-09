@@ -1,0 +1,135 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module web_studio)\n"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_ir_actions_report__name
+msgid "Action Name"
+msgstr "Nom de l'action"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Add"
+msgstr "Ajouter"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.xml:0
+msgid "Add button"
+msgstr "Ajouter un bouton"
+
+#. module: web_studio
+#: model:ir.module.module,summary:base.module_web_studio
+msgid "Create and customize your Odoo apps"
+msgstr "Créez et personnalisez vos applications Odoo"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.js:0
+msgid "Editor"
+msgstr "Éditeur"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Email"
+msgstr "Courriel"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_mail_template
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+msgid "End date"
+msgstr "Date de fin"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Get contact, phone and email fields on records"
+msgstr "Définissez les champs contact, téléphone, et courriel sur vos enregistrements"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_automation__id model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__id model:ir.model.fields,field_description:web_studio.field_ir_access__id model:ir.model.fields,field_description:web_studio.field_ir_actions_act_window__id model:ir.model.fields,field_description:web_studio.field_ir_actions_act_window_view__id model:ir.model.fields,field_description:web_studio.field_ir_actions_actions__id model:ir.model.fields,field_description:web_studio.field_ir_actions_report__id model:ir.model.fields,field_description:web_studio.field_ir_actions_server__id model:ir.model.fields,field_description:web_studio.field_ir_default__id model:ir.model.fields,field_description:web_studio.field_ir_filters__id model:ir.model.fields,field_description:web_studio.field_ir_http__id model:ir.model.fields,field_description:web_studio.field_ir_model__id model:ir.model.fields,field_description:web_studio.field_ir_model_data__id model:ir.model.fields,field_description:web_studio.field_ir_model_fields__id model:ir.model.fields,field_description:web_studio.field_ir_module_module__id model:ir.model.fields,field_description:web_studio.field_ir_qweb__id model:ir.model.fields,field_description:web_studio.field_ir_ui_menu__id model:ir.model.fields,field_description:web_studio.field_ir_ui_view__id model:ir.model.fields,field_description:web_studio.field_mail_activity__id model:ir.model.fields,field_description:web_studio.field_mail_template__id model:ir.model.fields,field_description:web_studio.field_mail_thread__id model:ir.model.fields,field_description:web_studio.field_report_paperformat__id model:ir.model.fields,field_description:web_studio.field_res_company__id model:ir.model.fields,field_description:web_studio.field_res_groups__id model:ir.model.fields,field_description:web_studio.field_reset_view_arch_wizard__id model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__id model:ir.model.fields,field_description:web_studio.field_studio_approval_request__id model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__id model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__id model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__id model:ir.model.fields,field_description:web_studio.field_studio_export_model__id model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__id model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__id model:ir.model.fields,field_description:web_studio.field_studio_mixin__id
+msgid "ID"
+msgstr "ID"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Invisible"
+msgstr "Invisible"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Readonly"
+msgstr "Lecture seule"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__model
+msgid "Related Document Model"
+msgstr "Modèle de document lié"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Related field"
+msgstr "Champ associé"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Required"
+msgstr "Obligatoire"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Select a M2O field from another model pointing to the current model"
+msgstr "Sélectionnez un champ M2O d'un autre modèle qui pointe vers le modèle actuel"
+
+#. module: web_studio
+#: model_terms:ir.actions.act_window,help:web_studio.webhook_automation_act
+msgid ""
+"Send an email when an object changes state, archive records\n"
+"                after a month of inactivity or remind yourself to follow-up on\n"
+"                tasks when a specific tag is added."
+msgstr ""
+"Envoyez un courriel lorsque le statut d'un objet change, archivez les enregistrements\n"
+"après un mois d'inactivité ou rappelez-vous de suivre\n"
+"les tâches lorsqu'une étiquette spécifique est ajoutée."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.js:0
+msgid "Sources"
+msgstr "Sources"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+msgid "Sum Field"
+msgstr "Champ de somme"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "You are not allowed to delegate this approval rule."
+msgstr "Vous n'avez pas le droit de déléguer cette règle d'approbation."

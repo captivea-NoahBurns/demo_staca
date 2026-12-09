@@ -1,0 +1,32 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_mail_plugin)\n"
+
+#. module: project_mail_plugin
+#. odoo-javascript
+#: code:addons/project_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/project_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Email already logged on the task"
+msgstr "Courriel déjà enregistré sur la tâche"
+
+#. module: project_mail_plugin
+#: model:ir.module.module,summary:base.module_project_mail_plugin
+msgid "Integrate your inbox with projects"
+msgstr "Intégrez votre boîte de réception aux projets"
+
+#. module: project_mail_plugin
+#. odoo-javascript
+#: code:addons/project_mail_plugin/static/src/to_translate/translations_gmail.xml:0 code:addons/project_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Log the email on the task"
+msgstr "Enregistrer le courriel sur la tâche"
+
+#. module: project_mail_plugin
+#: model:ir.module.module,shortdesc:base.module_project_mail_plugin
+msgid "Project Mail Plugin"
+msgstr "Projet - Plugiciel de courriel"

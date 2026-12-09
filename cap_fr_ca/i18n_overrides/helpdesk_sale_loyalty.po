@@ -1,0 +1,93 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_sale_loyalty)\n"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.module.module,description:base.module_helpdesk_sale_loyalty
+msgid ""
+"\n"
+"Generate Coupons from Helpdesks tickets\n"
+msgstr ""
+"\n"
+"Générer des coupons depuis les billets d'assistance\n"
+
+#. module: helpdesk_sale_loyalty
+#. odoo-python
+#: code:addons/helpdesk_sale_loyalty/wizard/helpdesk_sale_coupon_generate.py:0
+msgid "Compose Email"
+msgstr "Composer un courriel"
+
+#. module: helpdesk_sale_loyalty
+#: model_terms:ir.ui.view,arch_db:helpdesk_sale_loyalty.helpdesk_ticket_view_form_inherit_helpdesk_sale_coupon
+msgid "Coupon"
+msgstr "Coupon"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model.fields,field_description:helpdesk_sale_loyalty.field_helpdesk_sale_coupon_generate__program
+msgid "Coupon Program"
+msgstr "Programme de coupon"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model.fields,field_description:helpdesk_sale_loyalty.field_helpdesk_sale_coupon_generate__points_granted
+msgid "Coupon Value"
+msgstr "Valeur du coupon"
+
+#. module: helpdesk_sale_loyalty
+#. odoo-python
+#: code:addons/helpdesk_sale_loyalty/wizard/helpdesk_sale_coupon_generate.py:0
+msgid "Coupon created"
+msgstr "Coupon créé"
+
+#. module: helpdesk_sale_loyalty
+#. odoo-python
+#: code:addons/helpdesk_sale_loyalty/wizard/helpdesk_sale_coupon_generate.py:0
+msgid "Coupon generated from helpdesk ticket %s"
+msgstr "Coupon généré depuis le billet d'assistance %s"
+
+#. module: helpdesk_sale_loyalty
+#. odoo-python
+#: code:addons/helpdesk_sale_loyalty/models/helpdesk_ticket.py:0 model:ir.actions.act_window,name:helpdesk_sale_loyalty.loyalty_open_card_action model_terms:ir.ui.view,arch_db:helpdesk_sale_loyalty.helpdesk_ticket_view_form_inherit_helpdesk_sale_coupon
+msgid "Coupons"
+msgstr "Coupons"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model,website_form_label:helpdesk_sale_loyalty.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model,name:helpdesk_sale_loyalty.model_mail_compose_message
+msgid "Email composition wizard"
+msgstr "Assistant de rédaction de courriels"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model,name:helpdesk_sale_loyalty.model_helpdesk_sale_coupon_generate
+msgid "Generate Sales Coupon from Helpdesk"
+msgstr "Générer des coupons depuis le module Assistance"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.actions.act_window,name:helpdesk_sale_loyalty.helpdesk_sale_coupon_generate_action model_terms:ir.ui.view,arch_db:helpdesk_sale_loyalty.helpdesk_sale_coupon_generate_view_form
+msgid "Generate a Coupon"
+msgstr "Générer un coupon"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model.fields,field_description:helpdesk_sale_loyalty.field_helpdesk_ticket__coupon_ids
+msgid "Generated Coupons"
+msgstr "Coupons générés"
+
+#. module: helpdesk_sale_loyalty
+#: model:ir.model,name:helpdesk_sale_loyalty.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: helpdesk_sale_loyalty
+#: model_terms:ir.ui.view,arch_db:helpdesk_sale_loyalty.helpdesk_sale_coupon_generate_view_form
+msgid "Send by Email"
+msgstr "Envoyer par courriel"

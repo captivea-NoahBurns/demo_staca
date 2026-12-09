@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="cap_ca_pay_calendar_wizard_view_form" model="ir.ui.view">
+        <field name="name">cap.ca.pay.calendar.wizard.form</field>
+        <field name="model">cap.ca.pay.calendar.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                    <field name="schedule_pay"/>
+                    <field name="year" options="{'format': false}"/>
+                </group>
+                <footer>
+                    <button name="action_generate" type="object" string="Generate" class="btn-primary"/>
+                    <button special="cancel" string="Discard"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_pay_calendar_wizard" model="ir.actions.act_window">
+        <field name="name">Generate the Pay Calendar</field>
+        <field name="res_model">cap.ca.pay.calendar.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <record id="cap_ca_pay_period_view_list" model="ir.ui.view">
+        <field name="name">cap.ca.pay.period.list</field>
+        <field name="model">cap.ca.pay.period</field>
+        <field name="arch" type="xml">
+            <list editable="bottom" create="false" default_order="payment_date"
+                  decoration-muted="state == 'paid'" decoration-info="state == 'open'">
+                <header>
+                    <button name="%(action_pay_calendar_wizard)d" type="action" string="Generate" display="always"/>
+                </header>
+                <field name="company_id" groups="base.group_multi_company" readonly="1"/>
+                <field name="schedule_pay" readonly="1"/>
+                <field name="date_start" readonly="1"/>
+                <field name="date_end" readonly="1"/>
+                <field name="payment_date" readonly="run_id"/>
+                <field name="run_id"/>
+                <field name="state" widget="badge" decoration-success="state == 'paid'" decoration-info="state == 'open'"/>
+                <button name="action_cap_ca_create_run" type="object" string="Create Pay Run"
+                        class="btn-link" invisible="run_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="cap_ca_pay_period_view_calendar" model="ir.ui.view">
+        <field name="name">cap.ca.pay.period.calendar</field>
+        <field name="model">cap.ca.pay.period</field>
+        <field name="arch" type="xml">
+            <calendar date_start="payment_date" mode="month" color="schedule_pay" create="false" quick_create="false">
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="run_id"/>
+                <field name="state"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="cap_ca_pay_period_view_search" model="ir.ui.view">
+        <field name="name">cap.ca.pay.period.search</field>
+        <field name="model">cap.ca.pay.period</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="payment_date"/>
+                <field name="run_id"/>
+                <filter name="to_pay" string="To Pay" domain="[('state', '!=', 'paid')]"/>
+                <filter name="planned" string="Without Pay Run" domain="[('state', '=', 'planned')]"/>
+                <separator/>
+                <filter name="payment_date" string="Payment Date" date="payment_date"/>
+                <group>
+                    <filter name="group_schedule_pay" string="Pay Frequency" context="{'group_by': 'schedule_pay'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_company" string="Company" context="{'group_by': 'company_id'}" groups="base.group_multi_company"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_pay_period" model="ir.actions.act_window">
+        <field name="name">Pay Calendar</field>
+        <field name="res_model">cap.ca.pay.period</field>
+        <field name="view_mode">list,calendar</field>
+        <field name="context">{'search_default_to_pay': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No pay period yet</p>
+            <p>Generate the pay periods of a year: each gets its payment date, and its pay run is created from it.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_pay_period" name="Pay Calendar" action="action_pay_period"
+              parent="hr_payroll.menu_hr_payroll_payslips" sequence="85" groups="hr_payroll.group_hr_payroll_user"/>
+</odoo>

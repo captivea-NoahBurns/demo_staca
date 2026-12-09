@@ -1,0 +1,489 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_accountant)\n"
+
+#. module: account_accountant
+#: model:ir.module.module,description:base.module_account_accountant
+msgid ""
+"\n"
+"Invoicing Access Rights\n"
+"========================\n"
+"It gives the Administrator user access to important invoicing features such as bank recon and payment follow-up.\n"
+"\n"
+msgstr ""
+"\n"
+"Droits d’accès à la facturation\n"
+"========================\n"
+"Donne à l’utilisateur Administrateur accès à des fonctionnalités importantes de facturation, telles que le rapprochement bancaire et le suivi des paiements.\n"
+"\n"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_move.py:0
+msgid "%(display_name_html)s will be fully reconciled by the transaction."
+msgstr "%(display_name_html)s sera entièrement rapproché par la transaction."
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_form
+msgid "-> Reconcile"
+msgstr "-> Rapprocher"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_change_lock_date
+msgid ""
+"<span class=\"text-muted\" invisible=\"min_tax_lock_date_exception_for_me_id or min_tax_lock_date_exception_for_everyone_id\">\n"
+"                                    <i class=\"ms-2\">after a tax closing</i>\n"
+"                                </span>"
+msgstr ""
+"<span class=\"text-muted\" invisible=\"min_tax_lock_date_exception_for_me_id or min_tax_lock_date_exception_for_everyone_id\">\n"
+"                                    <i class=\"ms-2\">après une clôture taxe</i>\n"
+"                                </span>"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_payment.py:0
+msgid "A payment with entry was created for the related invoice during its reconciliation, replacing this one: %(link)s."
+msgstr "Un paiement avec écriture a été créé pour la facture concernée lors de son rapprochement, remplaçant celui-ci : %(link)s."
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_change_lock_date
+msgid "A posted tax return closing entry exists after this tax lock date. You might want to reset the related tax return to non-submitted."
+msgstr "Une écriture de clôture de déclaration de taxe a été enregistrée après cette date de verrouillage fiscal. Il est recommandé de rétablir la déclaration de taxe concernée à l’état \"non soumis\"."
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_account_auto_reconcile_wizard
+msgid "Account automatic reconciliation wizard"
+msgstr "Assistant de rapprochement automatique"
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_account_reconcile_wizard
+msgid "Account reconciliation wizard"
+msgstr "Assistance de rapprochement de compte"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__allow_partials
+msgid "Allow partials"
+msgstr "Autoriser le rapprochement partiel"
+
+#. module: account_accountant
+#: model:ir.model.fields,help:account_accountant.field_account_change_lock_date__tax_lock_date
+msgid "Any entry with taxes up to and including that date will be postponed to a later time, in accordance with its journal's sequence. The tax lock date is automatically set when the tax closing entry is posted."
+msgstr "Toute pièce comportant des taxes jusqu'à cette date incluse sera reportée à une date ultérieure, conformément à la séquence du journal. La date de blocage de la taxe est automatiquement fixée lors de l'enregistrement de la pièce de clôture de la taxe."
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/move_line_list_reconcile/move_line_list_reconcile.xml:0
+msgid "Auto-reconcile"
+msgstr "Rapprochement automatique"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/wizard/bank_rec_auto_reconcile_wizard.py:0
+msgid "Automatic reconciliation finished."
+msgstr "Le rapprochement automatique est terminé."
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/wizard/account_auto_reconcile_wizard.py:0
+msgid "Automatically Reconciled Entries"
+msgstr "Écritures rapprochées automatiquement"
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_bank_rec_auto_reconcile_wizard
+msgid "Bank Reconciliation Auto Reconcile Wizard"
+msgstr "Assistant de rapprochement bancaire automatique"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_payment.py:0
+msgid "Canceled payment during reconciliation"
+msgstr "Paiement annulé lors du rapprochement"
+
+#. module: account_accountant
+#: model:ir.model.fields.selection,name:account_accountant.selection__account_auto_reconcile_wizard__search_mode__zero_balance
+msgid "Clear Account"
+msgstr "Rapprocher le compte"
+
+#. module: account_accountant
+#: model_terms:ir.actions.act_window,help:account_accountant.actions_account_fiscal_year
+msgid "Click here to create a new fiscal year."
+msgstr "Cliquez ici pour créer un nouvel exercice financier."
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__reco_currency_id
+msgid "Currency to use for reconciliation"
+msgstr "Devise à utiliser lors du rapprochement"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.res_config_settings_view_form
+msgid "Define fiscal years of more or less than one year"
+msgstr "Définir des exercices financiers de plus ou de moins d'une année"
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_move_line_reconcile_tree
+msgid "Discount Amount"
+msgstr "Montant du rabais"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_move_line_reconcile_tree
+msgid "Discount Date"
+msgstr "Date du rabais"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__display_allow_partials
+msgid "Display Allow Partials"
+msgstr "Afficher l’autorisation de rapprochement partiel"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_account__display_name model:ir.model.fields,field_description:account_accountant.field_account_auto_reconcile_wizard__display_name model:ir.model.fields,field_description:account_accountant.field_account_bank_statement__display_name model:ir.model.fields,field_description:account_accountant.field_account_bank_statement_line__display_name model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__display_name model:ir.model.fields,field_description:account_accountant.field_account_chart_template__display_name model:ir.model.fields,field_description:account_accountant.field_account_fiscal_year__display_name model:ir.model.fields,field_description:account_accountant.field_account_journal__display_name model:ir.model.fields,field_description:account_accountant.field_account_move__display_name model:ir.model.fields,field_description:account_accountant.field_account_move_line__display_name model:ir.model.fields,field_description:account_accountant.field_account_payment__display_name model:ir.model.fields,field_description:account_accountant.field_account_reconcile_model__display_name model:ir.model.fields,field_description:account_accountant.field_account_reconcile_model_line__display_name model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__display_name model:ir.model.fields,field_description:account_accountant.field_account_select_account_line__display_name model:ir.model.fields,field_description:account_accountant.field_account_split_journal_item_wizard__display_name model:ir.model.fields,field_description:account_accountant.field_account_tax__display_name model:ir.model.fields,field_description:account_accountant.field_analytic_mixin__display_name model:ir.model.fields,field_description:account_accountant.field_bank_rec_auto_reconcile_wizard__display_name model:ir.model.fields,field_description:account_accountant.field_digest_digest__display_name model:ir.model.fields,field_description:account_accountant.field_ir_ui_menu__display_name model:ir.model.fields,field_description:account_accountant.field_mail_message__display_name model:ir.model.fields,field_description:account_accountant.field_res_company__display_name model:ir.model.fields,field_description:account_accountant.field_res_config_settings__display_name model:ir.model.fields,field_description:account_accountant.field_res_groups__display_name model:ir.model.fields,field_description:account_accountant.field_sequence_mixin__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__edit_mode_reco_currency_id
+msgid "Edit Mode Reco Currency"
+msgstr "Devise de rapprochement en mode édition"
+
+#. module: account_accountant
+#: model:ir.model.fields,help:account_accountant.field_account_fiscal_year__date_to
+msgid "Ending Date, included in the fiscal year."
+msgstr "Date de fin, comprise dans l'exercice financier."
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_account_fiscal_year model_terms:ir.ui.view,arch_db:account_accountant.res_config_settings_view_form
+msgid "Fiscal Year"
+msgstr "Exercice financier"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.action_account_fiscal_year_form
+msgid "Fiscal Year 2018"
+msgstr "Exercice financier 2018"
+
+#. module: account_accountant
+#: model:ir.actions.act_window,name:account_accountant.actions_account_fiscal_year model:ir.model.fields,field_description:account_accountant.field_res_config_settings__group_fiscal_year model:ir.ui.menu,name:account_accountant.menu_account_fiscal_year model_terms:ir.ui.view,arch_db:account_accountant.res_config_settings_view_form
+msgid "Fiscal Years"
+msgstr "Exercices financiers"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_res_config_settings__fiscalyear_last_day
+msgid "Fiscalyear Last Day"
+msgstr "Dernier jour de l'exercice financier"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_res_config_settings__fiscalyear_last_month
+msgid "Fiscalyear Last Month"
+msgstr "Dernier mois de l'exercice financier"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__force_partials
+msgid "Force Partials"
+msgstr "Forcer le rapprochement partiel"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_account__id model:ir.model.fields,field_description:account_accountant.field_account_auto_reconcile_wizard__id model:ir.model.fields,field_description:account_accountant.field_account_bank_statement__id model:ir.model.fields,field_description:account_accountant.field_account_bank_statement_line__id model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__id model:ir.model.fields,field_description:account_accountant.field_account_chart_template__id model:ir.model.fields,field_description:account_accountant.field_account_fiscal_year__id model:ir.model.fields,field_description:account_accountant.field_account_journal__id model:ir.model.fields,field_description:account_accountant.field_account_move__id model:ir.model.fields,field_description:account_accountant.field_account_move_line__id model:ir.model.fields,field_description:account_accountant.field_account_payment__id model:ir.model.fields,field_description:account_accountant.field_account_reconcile_model__id model:ir.model.fields,field_description:account_accountant.field_account_reconcile_model_line__id model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__id model:ir.model.fields,field_description:account_accountant.field_account_select_account_line__id model:ir.model.fields,field_description:account_accountant.field_account_split_journal_item_wizard__id model:ir.model.fields,field_description:account_accountant.field_account_tax__id model:ir.model.fields,field_description:account_accountant.field_analytic_mixin__id model:ir.model.fields,field_description:account_accountant.field_bank_rec_auto_reconcile_wizard__id model:ir.model.fields,field_description:account_accountant.field_digest_digest__id model:ir.model.fields,field_description:account_accountant.field_ir_ui_menu__id model:ir.model.fields,field_description:account_accountant.field_mail_message__id model:ir.model.fields,field_description:account_accountant.field_res_company__id model:ir.model.fields,field_description:account_accountant.field_res_config_settings__id model:ir.model.fields,field_description:account_accountant.field_res_groups__id model:ir.model.fields,field_description:account_accountant.field_sequence_mixin__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/res_config_settings.py:0
+msgid "Incorrect fiscal year date: day is out of range for month. Month: %(month)s; Day: %(day)s"
+msgstr "Date d'exercice financier incorrecte : le jour est en dehors de la plage du mois. Mois : %(month)s; Jour : %(day)s"
+
+#. module: account_accountant
+#: model:ir.module.module,summary:base.module_account_accountant
+msgid "Invoices, Payments, Follow-ups & Bank synchronization (Enterprise)"
+msgstr "Factures, paiements, rappels & synchronisation bancaire (Enterprise)"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__is_rec_pay_account
+msgid "Is Rec Pay Account"
+msgstr "Compte paiement rapprochement"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__is_write_off_required
+msgid "Is a write-off move required to reconcile"
+msgstr "Un mouvement d'annulation est-il nécessaire pour rapprocher"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__transfer_warning_message
+msgid "Is an account transfer required to reconcile"
+msgstr "Un transfert de compte est-il nécessaire pour rapprocher"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_move_line_list_bank_rec_widget
+msgid "Journal Items to Match"
+msgstr "Écritures à rapprocher"
+
+#. module: account_accountant
+#: model:ir.actions.act_window,name:account_accountant.action_move_line_posted_unreconciled
+msgid "Journal Items to reconcile"
+msgstr "Écritures comptables à rapprocher"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_move_line_reconcile_search
+msgid "Journal items where matching number isn't set"
+msgstr "Écritures comptables dont le numéro de rapprochement n'est pas défini"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__tax_lock_date
+msgid "Lock Tax Return"
+msgstr "Verrou déclaration taxe"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__tax_lock_date_for_everyone
+msgid "Lock Tax Return For Everyone"
+msgstr "Verrouiller la déclaration de taxe pour tout le monde"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__tax_lock_date_for_me
+msgid "Lock Tax Return For Me"
+msgstr "Verrouiller la déclaration de taxe pour moi"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_bank_statement_line_search_bank_rec_widget
+msgid "Matched"
+msgstr "Rapproché"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_payment.py:0
+msgid "Matched Transactions"
+msgstr "Transactions rapprochées"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_bank_statement.py:0
+msgid "Matching done"
+msgstr "Rapprochement effectué"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_bank_statement.py:0
+msgid "Matching unreconciled"
+msgstr "Rapprochement non effectué"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_payment.py:0
+msgid "Modified amount during reconciliation"
+msgstr "Montant modifié lors du rapprochement"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__move_line_ids
+msgid "Move lines to reconcile"
+msgstr "Lignes de mouvement à rapprocher"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_bank_statement_line_search_bank_rec_widget
+msgid "Not Matched"
+msgstr "Non rapproché"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/wizard/account_auto_reconcile_wizard.py:0 code:addons/account_accountant/wizard/bank_rec_auto_reconcile_wizard.py:0
+msgid "Nothing to reconcile."
+msgstr "Rien à rapprocher."
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_reconcile_wizard
+msgid "Only partial reconciliation is possible. Proceed in multiple steps if you want to full reconcile."
+msgstr "Seul un rapprochement partiel est possible. Procédez en plusieurs étapes si vous souhaitez effectuer un rapprochement complet."
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_payment_form_inherit_account_accountant
+msgid "Payment Matching"
+msgstr "Rapprochement des paiements"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.account_journal_dashboard_kanban_view
+msgid "Payments Matching"
+msgstr "Rapprochement des paiements"
+
+#. module: account_accountant
+#: model:ir.model.fields.selection,name:account_accountant.selection__account_select_account_line__account_type__asset_prepayments
+msgid "Prepayments"
+msgstr "Dépôts"
+
+#. module: account_accountant
+#: model:ir.model,name:account_accountant.model_account_reconcile_model
+msgid "Preset to create journal entries during a invoices and payments matching"
+msgstr "Préconfigurer pour créer une pièce pendant le rapprochement entre des factures et des paiements"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/button_list/button_list.js:0 model:ir.model.fields,field_description:account_accountant.field_account_auto_reconcile_wizard__search_mode model:ir.ui.menu,name:account_accountant.menu_account_reconcile model_terms:ir.ui.view,arch_db:account_accountant.view_account_auto_reconcile_wizard model_terms:ir.ui.view,arch_db:account_accountant.view_account_list_bank_rec_widget model_terms:ir.ui.view,arch_db:account_accountant.view_account_reconcile_wizard model_terms:ir.ui.view,arch_db:account_accountant.view_move_line_payment_tree model_terms:ir.ui.view,arch_db:account_accountant.view_move_line_reconcile_tree model_terms:ir.ui.view,arch_db:account_accountant.view_move_line_tree
+msgid "Reconcile"
+msgstr "Rapprocher"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_reconcile_wizard
+msgid "Reconcile & open"
+msgstr "Rapprocher & ouvrir"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__reco_account_id
+msgid "Reconcile Account"
+msgstr "Rapprocher le compte"
+
+#. module: account_accountant
+#: model:ir.actions.act_window,name:account_accountant.action_open_auto_reconcile_wizard model_terms:ir.ui.view,arch_db:account_accountant.view_account_auto_reconcile_wizard
+msgid "Reconcile automatically"
+msgstr "Rapprochement automatique"
+
+#. module: account_accountant
+#: model:ir.model.fields,help:account_accountant.field_account_auto_reconcile_wizard__search_mode
+msgid "Reconcile journal items with opposite balance or clear accounts with a zero balance"
+msgstr "Rapprocher les écritures comptables avec un solde opposé ou rapprocher les comptes avec un solde nul"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/statement_line/statement_line.xml:0
+msgid "Reconciled"
+msgstr "Rapproché"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_bank_statement_line__reconcile_model_id
+msgid "Reconciliation Model"
+msgstr "Modèle de rapprochement"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/button_list/button_list.js:0
+msgid "Reconciliation Models"
+msgstr "Modèles de rapprochement"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_reconcile_wizard__reco_model_id model_terms:ir.ui.view,arch_db:account_accountant.view_bank_statement_line_quick_create_form_bank_rec_widget
+msgid "Reconciliation model"
+msgstr "Modèle de rapprochement"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_bank_statement__message_has_sms_error model:ir.model.fields,field_description:account_accountant.field_account_bank_statement_line__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_move_line_reconcile_search
+msgid "Search Journal Items to Reconcile"
+msgstr "Rechercher des écritures comptables à rapprocher"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/button_list/button_list.js:0
+msgid "Search: Journal Items to Match"
+msgstr "Rechercher : Écritures comptables à rapprocher"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_account_change_lock_date__show_posted_tax_closing_warning
+msgid "Show Posted Tax Closing Warning"
+msgstr "Afficher l’avertissement de clôture de taxe validée"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/control_action/control_action.js:0
+msgid "Some lines cannot be processed because they are already reconciled or cannot be validated."
+msgstr "Certaines lignes ne peuvent pas être traitées car elles sont déjà rapprochées ou ne peuvent pas être validées."
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/control_action/control_action.js:0
+msgid "Some lines cannot be processed because they have already been reconciled."
+msgstr "Certaines lignes ne peuvent pas être traitées car elles ont déjà été rapprochées."
+
+#. module: account_accountant
+#: model:ir.model.fields,help:account_accountant.field_account_fiscal_year__date_from
+msgid "Start Date, included in the fiscal year."
+msgstr "Date de début, comprise dans l'exercice financier."
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_res_config_settings__stock_journal_id
+msgid "Stock Journal"
+msgstr "Journal d'inventaire"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_res_config_settings__stock_valuation_account_id
+msgid "Stock Valuation Account"
+msgstr "Compte de valorisation d'inventaire"
+
+#. module: account_accountant
+#: model:ir.model.fields,field_description:account_accountant.field_res_config_settings__stock_valuation_account_active
+msgid "Stock Valuation Account Active"
+msgstr "Compte de valorisation d'inventaire actif"
+
+#. module: account_accountant
+#. odoo-javascript
+#: code:addons/account_accountant/static/src/components/bank_reconciliation/statement_line/statement_line.xml:0
+msgid "Undo reconciliation"
+msgstr "Annuler le rapprochement"
+
+#. module: account_accountant
+#: model_terms:ir.ui.view,arch_db:account_accountant.view_account_move_line_reconcile_search
+msgid "Unreconciled"
+msgstr "Non rapproché"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/res_company.py:0
+msgid "Unreconciled statements lines"
+msgstr "Lignes de relevés bancaires non rapprochées"
+
+#. module: account_accountant
+#: model:ir.model.fields,help:account_accountant.field_mail_mail__message_type model:ir.model.fields,help:account_accountant.field_mail_message__message_type
+msgid ""
+"Used to categorize message generator\n"
+"'email': generated by an incoming email e.g. mailgateway\n"
+"'comment': generated by user input e.g. through discuss or composer\n"
+"'email_outgoing': generated by a mailing\n"
+"'notification': generated by system e.g. tracking messages\n"
+"'auto_comment': generated by automated notification mechanism e.g. acknowledgment\n"
+"'user_notification': generated for a specific recipient"
+msgstr ""
+"Utilisé pour catégoriser le générateur de messages\n"
+"'courriel' : généré par un courriel entrant, p. ex. mailgateway\n"
+"'comment' : généré par une saisie utilisateur, p. ex. via discuss ou le composer\n"
+"'email_outgoing' : généré par un envoi massif\n"
+"'notification' : généré par le système, p. ex. messages de suivi\n"
+"'auto_comment' : généré par un mécanisme de notification automatisé, p. ex. accusé de réception\n"
+"'user_notification' : généré pour un destinataire spécifique"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_fiscal_year.py:0
+msgid "You can not have an overlap between two fiscal years, please correct the start and/or end dates of your fiscal years."
+msgstr "Vous ne pouvez pas avoir une superposition entre deux années fiscales, veuillez corriger la/les date(s) de début et/ou de fin de vos exercices financiers."
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/wizard/account_reconcile_wizard.py:0
+msgid "You can only reconcile entries with up to two different accounts: %s"
+msgstr "Vous ne pouvez rapprocher des entrées qu'avec deux comptes différents au maximum : %s"
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_fiscal_year.py:0
+msgid "You cannot have a fiscal year on a child company."
+msgstr "Il n'est pas possible d'avoir un exercice financier pour une société fille."
+
+#. module: account_accountant
+#. odoo-python
+#: code:addons/account_accountant/models/account_move.py:0
+msgid "You cannot reset to draft an invoice that is grouped in deferral entry. You can create a credit note instead."
+msgstr "Vous ne pouvez pas remettre en brouillon une facture qui est regroupée dans une écriture à reporter. Créez plutôt une note de crédit."
+
+#. module: account_accountant
+#: model:res.groups,comment:account_accountant.group_account_basic
+msgid "adds the accounting dashboard, bank management and follow-up reports."
+msgstr "ajoute le tableau de bord comptable, la gestion des banques et les rapports de rappel."

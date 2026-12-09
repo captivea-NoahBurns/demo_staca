@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Payroll register of a pay run: one row per payslip, one column per code paid -->
+    <record id="paperformat_payroll_register" model="report.paperformat">
+        <field name="name">Payroll Register (Letter, landscape)</field>
+        <field name="default" eval="False"/>
+        <field name="format">Letter</field>
+        <field name="orientation">Landscape</field>
+        <field name="margin_top">30</field>
+        <field name="margin_bottom">15</field>
+        <field name="margin_left">7</field>
+        <field name="margin_right">7</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">25</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_payroll_register" model="ir.actions.report">
+        <field name="name">Payroll Register</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">cap_l10n_ca_hr_payroll.report_payroll_register</field>
+        <field name="print_report_name">'Payroll register - %s' % object.name</field>
+        <field name="paperformat_id" ref="paperformat_payroll_register"/>
+        <field name="binding_model_id" ref="hr_payroll.model_hr_payslip_run"/>
+        <field name="binding_type">report</field>
+        <field name="group_ids" eval="[Command.link(ref('hr_payroll.group_hr_payroll_user'))]"/>
+    </record>
+
+    <template id="report_payroll_register">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="run">
+                <t t-set="company" t-value="run.company_id"/>
+                <t t-call="web.external_layout">
+                    <t t-set="register" t-value="run._cap_ca_register()"/>
+                    <t t-set="currency" t-value="run.company_id.currency_id"/>
+                    <div class="page o_cap_ca_payroll_register" style="font-size: 0.8em;">
+                        <h3><span>Payroll Register</span> <span t-field="run.name"/></h3>
+                        <p>
+                            <strong>Period:</strong> <span t-field="run.date_start"/> - <span t-field="run.date_end"/>
+                            <t t-if="run.cap_ca_payment_date">
+                                · <strong>Payment Date:</strong> <span t-field="run.cap_ca_payment_date"/>
+                            </t>
+                            · <strong>Status:</strong> <span t-field="run.state"/>
+                        </p>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Employee</th>
+                                    <th t-foreach="register['columns']" t-as="column"
+                                        t-att-class="'text-end' + (' table-active' if column['total'] else '')"
+                                        t-out="column['label']"/>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="register['rows']" t-as="row">
+                                    <td t-out="row['slip'].employee_id.name"/>
+                                    <td t-foreach="register['columns']" t-as="column"
+                                        t-att-class="'text-end text-nowrap' + (' table-active fw-bold' if column['total'] else '')"
+                                        t-out="row['values'].get(column['key'], 0.0)"
+                                        t-options="{'widget': 'monetary', 'display_currency': currency}"/>
+                                </tr>
+                                <tr class="fw-bold">
+                                    <td>Total (<t t-out="len(register['rows'])"/>)</td>
+                                    <td t-foreach="register['columns']" t-as="column" class="text-end text-nowrap"
+                                        t-out="register['totals'].get(column['key'], 0.0)"
+                                        t-options="{'widget': 'monetary', 'display_currency': currency}"/>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

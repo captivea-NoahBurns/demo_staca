@@ -1,0 +1,218 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_generator)\n"
+
+#. module: website_generator
+#: model:mail.template,body_html:website_generator.email_template_website_scrapped
+msgid ""
+"<div>\n"
+"                    <t t-if=\"ctx.get('website_url') and ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0 and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> Your website has been generated, and <t t-out=\"ctx.get('nbr_products_created')\"></t> products and <t t-out=\"ctx.get('nbr_blogs_created')\"></t> blog posts have been created.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url') and ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> Your website has been generated and <t t-out=\"ctx.get('nbr_products_created')\"></t> product(s) have been created.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url') and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> Your website has been generated and <t t-out=\"ctx.get('nbr_blogs_created')\"></t> blog posts have been created.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url')\">\n"
+"                        <p><b>Great news!</b> Your website has been successfully generated.</p>\n"
+"                    </t>    \n"
+"                    <t t-elif=\"ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0 and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> The import tool successfully created <t t-out=\"ctx.get('nbr_products_created')\"></t> products and <t t-out=\"ctx.get('nbr_blogs_created')\"></t> blog posts.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> The import tool successfully created <t t-out=\"ctx.get('nbr_products_created')\"></t> product(s).</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Great news!</b> The import tool successfully created <t t-out=\"ctx.get('nbr_blogs_created')\"></t> blog post(s).</p>\n"
+"                    </t>\n"
+"                    <t t-else=\"\">\n"
+"                        <p><b>Update:</b> We were unable to generate your website or products this time.</p>\n"
+"                        <p>This may happen for a variety of reasons, such as:</p>\n"
+"                        <ul>\n"
+"                            <li>Protection mechanisms on your website preventing automated access,</li>\n"
+"                            <li>Temporary maintenance or limited availability on our servers,</li>\n"
+"                            <li>Custom code or configurations on your website that are not fully compatible with our process.</li>\n"
+"                        </ul>\n"
+"                        <p>Feel free to try again later or contact us if the issue persists — we’re here to help!</p>\n"
+"                    </t>\n"
+"\n"
+"            <t t-if=\"ctx.get('website_url')\">\n"
+"                <p>You can access your website by clicking the button below:</p>\n"
+"                <div style=\"margin: 16px 0px 16px 0px;\">\n"
+"                    <a t-att-href=\"ctx.get('website_url')\" style=\"background-color: #875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px; font-size:13px;\">\n"
+"                        Go to Website\n"
+"                    </a>\n"
+"                </div>\n"
+"            </t>\n"
+"            \n"
+"            <p>Thank you for choosing Odoo for your web integration!</p>\n"
+"            <p>Best regards,</p>\n"
+"            <br>\n"
+"            <p>Odoo - The best open source website builder.</p>\n"
+"            </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <t t-if=\"ctx.get('website_url') and ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0 and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> Votre site Web a été généré, et <t t-out=\"ctx.get('nbr_products_created')\"></t> produits et <t t-out=\"ctx.get('nbr_blogs_created')\"></t> articles de blogue ont été créés.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url') and ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> Votre site Web a été généré et <t t-out=\"ctx.get('nbr_products_created')\"></t> produit(s) ont été créé(s).</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url') and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> Votre site Web a été généré et <t t-out=\"ctx.get('nbr_blogs_created')\"></t> articles de blogue ont été créés.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('website_url')\">\n"
+"                        <p><b>Excellente nouvelle !</b> Votre site Web a été généré avec succès.</p>\n"
+"                    </t>    \n"
+"                    <t t-elif=\"ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0 and ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> L'outil d'importation a créé avec succès <t t-out=\"ctx.get('nbr_products_created')\"></t> produits et <t t-out=\"ctx.get('nbr_blogs_created')\"></t> articles de blogue.</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('nbr_products_created') and ctx.get('nbr_products_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> L'outil d'importation a créé avec succès <t t-out=\"ctx.get('nbr_products_created')\"></t> produit(s).</p>\n"
+"                    </t>\n"
+"                    <t t-elif=\"ctx.get('nbr_blogs_created') and ctx.get('nbr_blogs_created') &gt; 0\">\n"
+"                        <p><b>Excellente nouvelle !</b> L'outil d'importation a créé avec succès <t t-out=\"ctx.get('nbr_blogs_created')\"></t> article(s) de blogue.</p>\n"
+"                    </t>\n"
+"                    <t t-else=\"\">\n"
+"                        <p><b>Mise à jour :</b> Nous n'avons pas pu générer votre site Web ou vos produits cette fois-ci.</p>\n"
+"                        <p>Cela peut se produire pour diverses raisons, telles que :</p>\n"
+"                        <ul>\n"
+"                            <li>Des mécanismes de protection sur votre site Web qui empêchent l'accès automatisé,</li>\n"
+"                            <li>Une maintenance temporaire ou une disponibilité limitée de nos serveurs,</li>\n"
+"                            <li>Du code ou des configurations personnalisés sur votre site Web qui ne sont pas entièrement compatibles avec notre processus.</li>\n"
+"                        </ul>\n"
+"                        <p>N'hésitez pas à réessayer plus tard ou à nous contacter si le problème persiste : nous sommes là pour vous aider !</p>\n"
+"                    </t>\n"
+"\n"
+"            <t t-if=\"ctx.get('website_url')\">\n"
+"                <p>Vous pouvez accéder à votre site Web en cliquant sur le bouton ci-dessous :</p>\n"
+"                <div style=\"margin: 16px 0px 16px 0px;\">\n"
+"                    <a t-att-href=\"ctx.get('website_url')\" style=\"background-color: #875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px; font-size:13px;\">\n"
+"                        Aller au site Web\n"
+"                    </a>\n"
+"                </div>\n"
+"            </t>\n"
+"            \n"
+"            <p>Merci de choisir Odoo pour votre intégration Web !</p>\n"
+"            <p>Cordialement,</p>\n"
+"            <br>\n"
+"            <p>Odoo - Le meilleur créateur de sites Web open source.</p>\n"
+"            </div>\n"
+"            "
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "Import Blogs"
+msgstr "Importer des blogues"
+
+#. module: website_generator
+#: model:ir.module.module,summary:base.module_website_generator
+msgid "Import a pre-existing website"
+msgstr "Importer un site Web existant"
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "Imports products found on the website into your Odoo database. This means potentially installing the ecommerce app and creating products."
+msgstr "Importe les produits trouvés sur le site web dans votre base de données Odoo. Cela peut impliquer l’installation de l’application commerce électronique et la création de produits."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "Imports the blogs. This means potentially installing the blogs app."
+msgstr "Importe les blogues. Cela peut nécessiter l'installation de l'app Blogue."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.js:0
+msgid "No blog platform detected. Please select at least Import Website or Import Products to continue."
+msgstr "Aucune plateforme de blogue détectée. Veuillez sélectionner Importer le site web ou Importer des produits pour continuer."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "No supported blog API found."
+msgstr "Aucune API de blogue prise en charge trouvée."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "No supported blog API platform detected. No blogs will be imported."
+msgstr "Aucune plateforme d'API de blogue prise en charge détectée. Aucun blogue ne sera importé."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "Odoo's website import documentation"
+msgstr "Documentation d'Odoo sur l'importation de sites Web"
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.js:0
+msgid "Please select at least one option: Import Website, Import Products or Import Blogs."
+msgstr "Veuillez sélectionner au moins une option : importer le site web, importer des produits ou importer des blogues."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "Select the website of which you want to create the products/blogs for."
+msgstr "Sélectionnez le site web pour lequel vous souhaitez créer les produits/blogues."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "The search for blogs API is done."
+msgstr "La recherche d'API de blogues est terminée."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "WordPress Blog API detected."
+msgstr "API de blogue WordPress détectée."
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.js:0
+msgid "You must add a Ghost API key before trying to import Ghost Blogs."
+msgstr "Vous devez ajouter une clé API Ghost avant d’essayer d’importer des blogues Ghost."
+
+#. module: website_generator
+#. odoo-python
+#: code:addons/website_generator/models/generator.py:0
+msgid "Your blogs have been imported!"
+msgstr "Vos blogues ont été importés !"
+
+#. module: website_generator
+#. odoo-python
+#: code:addons/website_generator/models/generator.py:0
+msgid "Your new blogs and products are ready!"
+msgstr "Vos nouveaux blogues et produits sont prêts !"
+
+#. module: website_generator
+#. odoo-python
+#: code:addons/website_generator/models/generator.py:0
+msgid "Your new website and blogs are ready!"
+msgstr "Votre nouveau site web et vos blogues sont prêts !"
+
+#. module: website_generator
+#. odoo-python
+#: code:addons/website_generator/models/generator.py:0
+msgid "Your new website, blogs and products are ready!"
+msgstr "Votre nouveau site web, vos blogues et vos produits sont prêts !"
+
+#. module: website_generator
+#. odoo-javascript
+#: code:addons/website_generator/static/src/client_actions/import_form/import_form.xml:0
+msgid "email notification"
+msgstr "notification par courriel"

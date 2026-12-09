@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module bus)\n"
+
+#. module: bus
+#: model:ir.model.fields,field_description:bus.field_bus_bus__display_name model:ir.model.fields,field_description:bus.field_bus_listener_mixin__display_name model:ir.model.fields,field_description:bus.field_ir_attachment__display_name model:ir.model.fields,field_description:bus.field_ir_http__display_name model:ir.model.fields,field_description:bus.field_ir_model__display_name model:ir.model.fields,field_description:bus.field_ir_qweb__display_name model:ir.model.fields,field_description:bus.field_ir_websocket__display_name model:ir.model.fields,field_description:bus.field_res_groups__display_name model:ir.model.fields,field_description:bus.field_res_partner__display_name model:ir.model.fields,field_description:bus.field_res_users__display_name model:ir.model.fields,field_description:bus.field_res_users_settings__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: bus
+#: model:ir.model.fields,field_description:bus.field_bus_bus__id model:ir.model.fields,field_description:bus.field_bus_listener_mixin__id model:ir.model.fields,field_description:bus.field_ir_attachment__id model:ir.model.fields,field_description:bus.field_ir_http__id model:ir.model.fields,field_description:bus.field_ir_model__id model:ir.model.fields,field_description:bus.field_ir_qweb__id model:ir.model.fields,field_description:bus.field_ir_websocket__id model:ir.model.fields,field_description:bus.field_res_groups__id model:ir.model.fields,field_description:bus.field_res_partner__id model:ir.model.fields,field_description:bus.field_res_users__id model:ir.model.fields,field_description:bus.field_res_users_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: bus
+#: model:ir.model.fields,field_description:bus.field_bus_bus__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: bus
+#: model:ir.model.fields,field_description:bus.field_bus_bus__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"

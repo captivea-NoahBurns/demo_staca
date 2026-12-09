@@ -1,0 +1,52 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module delivery_envia)\n"
+
+#. module: delivery_envia
+#: model:ir.module.module,description:base.module_delivery_envia
+msgid ""
+"\n"
+"Send your shippings through Envia and track them online\n"
+"=======================================================\n"
+"\n"
+"Envia is a provider of integrated shipping and tracking solutions for growing e-commerce businesses.\n"
+"Seamlessly integrating with a large range of couriers and platforms,\n"
+"you can streamline every step of your fulfilment process,\n"
+"reduce handling time and improve customer experience.\n"
+msgstr ""
+"\n"
+"Expédiez vos colis avec Envia et suivez-les en ligne\n"
+"=======================================================\n"
+"\n"
+"Envia est un fournisseur de solutions intégrées d'expédition et de suivi pour les entreprises de commerce électronique en pleine croissance.\n"
+"Grâce à une intégration fluide avec un large éventail de transporteurs et de plateformes,\n"
+"vous pouvez simplifier chaque étape de votre processus de préparation et d'expédition des commandes,\n"
+"réduire le temps de traitement et améliorer l'expérience client.\n"
+
+#. module: delivery_envia
+#: model_terms:ir.ui.view,arch_db:delivery_envia.view_delivery_carrier_form_inherit_delivery_envia
+msgid "Create and edit a package for this delivery method to be used as reference for quotations and labels. This package can be of type <b>box</b>, <b>envelope</b>, or <b>pallet</b>, which determines the carriers that can be used."
+msgstr "Créez et modifiez un emballage pour ce mode de livraison afin de l'utiliser comme référence pour les soumissions et les étiquettes. Cet emballage peut être de type <b>boîte</b>, <b>enveloppe</b> ou <b>palette</b>, et détermine les options de transporteurs disponibles."
+
+#. module: delivery_envia
+#. odoo-python
+#: code:addons/delivery_envia/models/envia_request.py:0
+msgid "Sale Order or Picking is required to convert currency."
+msgstr "Une commande client ou un transfert d'inventaire est requis pour convertir la devise."
+
+#. module: delivery_envia
+#: model:ir.model,name:delivery_envia.model_stock_package_type
+msgid "Stock package type"
+msgstr "Type de colis d'inventaire"
+
+#. module: delivery_envia
+#: model_terms:ir.ui.view,arch_db:delivery_envia.view_delivery_carrier_form_inherit_delivery_envia
+msgid "You will be asked to confirm your email address and phone number via SMS."
+msgstr "Il vous sera demandé de confirmer votre adresse courriel et votre numéro de téléphone par texto."

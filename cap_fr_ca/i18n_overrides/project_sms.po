@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_sms)\n"
+
+#. module: project_sms
+#: model:ir.model.fields,help:project_sms.field_project_project_stage__sms_template_id
+msgid "If set, an SMS Text Message will be automatically sent to the customer when the project reaches this stage."
+msgstr "Si défini, un texto sera automatiquement envoyé au client lorsque le projet atteindra cette étape."
+
+#. module: project_sms
+#: model:ir.model.fields,help:project_sms.field_project_task_type__sms_template_id
+msgid "If set, an SMS Text Message will be automatically sent to the customer when the task reaches this stage."
+msgstr "Si défini, un texto sera automatiquement envoyé au client lorsque la tâche atteindra cette étape."
+
+#. module: project_sms
+#: model_terms:ir.ui.view,arch_db:project_sms.project_project_stage_view_form_inherit_project_sms model_terms:ir.ui.view,arch_db:project_sms.task_type_edit_view_form_inherit_project_sms
+msgid "No text message"
+msgstr "Pas de texto"
+
+#. module: project_sms
+#: model:ir.module.module,shortdesc:base.module_project_sms
+msgid "Project - SMS"
+msgstr "Projet - Texto"
+
+#. module: project_sms
+#: model:ir.model.fields,field_description:project_sms.field_project_project_stage__sms_template_id model:ir.model.fields,field_description:project_sms.field_project_task_type__sms_template_id
+msgid "SMS Template"
+msgstr "Modèle texto"
+
+#. module: project_sms
+#: model:ir.actions.act_window,name:project_sms.project_project_act_window_sms_composer model:ir.actions.act_window,name:project_sms.project_task_act_window_sms_composer
+msgid "Send SMS"
+msgstr "Envoyer un texto"
+
+#. module: project_sms
+#: model:ir.module.module,description:base.module_project_sms model:ir.module.module,summary:base.module_project_sms
+msgid "Send text messages when project/task stage move"
+msgstr "Envoyer des textos lors du changement d'étape d'un projet ou d'une tâche"

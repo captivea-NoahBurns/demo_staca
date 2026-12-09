@@ -1,0 +1,56 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module voip_helpdesk)\n"
+
+#. module: voip_helpdesk
+#: model_terms:ir.ui.view,arch_db:voip_helpdesk.voip_call_view_form
+msgid "<span class=\"o_stat_text order-2\">Tickets</span>"
+msgstr "<span class=\"o_stat_text order-2\">Billets</span>"
+
+#. module: voip_helpdesk
+#: model_terms:ir.ui.view,arch_db:voip_helpdesk.voip_activity_schedule_form_view_inherit
+msgid "Choose a Ticket"
+msgstr "Choisir un billet"
+
+#. module: voip_helpdesk
+#: model:ir.model.fields,field_description:voip_helpdesk.field_res_partner__commercial_partner_open_ticket_count model:ir.model.fields,field_description:voip_helpdesk.field_res_users__commercial_partner_open_ticket_count model:ir.model.fields,field_description:voip_helpdesk.field_voip_call__commercial_partner_open_ticket_count
+msgid "Commercial Partner Open Ticket Count"
+msgstr "Nombre de billets ouverts des partenaires commerciaux"
+
+#. module: voip_helpdesk
+#. odoo-javascript
+#: code:addons/voip_helpdesk/static/src/softphone/action_list_patch.js:0
+msgid "Create a ticket"
+msgstr "Créer un billet"
+
+#. module: voip_helpdesk
+#. odoo-javascript
+#. odoo-python
+#: code:addons/voip_helpdesk/static/src/softphone/action_list_patch.js:0 code:addons/voip_helpdesk/wizards/mail_activity_schedule.py:0 model:ir.model.fields,field_description:voip_helpdesk.field_mail_activity_schedule__ticket_id model:ir.model.fields,field_description:voip_helpdesk.field_res_partner__ticket_ids model:ir.model.fields,field_description:voip_helpdesk.field_res_users__ticket_ids
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: voip_helpdesk
+#. odoo-javascript
+#: code:addons/voip_helpdesk/static/src/softphone/action_list_patch.js:0
+msgid "Tickets"
+msgstr "Billets"
+
+#. module: voip_helpdesk
+#. odoo-javascript
+#: code:addons/voip_helpdesk/static/src/softphone/action_list_patch.js:0
+msgid "View ticket"
+msgstr "Voir le billet"
+
+#. module: voip_helpdesk
+#. odoo-javascript
+#: code:addons/voip_helpdesk/static/src/softphone/action_list_patch.js:0
+msgid "View tickets"
+msgstr "Voir les billets"

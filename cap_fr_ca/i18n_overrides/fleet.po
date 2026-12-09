@@ -1,0 +1,88 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module fleet)\n"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_vehicle__car_value
+msgid "Catalog Value (Tax Incl.)"
+msgstr "Valeur catalogue (Taxe incl.)"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_service_type__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_assignation_log__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_cost_report__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_contract__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_brand__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_category__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer_report__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_send_mail__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_state__display_name model:ir.model.fields,field_description:fleet.field_fleet_vehicle_tag__display_name model:ir.model.fields,field_description:fleet.field_mail_activity_type__display_name model:ir.model.fields,field_description:fleet.field_res_config_settings__display_name model:ir.model.fields,field_description:fleet.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_service_type__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_assignation_log__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_cost_report__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_contract__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_brand__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_category__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer_report__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_send_mail__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_state__id model:ir.model.fields,field_description:fleet.field_fleet_vehicle_tag__id model:ir.model.fields,field_description:fleet.field_mail_activity_type__id model:ir.model.fields,field_description:fleet.field_res_config_settings__id model:ir.model.fields,field_description:fleet.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_service_type__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_assignation_log__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_contract__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_brand__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_category__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_send_mail__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_state__write_uid model:ir.model.fields,field_description:fleet.field_fleet_vehicle_tag__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_service_type__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_assignation_log__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_contract__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_brand__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_model_category__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_odometer__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_send_mail__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_state__write_date model:ir.model.fields,field_description:fleet.field_fleet_vehicle_tag__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: fleet
+#: model:ir.model.fields,field_description:fleet.field_fleet_vehicle_send_mail__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: fleet
+#: model:ir.actions.server,name:fleet.action_fleet_vehicle_send_mail
+msgid "Mail to Driver"
+msgstr "Courriel au conducteur"
+
+#. module: fleet
+#: model:ir.model.fields,help:fleet.field_fleet_vehicle_send_mail__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: fleet
+#: model:fleet.service.type,name:fleet.type_service_service_11
+msgid "Rent (Excluding Tax)"
+msgstr "Location (avant taxes)"
+
+#. module: fleet
+#: model:fleet.service.type,name:fleet.type_service_service_14
+msgid "Residual value (Excluding Tax)"
+msgstr "Valeur résiduelle (avant taxes)"
+
+#. module: fleet
+#. odoo-python
+#: code:addons/fleet/models/fleet_vehicle.py:0
+msgid "Send Email"
+msgstr "Envoyer le courriel"
+
+#. module: fleet
+#: model:ir.model,name:fleet.model_fleet_vehicle_send_mail
+msgid "Send mails to Drivers"
+msgstr "Envoyer des courriels aux conducteurs"
+
+#. module: fleet
+#. odoo-python
+#: code:addons/fleet/wizard/fleet_vehicle_send_mail.py:0
+msgid "The following vehicle drivers are missing an email address: %s."
+msgstr "Les conducteurs des véhicules suivants n'ont pas d'adresse courriel : %s."
+
+#. module: fleet
+#: model:fleet.service.type,name:fleet.type_service_service_13
+msgid "Total expenses (Excluding Tax)"
+msgstr "Dépenses totales (avant taxes)"
+
+#. module: fleet
+#. odoo-python
+#: code:addons/fleet/wizard/fleet_vehicle_send_mail.py:0
+msgid "Vehicle: Mass mail drivers"
+msgstr "Véhicule : Courriel en masse aux conducteurs"

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Hour bank deposits: the allocations made by the validated payslips -->
+    <record id="view_hour_bank_deposit_list" model="ir.ui.view">
+        <field name="name">hr.leave.allocation.list.cap.ca.hour.bank</field>
+        <field name="model">hr.leave.allocation</field>
+        <field name="priority" eval="100"/>
+        <field name="arch" type="xml">
+            <list create="false" decoration-muted="cap_ca_payout_payslip_id or state != 'validate'">
+                <field name="employee_id" widget="many2one_avatar_employee"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+                <field name="number_of_hours" string="Hours Deposited" sum="Total"/>
+                <field name="cap_ca_remaining_hours"/>
+                <field name="cap_ca_hourly_rate" optional="show"/>
+                <field name="cap_ca_remaining_value" optional="show"/>
+                <field name="cap_ca_payslip_id"/>
+                <field name="cap_ca_payout_payslip_id" optional="show"/>
+                <field name="cap_ca_paid_out_hours" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state == 'validate'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_hour_bank" model="ir.actions.act_window">
+        <field name="name">Hour Bank Deposits</field>
+        <field name="res_model">hr.leave.allocation</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('work_entry_type_id.cap_ca_pay_code', '=', 'BANK')]</field>
+        <field name="context">{'create': False}</field>
+        <field name="view_ids" eval="[Command.clear(), Command.create({'view_mode': 'list', 'view_id': ref('view_hour_bank_deposit_list')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No hour bank deposit</p>
+            <p>A deposit is made when a payslip with banked overtime is validated.</p>
+        </field>
+    </record>
+
+    <!-- Hour bank balances: one row per employee, built when opened -->
+    <record id="view_hour_bank_balance_list" model="ir.ui.view">
+        <field name="name">cap.ca.hour.bank.balance.list</field>
+        <field name="model">cap.ca.hour.bank.balance</field>
+        <field name="arch" type="xml">
+            <list create="false" edit="false" delete="false"
+                  decoration-danger="cap_hours and cap_percent &gt;= 90" decoration-warning="expiring_hours">
+                <field name="employee_id" widget="many2one_avatar_employee"/>
+                <field name="department_id" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="deposit_count"/>
+                <field name="hours" sum="Total"/>
+                <field name="value" sum="Total"/>
+                <field name="expiring_hours" sum="Total"/>
+                <field name="next_date_to"/>
+                <field name="cap_hours" optional="show"/>
+                <field name="cap_percent" widget="progressbar" optional="show"/>
+                <button name="action_cap_ca_open_deposits" type="object" string="Deposits" icon="fa-list" class="btn-link"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_hour_bank_balance" model="ir.actions.server">
+        <field name="name">Hour Bank Balances</field>
+        <field name="model_id" ref="model_cap_ca_hour_bank_balance"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_cap_ca_open()</field>
+        <field name="group_ids" eval="[Command.link(ref('hr_payroll.group_hr_payroll_user'))]"/>
+    </record>
+
+    <menuitem id="menu_hour_bank_balance" name="Hour Bank Balances" action="action_hour_bank_balance"
+              parent="hr_payroll.menu_hr_payroll_report" sequence="4" groups="hr_payroll.group_hr_payroll_user"/>
+    <menuitem id="menu_hour_bank" name="Hour Bank Deposits" action="action_hour_bank"
+              parent="hr_payroll.menu_hr_payroll_report" sequence="5" groups="hr_payroll.group_hr_payroll_user"/>
+</odoo>

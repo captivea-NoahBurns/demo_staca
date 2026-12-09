@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module web_studio_ai_fields)\n"
+
+#. module: web_studio_ai_fields
+#. odoo-javascript
+#: code:addons/web_studio_ai_fields/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Autofill"
+msgstr "Remplissage automatique"
+
+#. module: web_studio_ai_fields
+#. odoo-javascript
+#: code:addons/web_studio_ai_fields/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.js:0
+msgid "Describe how to compute this field, or type '/' for commands..."
+msgstr "Décrivez comment calculer ce champ, ou tapez « / » pour les commandes..."
+
+#. module: web_studio_ai_fields
+#. odoo-javascript
+#: code:addons/web_studio_ai_fields/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Edit prompt"
+msgstr "Modifier la requête"
+
+#. module: web_studio_ai_fields
+#: model:ir.module.module,summary:base.module_web_studio_ai_fields
+msgid "Enable creating AI computed fields in studio"
+msgstr "Permettre de créer des champs calculés par l'IA dans Studio"
+
+#. module: web_studio_ai_fields
+#. odoo-javascript
+#: code:addons/web_studio_ai_fields/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Set prompt"
+msgstr "Définir la requête"

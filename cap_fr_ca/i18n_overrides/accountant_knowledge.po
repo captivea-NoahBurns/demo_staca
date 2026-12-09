@@ -1,0 +1,105 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module accountant_knowledge)\n"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_asset_information
+msgid "Details on Inventories and Work-in-Progress"
+msgstr "Détails sur les inventaires et les travaux en cours"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_transactions_with_management
+msgid "Fiscal Year N - 1<br>"
+msgstr "Exercice financier N-1<br>"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_transactions_with_management
+msgid "Fiscal Year N<br>"
+msgstr "Exercice financier N<br>"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_financial_resources
+msgid "For cash held in foreign currencies, amounts are converted into euros at the exchange rate prevailing on the last business day before the fiscal year-end. Any resulting exchange differences are recognized immediately in the income statement as foreign exchange gains or losses."
+msgstr "Pour les liquidités détenues en devises étrangères, les montants sont convertis en euros au taux de change en vigueur le dernier jour ouvrable précédant la clôture de l’exercice financier. Les écarts de change qui en résultent sont comptabilisés immédiatement dans l'état des résultats en tant que gains ou pertes de change."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_asset_information
+msgid "If this is the first year the company holds inventories, specify the valuation method used and provide a breakdown of the products concerned."
+msgstr "S’il s’agit de la première année où l’entreprise détient des inventaires, précisez la méthode de valorisation utilisée et fournissez une ventilation des produits concernés."
+
+#. module: accountant_knowledge
+#: model:knowledge.article,template_name:accountant_knowledge.accountant_knowledge_article_template_income_statement model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_income_statement
+msgid "Income Statement"
+msgstr "État des résultats"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_account_principles_and_methods
+msgid "Independence of accounting periods."
+msgstr "Indépendance des exercices financiers."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_liabilities_information
+msgid "Indicate the number and value of shares held by the company during the year. Include acquisitions, disposals, cancellations, and the reason for holding these shares (e.g. employee plans, market operations)."
+msgstr "Indiquez le nombre et la valeur des actions détenues par l’entreprise au cours de l’année. Incluez les acquisitions, les cessions, les annulations et la raison de la détention de ces actions (p. ex. plans d’actionnariat employé, opérations de marché)."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_asset_information
+msgid "Indicate the total book value of inventories as well as the book value by relevant categories."
+msgstr "Indiquez la valeur comptable totale des inventaires ainsi que la valeur comptable par catégorie pertinente."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_intangible_and_tangible_assets
+msgid "Intangible assets are valued at their acquisition or production cost, including all expenses necessary to prepare these assets for their intended use. This valuation is net of any trade discounts, rebates, or settlement discounts obtained."
+msgstr "Les immobilisations incorporelles sont évaluées à leur coût d’acquisition ou de production, y compris toutes les dépenses nécessaires pour préparer ces Immobilisations à l’usage auquel elles sont destinées. Cette évaluation est nette des rabais commerciaux, rabais ou escomptes de règlement obtenus."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_inventory_overview
+msgid "Inventories are valued using one of the following methods:"
+msgstr "Les inventaires sont évalués selon l’une des méthodes suivantes :"
+
+#. module: accountant_knowledge
+#: model:knowledge.article,template_name:accountant_knowledge.accountant_knowledge_article_template_inventory_overview
+msgid "Inventory Overview"
+msgstr "Aperçu de l'inventaire"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_inventory_overview
+msgid "Please specify the method used to calculate inventory write-downs."
+msgstr "Veuillez préciser la méthode utilisée pour calculer les dépréciations d'inventaires."
+
+#. module: accountant_knowledge
+#: model:knowledge.article,template_name:accountant_knowledge.accountant_knowledge_article_template_profit_and_loss
+msgid "Profit and Loss"
+msgstr "État des résultats"
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_transactions_with_management
+msgid "Remuneration due for the fiscal year<br>"
+msgstr "Rémunération due pour l’exercice financier<br>"
+
+#. module: accountant_knowledge
+#: model:ir.model.fields,help:accountant_knowledge.field_audit_report__start_date
+msgid "Start Date, included in the fiscal year."
+msgstr "Date de début, comprise dans l'exercice financier."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_preamble
+msgid "The fiscal year ended on {{ end of period }} covers a period of 12 months."
+msgstr "L’exercice financier clos le {{ end of period }} couvre une période de 12 mois."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_financial_resources
+msgid "The gross value consists of the purchase cost, excluding incidental expenses. When the inventory value is lower than the gross value, a provision for impairment is recorded for the amount of the difference."
+msgstr "La valeur brute correspond au coût d’achat, à l’exclusion des frais accessoires. Lorsque la valeur des inventaires est inférieure à la valeur brute, une provision pour dépréciation est comptabilisée pour le montant de la différence."
+
+#. module: accountant_knowledge
+#: model_terms:knowledge.article,template_body:accountant_knowledge.accountant_knowledge_article_template_intangible_and_tangible_assets
+msgid "The purchase price (including customs duties and non-recoverable taxes, less any trade discounts, rebates, or settlement discounts);"
+msgstr "Le prix d’achat (y compris les droits de douane et les taxes non récupérables, déduction faite des rabais commerciaux, rabais ou escomptes de règlement éventuels) ;"

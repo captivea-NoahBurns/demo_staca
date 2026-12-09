@@ -1,0 +1,27 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_documents)\n"
+
+#. module: ai_documents
+#: model:ir.actions.server,ai_tool_description:ai_documents.ir_actions_server_rename_file
+msgid ""
+"Rules:\n"
+"1. ORIGIN: APP (Odoo's apps, modules, models/Other), UP (User Upload), EM (Email), PE (Peppol). Use document messages to know document source.\n"
+"2. DATE: Date of document creation on our system (YYYYMMDD, if day missing, default to 01).\n"
+"3. SENDER: Creator name. Strip spaces/illegal chars (use CamelCase).\n"
+"4. DOCTYPE: VBL(VendorBill), INV(Invoice), CRN(CreditNote), TAX(Tax/FinReport), RCP(Receipt), CV(Resume), CON(Contract), IDV(ID/Visa), INS(Insurance), FIN(Fine), MISC(Other).       \n"
+"        "
+msgstr ""
+"Règles :\n"
+"1. ORIGIN : APP (apps, modules, modèles d’Odoo/autre), UP (téléversement utilisateur), EM (courriel), PE (Peppol). Utilisez les messages du document pour connaître la source du document.\n"
+"2. DATE : date de création du document dans notre système (YYYYMMDD, si le jour est manquant, utiliser 01 par défaut).\n"
+"3. SENDER : nom du créateur. Supprimez les espaces/caractères interdits (utilisez CamelCase).\n"
+"4. DOCTYPE : VBL(facture fournisseur), INV(facture), CRN(note de crédit), TAX(taxe/rapport financier), RCP(reçu), CV(CV), CON(contrat), IDV(ID/visa), INS(assurance), FIN(amende), MISC(autre).       \n"
+"       "

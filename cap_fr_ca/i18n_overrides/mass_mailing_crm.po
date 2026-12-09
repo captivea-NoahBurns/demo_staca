@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mass_mailing_crm)\n"
+
+#. module: mass_mailing_crm
+#: model:ir.module.module,summary:base.module_mass_mailing_crm
+msgid "Add lead / opportunities UTM info on mass mailing"
+msgstr "Ajouter les informations UTM des pistes et opportunités aux envois massifs"
+
+#. module: mass_mailing_crm
+#. odoo-python
+#: code:addons/mass_mailing_crm/models/mailing_mailing.py:0
+msgid "Looking to turn your mailings into leads? Use your sales team's email as the reply-to address."
+msgstr "Vous souhaitez transformer vos campagnes courriel en leads ? Utilisez l’adresse courriel de votre équipe commerciale comme adresse de réponse."
+
+#. module: mass_mailing_crm
+#: model:ir.model,name:mass_mailing_crm.model_mailing_mailing
+msgid "Mass Mailing"
+msgstr "Marketing par courriel"
+
+#. module: mass_mailing_crm
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_crm
+msgid "Mass mailing on lead / opportunities"
+msgstr "Envois massifs sur les pistes et opportunités"
+
+#. module: mass_mailing_crm
+#. odoo-python
+#: code:addons/mass_mailing_crm/models/mailing_mailing.py:0
+msgid "Note that Odoo cannot track replies if they are sent towards email addresses to this database."
+msgstr "Notez qu'Odoo ne peut pas surveiller les réponses si elles sont envoyées aux adresses courriel de cette base de données."
+
+#. module: mass_mailing_crm
+#: model:ir.model.fields,help:mass_mailing_crm.field_utm_campaign__ab_testing_winner_selection
+msgid "Selection to determine the winner mailing that will be sent."
+msgstr "Sélection pour déterminer l'envoi massif gagnant qui sera envoyé."

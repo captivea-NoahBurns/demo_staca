@@ -1,0 +1,81 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cap_fr_ca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 15:22+0000\n"
+"PO-Revision-Date: 2026-11-18 15:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cap_fr_ca
+#: model:ir.module.module,description:base.module_cap_fr_ca
+msgid ""
+"\n"
+"Québec French terminology for Odoo\n"
+"==================================\n"
+"\n"
+"Odoo's French (Canada) language falls back on France French for almost every string. This module\n"
+"replaces the France-only terms with the Québec ones (OQLF) for users whose language is\n"
+"French (CA), across every installed app: views, menus, fields, reports, email templates and the\n"
+"messages written in Python and JavaScript.\n"
+"\n"
+"Examples: devis → soumission, avoir → note de crédit, e-mail → courriel, TVA → taxe,\n"
+"note de frais → compte de dépenses, tchat → clavardage, newsletter → infolettre,\n"
+"stock → inventaire, remise → rabais, fiche de paie → talon de paie, week-end → fin de semaine.\n"
+"\n"
+"Apps installed after this module get the Québec wording too. Uninstalling it restores Odoo's text.\n"
+"\n"
+"Installs itself on new databases where it is in the addons path. It only changes what\n"
+"French (CA) users see.\n"
+msgstr ""
+"\n"
+"Terminologie française du Québec pour Odoo\n"
+"==========================================\n"
+"\n"
+"La langue Français (CA) d'Odoo reprend le français de France pour presque tous les textes. Ce module\n"
+"remplace les termes propres à la France par ceux du Québec (OQLF) pour les utilisateurs dont la langue\n"
+"est Français (CA), dans toutes les applications installées : vues, menus, champs, rapports, modèles de\n"
+"courriel et messages écrits en Python et en JavaScript.\n"
+"\n"
+"Exemples : devis → soumission, avoir → note de crédit, e-mail → courriel, TVA → taxe,\n"
+"note de frais → compte de dépenses, tchat → clavardage, newsletter → infolettre,\n"
+"stock → inventaire, remise → rabais, fiche de paie → talon de paie, week-end → fin de semaine.\n"
+"\n"
+"Les applications installées après ce module reçoivent aussi le vocabulaire du Québec. La désinstallation\n"
+"rétablit les textes d'Odoo.\n"
+"\n"
+"S'installe de lui-même sur les nouvelles bases où il se trouve dans le chemin des modules. Il ne\n"
+"change que ce que voient les utilisateurs en français (CA).\n"
+
+#. module: cap_fr_ca
+#: model:ir.model.fields,field_description:cap_fr_ca.field_ir_module_module__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: cap_fr_ca
+#: model:ir.model.fields,field_description:cap_fr_ca.field_ir_module_module__id
+msgid "ID"
+msgstr ""
+
+#. module: cap_fr_ca
+#: model:ir.model,name:cap_fr_ca.model_ir_module_module
+msgid "Module"
+msgstr ""
+
+#. module: cap_fr_ca
+#: model:ir.module.module,summary:base.module_cap_fr_ca
+msgid "Québec French (fr_CA) wording instead of France French: soumission, note de crédit, courriel…"
+msgstr "Vocabulaire du Québec (fr_CA) au lieu du français de France : soumission, note de crédit, courriel…"
+
+#. module: cap_fr_ca
+#: model:ir.module.module,shortdesc:base.module_cap_fr_ca
+msgid "Québec French Terminology"
+msgstr "Terminologie française du Québec"

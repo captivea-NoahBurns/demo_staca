@@ -1,0 +1,35 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module stock_enterprise)\n"
+
+#. module: stock_enterprise
+#: model:ir.module.module,summary:base.module_stock_enterprise
+msgid "Advanced features for Stock"
+msgstr "Fonctionnalités avancées pour l'inventaire"
+
+#. module: stock_enterprise
+#: model:ir.model.fields,field_description:stock_enterprise.field_res_company__stock_confirmation_type
+msgid "Stock Confirmation Type"
+msgstr "Type de confirmation d'inventaire"
+
+#. module: stock_enterprise
+#: model_terms:ir.ui.view,arch_db:stock_enterprise.stock_report_pivot_view
+msgid "Stock Overview"
+msgstr "Aperçu de l'inventaire"
+
+#. module: stock_enterprise
+#: model:ir.model,name:stock_enterprise.model_stock_report
+msgid "Stock Report"
+msgstr "Rapport d'inventaire"
+
+#. module: stock_enterprise
+#: model:ir.module.module,shortdesc:base.module_stock_enterprise
+msgid "Stock enterprise"
+msgstr "Inventaire entreprise"

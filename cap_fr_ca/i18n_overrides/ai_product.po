@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_product)\n"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Provide only the product description text, ready to use on an e-commerce platform or marketing materials."
+msgstr "Fournissez uniquement le texte de la description du produit, prêt à être utilisé sur une plateforme de commerce électronique ou dans des supports marketing."

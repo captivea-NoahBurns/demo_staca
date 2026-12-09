@@ -1,0 +1,90 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_stock)\n"
+
+#. module: helpdesk_stock
+#: model:ir.module.module,description:base.module_helpdesk_stock
+msgid ""
+"\n"
+"Manage Product returns from helpdesk tickets\n"
+msgstr ""
+"\n"
+"Gérer les retours de produits depuis les billets d'assistance\n"
+
+#. module: helpdesk_stock
+#: model_terms:ir.ui.view,arch_db:helpdesk_stock.view_picking_form_helpdesk
+msgid "<span class=\"o_stat_text\">Ticket</span>"
+msgstr "<span class=\"o_stat_text\">Billet</span>"
+
+#. module: helpdesk_stock
+#: model:ir.model,website_form_label:helpdesk_stock.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: helpdesk_stock
+#: model:ir.module.module,shortdesc:base.module_helpdesk_stock
+msgid "Helpdesk Stock"
+msgstr "Assistance Inventaire"
+
+#. module: helpdesk_stock
+#: model:ir.model,name:helpdesk_stock.model_helpdesk_ticket model:ir.model.fields,field_description:helpdesk_stock.field_stock_picking__ticket_id
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: helpdesk_stock
+#: model:ir.model.fields,help:helpdesk_stock.field_stock_picking__ticket_visibility
+msgid ""
+"People to whom this helpdesk team and its tickets will be visible.\n"
+"\n"
+"- Invited internal users: internal users can access the team and the tickets they are following. This access can be modified on each ticket individually by adding or removing the user as follower.\n"
+"A user with the helpdesk > administrator access right level can still access this team and its tickets, even if they are not explicitely part of the followers.\n"
+"\n"
+"- All internal users: all internal users can access the team and all of its tickets without distinction.\n"
+"\n"
+"- Invited portal users and all internal users: all internal users can access the team and all of its tickets without distinction.\n"
+"Portal users can only access the tickets they are following. This access can be modified on each ticket individually by adding or removing the portal user as follower."
+msgstr ""
+"Personnes pour qui cette équipe d'assistance et ses billets seront visibles.\n"
+"\n"
+"- Utilisateurs internes invités : les utilisateurs internes peuvent accéder à l'équipe et aux billets qu'ils suivent. Cet accès peut être modifié sur chaque billet individuellement en ajoutant ou supprimant l'utilisateur en tant qu'abonné.\n"
+"Un utilisateur avec le niveau de droit d'accès assistance > administrateur peut toujours accéder à cette équipe et à ses billets, même s'il ne fait pas explicitement partie des abonnés.\n"
+"\n"
+"- Tous les utilisateurs internes : tous les utilisateurs internes peuvent accéder à l'équipe et à tous ses billets sans distinction.\n"
+"\n"
+"- Utilisateurs invités du portail et tous les utilisateurs internes : tous les utilisateurs internes peuvent accéder à l'équipe et à tous ses billets sans distinction.\n"
+"Les utilisateurs du portail ne peuvent accéder qu'aux billets qu'ils suivent. Cet accès peut être modifié sur chaque billet individuellement en ajoutant ou supprimant l'utilisateur du portail en tant qu'abonné."
+
+#. module: helpdesk_stock
+#: model:ir.module.module,summary:base.module_helpdesk_stock
+msgid "Project, Tasks, Stock"
+msgstr "Projets, Tâches, Inventaire"
+
+#. module: helpdesk_stock
+#. odoo-python
+#: code:addons/helpdesk_stock/models/stock_picking.py:0
+msgid "This transfer was created from the ticket"
+msgstr "Ce transfert a été créé depuis le billet"
+
+#. module: helpdesk_stock
+#: model:ir.model.fields,field_description:helpdesk_stock.field_stock_return_picking_helpdesk__ticket_id
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: helpdesk_stock
+#. odoo-python
+#: code:addons/helpdesk_stock/models/helpdesk_ticket.py:0 code:addons/helpdesk_stock/models/stock_picking.py:0
+msgid "Ticket: %(ticket_name)s"
+msgstr "Billet : %(ticket_name)s"
+
+#. module: helpdesk_stock
+#. odoo-python
+#: code:addons/helpdesk_stock/wizard/stock_picking_return.py:0
+msgid "You may only return on one ticket at a time."
+msgstr "Vous ne pouvez effectuer un retour que sur un seul billet à la fois."

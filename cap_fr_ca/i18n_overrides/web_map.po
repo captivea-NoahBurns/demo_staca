@@ -1,0 +1,32 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module web_map)\n"
+
+#. module: web_map
+#: model:ir.module.module,summary:base.module_web_map
+msgid "Defines the map view for odoo enterprise"
+msgstr "Définit la vue carte pour Odoo Enterprise"
+
+#. module: web_map
+#. odoo-javascript
+#: code:addons/web_map/static/src/map_view/map_popover.js:0
+msgid "Edit"
+msgstr "Modifier"
+
+#. module: web_map
+#: model:ir.module.module,shortdesc:base.module_web_map
+msgid "Map View"
+msgstr "Vue carte"
+
+#. module: web_map
+#. odoo-javascript
+#: code:addons/web_map/static/src/map_view/map_controller.xml:0
+msgid "New"
+msgstr "Nouveau"

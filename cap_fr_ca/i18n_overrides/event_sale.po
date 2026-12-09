@@ -1,0 +1,113 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module event_sale)\n"
+
+#. module: event_sale
+#: model_terms:ir.ui.view,arch_db:event_sale.event_configurator_view_form
+msgid "<i class=\"oi\" data-icon=\"arrow_forward\"/> Configure Events &amp; Tickets"
+msgstr "<i class=\"oi\" data-icon=\"arrow_forward\"/> Configurer les événements et les billets"
+
+#. module: event_sale
+#: model:ir.model.fields,help:event_sale.field_event_event_configurator__is_multi_slots model:ir.model.fields,help:event_sale.field_sale_order_line__is_multi_slots
+msgid "Allow multiple time slots. The communications, the maximum number of attendees and the maximum number of tickets registrations are defined for each time slot instead of the whole event."
+msgstr "Autoriser plusieurs créneaux horaires. Les communications, le nombre maximum de participants et le nombre maximum d'enregistrements de billets sont définis pour chaque créneau horaire plutôt que pour l'ensemble de l'événement."
+
+#. module: event_sale
+#: model:ir.model.fields,help:event_sale.field_sale_order_line__event_ticket_id
+msgid "Choose an event ticket and it will automatically create a registration for this event ticket."
+msgstr "Choisissez un type de billet et une inscription pour cet événement sera automatiquement créée."
+
+#. module: event_sale
+#: model_terms:ir.actions.act_window,help:event_sale.event_sale_report_action
+msgid "Come back once tickets have been sold to overview your sales income."
+msgstr "Revenez une fois les billets vendus pour avoir un aperçu de vos revenus de vente."
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event__display_name model:ir.model.fields,field_description:event_sale.field_event_event_configurator__display_name model:ir.model.fields,field_description:event_sale.field_event_event_ticket__display_name model:ir.model.fields,field_description:event_sale.field_event_registration__display_name model:ir.model.fields,field_description:event_sale.field_event_sale_report__display_name model:ir.model.fields,field_description:event_sale.field_product_template__display_name model:ir.model.fields,field_description:event_sale.field_registration_editor__display_name model:ir.model.fields,field_description:event_sale.field_registration_editor_line__display_name model:ir.model.fields,field_description:event_sale.field_sale_order__display_name model:ir.model.fields,field_description:event_sale.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_registration_editor_line__email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: event_sale
+#: model:ir.model,name:event_sale.model_event_event_ticket model:ir.model.fields,field_description:event_sale.field_event_sale_report__event_ticket_id model:ir.model.fields,field_description:event_sale.field_registration_editor_line__event_ticket_id
+msgid "Event Ticket"
+msgstr "Billet d'événement"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event_configurator__has_available_tickets
+msgid "Has Available Tickets"
+msgstr "Dispose de billets"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event__id model:ir.model.fields,field_description:event_sale.field_event_event_configurator__id model:ir.model.fields,field_description:event_sale.field_event_event_ticket__id model:ir.model.fields,field_description:event_sale.field_event_registration__id model:ir.model.fields,field_description:event_sale.field_event_sale_report__id model:ir.model.fields,field_description:event_sale.field_product_template__id model:ir.model.fields,field_description:event_sale.field_registration_editor__id model:ir.model.fields,field_description:event_sale.field_registration_editor_line__id model:ir.model.fields,field_description:event_sale.field_sale_order__id model:ir.model.fields,field_description:event_sale.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: event_sale
+#. odoo-python
+#: code:addons/event_sale/wizard/event_configurator.py:0
+msgid "Invalid ticket choice \"%(ticket_name)s\" for event \"%(event_name)s\"."
+msgstr "Choix de billet \"%(ticket_name)s\" invalide pour l'événement \"%(event_name)s\"."
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event_configurator__write_uid model:ir.model.fields,field_description:event_sale.field_registration_editor__write_uid model:ir.model.fields,field_description:event_sale.field_registration_editor_line__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event_configurator__write_date model:ir.model.fields,field_description:event_sale.field_registration_editor__write_date model:ir.model.fields,field_description:event_sale.field_registration_editor_line__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: event_sale
+#: model_terms:ir.ui.view,arch_db:event_sale.event_sale_report_view_search
+msgid "Non-free tickets"
+msgstr "Billets non gratuits"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event__sale_price_total
+msgid "Sales (Tax Included)"
+msgstr "Ventes (Taxes incluses)"
+
+#. module: event_sale
+#: model:ir.model,name:event_sale.model_sale_order model:ir.model.fields,field_description:event_sale.field_event_registration__sale_order_id model:ir.model.fields,field_description:event_sale.field_registration_editor__sale_order_id model:ir.model.fields.selection,name:event_sale.selection__event_sale_report__sale_order_state__sale
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: event_sale
+#. odoo-python
+#: code:addons/event_sale/models/sale_order_line.py:0
+msgid "The sale order line with the product %(product_name)s needs an event, a ticket and a slot in case the event has multiple time slots."
+msgstr "La ligne de commande avec le produit %(product_name)s nécessite un événement, un billet et un créneau si l'événement comporte plusieurs créneaux horaires."
+
+#. module: event_sale
+#. odoo-python
+#: code:addons/event_sale/models/event_registration.py:0 model_terms:ir.ui.view,arch_db:event_sale.event_sale_report_view_search
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_event_configurator__event_ticket_id model:ir.model.fields,field_description:event_sale.field_sale_order_line__event_ticket_id
+msgid "Ticket Type"
+msgstr "Type de billets"
+
+#. module: event_sale
+#: model:ir.model.fields,field_description:event_sale.field_event_sale_report__event_ticket_price
+msgid "Ticket price"
+msgstr "Le prix du billet"
+
+#. module: event_sale
+#: model_terms:ir.ui.view,arch_db:event_sale.event_configurator_view_form
+msgid "We could not find a matching event ticket for this product. <br/>"
+msgstr "Impossible de trouver un billet d'événement correspondant à ce produit. <br/>"

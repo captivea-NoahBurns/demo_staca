@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_esg)\n"
+
+#. module: ai_esg
+#. odoo-python
+#: code:addons/ai_esg/report/esg_carbon_emission_report.py:0
+msgid "AI is assigning emission factors to the selected emissions. This may take a few minutes. It runs in the background, so you can leave this page and you'll be notified by email when it's finished."
+msgstr "L'IA attribue des facteurs d'émission aux émissions sélectionnées. Cela peut prendre quelques minutes. L'opération s'exécute en arrière-plan, vous pouvez donc quitter cette page et vous recevrez un courriel lorsque ce sera terminé."
+
+#. module: ai_esg
+#: model:mail.template,description:ai_esg.mail_template_data_ai_esg_assign_emission_factors_failure
+msgid "Automatic email sent to the user after failing to assign emission factors to some selected emissions using AI"
+msgstr "Courriel automatique envoyé à l'utilisateur après l'échec de l'attribution de facteurs d'émission à certaines émissions sélectionnées à l'aide de l'IA"
+
+#. module: ai_esg
+#: model:mail.template,description:ai_esg.mail_template_data_ai_esg_assign_emission_factors_success
+msgid "Automatic email sent to the user after successfully assigning emission factors to all selected emissions using AI"
+msgstr "Courriel automatique envoyé à l'utilisateur après l'attribution réussie de facteurs d'émission à toutes les émissions sélectionnées à l'aide de l'IA"
+
+#. module: ai_esg
+#: model:ir.model.fields,help:ai_esg.field_metrics_ai_generation_wizard__company_id
+msgid "This company defines the fiscal year and main company information used for the Group CSRD report. Information entered in the CSRD creation wizard will be saved under this company. If your group has several companies, choose the one representing the consolidated perimeter."
+msgstr "Cette société définit l’exercice financier et les principales informations utilisées pour le rapport CSRD du groupe. Les informations saisies dans l’assistant de création du CSRD seront enregistrées pour cette société. Si votre groupe comporte plusieurs sociétés, choisissez celle qui représente le périmètre consolidé."
+
+#. module: ai_esg
+#: model:ir.model.fields,help:ai_esg.field_metrics_ai_generation_wizard__assets_value
+msgid "Your company's total balance sheet assets (total assets, not just the fixed ones), as of your last financial year-end, in your reporting currency"
+msgstr "Total des actifs du bilan de votre société (total des actifs, et pas seulement les immobilisations), à la clôture de votre dernier exercice financier, dans votre devise de reporting"

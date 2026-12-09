@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_helpdesk_forum)\n"
+
+#. module: website_helpdesk_forum
+#: model_terms:ir.ui.view,arch_db:website_helpdesk_forum.question_dropdown
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"support\"/>\n"
+"                    Create Ticket"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"support\"/>\n"
+"                    Créer un billet"
+
+#. module: website_helpdesk_forum
+#: model_terms:ir.ui.view,arch_db:website_helpdesk_forum.question_dropdown
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"support\"/>\n"
+"                    View Ticket"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"support\"/>\n"
+"                    Voir le billet"
+
+#. module: website_helpdesk_forum
+#. odoo-javascript
+#: code:addons/website_helpdesk_forum/static/src/components/create_ticket_dialog/create_ticket_dialog.xml:0
+msgid "Create & View Ticket"
+msgstr "Créer & Voir le billet"
+
+#. module: website_helpdesk_forum
+#. odoo-javascript
+#: code:addons/website_helpdesk_forum/static/src/components/create_ticket_dialog/create_ticket_dialog.xml:0
+msgid "Create Ticket"
+msgstr "Créer un billet"
+
+#. module: website_helpdesk_forum
+#: model:ir.model,website_form_label:website_helpdesk_forum.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: website_helpdesk_forum
+#: model:ir.model,name:website_helpdesk_forum.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: website_helpdesk_forum
+#. odoo-javascript
+#: code:addons/website_helpdesk_forum/static/src/components/create_ticket_dialog/create_ticket_dialog.js:0
+msgid "Helpdesk ticket %(ticket)s has been successfully created for this forum post."
+msgstr "Le billet d'assistance %(ticket)s a été créé avec succès pour ce message de forum."
+
+#. module: website_helpdesk_forum
+#. odoo-python
+#: code:addons/website_helpdesk_forum/models/helpdesk.py:0
+msgid "There are no posts associated with this ticket."
+msgstr "Aucun post n'est associé à ce billet."
+
+#. module: website_helpdesk_forum
+#. odoo-python
+#: code:addons/website_helpdesk_forum/models/forum_forum.py:0
+msgid "Ticket created from forum post"
+msgstr "Billet créé à partir d'un message de forum"
+
+#. module: website_helpdesk_forum
+#. odoo-python
+#: code:addons/website_helpdesk_forum/wizards/helpdesk_ticket_select_forum.py:0
+msgid "You must select a forum to share the ticket"
+msgstr "Vous devez sélectionner un forum pour partager le billet"

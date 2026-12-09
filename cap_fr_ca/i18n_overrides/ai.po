@@ -1,0 +1,261 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai)\n"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_preview_records
+msgid ""
+"\n"
+"            # Prepares preview metadata for records to display as rich cards in the chat.\n"
+"\n"
+"            ## Call this ONLY when the user wants to see the records themselves -\n"
+"            e.g., \"show me...\", \"list...\", \"find...\", \"recommend/suggest...?\", anything in this context, or when\n"
+"            it is useful to preview the search results to let the user choose among them before taking another action.\n"
+"            Based on the context, you can decide basically when the records are the answer themselves.\n"
+"\n"
+"            ## Do NOT call it when:\n"
+"            - The records are intermediate data feeding another tool call\n"
+"            (update, create, building arguments).\n"
+"            - The user asked a question that the records merely answer\n"
+"            (counts, yes/no, totals, \"who is...\", \"when is...\"). Reply with\n"
+"            the answer in text; do not preview the records behind it.\n"
+"\n"
+"            Returns `preview_metadata`: the authoritative final values (computed\n"
+"            prices, currency, links). Base your reply on these, never on raw values\n"
+"            from earlier search results.\n"
+"\n"
+"            ## Your reply:\n"
+"            ### Rich cards/ records'previews appear automatically below your message. Because the previews already show the record details:\n"
+"            - Keep your ENTIRE reply to a single short sentence (e.g., \"Here are the things you can buy:\")\n"
+"            - Do NOT list record names, descriptions, prices, or any other details - the previews handle this\n"
+"            - Do NOT use bullet points or numbered lists and NEVER List the search results in your reply, even if there are only a few. The previews will show all the necessary records in a clear format.\n"
+"\n"
+"            ## Models with rich preview cards are currently:\n"
+"            - Products (`product.template`, `product.product`), Appointments (`appointment.type`), Events (`event.event`),\n"
+"            Blog Posts (`blog.post`), Courses (`slide.channel`), Lessons/Slides (`slide.slide`), and Jobs (`hr.job`).\n"
+"            - All other record previews are rendered as regular record links.\n"
+"        "
+msgstr ""
+"\n"
+"        # Prépare les métadonnées d’aperçu pour les enregistrements afin de les afficher sous forme de cartes enrichies dans le clavardage.\n"
+"\n"
+"        ## Appelez ceci UNIQUEMENT lorsque l’utilisateur souhaite voir les enregistrements eux-mêmes -\n"
+"        p. ex., \"montre-moi...\", \"liste...\", \"trouve...\", \"recommande/suggère... ?\", tout élément dans ce contexte, ou lorsque\n"
+"        il est utile de prévisualiser les résultats de recherche pour permettre à l’utilisateur de choisir parmi eux avant d’effectuer une autre action.\n"
+"        En fonction du contexte, vous pouvez décider essentiellement quand les enregistrements sont la réponse eux-mêmes.\n"
+"\n"
+"        ## Ne l’appelez PAS lorsque :\n"
+"        - Les enregistrements sont des données intermédiaires alimentant un autre appel d’outil\n"
+"        (mise à jour, création, construction d’arguments).\n"
+"        - L’utilisateur a posé une question à laquelle les enregistrements répondent simplement\n"
+"        (décomptes, oui/non, totaux, \"qui est...\", \"quand est...\"). Répondez avec\n"
+"        la réponse en texte ; ne prévisualisez pas les enregistrements derrière celle-ci.\n"
+"\n"
+"        Renvoie `preview_metadata` : les valeurs finales faisant autorité (prix calculés,\n"
+"        devise, liens). Basez votre réponse sur celles-ci, jamais sur les valeurs brutes\n"
+"        des résultats de recherche précédents.\n"
+"\n"
+"        ## Votre réponse :\n"
+"        ### Les cartes enrichies/aperçus d’enregistrements apparaissent automatiquement sous votre message. Comme les aperçus affichent déjà les détails des enregistrements :\n"
+"        - Limitez votre réponse ENTIÈRE à une seule phrase courte (p. ex., \"Voici les articles que vous pouvez acheter :\")\n"
+"        - Ne listez PAS les noms, descriptions, prix ou autres détails des enregistrements - les aperçus s’en chargent\n"
+"        - N’utilisez PAS de puces ni de listes numérotées et ne listez JAMAIS les résultats de recherche dans votre réponse, même s’il n’y en a que quelques-uns. Les aperçus afficheront tous les enregistrements nécessaires dans un format clair.\n"
+"\n"
+"        ## Les modèles avec cartes d’aperçu enrichies sont actuellement :\n"
+"        - Produits (`product.template`, `product.product`), Rendez-vous (`appointment.type`), Événements (`event.event`),\n"
+"        Articles de blogue (`blog.post`), Cours (`slide.channel`), Leçons/Slides (`slide.slide`) et Emplois (`hr.job`).\n"
+"        - Tous les autres aperçus d’enregistrements sont rendus sous forme de liens d’enregistrement classiques.\n"
+"        "
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_discuss_channel_ai_channel_type_check
+msgid "AI Agent can only be set for ai_chat or livechat channels."
+msgstr "L’agent IA ne peut être défini que pour les canaux ai_chat ou clavardage en direct."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "AI Chat Settings"
+msgstr "Paramètres du clavardage IA"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__discuss_channel__channel_type__ai_chat
+msgid "AI chat"
+msgstr "Clavardage IA"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_summarize_chatter
+msgid ""
+"Analyze the provided Chatter feed text, stored in the message_ids field\n"
+"Strictly ignore all system-generated text (e.g., status changes, file upload notifications, timestamp logs, field updates).\n"
+"Focus exclusively on human-written messages to extract the core narrative.\n"
+"Produce an executive summary, made of clear bullet points, each of them containing a short sentence\n"
+"Keep bullet points punchy and professional. Do not include generic pleasantries (e.g., \"Hello\", \"Thanks\").\n"
+"\n"
+"Example: \n"
+"- John Doe asked if they could have a discount\n"
+"- Marc Demo explained that the seasonal discount had expired\n"
+"- John answered that in that case, he would have to think about it before signing the deal"
+msgstr ""
+"Analysez le texte du flux Chatter fourni, stocké dans le champ message_ids.\n"
+"Ignorez strictement tous les textes générés par le système (par ex. : changements de statut, notifications de téléchargement de fichiers, journaux horodatés, mises à jour de champs).\n"
+"Concentrez-vous exclusivement sur les messages rédigés par des humains afin d’en extraire les informations essentielles.\n"
+"Produisez un résumé exécutif sous forme de puces claires, chacune contenant une phrase courte.\n"
+"Gardez les puces percutantes et professionnelles. N’incluez pas de formules de politesse génériques (par ex. : \"Bonjour\", \"Merci\").\n"
+"\n"
+"Exemple :\n"
+"- John Doe a demandé s’il pouvait obtenir un rabais\n"
+"- Marc Demo a expliqué que le rabais saisonnière avait expiré\n"
+"- John a répondu que, dans ce cas, il devrait y réfléchir avant de signer le contrat"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Approved automatically because auto-approval is enabled for this chat."
+msgstr "Approuvé automatiquement, car l’approbation automatique est activée pour ce clavardage."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid "Are you sure you want to delete this AI chat? All its content will be lost."
+msgstr "Êtes-vous sûr de vouloir supprimer ce clavardage IA ? Tout son contenu sera perdu."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Chat"
+msgstr "Clavardage"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_discuss_channel__channel_type
+msgid "Chat is private and unique between 2 persons. Group is private among invited persons. Channel can be freely joined (depending on its configuration)."
+msgstr "Le clavardage est privé et unique entre 2 personnes. Le groupe est privé parmi les personnes invitées. Le canal peut être librement rejoint (selon sa configuration)."
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_prompt_shortcut
+msgid "Convert a prompt in an email"
+msgstr "Convertir un prompt en courriel"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid "Delete AI chat"
+msgstr "Supprimer le clavardage IA"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_template
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_thread
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_customer_new_jersey
+msgid ""
+"Get a list of contacts in New Jersey. Output: Properly formatted list where each item is of the form \"Name (Email)\"\n"
+"Efficiency Note: Search on model res.partner via state_id.name and retrieve the name and email fields. Use the provided field names and don't search for the fields of res.partner model."
+msgstr ""
+"Obtenir une liste des contacts du New Jersey. Sortie : liste correctement formatée où chaque élément est de la forme \"Nom (Courriel)\".\n"
+"Note d’efficacité : recherchez dans le modèle res.partner via state_id.name et récupérez les champs name et courriel. Utilisez les noms de champs fournis et ne recherchez pas les champs du modèle res.partner."
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_composer_mixin
+msgid "Mail Composer Mixin"
+msgstr "Compositeur de courriels Mixin"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_render_mixin
+msgid "Mail Render Mixin"
+msgstr "Rendu de courriel Mixin"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "My Recent Chats"
+msgstr "Mes clavardages récents"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "New chat started."
+msgstr "Nouveau clavardage démarré."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No AI Chats yet."
+msgstr "Aucun clavardage IA pour le moment."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) utilisée lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue du partenaire principal est utilisée. Il s’agit généralement d’une expression de substitution fournissant la langue appropriée, par ex. {{ object.partner_id.lang }}."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "Resume previous chat"
+msgstr "Reprendre le clavardage précédent"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Share by email"
+msgstr "Partager par courriel"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI is already responding in this chat."
+msgstr "L’IA est déjà en train de répondre dans ce clavardage."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__state model:ir.model.fields,help:ai.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server actions\n"
+msgstr ""
+"Type d'action serveur. Les valeurs suivantes sont disponibles :\n"
+"- 'Mettre à jour un enregistrement' : mettre à jours les valeurs d'un enregistrement\n"
+"- 'Créer une activité' : créer une activité (Discussion)\n"
+"- 'Envoyer un courriel' : publier un message, une note ou envoyer un courriel (Discussion)\n"
+"- 'Envoyer un texto' : envoyer des textos, les enregistrer dans les documents (Texto)\n"
+"- 'Ajouter/supprimer des abonnés' : ajouter ou supprimer des abonnés sur un enregistrement (Discussion)\n"
+"- 'Créer un enregistrement' : créer un nouvel enregistrement avec de nouvelles valeurs\n"
+"- 'Exécuter un code' : exécuter un bloc de code Python\n"
+"- 'Envoyer une notification Webhook' : envoyer une demande de PUBLICATION à un système externe, également connu sous le nom de Webhook\n"
+"- 'Multi-Action' : définir une action qui déclenche plusieurs autres actions serveur.\n"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__mail_composer
+msgid "Write an email"
+msgstr "Rédiger un courriel"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Yes, always approve in this chat"
+msgstr "Oui, toujours approuver dans ce clavardage"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "✅ Auto-approval enabled for this chat."
+msgstr "✅ Approbation automatique activée pour ce clavardage."

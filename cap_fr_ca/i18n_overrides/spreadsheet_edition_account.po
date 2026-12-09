@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module spreadsheet_edition_account)\n"
+
+#. module: spreadsheet_edition_account
+#: model:ir.module.module,description:base.module_spreadsheet_edition_account model:ir.module.module,summary:base.module_spreadsheet_edition_account
+msgid "Enable fiscal year global filter in spreadsheet edition"
+msgstr "Activer le filtre global d'exercice financier dans l'édition des feuilles de calcul"
+
+#. module: spreadsheet_edition_account
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_edition_account
+msgid "Spreadsheet edition account"
+msgstr "Comptabilité pour l'édition des feuilles de calcul"

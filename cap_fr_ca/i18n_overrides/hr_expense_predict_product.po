@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_expense_predict_product)\n"
+
+#. module: hr_expense_predict_product
+#: model:ir.module.module,shortdesc:base.module_hr_expense_predict_product
+msgid "Hr Expense Predict product"
+msgstr "Prédiction des produits pour les comptes de dépenses RH"
+
+#. module: hr_expense_predict_product
+#: model:ir.module.module,summary:base.module_hr_expense_predict_product
+msgid "predict the product from the expense description based on old ones"
+msgstr "prédire le produit à partir de la description du compte de dépenses, sur la base des précédents"

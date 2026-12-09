@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_hr_recruitment_integration_website_livechat)\n"
+
+#. module: ai_hr_recruitment_integration_website_livechat
+#: model:ir.module.module,shortdesc:base.module_ai_hr_recruitment_integration_website_livechat
+msgid "AI HR Recruitment Integration Website Livechat"
+msgstr "Intégration IA RH Recrutement avec le clavardage en direct du site web"
+
+#. module: ai_hr_recruitment_integration_website_livechat
+#: model:ir.module.module,summary:base.module_ai_hr_recruitment_integration_website_livechat
+msgid "AI HR Recruitment Integration Website preview cards for website livechat"
+msgstr "- Cartes d’aperçu IA RH Recrutement pour le clavardage en direct du site web"

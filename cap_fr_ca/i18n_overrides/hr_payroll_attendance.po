@@ -1,0 +1,52 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_payroll_attendance)\n"
+
+#. module: hr_payroll_attendance
+#: model:hr.payroll.warning,description:hr_payroll_attendance.hr_payroll_warning_attendance_discrepancies
+msgid ""
+"\n"
+"Some employees have attendances but their payslips are not Attendance Based.\n"
+"            "
+msgstr ""
+"\n"
+"Certains employés ont des présences enregistrées, mais leurs talons de paie ne sont pas calculés sur la base des présences.\n"
+"            "
+
+#. module: hr_payroll_attendance
+#: model_terms:ir.ui.view,arch_db:hr_payroll_attendance.hr_attendance_view_form
+msgid "<span class=\"o_stat_text\">Linked Payslip</span>"
+msgstr "<span class=\"o_stat_text\">Talon de paie lié</span>"
+
+#. module: hr_payroll_attendance
+#: model_terms:ir.ui.view,arch_db:hr_payroll_attendance.res_config_settings_view_form
+msgid "Are your employees' payslips attendance based?"
+msgstr "Les talons de paie de vos employés sont-ils basés sur les présences ?"
+
+#. module: hr_payroll_attendance
+#. odoo-python
+#: code:addons/hr_payroll_attendance/models/hr_payslip_run.py:0
+msgid "Attendances must be approved before validating final payslips."
+msgstr "Les présences doivent être approuvées avant de valider les talons de paie définitives."
+
+#. module: hr_payroll_attendance
+#: model:ir.model,name:hr_payroll_attendance.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll_attendance
+#: model:ir.model.fields,field_description:hr_payroll_attendance.field_hr_attendance__payslip_id
+msgid "Payslip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll_attendance
+#: model:ir.model.fields,help:hr_payroll_attendance.field_hr_employee__attendance_based model:ir.model.fields,help:hr_payroll_attendance.field_hr_payslip__attendance_based model:ir.model.fields,help:hr_payroll_attendance.field_hr_version__attendance_based
+msgid "When enabled, payslips are computed from badge records rather than the employee's work schedule. Time off is always accounted for."
+msgstr "Lorsque cette option est activée, les talons de paie sont calculés à partir des enregistrements de pointage plutôt que de l'horaire de travail de l'employé. Les congés sont toujours pris en compte."

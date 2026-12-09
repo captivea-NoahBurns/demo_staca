@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_payment_interco)\n"
+
+#. module: account_payment_interco
+#: model:ir.module.module,summary:base.module_account_payment_interco
+msgid "Enable Intercompany payments to reconcile with their invoices on post."
+msgstr "Activer les paiements inter-sociétés pour les rapprocher avec leurs factures lors de la comptabilisation."
+
+#. module: account_payment_interco
+#: model:ir.model.fields,help:account_payment_interco.field_res_company__account_interco_receivable_id model:ir.model.fields,help:account_payment_interco.field_res_config_settings__account_interco_receivable_id
+msgid "The account where Intercompany credit note payments will be cleared"
+msgstr "Le compte sur lequel les paiements de notes de crédit inter-sociétés seront compensés"

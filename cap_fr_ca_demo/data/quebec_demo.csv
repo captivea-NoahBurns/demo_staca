@@ -1,0 +1,1111 @@
+model,xmlid,field,odoo_value,quebec_value
+crm.lead,crm.crm_case_1,city,Paris,Montréal
+crm.lead,crm.crm_case_1,contact_name,Jacques Dunagan,Jacques Dugas
+crm.lead,crm.crm_case_1,country_id,base.fr,base.ca
+crm.lead,crm.crm_case_1,email_from,jdunagan@leclub.example.com,jacques.dugas@leclub.example.com
+crm.lead,crm.crm_case_1,function,Training Manager,Responsable de la formation
+crm.lead,crm.crm_case_1,name,Club Office Furniture,Le Club : mobilier de bureau
+crm.lead,crm.crm_case_1,partner_name,Le Club SARL,Le Club du bureau inc.
+crm.lead,crm.crm_case_1,phone,+33 1 25 54 45 68,+1 514-555-0168
+crm.lead,crm.crm_case_1,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_1,street,Rue Léon Dierx 73,"5250, boulevard Saint-Laurent"
+crm.lead,crm.crm_case_1,zip,93190,H2T 1S1
+crm.lead,crm.crm_case_10,city,Madrid,Gatineau
+crm.lead,crm.crm_case_10,contact_name,Jose Garcia,Hugo Lalonde
+crm.lead,crm.crm_case_10,country_id,base.es,base.ca
+crm.lead,crm.crm_case_10,email_from,jga@solar.example.com,hugo.lalonde@solar.example.com
+crm.lead,crm.crm_case_10,function,Medical illustrator,Illustrateur médical
+crm.lead,crm.crm_case_10,name,Design Software Info,Renseignements sur le logiciel de design
+crm.lead,crm.crm_case_10,partner_name,Solar IT,Solaire TI inc.
+crm.lead,crm.crm_case_10,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_10,zip,28001,J8T 8E4
+crm.lead,crm.crm_case_11,city,Wavre,Québec
+crm.lead,crm.crm_case_11,contact_name,Thomas Passot,Thomas Paradis
+crm.lead,crm.crm_case_11,country_id,base.be,base.ca
+crm.lead,crm.crm_case_11,email_from,bhu.a100@ic.example.com,thomas.paradis@ic.example.com
+crm.lead,crm.crm_case_11,function,Functional Consultant,Conseiller fonctionnel
+crm.lead,crm.crm_case_11,name,Estimation for Office Furniture,Estimation pour du mobilier de bureau
+crm.lead,crm.crm_case_11,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_11,phone,(623)-853-7197,+1 418-555-0169
+crm.lead,crm.crm_case_11,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_11,zip,1300,G1V 1R7
+crm.lead,crm.crm_case_12,city,Shenzhen,Brossard
+crm.lead,crm.crm_case_12,contact_name,Bojing Hú,Minh Tran
+crm.lead,crm.crm_case_12,country_id,base.cn,base.ca
+crm.lead,crm.crm_case_12,email_from,bhu.a100@ic.example.com,minh.tran@ic.example.com
+crm.lead,crm.crm_case_12,name,Quotation for 100 Desks,Soumission pour 100 bureaux
+crm.lead,crm.crm_case_12,partner_name,Incom Corporation,Incom ltée
+crm.lead,crm.crm_case_12,phone,(623)-853-7197,+1 450-555-0170
+crm.lead,crm.crm_case_12,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_13,city,Melbourne,Laval
+crm.lead,crm.crm_case_13,contact_name,Will McEncroe,Guillaume Marcotte
+crm.lead,crm.crm_case_13,country_id,base.au,base.ca
+crm.lead,crm.crm_case_13,email_from,willmac@rediffmail.example.com,guillaume.marcotte@rediffmail.example.com
+crm.lead,crm.crm_case_13,name,Quote for 12 Tables,Soumission pour 12 tables
+crm.lead,crm.crm_case_13,partner_name,Rediff Mail,Rediff Médias inc.
+crm.lead,crm.crm_case_13,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_13,street,Kensington Road 189,"3000, boulevard Le Carrefour"
+crm.lead,crm.crm_case_14,city,Pleasant Hill,Québec
+crm.lead,crm.crm_case_14,country_id,base.us,base.ca
+crm.lead,crm.crm_case_14,email_from,info@agrolait.com,info@acme.example.com
+crm.lead,crm.crm_case_14,name,Office Design Project,Projet d'aménagement de bureaux
+crm.lead,crm.crm_case_14,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_14,phone,(603)-996-3829,+1 418-555-0110
+crm.lead,crm.crm_case_14,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_14,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+crm.lead,crm.crm_case_14,zip,94523,G1V 1R7
+crm.lead,crm.crm_case_15,city,Pleasant Hill,Québec
+crm.lead,crm.crm_case_15,country_id,base.us,base.ca
+crm.lead,crm.crm_case_15,email_from,info@agrolait.com,info@acme.example.com
+crm.lead,crm.crm_case_15,name,Info about services,Renseignements sur les services
+crm.lead,crm.crm_case_15,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_15,phone,(603)-996-3829,+1 418-555-0110
+crm.lead,crm.crm_case_15,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_15,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+crm.lead,crm.crm_case_15,zip,94523,G1V 1R7
+crm.lead,crm.crm_case_16,city,Liverpool,Sherbrooke
+crm.lead,crm.crm_case_16,contact_name,Robin Smith,Robin Lemay
+crm.lead,crm.crm_case_16,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_16,email_from,info@deltapc.example.com,robin.lemay@deltapc.example.com
+crm.lead,crm.crm_case_16,name,Global Solutions: Furniture,Solutions Globales : mobilier
+crm.lead,crm.crm_case_16,partner_name,Global Solutions,Solutions Globales inc.
+crm.lead,crm.crm_case_16,phone,(803)-873-6126,+1 819-555-0171
+crm.lead,crm.crm_case_16,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_16,street,Union Road,"2500, rue Galt Ouest"
+crm.lead,crm.crm_case_16,zip,L25 4RL,J1K 1L2
+crm.lead,crm.crm_case_17,city,Brussels,Trois-Rivières
+crm.lead,crm.crm_case_17,contact_name,Oliver Passot,Olivier Paradis
+crm.lead,crm.crm_case_17,country_id,base.be,base.ca
+crm.lead,crm.crm_case_17,email_from,olivier.passo@balmer.inc.sa,olivier.paradis@distributions-balmer.example.com
+crm.lead,crm.crm_case_17,name,Balmer Inc: Potential Distributor,Distributions Balmer : distributeur potentiel
+crm.lead,crm.crm_case_17,partner_name,BalmerInc S.A.,Distributions Balmer inc.
+crm.lead,crm.crm_case_17,phone,+32 469 12 45 78,+1 819-555-0172
+crm.lead,crm.crm_case_17,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_17,street,"Rue des Palais 51, bte 33","1350, rue Royale, bureau 33"
+crm.lead,crm.crm_case_17,zip,1100,G9A 4J4
+crm.lead,crm.crm_case_18,city,London,Montréal
+crm.lead,crm.crm_case_18,contact_name,Leland Martinez,Léo Martineau
+crm.lead,crm.crm_case_18,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_18,email_from,info@deltapc.example.com,leo.martineau@deltapc.example.com
+crm.lead,crm.crm_case_18,name,DeltaPC: 10 Computer Desks,Delta PC : 10 bureaux d'ordinateur
+crm.lead,crm.crm_case_18,partner_name,Delta PC,Informatique Delta PC
+crm.lead,crm.crm_case_18,phone,(803)-873-6126,+1 514-555-0173
+crm.lead,crm.crm_case_18,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_18,street,3661 Station Street,"3400, rue Jean-Talon Ouest"
+crm.lead,crm.crm_case_19,city,Caracas,Québec
+crm.lead,crm.crm_case_19,contact_name,Nhomar,Normand
+crm.lead,crm.crm_case_19,country_id,base.ve,base.ca
+crm.lead,crm.crm_case_19,email_from,vauxoo@yourcompany.example.com,normand@yourcompany.example.com
+crm.lead,crm.crm_case_19,name,Customizable Desk,Bureau personnalisable
+crm.lead,crm.crm_case_19,partner_name,Vauxoo,Conseils Vauquelin inc.
+crm.lead,crm.crm_case_19,phone,+58 212 681 0538,+1 418-555-0174
+crm.lead,crm.crm_case_19,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_19,street,"3rd Floor, Room 3-C,","500, boulevard Charest Est, 3e étage"
+crm.lead,crm.crm_case_19,zip,1090,G1K 3J4
+crm.lead,crm.crm_case_2,city,Bordeaux,Saguenay
+crm.lead,crm.crm_case_2,contact_name,Marc Dufour,Martin Dufour
+crm.lead,crm.crm_case_2,country_id,base.fr,base.ca
+crm.lead,crm.crm_case_2,email_from,md@oilcompany.fr,martin.dufour@huiles-petit-nord.example.com
+crm.lead,crm.crm_case_2,function,Purchase Manager,Directeur des achats
+crm.lead,crm.crm_case_2,name,Design Software,Logiciel de design
+crm.lead,crm.crm_case_2,partner_name,The Oil Company,Huiles Petit-Nord inc.
+crm.lead,crm.crm_case_2,phone,+33 1 25 54 45 69,+1 418-555-0175
+crm.lead,crm.crm_case_2,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_2,street,Rue Ignasse Blanchoux 214/32,"1000, boulevard Talbot"
+crm.lead,crm.crm_case_2,zip,33000,G7H 4B5
+crm.lead,crm.crm_case_20,city,Chicago,Laval
+crm.lead,crm.crm_case_20,contact_name,John M. Brown,Jean M. Brunet
+crm.lead,crm.crm_case_20,country_id,base.us,base.ca
+crm.lead,crm.crm_case_20,email_from,john.b@tech.info,jean.brunet@technologies-epique.example.com
+crm.lead,crm.crm_case_20,name,Distributor Contract,Contrat de distribution
+crm.lead,crm.crm_case_20,partner_name,Epic Technologies,Technologies Épique inc.
+crm.lead,crm.crm_case_20,phone,+1 312 349 2324,+1 450-555-0176
+crm.lead,crm.crm_case_20,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_20,zip,60610,H7N 5H9
+crm.lead,crm.crm_case_21,city,Birmingham,Terrebonne
+crm.lead,crm.crm_case_21,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_21,email_from,info@deltapc.example.com,info@tapis-pret-a-poser.example.com
+crm.lead,crm.crm_case_21,name,Office Design and Architecture,Aménagement et architecture de bureaux
+crm.lead,crm.crm_case_21,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+crm.lead,crm.crm_case_21,phone,(803)-873-6126,+1 450-555-0112
+crm.lead,crm.crm_case_21,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_21,street,Cannon Hill Park,"1185, boulevard Moody"
+crm.lead,crm.crm_case_21,zip,B46 3AG,J6W 3Z5
+crm.lead,crm.crm_case_22,city,Fremont,Montréal
+crm.lead,crm.crm_case_22,contact_name,Benjamin Flores,Benjamin Fleury
+crm.lead,crm.crm_case_22,country_id,base.us,base.ca
+crm.lead,crm.crm_case_22,email_from,vauxoo@yourcompany.example.com,benjamin.fleury@yourcompany.example.com
+crm.lead,crm.crm_case_22,name,5 VP Chairs,5 fauteuils de direction
+crm.lead,crm.crm_case_22,partner_name,Nebula Business,Groupe Nébula inc.
+crm.lead,crm.crm_case_22,phone,+58 212 681 0538,+1 438-555-0177
+crm.lead,crm.crm_case_22,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_22,street,4557 De Silva St,"88, avenue du Mont-Royal Est"
+crm.lead,crm.crm_case_22,zip,94538,H2T 1N6
+crm.lead,crm.crm_case_23,city,Stockton,Saguenay
+crm.lead,crm.crm_case_23,country_id,base.us,base.ca
+crm.lead,crm.crm_case_23,email_from,lumber-inv92@example.com,info@bois-lavigueur.example.com
+crm.lead,crm.crm_case_23,name,Access to Online Catalog,Accès au catalogue en ligne
+crm.lead,crm.crm_case_23,partner_name,Lumber Inc,Bois Lavigueur inc.
+crm.lead,crm.crm_case_23,phone,(828)-316-0593,+1 418-555-0109
+crm.lead,crm.crm_case_23,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_23,street,1337 N San Joaquin St,"2655, boulevard du Royaume"
+crm.lead,crm.crm_case_23,zip,95202,G7S 4S9
+crm.lead,crm.crm_case_24,city,Lima,Rimouski
+crm.lead,crm.crm_case_24,country_id,base.pe,base.ca
+crm.lead,crm.crm_case_24,email_from,info@mycompany.net,info@example.com
+crm.lead,crm.crm_case_24,name,Need 20 Desks,Besoin de 20 bureaux
+crm.lead,crm.crm_case_24,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_25,city,Buenos Aires,Longueuil
+crm.lead,crm.crm_case_25,contact_name,Henry Jordan,Henri Jourdain
+crm.lead,crm.crm_case_25,country_id,base.ar,base.ca
+crm.lead,crm.crm_case_25,email_from,henry@elight.com,henri.jourdain@industries-e-lumiere.example.com
+crm.lead,crm.crm_case_25,name,Modern Open Space,Aire ouverte moderne
+crm.lead,crm.crm_case_25,partner_name,E-light Industry,Industries É-Lumière ltée
+crm.lead,crm.crm_case_25,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_25,street,"Palermo, Capital Federal","825, rue Saint-Laurent Ouest"
+crm.lead,crm.crm_case_25,zip,B7313,J4K 2V1
+crm.lead,crm.crm_case_26,city,Pleasant Hill,Québec
+crm.lead,crm.crm_case_26,country_id,base.us,base.ca
+crm.lead,crm.crm_case_26,email_from,info@agrolait.com,info@acme.example.com
+crm.lead,crm.crm_case_26,name,Open Space Design,Aménagement d'une aire ouverte
+crm.lead,crm.crm_case_26,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_26,phone,(603)-996-3829,+1 418-555-0110
+crm.lead,crm.crm_case_26,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_26,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+crm.lead,crm.crm_case_26,zip,94523,G1V 1R7
+crm.lead,crm.crm_case_27,city,Pleasant Hill,Québec
+crm.lead,crm.crm_case_27,country_id,base.us,base.ca
+crm.lead,crm.crm_case_27,email_from,info@agrolait.com,info@acme.example.com
+crm.lead,crm.crm_case_27,name,Interest in your products,Intérêt pour vos produits
+crm.lead,crm.crm_case_27,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_27,phone,(603)-996-3829,+1 418-555-0110
+crm.lead,crm.crm_case_27,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_27,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+crm.lead,crm.crm_case_27,zip,94523,G1V 1R7
+crm.lead,crm.crm_case_28,city,Pleasant Hill,Québec
+crm.lead,crm.crm_case_28,country_id,base.us,base.ca
+crm.lead,crm.crm_case_28,email_from,info@agrolait.com,info@acme.example.com
+crm.lead,crm.crm_case_28,name,Furnish a 60m² office,Meubler un bureau de 60 m²
+crm.lead,crm.crm_case_28,partner_name,Acme Corporation,Acmé inc.
+crm.lead,crm.crm_case_28,phone,(603)-996-3829,+1 418-555-0110
+crm.lead,crm.crm_case_28,state_id,base.state_us_5,base.state_ca_qc
+crm.lead,crm.crm_case_28,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+crm.lead,crm.crm_case_28,zip,94523,G1V 1R7
+crm.lead,crm.crm_case_29,city,Paris,Montréal
+crm.lead,crm.crm_case_29,contact_name,Jacques Dunagan,Jacques Dugas
+crm.lead,crm.crm_case_29,country_id,base.fr,base.ca
+crm.lead,crm.crm_case_29,email_from,jdunagan@leclub.example.com,jacques.dugas@leclub.example.com
+crm.lead,crm.crm_case_29,function,Training Manager,Responsable de la formation
+crm.lead,crm.crm_case_29,name,Club Office More Desks,Le Club : bureaux supplémentaires
+crm.lead,crm.crm_case_29,partner_name,Le Club SARL,Le Club du bureau inc.
+crm.lead,crm.crm_case_29,phone,+33 1 25 54 45 68,+1 514-555-0168
+crm.lead,crm.crm_case_29,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_29,street,Rue Léon Dierx 73,"5250, boulevard Saint-Laurent"
+crm.lead,crm.crm_case_29,zip,93190,H2T 1S1
+crm.lead,crm.crm_case_3,city,New York,Montréal
+crm.lead,crm.crm_case_3,contact_name,John Miller,Jean Meunier
+crm.lead,crm.crm_case_3,country_id,base.us,base.ca
+crm.lead,crm.crm_case_3,email_from,contact@thekompany.example.com,jean.meunier@thekompany.example.com
+crm.lead,crm.crm_case_3,name,Pricing for 25 desks,Prix pour 25 bureaux
+crm.lead,crm.crm_case_3,partner_name,The Kompany,La Kompagnie
+crm.lead,crm.crm_case_3,phone,+1 555 754 3010,+1 514-555-0178
+crm.lead,crm.crm_case_3,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_3,street,Lafayette Ave 450/12,"1250, rue Sainte-Catherine Ouest, bureau 12"
+crm.lead,crm.crm_case_3,zip,10001,H3G 1P1
+crm.lead,crm.crm_case_30,city,Brussels,Saint-Jérôme
+crm.lead,crm.crm_case_30,country_id,base.fr,base.ca
+crm.lead,crm.crm_case_30,email_from,GastonRochon@example.com,gaston.rochon@example.com
+crm.lead,crm.crm_case_30,function,Director,Directeur
+crm.lead,crm.crm_case_30,name,Acadia College Furniture,Collège Val-des-Cèdres : mobilier
+crm.lead,crm.crm_case_30,partner_name,Acadia College,Collège Val-des-Cèdres
+crm.lead,crm.crm_case_30,phone,+32 22 33 54 07,+1 450-555-0179
+crm.lead,crm.crm_case_30,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_30,street,Rue du Commerce 93,"275, rue Labelle"
+crm.lead,crm.crm_case_30,zip,1080,J7Z 5L9
+crm.lead,crm.crm_case_31,city,Wiltz,Boucherville
+crm.lead,crm.crm_case_31,contact_name,Erik N. French,Éric N. Lefrançois
+crm.lead,crm.crm_case_31,country_id,base.li,base.ca
+crm.lead,crm.crm_case_31,email_from,ErikNFrench@armyspy.com,eric.lefrancois@example.com
+crm.lead,crm.crm_case_31,name,Devis pour 150 tapis,Soumission pour 150 tapis
+crm.lead,crm.crm_case_31,phone,+352 123 456 789,+1 450-555-0180
+crm.lead,crm.crm_case_31,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_31,street,B,"1250, boulevard de Montarville"
+crm.lead,crm.crm_case_31,zip,9510,J4B 5Y9
+crm.lead,crm.crm_case_32,city,Chevy Chase,Lévis
+crm.lead,crm.crm_case_32,contact_name,Erik N. French,Éric N. Lefrançois
+crm.lead,crm.crm_case_32,country_id,base.au,base.ca
+crm.lead,crm.crm_case_32,email_from,ErikNFrench@armyspy.com,eric.lefrancois@example.com
+crm.lead,crm.crm_case_32,name,Quote for 600 Chairs,Soumission pour 600 chaises
+crm.lead,crm.crm_case_32,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_32,street,1920 Del Dew Drive,"5700, boulevard Guillaume-Couture"
+crm.lead,crm.crm_case_4,city,Manchester,Montréal
+crm.lead,crm.crm_case_4,contact_name,Henry Campbell,Henri Champagne
+crm.lead,crm.crm_case_4,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_4,email_from,hmc@yahoo.example.com,henri.champagne@yahoo.example.com
+crm.lead,crm.crm_case_4,name,Campbell: Chairs,Champagne : chaises
+crm.lead,crm.crm_case_4,partner_name,Burstein Applebee,Bernier Lapommeraie inc.
+crm.lead,crm.crm_case_4,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_4,street,United Street 68,"1500, rue Notre-Dame Ouest"
+crm.lead,crm.crm_case_4,zip,03101,H3C 1L1
+crm.lead,crm.crm_case_5,city,Philadelphia,Montréal
+crm.lead,crm.crm_case_5,contact_name,Carrie Helle,Caroline Hélie
+crm.lead,crm.crm_case_5,country_id,base.us,base.ca
+crm.lead,crm.crm_case_5,email_from,helle@stonageit.example.com,caroline.helie@stonageit.example.com
+crm.lead,crm.crm_case_5,function,Purchase Manager,Directrice des achats
+crm.lead,crm.crm_case_5,name,Quotation for 50 Chairs,Soumission pour 50 chaises
+crm.lead,crm.crm_case_5,partner_name,Stonage IT,Pierre-Âge TI inc.
+crm.lead,crm.crm_case_5,phone,+1 813 494 5005,+1 438-555-0181
+crm.lead,crm.crm_case_5,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_5,street,West Allegheny Ave 800,"355, rue Peel"
+crm.lead,crm.crm_case_5,zip,1909,H3C 2G9
+crm.lead,crm.crm_case_6,city,Roma,Québec
+crm.lead,crm.crm_case_6,contact_name,Tina Pinero,Valérie Pinard
+crm.lead,crm.crm_case_6,country_id,base.it,base.ca
+crm.lead,crm.crm_case_6,email_from,tina@opensides.example.com,valerie.pinard@opensides.example.com
+crm.lead,crm.crm_case_6,function,Consultant,Conseillère
+crm.lead,crm.crm_case_6,name,Opensides: Need Info,Côté Ouvert : demande de renseignements
+crm.lead,crm.crm_case_6,partner_name,Opensides,Côté Ouvert enr.
+crm.lead,crm.crm_case_6,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_6,zip,00118,G1T 1Z3
+crm.lead,crm.crm_case_7,city,Rio de Janeiro,Drummondville
+crm.lead,crm.crm_case_7,contact_name,Wendi Baltz,Véronique Beaudoin
+crm.lead,crm.crm_case_7,country_id,base.br,base.ca
+crm.lead,crm.crm_case_7,function,Journalist,Journaliste
+crm.lead,crm.crm_case_7,name,Gardner: Desks Replacement,Groupe Jardinier : remplacement de bureaux
+crm.lead,crm.crm_case_7,partner_name,Gardner Group,Groupe Jardinier inc.
+crm.lead,crm.crm_case_7,phone,+11 55 21 5555 5555,+1 819-555-0182
+crm.lead,crm.crm_case_7,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_7,street,R. Sen. Pompeu,"355, rue Lindsay"
+crm.lead,crm.crm_case_7,zip,29000,J2B 1G8
+crm.lead,crm.crm_case_8,city,London,Montréal
+crm.lead,crm.crm_case_8,contact_name,Logan,Loïc
+crm.lead,crm.crm_case_8,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_8,email_from,logan_expert@gmail.example.com,loic@gmail.example.com
+crm.lead,crm.crm_case_8,function,Sales,Ventes
+crm.lead,crm.crm_case_8,name,Product Catalog,Catalogue de produits
+crm.lead,crm.crm_case_8,partner_name,ESM Expert,ESM Expert-Conseil inc.
+crm.lead,crm.crm_case_8,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_8,zip,E1AB,H2X 1Y4
+crm.lead,crm.crm_case_9,city,Oxford,Sherbrooke
+crm.lead,crm.crm_case_9,contact_name,Delisle Albert,Albert Delisle
+crm.lead,crm.crm_case_9,country_id,base.uk,base.ca
+crm.lead,crm.crm_case_9,email_from,d.albert@marketing-business.example.com,albert.delisle@marketing-business.example.com
+crm.lead,crm.crm_case_9,function,Sales,Ventes
+crm.lead,crm.crm_case_9,name,Reseller: Office furniture,Revendeur : mobilier de bureau
+crm.lead,crm.crm_case_9,partner_name,Marketing Business,Marketing Affaires inc.
+crm.lead,crm.crm_case_9,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_9,zip,OX1 1RQ,J1H 5H3
+crm.lead,crm.crm_case_graph_1,city,Milan,Terrebonne
+crm.lead,crm.crm_case_graph_1,contact_name,Max Johnson,Maxime Jodoin
+crm.lead,crm.crm_case_graph_1,country_id,base.it,base.ca
+crm.lead,crm.crm_case_graph_1,email_from,max123@itconsult.com,maxime.jodoin@example.com
+crm.lead,crm.crm_case_graph_1,name,Recurring delivery contract,Contrat de livraison récurrente
+crm.lead,crm.crm_case_graph_1,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_10,city,Tokyo,Montréal
+crm.lead,crm.crm_case_graph_10,contact_name,Napoleon Grabert,Napoléon Gravel
+crm.lead,crm.crm_case_graph_10,country_id,base.jp,base.ca
+crm.lead,crm.crm_case_graph_10,email_from,ngrabert2@dailymail.co.uk,napoleon.gravel@jumelix.example.com
+crm.lead,crm.crm_case_graph_10,name,Furniture for new location,Mobilier pour la nouvelle succursale
+crm.lead,crm.crm_case_graph_10,partner_name,Twinte,Jumelix inc.
+crm.lead,crm.crm_case_graph_10,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_11,city,Wurigelebur,Gatineau
+crm.lead,crm.crm_case_graph_11,contact_name,Franny Seiller,Francine Sellier
+crm.lead,crm.crm_case_graph_11,country_id,base.id,base.ca
+crm.lead,crm.crm_case_graph_11,email_from,fseiller1@theglobeandmail.com,francine.sellier@bureaux-yozio.example.com
+crm.lead,crm.crm_case_graph_11,name,Modernize old offices,Moderniser les anciens bureaux
+crm.lead,crm.crm_case_graph_11,partner_name,Yozio,Bureaux Yozio ltée
+crm.lead,crm.crm_case_graph_11,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_12,city,Brussels,Québec
+crm.lead,crm.crm_case_graph_12,contact_name,Tommi Brockhouse,Tommy Brochu
+crm.lead,crm.crm_case_graph_12,country_id,base.be,base.ca
+crm.lead,crm.crm_case_graph_12,email_from,tbrockhouse0@google.pl,tommy.brochu@fenetres-gabcube.example.com
+crm.lead,crm.crm_case_graph_12,name,Quote for 35 windows,Soumission pour 35 fenêtres
+crm.lead,crm.crm_case_graph_12,partner_name,Gabcube,Fenêtres Gabcube inc.
+crm.lead,crm.crm_case_graph_12,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_2,city,London,Montréal
+crm.lead,crm.crm_case_graph_2,contact_name,Aloysius Akred,Alphonse Aucoin
+crm.lead,crm.crm_case_graph_2,country_id,base.gr,base.ca
+crm.lead,crm.crm_case_graph_2,email_from,aakreda@theglobeandmail.com,alphonse.aucoin@example.com
+crm.lead,crm.crm_case_graph_2,name,Need info about pricing,Renseignements sur les prix
+crm.lead,crm.crm_case_graph_2,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_2,street,1 Russel square,"6700, avenue du Parc"
+crm.lead,crm.crm_case_graph_3,city,Canguaretama,Laval
+crm.lead,crm.crm_case_graph_3,contact_name,Rosalynd Oxshott,Rosalie Auclair
+crm.lead,crm.crm_case_graph_3,country_id,base.br,base.ca
+crm.lead,crm.crm_case_graph_3,email_from,roxshott9@trellian.com,rosalie.auclair@photobogue.example.com
+crm.lead,crm.crm_case_graph_3,name,Trelian New Offices,Photobogue : nouveaux bureaux
+crm.lead,crm.crm_case_graph_3,partner_name,Photobug,Photobogue inc.
+crm.lead,crm.crm_case_graph_3,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_4,city,Valejas,Saint-Jérôme
+crm.lead,crm.crm_case_graph_4,contact_name,Myrna Limprecht,Myriam Lemire
+crm.lead,crm.crm_case_graph_4,country_id,base.pt,base.ca
+crm.lead,crm.crm_case_graph_4,email_from,mlimprecht8@fastcompany.com,myriam.lemire@example.com
+crm.lead,crm.crm_case_graph_4,name,Branded Furniture,Mobilier à l'image de la marque
+crm.lead,crm.crm_case_graph_4,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_5,city,Boafeo,Granby
+crm.lead,crm.crm_case_graph_5,contact_name,Alys Kalinovich,Alice Kowalski
+crm.lead,crm.crm_case_graph_5,country_id,base.id,base.ca
+crm.lead,crm.crm_case_graph_5,email_from,akalinovich7@tinypic.com,alice.kowalski@jalou.example.com
+crm.lead,crm.crm_case_graph_5,name,Design New Shelves,Concevoir de nouvelles tablettes
+crm.lead,crm.crm_case_graph_5,partner_name,Jaloo,Jalou enr.
+crm.lead,crm.crm_case_graph_5,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_6,city,Gvardeysk,Montréal
+crm.lead,crm.crm_case_graph_6,contact_name,Jennine Jobbins,Jeannine Jobin
+crm.lead,crm.crm_case_graph_6,country_id,base.ru,base.ca
+crm.lead,crm.crm_case_graph_6,email_from,jjobbins6@simplemachines.org,jeannine.jobin@rythmo-mix.example.com
+crm.lead,crm.crm_case_graph_6,name,Office chairs,Chaises de bureau
+crm.lead,crm.crm_case_graph_6,partner_name,Shufflebeat,Rythmo-Mix inc.
+crm.lead,crm.crm_case_graph_6,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_7,city,Amsterdam,Longueuil
+crm.lead,crm.crm_case_graph_7,contact_name,Elmo Espinazo,Emilio Espinoza
+crm.lead,crm.crm_case_graph_7,country_id,base.nl,base.ca
+crm.lead,crm.crm_case_graph_7,email_from,eespinazo5@reuters.com,emilio.espinoza@jasette-reelle.example.com
+crm.lead,crm.crm_case_graph_7,name,Cleaning subscription,Abonnement d'entretien ménager
+crm.lead,crm.crm_case_graph_7,partner_name,Realblab,Jasette Réelle enr.
+crm.lead,crm.crm_case_graph_7,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_8,city,Odoyev,Saguenay
+crm.lead,crm.crm_case_graph_8,contact_name,Chalmers Redford,Clément Rochefort
+crm.lead,crm.crm_case_graph_8,country_id,base.ru,base.ca
+crm.lead,crm.crm_case_graph_8,email_from,credford4@salon.com,clement.rochefort@muxo.example.com
+crm.lead,crm.crm_case_graph_8,name,Custom Desks (100 pieces),Bureaux sur mesure (100 unités)
+crm.lead,crm.crm_case_graph_8,partner_name,Muxo,Muxo ltée
+crm.lead,crm.crm_case_graph_8,state_id,,base.state_ca_qc
+crm.lead,crm.crm_case_graph_9,city,Dahu Satu,Brossard
+crm.lead,crm.crm_case_graph_9,contact_name,Itch Kirvell,Ismaël Kirouac
+crm.lead,crm.crm_case_graph_9,country_id,base.id,base.ca
+crm.lead,crm.crm_case_graph_9,email_from,ikirvell3@gnu.org,ismael.kirouac@boite-a-ski.example.com
+crm.lead,crm.crm_case_graph_9,name,Need a price: urgent,Besoin d'un prix : urgent
+crm.lead,crm.crm_case_graph_9,partner_name,Skibox,Boîte-à-Ski inc.
+crm.lead,crm.crm_case_graph_9,state_id,,base.state_ca_qc
+crm.team,sales_team.crm_team_1,name,Pre-Sales,Avant-vente
+crm.team,sales_team.team_sales_department,name,Sales,Ventes
+helpdesk.team,helpdesk.helpdesk_team1,name,Customer Care,Service à la clientèle
+helpdesk.team,helpdesk.helpdesk_team2,name,IT Support (Auto Assignment by Tags),Soutien TI (assignation automatique par étiquettes)
+helpdesk.team,helpdesk.helpdesk_team3,name,VIP Support,Soutien VIP
+helpdesk.ticket,helpdesk.helpdesk_ticket_1,name,Kitchen collapsing,Cuisine qui s'effondre
+helpdesk.ticket,helpdesk.helpdesk_ticket_1,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,helpdesk.helpdesk_ticket_10,name,Ugly Chair,Chaise laide
+helpdesk.ticket,helpdesk.helpdesk_ticket_10,partner_name,Acme Corporation,Acmé inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_11,name,Couch,Divan
+helpdesk.ticket,helpdesk.helpdesk_ticket_11,partner_name,Wood Corner,Coin du Bois enr.
+helpdesk.ticket,helpdesk.helpdesk_ticket_12,name,Chair wheels aren’t working,Les roulettes de la chaise ne fonctionnent pas
+helpdesk.ticket,helpdesk.helpdesk_ticket_12,partner_name,Chester Reed,Charles Lapointe
+helpdesk.ticket,helpdesk.helpdesk_ticket_13,name,Cabinet Colour and Lock aren't proper,Couleur et serrure de l'armoire non conformes
+helpdesk.ticket,helpdesk.helpdesk_ticket_13,partner_name,The Jackson Group,Groupe Jalbert inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_14,name,Lamp Stand is bent,Le pied de la lampe est plié
+helpdesk.ticket,helpdesk.helpdesk_ticket_14,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_15,name,Table legs are unbalanced,Les pattes de la table sont inégales
+helpdesk.ticket,helpdesk.helpdesk_ticket_15,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,helpdesk.helpdesk_ticket_16,name,Drawer’s slides and handle have a defect,Les glissières et la poignée du tiroir sont défectueuses
+helpdesk.ticket,helpdesk.helpdesk_ticket_16,partner_name,Acme Corporation,Acmé inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_17,name,Want to change the place of the dining area,Je veux déplacer le coin repas
+helpdesk.ticket,helpdesk.helpdesk_ticket_17,partner_name,Gemini Furniture,Meubles Gémeaux ltée
+helpdesk.ticket,helpdesk.helpdesk_ticket_18,name,Received Product is damaged,Produit reçu endommagé
+helpdesk.ticket,helpdesk.helpdesk_ticket_18,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,helpdesk.helpdesk_ticket_19,name,Delivered wood panel is not what I ordered,Le panneau de bois livré n'est pas celui que j'ai commandé
+helpdesk.ticket,helpdesk.helpdesk_ticket_19,partner_name,Wood Corner,Coin du Bois enr.
+helpdesk.ticket,helpdesk.helpdesk_ticket_2,name,Where can I download a catalog?,Où puis-je télécharger un catalogue?
+helpdesk.ticket,helpdesk.helpdesk_ticket_2,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_20,name,Table not delivered on time,Table non livrée à temps
+helpdesk.ticket,helpdesk.helpdesk_ticket_20,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,helpdesk.helpdesk_ticket_21,name,Where can I shop the same product?,Où puis-je magasiner le même produit?
+helpdesk.ticket,helpdesk.helpdesk_ticket_21,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_22,name,What's the best kitchen cabinet varnish for your home?,Quel est le meilleur vernis pour mes armoires de cuisine?
+helpdesk.ticket,helpdesk.helpdesk_ticket_22,partner_name,Chester Reed,Charles Lapointe
+helpdesk.ticket,helpdesk.helpdesk_ticket_23,name,What customization features are available for cabinet?,Quelles options de personnalisation sont offertes pour les armoires?
+helpdesk.ticket,helpdesk.helpdesk_ticket_23,partner_name,Chester Reed,Charles Lapointe
+helpdesk.ticket,helpdesk.helpdesk_ticket_24,name,Projector Display Problem,Problème d'affichage du projecteur
+helpdesk.ticket,helpdesk.helpdesk_ticket_24,partner_name,Wood Corner,Coin du Bois enr.
+helpdesk.ticket,helpdesk.helpdesk_ticket_25,name,Computer halted and caught fire,L'ordinateur a planté et pris feu
+helpdesk.ticket,helpdesk.helpdesk_ticket_25,partner_name,OpenWood,Ébénisterie Bois-Ouvert
+helpdesk.ticket,helpdesk.helpdesk_ticket_26,name,Can't register,Impossible de m'inscrire
+helpdesk.ticket,helpdesk.helpdesk_ticket_26,partner_name,Gemini Furniture,Meubles Gémeaux ltée
+helpdesk.ticket,helpdesk.helpdesk_ticket_27,name,Internet issues,Problèmes d'Internet
+helpdesk.ticket,helpdesk.helpdesk_ticket_27,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_3,name,Warranty,Garantie
+helpdesk.ticket,helpdesk.helpdesk_ticket_3,partner_name,Chester Reed,Charles Lapointe
+helpdesk.ticket,helpdesk.helpdesk_ticket_4,name,Wood Treatment,Traitement du bois
+helpdesk.ticket,helpdesk.helpdesk_ticket_4,partner_name,Ready Mat,Tapis Prêt-à-Poser inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_5,name,Chair dimensions,Dimensions de la chaise
+helpdesk.ticket,helpdesk.helpdesk_ticket_5,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,helpdesk.helpdesk_ticket_6,name,Lost key,Clé perdue
+helpdesk.ticket,helpdesk.helpdesk_ticket_6,partner_name,Gemini Furniture,Meubles Gémeaux ltée
+helpdesk.ticket,helpdesk.helpdesk_ticket_7,name,Furniture delivery,Livraison des meubles
+helpdesk.ticket,helpdesk.helpdesk_ticket_7,partner_name,Acme Corporation,Acmé inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_8,name,Cabinets in kit,Armoires à assembler
+helpdesk.ticket,helpdesk.helpdesk_ticket_8,partner_name,The Jackson Group,Groupe Jalbert inc.
+helpdesk.ticket,helpdesk.helpdesk_ticket_9,name,Missing user manual,Guide d'utilisation manquant
+helpdesk.ticket,helpdesk.helpdesk_ticket_9,partner_name,Azure Interior,Intérieurs Azur
+helpdesk.ticket,project_helpdesk.project_helpdesk_ticket_1,name,Wrong paint color!!,Mauvaise couleur de peinture!!
+helpdesk.ticket,project_helpdesk.project_helpdesk_ticket_1,partner_name,Joel Willis,Joël Gauthier
+hr.department,hr.dep_management,name,Management,Direction
+hr.department,hr.dep_ps,name,Professional Services,Services professionnels
+hr.department,hr.dep_rd,name,Research & Development,Recherche et développement
+hr.department,hr.dep_rd_ltp,name,Long Term Projects,Projets à long terme
+hr.department,hr.dep_sales,name,Sales,Ventes
+hr.employee,hr.employee_admin,job_title,Chief Technical Officer,Directeur technique
+hr.employee,hr.employee_admin,name,Mitchell Admin,Mathieu Admin
+hr.employee,hr.employee_admin,work_email,admin@example.com,mathieu.admin@example.com
+hr.employee,hr.employee_admin,work_phone,+1 555-555-5555,+1 514-555-0101
+hr.employee,hr.employee_al,job_title,Chief Technical Officer,Directeur technique
+hr.employee,hr.employee_al,name,Ronnie Hart,Raymond Cloutier
+hr.employee,hr.employee_al,work_email,ronnie.hart87@example.com,raymond.cloutier@example.com
+hr.employee,hr.employee_al,work_phone,(555)-310-7863,+1 438-555-0140
+hr.employee,hr.employee_barty_mcbly,job_title,Consultant,Conseiller
+hr.employee,hr.employee_barty_mcbly,name,Barty McBly,Bertrand Mercier
+hr.employee,hr.employee_barty_mcbly,work_email,barty.mcbly@example.com,bertrand.mercier@example.com
+hr.employee,hr.employee_barty_mcbly,work_phone,(555)-234-3424,+1 514-555-0141
+hr.employee,hr.employee_chs,job_title,Experienced Developer,Développeuse expérimentée
+hr.employee,hr.employee_chs,name,Jennie Fletcher,Geneviève Poirier
+hr.employee,hr.employee_chs,work_email,jennie.fletcher76@example.com,genevieve.poirier@example.com
+hr.employee,hr.employee_chs,work_phone,(555)-363-8229,+1 438-555-0142
+hr.employee,hr.employee_fme,job_title,Experienced Developer,Développeur expérimenté
+hr.employee,hr.employee_fme,name,Keith Byrd,Kevin Singh
+hr.employee,hr.employee_fme,work_email,keith.byrd52@example.com,kevin.singh@example.com
+hr.employee,hr.employee_fme,work_phone,(555)-505-5146,+1 514-555-0143
+hr.employee,hr.employee_fpi,job_title,Consultant,Conseillère
+hr.employee,hr.employee_fpi,name,Audrey Peterson,Audrey Lachance
+hr.employee,hr.employee_fpi,work_email,audrey.peterson25@example.com,audrey.lachance@example.com
+hr.employee,hr.employee_fpi,work_phone,(555)-276-7903,+1 450-555-0144
+hr.employee,hr.employee_han,job_title,Experienced Developer,Développeur expérimenté
+hr.employee,hr.employee_han,name,Walter Horton,Gilles Fournier
+hr.employee,hr.employee_han,work_email,walter.horton80@example.com,gilles.fournier@example.com
+hr.employee,hr.employee_han,work_phone,(555)-912-1201,+1 418-555-0145
+hr.employee,hr.employee_hne,job_title,Consultant,Conseillère
+hr.employee,hr.employee_hne,name,Abigail Peterson,Amélie Lachance
+hr.employee,hr.employee_hne,work_email,abigail.peterson39@example.com,amelie.lachance@example.com
+hr.employee,hr.employee_hne,work_phone,(555)-233-3393,+1 514-555-0146
+hr.employee,hr.employee_jep,job_title,Consultant,Conseillère
+hr.employee,hr.employee_jep,name,Doris Cole,Diane Caron
+hr.employee,hr.employee_jep,work_email,doris.cole31@example.com,diane.caron@example.com
+hr.employee,hr.employee_jep,work_phone,(555)-331-5378,+1 819-555-0147
+hr.employee,hr.employee_jgo,job_title,Consultant,Conseiller
+hr.employee,hr.employee_jgo,name,Ernest Reed,Émile Lapointe
+hr.employee,hr.employee_jgo,work_email,ernest.reed47@example.com,emile.lapointe@example.com
+hr.employee,hr.employee_jgo,work_phone,(555)-518-8232,+1 438-555-0148
+hr.employee,hr.employee_jod,job_title,Marketing and Community Manager,Responsable marketing et communauté
+hr.employee,hr.employee_jod,name,Rachel Perry,Rachel Beaulieu
+hr.employee,hr.employee_jod,work_email,jod@odoo.com,rachel.beaulieu@yourcompany.example.com
+hr.employee,hr.employee_jod,work_phone,(555)-267-3735,+1 514-555-0149
+hr.employee,hr.employee_jog,job_title,Experienced Developer,Développeuse expérimentée
+hr.employee,hr.employee_jog,name,Beth Evans,Isabelle Dion
+hr.employee,hr.employee_jog,work_email,beth.evans77@example.com,isabelle.dion@example.com
+hr.employee,hr.employee_jog,work_phone,(555)-532-3841,+1 438-555-0150
+hr.employee,hr.employee_jth,job_title,Consultant,Conseiller
+hr.employee,hr.employee_jth,name,Toni Jimenez,Dominique Nadeau
+hr.employee,hr.employee_jth,work_email,toni.jimenez23@example.com,dominique.nadeau@example.com
+hr.employee,hr.employee_jth,work_phone,(555)-707-8451,+1 514-555-0151
+hr.employee,hr.employee_jve,job_title,Experienced Developer,Développeur expérimenté
+hr.employee,hr.employee_jve,name,Paul Williams,Paul Gingras
+hr.employee,hr.employee_jve,work_email,paul.williams59@example.com,paul.gingras@example.com
+hr.employee,hr.employee_jve,work_phone,(555)-262-1607,+1 450-555-0152
+hr.employee,hr.employee_light,job_title,Consultant,Conseillère
+hr.employee,hr.employee_light,name,Monica Light,Monique Lavoie
+hr.employee,hr.employee_light,work_email,light@example.com,monique.lavoie@example.com
+hr.employee,hr.employee_light,work_phone,+32-489-189-562,+1 418-555-0105
+hr.employee,hr.employee_lur,job_title,Marketing and Community Manager,Responsable marketing et communauté
+hr.employee,hr.employee_lur,name,Eli Lambert,Élie Rousseau
+hr.employee,hr.employee_lur,work_email,eli.lambert22@example.com,elie.rousseau@example.com
+hr.employee,hr.employee_lur,work_phone,(555)-169-1352,+1 418-555-0153
+hr.employee,hr.employee_mit,job_title,Experienced Developer,Développeuse expérimentée
+hr.employee,hr.employee_mit,name,Anita Oliver,Anita Hébert
+hr.employee,hr.employee_mit,work_email,anita.oliver32@example.com,anita.hebert@example.com
+hr.employee,hr.employee_mit,work_phone,(555)-497-4804,+1 514-555-0154
+hr.employee,hr.employee_ngh,job_title,Marketing and Community Manager,Responsable marketing et communauté
+hr.employee,hr.employee_ngh,name,Jeffrey Kelly,Jean-François Martel
+hr.employee,hr.employee_ngh,work_email,jeffrey.kelly72@example.com,jean-francois.martel@example.com
+hr.employee,hr.employee_ngh,work_phone,(555)-264-7362,+1 819-555-0155
+hr.employee,hr.employee_niv,job_title,Experienced Developer,Développeuse expérimentée
+hr.employee,hr.employee_niv,name,Sharlene Rhodes,Chantal Ouellet
+hr.employee,hr.employee_niv,work_email,sharlene.rhodes49@example.com,chantal.ouellet@example.com
+hr.employee,hr.employee_niv,work_phone,(555)-719-4182,+1 438-555-0156
+hr.employee,hr.employee_qdp,job_title,Experienced Developer,Développeur expérimenté
+hr.employee,hr.employee_qdp,name,Marc Demo,Marc Démo
+hr.employee,hr.employee_qdp,work_email,mark.brown23@example.com,marc.demo@example.com
+hr.employee,hr.employee_qdp,work_phone,(441)-695-2334,+1 450-555-0102
+hr.employee,hr.employee_stw,job_title,Experienced Developer,Développeur expérimenté
+hr.employee,hr.employee_stw,name,Randall Lewis,Richard Vachon
+hr.employee,hr.employee_stw,work_email,randall.lewis74@example.com,richard.vachon@example.com
+hr.employee,hr.employee_stw,work_phone,(555)-775-6660,+1 514-555-0157
+hr.employee,hr.employee_vad,job_title,Human Resources Manager,Directrice des ressources humaines
+hr.employee,hr.employee_vad,name,Tina Williamson,Christine Leduc
+hr.employee,hr.employee_vad,work_email,tina.williamson98@example.com,christine.leduc@example.com
+hr.employee,hr.employee_vad,work_phone,(555)-694-7266,+1 438-555-0158
+hr.employee,planning.employee_aka,job_title,Quality Control Inspector,Inspectrice du contrôle de la qualité
+hr.employee,planning.employee_aka,name,Aka Foster,Aïcha Traoré
+hr.employee,planning.employee_aka,work_phone,+3281813700,+1 514-555-0160
+hr.employee,planning.employee_cry,job_title,Maintenance Technician,Technicienne d'entretien
+hr.employee,planning.employee_cry,name,Cherry Nelson,Chloé Robitaille
+hr.employee,planning.employee_cry,work_phone,+3281813700,+1 819-555-0161
+hr.employee,planning.employee_oza,job_title,Maintenance Technician,Technicien d'entretien
+hr.employee,planning.employee_oza,name,Suman Oza,Suman Patel
+hr.employee,planning.employee_oza,work_phone,+3281813700,+1 438-555-0162
+hr.employee,sale_timesheet.employee_awa,job_title,Interior Designer,Designer d'intérieur
+hr.employee,sale_timesheet.employee_awa,name,Amy Watson,Émilie Vaillancourt
+hr.employee,sale_timesheet.employee_awa,work_phone,(535)-495-4222,+1 514-555-0163
+hr.employee,sale_timesheet.employee_jjo,job_title,Site Manager,Cheffe de chantier
+hr.employee,sale_timesheet.employee_jjo,name,Jessica Johnson,Jessica Thibault
+hr.employee,sale_timesheet.employee_jjo,work_phone,(535)-495-4164,+1 438-555-0164
+hr.employee,sale_timesheet.employee_jsm,job_title,Handyman,Ouvrier polyvalent
+hr.employee,sale_timesheet.employee_jsm,name,Justin Smith,Justin Lemieux
+hr.employee,sale_timesheet.employee_jsm,work_phone,(535)-495-4444,+1 514-555-0165
+hr.job,hr.job_consultant,name,Consultant,Conseiller
+hr.job,hr.job_cto,name,Chief Technical Officer,Directeur technique
+hr.job,hr.job_developer,name,Experienced Developer,Développeur expérimenté
+hr.job,hr.job_hrm,name,Human Resources Manager,Directeur des ressources humaines
+hr.job,hr.job_marketing,name,Marketing and Community Manager,Responsable marketing et communauté
+hr.job,hr.job_trainee,name,Trainee,Stagiaire
+hr.job,planning.job_maintenance_technician,name,Maintenance Technician,Technicien d'entretien
+hr.job,planning.job_quality_control,name,Quality Control Inspector,Inspecteur du contrôle de la qualité
+hr.job,sale_timesheet.job_engineer,name,Site Manager,Chef de chantier
+hr.job,sale_timesheet.job_interior_designer,name,Interior Designer,Designer d'intérieur
+hr.job,sale_timesheet.job_labour,name,Handyman,Ouvrier polyvalent
+mrp.workcenter,mrp.mrp_workcenter_1,name,Drill 1,Perceuse 1
+mrp.workcenter,mrp.mrp_workcenter_2,name,Assembly 2,Assemblage 2
+mrp.workcenter,mrp.mrp_workcenter_3,name,Assembly 1,Assemblage 1
+planning.role,planning.planning_furniture_assembler,name,Furniture Assembler,Assembleur de meubles
+planning.role,planning.planning_furniture_tool,name,Furniture Tools,Outillage d'assemblage
+planning.role,planning.planning_maintenance_technician,name,Maintenance Technician,Technicien d'entretien
+planning.role,planning.planning_quality_control,name,Quality Control Inspector,Inspecteur du contrôle de la qualité
+planning.role,planning.planning_role_cm,name,Community Manager,Gestionnaire de communauté
+planning.role,planning.planning_role_crane,name,Crane,Grue
+planning.role,planning.planning_role_developer,name,Developer,Développeur
+planning.role,planning.planning_role_management,name,Management,Direction
+planning.role,planning.planning_role_projector,name,Projector,Projecteur
+planning.role,planning.planning_role_scanner,name,Scanner,Numériseur
+planning.role,planning.planning_shipping_associate,name,Shipping Associate,Préposé à l'expédition
+planning.role,pos_planning.pos_planning_role_pos_cashier,name,PoS Cashier,Caissier (PDV)
+planning.role,sale_planning.planning_role_planner,name,Work Planner,Planificateur des travaux
+planning.role,sale_planning.planning_role_technician,name,IT Technician,Technicien TI
+planning.role,sale_planning.planning_role_tester,name,Functional Tester,Testeur fonctionnel
+product.category,product.product_category_construction,name,Home Construction,Construction résidentielle
+product.category,product.product_category_furniture,name,Furniture,Mobilier
+product.category,product.product_category_office,name,Office,Bureau
+product.category,product.product_category_outdoor_furniture,name,Outdoor,Extérieur
+product.product,delivery.product_product_delivery_poste,name,The Poste,Service postal
+product.product,mrp.product_product_computer_desk_bolt,name,Bolt,Boulon
+product.product,mrp.product_product_computer_desk_head,name,Table Top,Dessus de table
+product.product,mrp.product_product_computer_desk_leg,name,Table Leg,Pied de table
+product.product,mrp.product_product_computer_desk_screw,name,Screw,Vis
+product.product,mrp.product_product_drawer_case,name,Drawer Case Black,Caisson de tiroir noir
+product.product,mrp.product_product_drawer_drawer,name,Drawer Black,Tiroir noir
+product.product,mrp.product_product_plastic_laminate,name,Plastic Laminate,Stratifié de plastique
+product.product,mrp.product_product_ply_veneer,name,Ply Veneer,Placage de contreplaqué
+product.product,mrp.product_product_wood_panel,name,Wood Panel,Panneau de bois
+product.product,mrp.product_product_wood_ply,name,Ply Layer,Couche de contreplaqué
+product.product,mrp.product_product_wood_wear,name,Wear Layer,Couche d'usure
+product.product,product.desk_pad,name,Desk Pad,Sous-main
+product.product,product.expense_hotel,name,Hotel Accommodation,Hébergement à l'hôtel
+product.product,product.expense_product,name,Restaurant Expenses,Frais de restaurant
+product.product,product.monitor_stand,name,Monitor Stand,Support d'écran
+product.product,product.office_combo,name,Office Combo,Combo de bureau
+product.product,product.product_product_24,name,Individual Workplace,Poste de travail individuel
+product.product,product.product_product_furniture,name,Furniture Assembly,Assemblage de meubles
+product.product,product.product_product_local_delivery,name,Local Delivery,Livraison locale
+product.product,project_mrp_account.product_product_dinning_table,name,Dining Table,Table de salle à manger
+product.product,project_purchase.product_product_bricks,name,Bricks,Briques
+product.product,project_purchase.product_product_cement,name,Cement,Ciment
+product.product,project_purchase.product_product_sand,name,Sand,Sable
+product.product,sale.advance_product_0,name,Deposit,Dépôt
+product.product,sale_planning.developer_product,name,Developer (Plan services),Développeur (services planifiés)
+product.product,sale_planning.technical_maintainance_product,name,IT Technical Maintenance (Plan services),Maintenance technique TI (services planifiés)
+product.product,sale_project.product_product_flooring,name,Flooring Services,Pose de plancher
+product.product,sale_project.product_product_painting,name,Painting,Peinture
+product.product,sale_project.product_product_plumbing,name,Plumbing Services,Services de plomberie
+product.product,sale_project.product_product_screw_driver,name,Screw Driver,Tournevis
+product.product,sale_project.product_product_wiring,name,Wiring Services,Services de câblage électrique
+product.product,sale_project.product_service_create_project_and_task,name,Website Redesign Service (project & task),Refonte de site Web (projet et tâche)
+product.product,sale_project.product_service_create_project_only,name,Digital Marketing Campaign (project),Campagne de marketing numérique (projet)
+product.product,sale_project.product_service_create_task_only,name,Office Furniture Set (task),Ensemble de mobilier de bureau (tâche)
+product.product,sale_timesheet.product_product_elevator_installation,name,Elevator Installation,Installation d'ascenseur
+product.product,sale_timesheet.product_product_interior_designing,name,Interior Designing,Design d'intérieur
+product.product,sale_timesheet.product_product_roofing,name,Roofing,Toiture
+product.product,sale_timesheet.product_product_solar_installation,name,Solar Panel Installation,Installation de panneaux solaires
+product.product,sale_timesheet.product_service_deliver_manual,name,Furniture Delivery (Manual),Livraison de meubles (manuelle)
+product.product,sale_timesheet.product_service_deliver_milestones,name,Kitchen Assembly (Milestones),Montage de cuisine (jalons)
+product.product,sale_timesheet.product_service_deliver_timesheet_1,name,Senior Architect (Invoice on Timesheets),Architecte principal (facturé selon les feuilles de temps)
+product.product,sale_timesheet.product_service_deliver_timesheet_2,name,Junior Architect (Invoice on Timesheets),Architecte junior (facturé selon les feuilles de temps)
+product.product,sale_timesheet.product_service_order_timesheet,name,Customer Care (Prepaid Hours),Service à la clientèle (heures prépayées)
+product.product,stock_barcode.product_cable_management_box_2,name,Cable Management Box,Boîte range-câbles
+product.product,stock_barcode.product_custom_cabinet_metric,name,Customized Cabinet (Metric),Armoire sur mesure (métrique)
+product.product,stock_barcode.product_custom_cabinet_usa,name,Customized Cabinet (USA),Armoire sur mesure (É.-U.)
+product.public.category,website_sale.public_category_bins,name,Bins,Bacs
+product.public.category,website_sale.public_category_bins_laundry,name,Laundry Bins,Paniers à linge
+product.public.category,website_sale.public_category_bins_storage,name,Food Storage Bins,Contenants alimentaires
+product.public.category,website_sale.public_category_bins_toy,name,Toy Bins,Coffres à jouets
+product.public.category,website_sale.public_category_boxes,name,Boxes,Boîtes
+product.public.category,website_sale.public_category_boxes_collapsible,name,Collapsible Boxes,Boîtes pliables
+product.public.category,website_sale.public_category_boxes_luxury,name,Luxury Boxes,Boîtes de luxe
+product.public.category,website_sale.public_category_boxes_rustic,name,Rustic Boxes,Boîtes rustiques
+product.public.category,website_sale.public_category_boxes_stackable,name,Stackable Boxes,Boîtes empilables
+product.public.category,website_sale.public_category_boxes_vintage,name,Vintage Boxes,Boîtes rétro
+product.public.category,website_sale.public_category_cabinets,name,Cabinets,Armoires
+product.public.category,website_sale.public_category_cabinets_bathroom,name,Bathroom Cabinets,Armoires de salle de bain
+product.public.category,website_sale.public_category_cabinets_kitchen,name,Kitchen Cabinets,Armoires de cuisine
+product.public.category,website_sale.public_category_cabinets_medicine,name,Medicine Cabinets,Armoires à pharmacie
+product.public.category,website_sale.public_category_cabinets_storage,name,Storage Cabinets,Armoires de rangement
+product.public.category,website_sale.public_category_desks,name,Desks,Bureaux
+product.public.category,website_sale.public_category_desks_components,name,Components,Composants
+product.public.category,website_sale.public_category_desks_foldable,name,Foldable Desks,Bureaux pliants
+product.public.category,website_sale.public_category_desks_gaming,name,Gaming Desks,Bureaux de jeu vidéo
+product.public.category,website_sale.public_category_desks_glass,name,Glass Desks,Bureaux en verre
+product.public.category,website_sale.public_category_desks_office,name,Office Desks,Bureaux de travail
+product.public.category,website_sale.public_category_desks_standing,name,Standing Desks,Bureaux debout
+product.public.category,website_sale.public_category_drawers,name,Drawers,Tiroirs
+product.public.category,website_sale.public_category_drawers_file,name,File Drawers,Classeurs
+product.public.category,website_sale.public_category_drawers_kitchen,name,Kitchen Drawer Units,Caissons de tiroirs de cuisine
+product.public.category,website_sale.public_category_drawers_nightstand,name,Nightstand Drawers,Tables de chevet
+product.public.category,website_sale.public_category_drawers_underbed,name,Under-bed Drawers,Tiroirs sous le lit
+product.public.category,website_sale.public_category_furnitures,name,Furniture,Meubles
+product.public.category,website_sale.public_category_furnitures_beds,name,Beds,Lits
+product.public.category,website_sale.public_category_furnitures_chairs,name,Chairs,Chaises
+product.public.category,website_sale.public_category_furnitures_couches,name,Couches,Divans
+product.public.category,website_sale.public_category_furnitures_recliners,name,Recliners,Fauteuils inclinables
+product.public.category,website_sale.public_category_furnitures_wardrobes,name,Wardrobes,Garde-robes
+product.public.category,website_sale.public_category_lamps,name,Lamps,Lampes
+product.public.category,website_sale.public_category_lamps_ceiling,name,Ceiling Lamps,Plafonniers
+product.public.category,website_sale.public_category_lamps_chandelier,name,Chandeliers,Lustres
+product.public.category,website_sale.public_category_lamps_desk,name,Desk Lamps,Lampes de bureau
+product.public.category,website_sale.public_category_lamps_touch,name,Touch Lamps,Lampes tactiles
+product.public.category,website_sale.public_category_multimedia,name,Multimedia,Multimédia
+product.public.category,website_sale.public_category_multimedia_augmented_reality,name,Augmented Reality Tools,Outils de réalité augmentée
+product.public.category,website_sale.public_category_multimedia_education,name,Education Tools,Outils éducatifs
+product.public.category,website_sale.public_category_multimedia_virtual_design,name,Virtual Design Tools,Outils de design virtuel
+product.public.category,website_sale.public_category_services_delivery_and_installation,name,Delivery and Installation,Livraison et installation
+product.public.category,website_sale.public_category_services_design_and_planning,name,Design and Planning,Design et planification
+product.public.category,website_sale.public_category_services_relocation_and_moving,name,Relocation and Moving,Relocalisation et déménagement
+product.public.category,website_sale.public_category_services_repair_and_maintenance,name,Repair and Maintenance,Réparation et entretien
+product.template,mrp.product_product_table_kit_product_template,name,Table Kit,Table en kit
+product.template,mrp_workorder.product_template_stool,name,Stool,Tabouret
+product.template,mrp_workorder.product_template_stool_foot,name,Stool Foot,Pied de tabouret
+product.template,mrp_workorder.product_template_stool_top,name,Stool Top,Dessus de tabouret
+product.template,product.consu_delivery_01_product_template,name,Two-Seat Sofa,Causeuse
+product.template,product.consu_delivery_02_product_template,name,Large Meeting Table,Grande table de réunion
+product.template,product.consu_delivery_03_product_template,name,Four Person Desk,Bureau pour quatre personnes
+product.template,product.desk_organizer_product_template,name,Desk Organizer,Organisateur de bureau
+product.template,product.product_delivery_01_product_template,name,Office Chair,Chaise de bureau
+product.template,product.product_delivery_02_product_template,name,Office Lamp,Lampe de bureau
+product.template,product.product_order_01_product_template,name,Office Design Software,Logiciel d'aménagement de bureaux
+product.template,product.product_product_10_product_template,name,Cabinet with Doors,Armoire avec portes
+product.template,product.product_product_11_product_template,name,Conference Chair,Chaise de conférence
+product.template,product.product_product_12_product_template,name,Office Chair Black,Chaise de bureau noire
+product.template,product.product_product_13_product_template,name,Corner Desk Left Sit,"Bureau en coin, place à gauche"
+product.template,product.product_product_16_product_template,name,Drawer Black,Tiroir noir
+product.template,product.product_product_1_product_template,name,Virtual Interior Design,Design d'intérieur virtuel
+product.template,product.product_product_20_product_template,name,Flipover,Tableau à feuilles mobiles
+product.template,product.product_product_22_product_template,name,Desk Stand with Screen,Support de bureau avec écran
+product.template,product.product_product_27_product_template,name,Drawer,Tiroir
+product.template,product.product_product_2_product_template,name,Virtual Home Staging,Valorisation résidentielle virtuelle
+product.template,product.product_product_3_product_template,name,Desk Combination,Bureau combiné
+product.template,product.product_product_4_product_template,name,Customizable Desk,Bureau personnalisable
+product.template,product.product_product_5_product_template,name,Corner Desk Right Sit,"Bureau en coin, place à droite"
+product.template,product.product_product_6_product_template,name,Large Cabinet,Grande armoire
+product.template,product.product_product_7_product_template,name,Storage Box,Boîte de rangement
+product.template,product.product_product_8_product_template,name,Large Desk,Grand bureau
+product.template,product.product_product_9_product_template,name,Pedal Bin,Poubelle à pédale
+product.template,product.product_template_acoustic_bloc_screens,name,Acoustic Bloc Screens,Écrans acoustiques Bloc
+product.template,product.product_template_dining_table,name,Outdoor dining table,Table à manger d'extérieur
+product.template,sale.product_product_1_product_template,name,Chair floor protection,Protège-plancher pour chaise
+product.template,stock.product_cable_management_box_product_template,name,Cable Management Box,Boîte range-câbles
+product.template,website_sale.product_product_1_product_template,name,Warranty,Garantie
+project.project,project.project_home_construction,name,Home Construction,Construction résidentielle
+project.project,project.project_project_1,name,Office Design,Aménagement de bureaux
+project.project,project.project_project_2,name,Research & Development,Recherche et développement
+project.project,project.project_project_3,name,Renovations,Rénovations
+project.project,project.project_project_4,name,Home Make Over,Transformation résidentielle
+project.project,project.project_template_1,name,Product Launch Campaign,Campagne de lancement de produit
+project.project,project.project_template_2,name,Kitchen Assembly,Montage de cuisine
+project.project,sale_project.so_template_project,name,Sales Order,Commande client
+project.project,sale_timesheet.project_support,name,After-Sales Services,Service après-vente
+project.task,project.project_1_task_1,name,Office planning,Planification des bureaux
+project.task,project.project_1_task_10,name,Customer review,Revue avec le client
+project.task,project.project_1_task_11,name,Daily stand-up meeting - Send minutes,Mêlée quotidienne - Envoyer le compte rendu
+project.task,project.project_1_task_12,name,Customer Meeting,Rencontre client
+project.task,project.project_1_task_13,name,Daily Meetings summary,Résumé des rencontres quotidiennes
+project.task,project.project_1_task_14,name,Preparation,Préparation
+project.task,project.project_1_task_15,name,Minutes,Compte rendu
+project.task,project.project_1_task_16,name,Chair Cabinet,Armoire à chaises
+project.task,project.project_1_task_17,name,Plywood requirement,Besoins en contreplaqué
+project.task,project.project_1_task_18,name,[Room Name] Layout Planning,[Nom de la pièce] Planification de l'aménagement
+project.task,project.project_1_task_19,name,[Vendor Name] Furniture Coordination,[Nom du fournisseur] Coordination du mobilier
+project.task,project.project_1_task_19_subtask_1,name,Confirm Order and Delivery Date,Confirmer la commande et la date de livraison
+project.task,project.project_1_task_19_subtask_2,name,Prepare Site for Delivery,Préparer le site pour la livraison
+project.task,project.project_1_task_19_subtask_3,name,Log Delivery and Report Issues,Consigner la livraison et signaler les problèmes
+project.task,project.project_1_task_2,name,Lunch Room: kitchen,Salle de dîner : cuisine
+project.task,project.project_1_task_3,name,Noise Reduction,Réduction du bruit
+project.task,project.project_1_task_4,name,Modifications asked by the customer,Modifications demandées par le client
+project.task,project.project_1_task_5,name,Energy Certificate,Attestation énergétique
+project.task,project.project_1_task_6,name,Room 1: Decoration,Pièce 1 : décoration
+project.task,project.project_1_task_7,name,Room 2: Decoration,Pièce 2 : décoration
+project.task,project.project_1_task_8,name,Black Chairs for managers,Chaises noires pour les gestionnaires
+project.task,project.project_1_task_9,name,Meeting Room Furniture,Mobilier de salle de réunion
+project.task,project.project_1_task_9_archive_1,name,Kitchen Assembly,Montage de cuisine
+project.task,project.project_2_task_1,name,Customer analysis + Architecture,Analyse client + architecture
+project.task,project.project_2_task_10,name,Unit Testing,Tests unitaires
+project.task,project.project_2_task_11,name,Code Documentation,Documentation du code
+project.task,project.project_2_task_2,name,Basic outline,Ébauche
+project.task,project.project_2_task_3,name,Planning and budget,Planification et budget
+project.task,project.project_2_task_4,name,User interface improvements,Améliorations de l'interface utilisateur
+project.task,project.project_2_task_5,name,Social network integration,Intégration aux réseaux sociaux
+project.task,project.project_2_task_6,name,Create new components,Créer de nouveaux composants
+project.task,project.project_2_task_7,name,New portal system,Nouveau portail
+project.task,project.project_2_task_8,name,Usability review,Revue d'utilisabilité
+project.task,project.project_2_task_9,name,Document management,Gestion documentaire
+project.task,project.project_3_task_1,name,Entry Hall,Hall d'entrée
+project.task,project.project_3_task_2,name,Check Lift,Vérifier l'ascenseur
+project.task,project.project_3_task_3,name,Room 1: Paint,Pièce 1 : peinture
+project.task,project.project_3_task_4,name,Bathroom,Salle de bain
+project.task,project.project_3_task_5,name,Room 2: Paint,Pièce 2 : peinture
+project.task,project.project_private_task_1,name,Buy a gift for Marc Demo's birthday,Acheter un cadeau pour la fête de Marc Démo
+project.task,project.project_private_task_10,name,Research Investment Options,Examiner les options de placement
+project.task,project.project_private_task_11,name,Explore Charitable Opportunities,Explorer des causes à soutenir
+project.task,project.project_private_task_12,name,Attend a Local Event,Assister à un événement local
+project.task,project.project_private_task_13,name,Review Document,Réviser le document
+project.task,project.project_private_task_14,name,Lead a Team Discussion,Animer une discussion d'équipe
+project.task,project.project_private_task_15,name,Attend a Training or Workshop,Suivre une formation ou un atelier
+project.task,project.project_private_task_16,name,Review and Provide Feedback,Réviser et donner de la rétroaction
+project.task,project.project_private_task_17,name,Participate in a Design Review,Participer à une revue de conception
+project.task,project.project_private_task_18,name,Share Research Findings,Partager les résultats de recherche
+project.task,project.project_private_task_2,name,Change left screen cable,Changer le câble de l'écran gauche
+project.task,project.project_private_task_3,name,Clean kitchen fridge,Nettoyer le frigo de la cuisine
+project.task,project.project_private_task_4,name,Check employees lunch accounts,Vérifier les comptes de dîner des employés
+project.task,project.project_private_task_5,name,Attend a project status meeting,Assister à une rencontre de suivi de projet
+project.task,project.project_private_task_6,name,Review and reply to emails,Lire les courriels et y répondre
+project.task,project.project_private_task_7,name,Empty Trash Bins,Vider les poubelles
+project.task,project.project_private_task_8,name,Conduct a training session,Donner une séance de formation
+project.task,project.project_private_task_9,name,Review Finances,Réviser les finances
+project.task,project.project_task_ceiling,name,Ceiling fan,Ventilateur de plafond
+project.task,project.project_task_furniture,name,Furniture Delivery,Livraison des meubles
+project.task,project.project_template_1_task_1,name,Market Analysis,Analyse de marché
+project.task,project.project_template_1_task_2,name,Define Target Audience,Définir le public cible
+project.task,project.project_template_1_task_3,name,Write Press Release,Rédiger le communiqué de presse
+project.task,project.project_template_1_task_4,name,Design Visual Assets,Concevoir les éléments visuels
+project.task,project.project_template_1_task_5,name,Publish Landing Page,Publier la page d'atterrissage
+project.task,project.project_template_1_task_6,name,Send Press Kit,Envoyer la trousse de presse
+project.task,project.project_template_1_task_7,name,Social Media Follow-up,Suivi sur les médias sociaux
+project.task,project.project_template_1_task_8,name,Collect Customer Feedback,Recueillir les commentaires des clients
+project.task,project.project_template_1_task_9,name,Campaign Performance Review,Bilan de performance de la campagne
+project.task,project.project_template_2_task_1,name,Project Coordination,Coordination du projet
+project.task,project.project_template_2_task_10,name,Customer Inspection & Documents,Inspection client et documents
+project.task,project.project_template_2_task_10_subtask_1,name,Conduct a walkthrough with [Customer Name] to review features and functionality,Faire une visite avec [Nom du client] pour passer en revue les caractéristiques et le fonctionnement
+project.task,project.project_template_2_task_11,name,Feedback Gathering,Collecte des commentaires
+project.task,project.project_template_2_task_1_subtask_1,name,Define project scope and objectives with [Customer Name],Définir la portée et les objectifs du projet avec [Nom du client]
+project.task,project.project_template_2_task_2,name,Kitchen Design,Conception de la cuisine
+project.task,project.project_template_2_task_2_subtask_1,name,Gather design requirements and preferences from [Customer Name],Recueillir les besoins et préférences de design de [Nom du client]
+project.task,project.project_template_2_task_3,name,Delivery & Inventory Check,Livraison et vérification de l'inventaire
+project.task,project.project_template_2_task_4,name,Prepare Kitchen Area,Préparer l'espace cuisine
+project.task,project.project_template_2_task_5,name,Infrastructure Setup,Mise en place des infrastructures
+project.task,project.project_template_2_task_5_subtask_1,name,"Install or relocate electrical wiring, sockets, lighting circuits [Electrician/Vendor Name]","Installer ou déplacer le câblage électrique, les prises et les circuits d'éclairage [Nom de l'électricien/du fournisseur]"
+project.task,project.project_template_2_task_5_subtask_2,name,Verify and connect gas pipelines for [Oven/Stove],Vérifier et raccorder les conduites de gaz pour [Four/Cuisinière]
+project.task,project.project_template_2_task_6,name,Structural & Surface Installation,Travaux de structure et de surface
+project.task,project.project_template_2_task_7,name,Equipment & Appliance Installation,Installation des équipements et électroménagers
+project.task,project.project_template_2_task_8,name,Lighting & Electrical Fixtures,Éclairage et appareils électriques
+project.task,project.project_template_2_task_9,name,Finishing Touches & Safety,Finition et sécurité
+project.task,project_helpdesk.project_helpdesk_task_1,name,Install High-speed Internet,Installer Internet haute vitesse
+project.task,sale_timesheet.agr_task_1,name,Kitchen Assembly,Montage de cuisine
+project.task,sale_timesheet.project_agr_task_1,name,Decoration,Décoration
+project.task,sale_timesheet.project_agr_task_2,name,Planning,Planification
+project.task,sale_timesheet.project_agr_task_3,name,Furniture,Mobilier
+project.task,sale_timesheet.project_agr_task_4,name,Furniture Delivery,Livraison des meubles
+project.task,sale_timesheet.project_dpc_task_1,name,Plastering,Plâtrage
+project.task,sale_timesheet.project_dpc_task_2,name,Project Planning,Planification du projet
+project.task,sale_timesheet.project_dpc_task_3,name,Wall Painting,Peinture des murs
+project.task,sale_timesheet.project_dpc_task_4,name,Carpet fitting,Pose de tapis
+project.task,sale_timesheet.project_dpc_task_5,name,Electricity,Électricité
+project.task,sale_timesheet.project_dpc_task_6,name,Ceiling fan,Ventilateur de plafond
+project.task,sale_timesheet.project_dpc_task_7,name,Plumbing,Plomberie
+project.task,sale_timesheet.project_task_internal,name,Internal training,Formation interne
+res.partner,base.partner_admin,city,Scranton,Montréal
+res.partner,base.partner_admin,country_id,base.us,base.ca
+res.partner,base.partner_admin,email,admin@example.com,mathieu.admin@example.com
+res.partner,base.partner_admin,name,Mitchell Admin,Mathieu Admin
+res.partner,base.partner_admin,phone,+1 555-555-5555,+1 514-555-0101
+res.partner,base.partner_admin,state_id,base.state_us_39,base.state_ca_qc
+res.partner,base.partner_admin,street,215 Vine St,"4580, rue Saint-Denis"
+res.partner,base.partner_admin,zip,18503,H2J 2L3
+res.partner,base.partner_demo,city,Eugene,Laval
+res.partner,base.partner_demo,country_id,base.us,base.ca
+res.partner,base.partner_demo,email,mark.brown23@example.com,marc.demo@example.com
+res.partner,base.partner_demo,name,Marc Demo,Marc Démo
+res.partner,base.partner_demo,phone,(441)-695-2334,+1 450-555-0102
+res.partner,base.partner_demo,state_id,base.state_us_32,base.state_ca_qc
+res.partner,base.partner_demo,street,3575  Buena Vista Avenue,"1750, boulevard Saint-Martin Ouest"
+res.partner,base.partner_demo,zip,97401,H7S 1M9
+res.partner,base.partner_demo_portal,city,Bayonne,Sherbrooke
+res.partner,base.partner_demo_portal,country_id,base.us,base.ca
+res.partner,base.partner_demo_portal,email,joel.willis63@example.com,joel.gauthier@example.com
+res.partner,base.partner_demo_portal,name,Joel Willis,Joël Gauthier
+res.partner,base.partner_demo_portal,phone,(683)-556-5104,+1 819-555-0104
+res.partner,base.partner_demo_portal,state_id,base.state_us_25,base.state_ca_qc
+res.partner,base.partner_demo_portal,street,858 Lynn Street,"355, rue King Ouest"
+res.partner,base.partner_demo_portal,zip,07002,J1H 1R4
+res.partner,base.partner_light,city,Namur,Québec
+res.partner,base.partner_light,country_id,base.be,base.ca
+res.partner,base.partner_light,email,light@example.com,monique.lavoie@example.com
+res.partner,base.partner_light,name,Monica Light,Monique Lavoie
+res.partner,base.partner_light,phone,+32-489-189-562,+1 418-555-0105
+res.partner,base.partner_light,state_id,,base.state_ca_qc
+res.partner,base.partner_light,street,118 Rue de l'Ange,"850, avenue Cartier"
+res.partner,base.partner_light,zip,5000,G1R 2R7
+res.partner,base.res_partner_1,city,Turlock,Trois-Rivières
+res.partner,base.res_partner_1,country_id,base.us,base.ca
+res.partner,base.res_partner_1,email,wood.corner26@example.com,info@coin-du-bois.example.com
+res.partner,base.res_partner_1,name,Wood Corner,Coin du Bois enr.
+res.partner,base.res_partner_1,phone,(623)-853-7197,+1 819-555-0106
+res.partner,base.res_partner_1,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_1,street,1839 Arbor Way,"4200, boulevard des Forges"
+res.partner,base.res_partner_1,website,http://www.wood-corner.com,https://www.coin-du-bois.example.com
+res.partner,base.res_partner_1,zip,95380,G8Y 1W1
+res.partner,base.res_partner_10,city,Tracy,Montréal
+res.partner,base.res_partner_10,country_id,base.us,base.ca
+res.partner,base.res_partner_10,email,jackson.group82@example.com,info@groupe-jalbert.example.com
+res.partner,base.res_partner_10,name,The Jackson Group,Groupe Jalbert inc.
+res.partner,base.res_partner_10,phone,(334)-502-1024,+1 514-555-0107
+res.partner,base.res_partner_10,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_10,street,1611 Peony Dr,"455, boulevard René-Lévesque Est"
+res.partner,base.res_partner_10,zip,95377,H2L 5E2
+res.partner,base.res_partner_12,city,Fremont,Montréal
+res.partner,base.res_partner_12,country_id,base.us,base.ca
+res.partner,base.res_partner_12,email,azure.Interior24@example.com,info@interieurs-azur.example.com
+res.partner,base.res_partner_12,name,Azure Interior,Intérieurs Azur
+res.partner,base.res_partner_12,phone,(870)-931-0505,+1 438-555-0108
+res.partner,base.res_partner_12,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_12,street,4557 De Silva St,"88, avenue du Mont-Royal Est"
+res.partner,base.res_partner_12,website,http://www.azure-interior.com,https://www.interieurs-azur.example.com
+res.partner,base.res_partner_12,zip,94538,H2T 1N6
+res.partner,base.res_partner_18,city,Stockton,Saguenay
+res.partner,base.res_partner_18,country_id,base.us,base.ca
+res.partner,base.res_partner_18,email,lumber-inv92@example.com,info@bois-lavigueur.example.com
+res.partner,base.res_partner_18,name,Lumber Inc,Bois Lavigueur inc.
+res.partner,base.res_partner_18,phone,(828)-316-0593,+1 418-555-0109
+res.partner,base.res_partner_18,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_18,street,1337 N San Joaquin St,"2655, boulevard du Royaume"
+res.partner,base.res_partner_18,website,http://www.lumber-inc.com,https://www.bois-lavigueur.example.com
+res.partner,base.res_partner_18,zip,95202,G7S 4S9
+res.partner,base.res_partner_2,city,Pleasant Hill,Québec
+res.partner,base.res_partner_2,country_id,base.us,base.ca
+res.partner,base.res_partner_2,email,acme_corp@yourcompany.example.com,info@yourcompany.example.com
+res.partner,base.res_partner_2,name,Acme Corporation,Acmé inc.
+res.partner,base.res_partner_2,phone,(603)-996-3829,+1 418-555-0110
+res.partner,base.res_partner_2,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_2,street,77 Santa Barbara Rd,"2100, chemin Sainte-Foy"
+res.partner,base.res_partner_2,website,http://www.acme-example-company.com,https://www.acme.example.com
+res.partner,base.res_partner_2,zip,94523,G1V 1R7
+res.partner,base.res_partner_3,city,Serravalle,Drummondville
+res.partner,base.res_partner_3,country_id,base.sm,base.ca
+res.partner,base.res_partner_3,email,gemini_furniture@fake.geminifurniture.com,info@meubles-gemeaux.example.com
+res.partner,base.res_partner_3,name,Gemini Furniture,Meubles Gémeaux ltée
+res.partner,base.res_partner_3,phone,+378 0549 885555,+1 819-555-0111
+res.partner,base.res_partner_3,state_id,,base.state_ca_qc
+res.partner,base.res_partner_3,street,Via Industria 21,"1200, boulevard Saint-Joseph"
+res.partner,base.res_partner_3,website,http://www.gemini-furniture.com/,https://www.meubles-gemeaux.example.com
+res.partner,base.res_partner_3,zip,47899,J2C 2C5
+res.partner,base.res_partner_4,city,Tracy,Terrebonne
+res.partner,base.res_partner_4,country_id,base.us,base.ca
+res.partner,base.res_partner_4,email,ready.mat28@example.com,info@tapis-pret-a-poser.example.com
+res.partner,base.res_partner_4,name,Ready Mat,Tapis Prêt-à-Poser inc.
+res.partner,base.res_partner_4,phone,(803)-873-6126,+1 450-555-0112
+res.partner,base.res_partner_4,state_id,base.state_us_5,base.state_ca_qc
+res.partner,base.res_partner_4,street,7500 W Linne Road,"1185, boulevard Moody"
+res.partner,base.res_partner_4,website,http://www.ready-mat.com/,https://www.tapis-pret-a-poser.example.com
+res.partner,base.res_partner_4,zip,95304,J6W 3Z5
+res.partner,base.res_partner_5,city,Wiltz,Granby
+res.partner,base.res_partner_5,country_id,base.li,base.ca
+res.partner,base.res_partner_5,email,wow@example.com,info@ebenisterie-bois-ouvert.example.com
+res.partner,base.res_partner_5,name,OpenWood,Ébénisterie Bois-Ouvert
+res.partner,base.res_partner_5,phone,+352 123 456 789,+1 450-555-0113
+res.partner,base.res_partner_5,state_id,,base.state_ca_qc
+res.partner,base.res_partner_5,street,B,"620, rue Principale"
+res.partner,base.res_partner_5,website,http://www.openwood.example.com,https://www.ebenisterie-bois-ouvert.example.com
+res.partner,base.res_partner_5,zip,9510,J2G 2X5
+res.partner,base.res_partner_6,city,Uuearu,Gatineau
+res.partner,base.res_partner_6,country_id,base.me,base.ca
+res.partner,base.res_partner_6,email,lightsup@example.com,info@luminaires-haut-eclat.example.com
+res.partner,base.res_partner_6,name,LightsUp,Luminaires Haut-Éclat enr.
+res.partner,base.res_partner_6,phone,+372 123 1234,+1 819-555-0114
+res.partner,base.res_partner_6,state_id,,base.state_ca_qc
+res.partner,base.res_partner_6,street,Eignaa tee 12,"25, rue Laurier"
+res.partner,base.res_partner_6,website,http://www.lightsup.example.com,https://www.luminaires-haut-eclat.example.com
+res.partner,base.res_partner_6,zip,74407,J8X 4C8
+res.partner,base.res_partner_address_1,email,willie.burke80@example.com,william.bouchard@example.com
+res.partner,base.res_partner_address_1,function,Service Manager,Gestionnaire de service
+res.partner,base.res_partner_address_1,name,Willie Burke,William Bouchard
+res.partner,base.res_partner_address_1,phone,+1 209 555 0102,+1 819-555-0115
+res.partner,base.res_partner_address_10,email,jesse.brown74@example.com,jessy.morin@example.com
+res.partner,base.res_partner_address_10,function,Senior Consultant,Conseiller principal
+res.partner,base.res_partner_address_10,name,Jesse Brown,Jessy Morin
+res.partner,base.res_partner_address_10,phone,+32 18 123 458,+1 438-555-0116
+res.partner,base.res_partner_address_11,email,soham.palmer15@example.com,samir.haddad@example.com
+res.partner,base.res_partner_address_11,function,Director,Directeur
+res.partner,base.res_partner_address_11,name,Soham Palmer,Samir Haddad
+res.partner,base.res_partner_address_11,phone,+32 18 123 459,+1 514-555-0117
+res.partner,base.res_partner_address_13,email,kim.snyder96@example.com,kim.nguyen@example.com
+res.partner,base.res_partner_address_13,function,Senior Associate,Associée principale
+res.partner,base.res_partner_address_13,name,Kim Snyder,Kim Nguyen
+res.partner,base.res_partner_address_13,phone,+55 00 1234 4569,+1 438-555-0118
+res.partner,base.res_partner_address_14,email,edith.sanchez68@example.com,edith.gagnon@example.com
+res.partner,base.res_partner_address_14,function,Analyst,Analyste
+res.partner,base.res_partner_address_14,name,Edith Sanchez,Édith Gagnon
+res.partner,base.res_partner_address_14,phone,+55 00 1234 4570,+1 514-555-0119
+res.partner,base.res_partner_address_15,email,brandon.freeman55@example.com,benoit.fortin@example.com
+res.partner,base.res_partner_address_15,function,Creative Director,Directeur de création
+res.partner,base.res_partner_address_15,name,Brandon Freeman,Benoît Fortin
+res.partner,base.res_partner_address_15,phone,+91 0000 123 781,+1 450-555-0120
+res.partner,base.res_partner_address_16,email,nicole.ford75@example.com,nicole.gagne@example.com
+res.partner,base.res_partner_address_16,function,Director,Directrice
+res.partner,base.res_partner_address_16,name,Nicole Ford,Nicole Gagné
+res.partner,base.res_partner_address_16,phone,+91 0000 123 782,+1 418-555-0121
+res.partner,base.res_partner_address_17,email,toni.rhodes11@example.com,claude.ouellet@example.com
+res.partner,base.res_partner_address_17,function,Managing Partner,Associée directrice
+res.partner,base.res_partner_address_17,name,Toni Rhodes,Claude Ouellet
+res.partner,base.res_partner_address_17,phone,+52 400 123 4568,+1 514-555-0122
+res.partner,base.res_partner_address_18,email,gordon.owens47@example.com,gaetan.pelletier@example.com
+res.partner,base.res_partner_address_18,function,Senior Consultant,Conseiller principal
+res.partner,base.res_partner_address_18,name,Gordon Owens,Gaétan Pelletier
+res.partner,base.res_partner_address_18,phone,+52 400 123 4569,+1 819-555-0123
+res.partner,base.res_partner_address_2,email,ron.gibson76@example.com,roland.belanger@example.com
+res.partner,base.res_partner_address_2,function,Store Manager,Gérant de magasin
+res.partner,base.res_partner_address_2,name,Ron Gibson,Roland Bélanger
+res.partner,base.res_partner_address_2,phone,+254 129 555 920,+1 438-555-0124
+res.partner,base.res_partner_address_24,email,theodore.gardner36@example.com,theo.levesque@example.com
+res.partner,base.res_partner_address_24,function,System Analyst,Analyste de systèmes
+res.partner,base.res_partner_address_24,name,Theodore Gardner,Théo Lévesque
+res.partner,base.res_partner_address_24,phone,+61 491 570 156,+1 514-555-0125
+res.partner,base.res_partner_address_25,email,oscar.morgan11@example.com,olivier.bergeron@example.com
+res.partner,base.res_partner_address_25,function,Order Clerk,Commis aux commandes
+res.partner,base.res_partner_address_25,name,Oscar Morgan,Olivier Bergeron
+res.partner,base.res_partner_address_25,phone,+32 18 123 460,+1 438-555-0126
+res.partner,base.res_partner_address_27,email,tom.ruiz89@example.com,thomas.diallo@example.com
+res.partner,base.res_partner_address_27,function,Software Developer,Développeur de logiciels
+res.partner,base.res_partner_address_27,name,Tom Ruiz,Thomas Diallo
+res.partner,base.res_partner_address_27,phone,+62 000 123 6790,+1 514-555-0127
+res.partner,base.res_partner_address_28,email,colleen.diaz83@example.com,colette.leblanc@example.com
+res.partner,base.res_partner_address_28,function,Business Executive,Directrice commerciale
+res.partner,base.res_partner_address_28,name,Colleen Diaz,Colette Leblanc
+res.partner,base.res_partner_address_28,phone,+91 0000 123 783,+1 450-555-0128
+res.partner,base.res_partner_address_3,email,douglas.fletcher51@example.com,denis.paquette@example.com
+res.partner,base.res_partner_address_3,function,Functional Consultant,Conseiller fonctionnel
+res.partner,base.res_partner_address_3,name,Douglas Fletcher,Denis Paquette
+res.partner,base.res_partner_address_3,phone,+971 200 123 4562,+1 418-555-0129
+res.partner,base.res_partner_address_30,email,lorraine.douglas35@example.com,lorraine.girard@example.com
+res.partner,base.res_partner_address_30,function,Functional Consultant,Conseillère fonctionnelle
+res.partner,base.res_partner_address_30,name,Lorraine Douglas,Lorraine Girard
+res.partner,base.res_partner_address_30,phone,+86 000 1234 6790,+1 514-555-0130
+res.partner,base.res_partner_address_31,email,addison.olson28@example.com,annie.simard@example.com
+res.partner,base.res_partner_address_31,function,Sales Representative,Représentante des ventes
+res.partner,base.res_partner_address_31,name,Addison Olson,Annie Simard
+res.partner,base.res_partner_address_31,phone,+971 200 123 4571,+1 819-555-0131
+res.partner,base.res_partner_address_32,email,sandra.neal80@example.com,sandra.boucher@example.com
+res.partner,base.res_partner_address_32,function,Sales Manager,Directrice des ventes
+res.partner,base.res_partner_address_32,name,Sandra Neal,Sandra Boucher
+res.partner,base.res_partner_address_32,phone,+55 00 1234 4572,+1 438-555-0132
+res.partner,base.res_partner_address_33,email,julie.richards84@example.com,julie.cote@example.com
+res.partner,base.res_partner_address_33,function,Financial Manager,Directrice des finances
+res.partner,base.res_partner_address_33,name,Julie Richards,Julie Côté
+res.partner,base.res_partner_address_33,phone,+55 00 1234 4573,+1 514-555-0133
+res.partner,base.res_partner_address_34,email,travis.mendoza24@example.com,tristan.joseph@example.com
+res.partner,base.res_partner_address_34,function,Knowledge Manager,Gestionnaire des connaissances
+res.partner,base.res_partner_address_34,name,Travis Mendoza,Tristan Joseph
+res.partner,base.res_partner_address_34,phone,+55 00 1234 4574,+1 438-555-0134
+res.partner,base.res_partner_address_4,email,floyd.steward34@example.com,francois.tremblay@example.com
+res.partner,base.res_partner_address_4,function,Analyst,Analyste
+res.partner,base.res_partner_address_4,name,Floyd Steward,François Tremblay
+res.partner,base.res_partner_address_4,phone,+971 200 123 4570,+1 514-555-0135
+res.partner,base.res_partner_address_5,email,edwin.hansen58@example.com,etienne.roy@example.com
+res.partner,base.res_partner_address_5,function,Marketing Manager,Directeur du marketing
+res.partner,base.res_partner_address_5,name,Edwin Hansen,Étienne Roy
+res.partner,base.res_partner_address_5,phone,+32 18 123 457,+1 450-555-0136
+res.partner,base.res_partner_address_7,email,billy.fox45@example.com,sebastien.dufresne@example.com
+res.partner,base.res_partner_address_7,function,Production Supervisor,Superviseur de production
+res.partner,base.res_partner_address_7,name,Billy Fox,Sébastien Dufresne
+res.partner,base.res_partner_address_7,phone,+55 00 1234 4568,+1 418-555-0137
+res.partner,base.res_partner_main1,email,chester.reed79@example.com,charles.lapointe@example.com
+res.partner,base.res_partner_main1,function,Chief Executive Officer (CEO),Président-directeur général (PDG)
+res.partner,base.res_partner_main1,name,Chester Reed,Charles Lapointe
+res.partner,base.res_partner_main1,phone,+1 650 555 0181,+1 514-555-0138
+res.partner,base.res_partner_main2,email,dwayne.newman28@example.com,daniel.bedard@example.com
+res.partner,base.res_partner_main2,function,Chief Operations Officer (COO),Chef de l'exploitation
+res.partner,base.res_partner_main2,name,Dwayne Newman,Daniel Bédard
+res.partner,base.res_partner_main2,phone,+1 650 555 0182,+1 819-555-0139
+res.partner,cap_l10n_ca_hr_payroll_account.res_partner_cra,name,Canada Revenue Agency,Agence du revenu du Canada
+res.partner,hr.work_contact_al,email,ronnie.hart87@example.com,raymond.cloutier@example.com
+res.partner,hr.work_contact_al,name,Ronnie Hart,Raymond Cloutier
+res.partner,hr.work_contact_al,phone,(555)-310-7863,+1 438-555-0140
+res.partner,hr.work_contact_barty_mcbly,email,barty.mcbly@example.com,bertrand.mercier@example.com
+res.partner,hr.work_contact_barty_mcbly,name,Barty McBly,Bertrand Mercier
+res.partner,hr.work_contact_barty_mcbly,phone,(555)-234-3424,+1 514-555-0141
+res.partner,hr.work_contact_chs,email,jennie.fletcher76@example.com,genevieve.poirier@example.com
+res.partner,hr.work_contact_chs,name,Jennie Fletcher,Geneviève Poirier
+res.partner,hr.work_contact_chs,phone,(555)-363-8229,+1 438-555-0142
+res.partner,hr.work_contact_fme,email,keith.byrd52@example.com,kevin.singh@example.com
+res.partner,hr.work_contact_fme,name,Keith Byrd,Kevin Singh
+res.partner,hr.work_contact_fme,phone,(555)-505-5146,+1 514-555-0143
+res.partner,hr.work_contact_fpi,email,audrey.peterson25@example.com,audrey.lachance@example.com
+res.partner,hr.work_contact_fpi,name,Audrey Peterson,Audrey Lachance
+res.partner,hr.work_contact_fpi,phone,(555)-276-7903,+1 450-555-0144
+res.partner,hr.work_contact_han,email,walter.horton80@example.com,gilles.fournier@example.com
+res.partner,hr.work_contact_han,name,Walter Horton,Gilles Fournier
+res.partner,hr.work_contact_han,phone,(555)-912-1201,+1 418-555-0145
+res.partner,hr.work_contact_hne,email,abigail.peterson39@example.com,amelie.lachance@example.com
+res.partner,hr.work_contact_hne,name,Abigail Peterson,Amélie Lachance
+res.partner,hr.work_contact_hne,phone,(555)-233-3393,+1 514-555-0146
+res.partner,hr.work_contact_jep,email,doris.cole31@example.com,diane.caron@example.com
+res.partner,hr.work_contact_jep,name,Doris Cole,Diane Caron
+res.partner,hr.work_contact_jep,phone,(555)-331-5378,+1 819-555-0147
+res.partner,hr.work_contact_jgo,email,ernest.reed47@example.com,emile.lapointe@example.com
+res.partner,hr.work_contact_jgo,name,Ernest Reed,Émile Lapointe
+res.partner,hr.work_contact_jgo,phone,(555)-518-8232,+1 438-555-0148
+res.partner,hr.work_contact_jod,email,jod@odoo.com,rachel.beaulieu@yourcompany.example.com
+res.partner,hr.work_contact_jod,name,Rachel Perry,Rachel Beaulieu
+res.partner,hr.work_contact_jod,phone,(555)-267-3735,+1 514-555-0149
+res.partner,hr.work_contact_jog,email,beth.evans77@example.com,isabelle.dion@example.com
+res.partner,hr.work_contact_jog,name,Beth Evans,Isabelle Dion
+res.partner,hr.work_contact_jog,phone,(555)-532-3841,+1 438-555-0150
+res.partner,hr.work_contact_jth,email,toni.jimenez23@example.com,dominique.nadeau@example.com
+res.partner,hr.work_contact_jth,name,Toni Jimenez,Dominique Nadeau
+res.partner,hr.work_contact_jth,phone,(555)-707-8451,+1 514-555-0151
+res.partner,hr.work_contact_jve,email,paul.williams59@example.com,paul.gingras@example.com
+res.partner,hr.work_contact_jve,name,Paul Williams,Paul Gingras
+res.partner,hr.work_contact_jve,phone,(555)-262-1607,+1 450-555-0152
+res.partner,hr.work_contact_lur,email,eli.lambert22@example.com,elie.rousseau@example.com
+res.partner,hr.work_contact_lur,name,Eli Lambert,Élie Rousseau
+res.partner,hr.work_contact_lur,phone,(555)-169-1352,+1 418-555-0153
+res.partner,hr.work_contact_mit,email,anita.oliver32@example.com,anita.hebert@example.com
+res.partner,hr.work_contact_mit,name,Anita Oliver,Anita Hébert
+res.partner,hr.work_contact_mit,phone,(555)-497-4804,+1 514-555-0154
+res.partner,hr.work_contact_ngh,email,jeffrey.kelly72@example.com,jean-francois.martel@example.com
+res.partner,hr.work_contact_ngh,name,Jeffrey Kelly,Jean-François Martel
+res.partner,hr.work_contact_ngh,phone,(555)-264-7362,+1 819-555-0155
+res.partner,hr.work_contact_niv,email,sharlene.rhodes49@example.com,chantal.ouellet@example.com
+res.partner,hr.work_contact_niv,name,Sharlene Rhodes,Chantal Ouellet
+res.partner,hr.work_contact_niv,phone,(555)-719-4182,+1 438-555-0156
+res.partner,hr.work_contact_stw,email,randall.lewis74@example.com,richard.vachon@example.com
+res.partner,hr.work_contact_stw,name,Randall Lewis,Richard Vachon
+res.partner,hr.work_contact_stw,phone,(555)-775-6660,+1 514-555-0157
+res.partner,hr.work_contact_vad,email,tina.williamson98@example.com,christine.leduc@example.com
+res.partner,hr.work_contact_vad,name,Tina Williamson,Christine Leduc
+res.partner,hr.work_contact_vad,phone,(555)-694-7266,+1 438-555-0158
+res.partner,im_livechat.support_bot_operator_partner_demo,name,Support Bot,Robot de soutien
+res.partner,l10n_ca.partner_demo_ca_customer,city,Toronto,Brossard
+res.partner,l10n_ca.partner_demo_ca_customer,email,maple-leaf@example.com,info@detaillants-feuille-derable.example.com
+res.partner,l10n_ca.partner_demo_ca_customer,name,Maple Leaf Retail Inc.,Détaillants Feuille d'Érable inc.
+res.partner,l10n_ca.partner_demo_ca_customer,phone,+1 416-111-1111,+1 450-555-0159
+res.partner,l10n_ca.partner_demo_ca_customer,state_id,base.state_ca_on,base.state_ca_qc
+res.partner,l10n_ca.partner_demo_ca_customer,street,100 Yonge Street,"9150, boulevard Leduc"
+res.partner,l10n_ca.partner_demo_ca_customer,zip,M5C 2W1,J4Y 0E3
+res.partner,planning.res_partner_aka,name,Aka Foster,Aïcha Traoré
+res.partner,planning.res_partner_aka,phone,+3281813700,+1 514-555-0160
+res.partner,planning.res_partner_cry,name,Cherry Nelson,Chloé Robitaille
+res.partner,planning.res_partner_cry,phone,+3281813700,+1 819-555-0161
+res.partner,planning.res_partner_oza,name,Suman Oza,Suman Patel
+res.partner,planning.res_partner_oza,phone,+3281813700,+1 438-555-0162
+res.partner,sale_timesheet.work_contact_awa,name,Amy Watson,Émilie Vaillancourt
+res.partner,sale_timesheet.work_contact_awa,phone,(535)-495-4222,+1 514-555-0163
+res.partner,sale_timesheet.work_contact_jjo,name,Jessica Johnson,Jessica Thibault
+res.partner,sale_timesheet.work_contact_jjo,phone,(535)-495-4164,+1 438-555-0164
+res.partner,sale_timesheet.work_contact_jsm,name,Justin Smith,Justin Lemieux
+res.partner,sale_timesheet.work_contact_jsm,phone,(535)-495-4444,+1 514-555-0165
+res.partner,stock.res_partner_address_41,email,jeff.lawson52@example.com,jean-philippe.lessard@example.com
+res.partner,stock.res_partner_address_41,name,Jeff Lawson,Jean-Philippe Lessard
+res.partner,stock.res_partner_address_41,phone,(461)-417-6587,+1 450-555-0166
+stock.warehouse,stock.warehouse_company_1,name,My Company (Chicago),My Company (Québec)

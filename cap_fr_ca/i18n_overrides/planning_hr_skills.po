@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module planning_hr_skills)\n"
+
+#. module: planning_hr_skills
+#: model:ir.module.module,shortdesc:base.module_planning_hr_skills
+msgid "Planning - Skills"
+msgstr "Planification - Compétences"
+
+#. module: planning_hr_skills
+#: model:ir.model,name:planning_hr_skills.model_planning_slot
+msgid "Planning Shift"
+msgstr "Poste de la planification"
+
+#. module: planning_hr_skills
+#: model:ir.module.module,summary:base.module_planning_hr_skills
+msgid "Planning Skills"
+msgstr "Compétences de planification"

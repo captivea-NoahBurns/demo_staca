@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="demo_data_view_form" model="ir.ui.view">
+        <field name="name">demo.data.form: Québec payroll</field>
+        <field name="model">demo.data</field>
+        <field name="inherit_id" ref="cap_DemoDataAI.demo_data_view_form"/>
+        <field name="arch" type="xml">
+            <field name="hr_holidays" position="after">
+                <field name="cap_payroll" readonly="cap_country_code and cap_country_code != 'CA'"/>
+            </field>
+        </field>
+    </record>
+</odoo>

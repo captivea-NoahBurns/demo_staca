@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Québec structure. Deductions are negative lines; the earnings bases (taxable,
+         pensionable, insurable) are the sums of the lines whose rule has the matching flag. -->
+    <record id="rule_qc_basic" model="hr.salary.rule">
+        <field name="name">Basic Salary</field>
+        <field name="code">BASIC</field>
+        <field name="sequence" eval="10"/>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_basic(localdict)</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_vac" model="hr.salary.rule">
+        <field name="name">Vacation Pay</field>
+        <field name="code">VAC</field>
+        <field name="sequence" eval="11"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_vacation_pay(localdict)</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_ot" model="hr.salary.rule">
+        <field name="name">Overtime</field>
+        <field name="code">OT</field>
+        <field name="sequence" eval="12"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = sum(payslip._cap_ca_lines('OT').mapped('amount'))</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_bank" model="hr.salary.rule">
+        <field name="name">Hours from the Hour Bank</field>
+        <field name="code">BANK</field>
+        <field name="sequence" eval="15"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = sum(payslip._cap_ca_lines('BANK').mapped('amount'))</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_bank_exp" model="hr.salary.rule">
+        <field name="name">Hour Bank Paid Out</field>
+        <field name="code">BANK_EXP</field>
+        <field name="sequence" eval="16"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">hours, amount = payslip._cap_ca_bank_payout()
+result_qty = hours
+result = amount / hours if hours else 0.0</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_non_periodic" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_hol" model="hr.salary.rule">
+        <field name="name">Public Holiday Pay</field>
+        <field name="code">HOL</field>
+        <field name="sequence" eval="16"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_holiday_pay(localdict)</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_sick" model="hr.salary.rule">
+        <field name="name">Paid Sick Days</field>
+        <field name="code">SICK</field>
+        <field name="sequence" eval="17"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">days, amount = payslip._cap_ca_sick_pay(localdict)
+result_qty = days
+result = amount / days if days else 0.0</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_vacation_base" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_vac_acc" model="hr.salary.rule">
+        <field name="name">Vacation Pay Accrued</field>
+        <field name="code">VAC_ACC</field>
+        <field name="sequence" eval="21"/>
+        <field name="category_ids" eval="[(6, 0, [ref('category_vacation_accrual')])]"/>
+        <field name="condition_select">none</field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_earnings(localdict, 'vacation_base') * payslip._cap_ca_vacation_rate() / 100</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_vac_bal" model="hr.salary.rule">
+        <field name="name">Vacation Pay Balance</field>
+        <field name="code">VAC_BAL</field>
+        <field name="sequence" eval="90"/>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="display_in_pdf_extra_info" eval="True"/>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = cap_balance.get('VAC_ACC', 0.0) - cap_balance.get('VAC', 0.0) + result_rules['VAC_ACC']['total'] - result_rules['VAC']['total']</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_bonus" model="hr.salary.rule">
+        <field name="name">Bonus</field>
+        <field name="code">BONUS</field>
+        <field name="sequence" eval="14"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.ALW')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">property_input</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_ei" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_non_periodic" eval="True"/>
+        <field name="cap_t4_box">14</field>
+        <field name="cap_rl1_box">A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_taxben" model="hr.salary.rule">
+        <field name="name">Taxable Benefit (Québec only)</field>
+        <field name="code">TAXBEN</field>
+        <field name="sequence" eval="18"/>
+        <field name="category_ids" eval="[(6, 0, [ref('category_benefit')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">property_input</field>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="cap_pensionable" eval="True"/>
+        <field name="cap_insurable_qpip" eval="True"/>
+        <field name="cap_rl1_box">J</field>
+        <field name="user_instructions" type="html"><p>Employer-paid group insurance premiums: taxable in Québec only, not paid in cash.</p></field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_gross" model="hr.salary.rule">
+        <field name="name">Gross Salary</field>
+        <field name="code">GROSS</field>
+        <field name="sequence" eval="20"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.GROSS')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = result_rules['BASIC']['total'] + categories['ALW']</field>
+        <!-- employer cost = gross salary + employer contributions -->
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_rrsp" model="hr.salary.rule">
+        <field name="name">Group RRSP</field>
+        <field name="code">RRSP</field>
+        <field name="sequence" eval="22"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -inputs['RRSP'].amount</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_taxable_provincial" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_union" model="hr.salary.rule">
+        <field name="name">Union Dues</field>
+        <field name="code">UNION</field>
+        <field name="sequence" eval="23"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -inputs['UNION'].amount</field>
+        <field name="cap_taxable_federal" eval="True"/>
+        <field name="cap_t4_box">44</field>
+        <field name="cap_rl1_box">F</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_qpp" model="hr.salary.rule">
+        <field name="name">QPP - Base Contribution</field>
+        <field name="code">QPP</field>
+        <field name="sequence" eval="50"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_pension(localdict)</field>
+        <field name="cap_t4_box">17</field>
+        <field name="cap_rl1_box">B</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_qpp2" model="hr.salary.rule">
+        <field name="name">QPP - Additional Contribution (QPP2)</field>
+        <field name="code">QPP2</field>
+        <field name="sequence" eval="55"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_pension2(localdict)</field>
+        <field name="cap_t4_box">17A</field>
+        <field name="cap_rl1_box">B.A</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_ei" model="hr.salary.rule">
+        <field name="name">Employment Insurance</field>
+        <field name="code">EI</field>
+        <field name="sequence" eval="60"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_ei(localdict)</field>
+        <field name="cap_t4_box">18</field>
+        <field name="cap_rl1_box">C</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_qpip" model="hr.salary.rule">
+        <field name="name">QPIP - Employee Premium</field>
+        <field name="code">QPIP</field>
+        <field name="sequence" eval="65"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_qpip(localdict)</field>
+        <field name="cap_t4_box">55</field>
+        <field name="cap_rl1_box">H</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_fed_tax" model="hr.salary.rule">
+        <field name="name">Federal Income Tax</field>
+        <field name="code">FED_TAX</field>
+        <field name="sequence" eval="67"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_federal_tax(localdict)</field>
+        <field name="cap_t4_box">22</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_prov_tax" model="hr.salary.rule">
+        <field name="name">Québec Income Tax</field>
+        <field name="code">PROV_TAX</field>
+        <field name="sequence" eval="68"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -payslip._cap_ca_quebec_tax(localdict)</field>
+        <field name="cap_rl1_box">E</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_garnish" model="hr.salary.rule">
+        <field name="name">Garnishment</field>
+        <field name="code">GARNISH</field>
+        <field name="sequence" eval="69"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -inputs['GARNISH'].amount</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_advance" model="hr.salary.rule">
+        <field name="name">Pay Advance Recovery</field>
+        <field name="code">ADVANCE</field>
+        <field name="sequence" eval="69"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.DED')])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -inputs['ADVANCE'].amount</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_net" model="hr.salary.rule">
+        <field name="name">Net Salary</field>
+        <field name="code">NET</field>
+        <field name="sequence" eval="70"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.NET')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = result_rules['BASIC']['total'] + categories['ALW'] + categories['DED']</field>
+        <field name="appears_on_employee_cost_dashboard" eval="False"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_qpp_er" model="hr.salary.rule">
+        <field name="name">QPP - Employer Share</field>
+        <field name="code">QPP_ER</field>
+        <field name="sequence" eval="80"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.COMP')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_withheld(localdict, 'QPP') + payslip._cap_ca_withheld(localdict, 'QPP2')</field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_ei_er" model="hr.salary.rule">
+        <field name="name">Employment Insurance - Employer Share</field>
+        <field name="code">EI_ER</field>
+        <field name="sequence" eval="81"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.COMP')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_ei_employer(localdict)</field>
+        <field name="cap_t4_box">19</field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+    <record id="rule_qc_qpip_er" model="hr.salary.rule">
+        <field name="name">QPIP - Employer Share</field>
+        <field name="code">QPIP_ER</field>
+        <field name="sequence" eval="82"/>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.COMP')])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">result = payslip._cap_ca_qpip(localdict, employer=True)</field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('structure_quebec')])]"/>
+        <field name="country_id" ref="base.ca"/>
+    </record>
+</odoo>

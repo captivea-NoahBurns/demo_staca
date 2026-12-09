@@ -1,0 +1,105 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_event_track)\n"
+
+#. module: website_event_track
+#: model_terms:ir.ui.view,arch_db:website_event_track.event_track_template_new
+msgid "<b>Mail</b>:"
+msgstr "<b>Courriel</b> :"
+
+#. module: website_event_track
+#: model:mail.template,name:website_event_track.mail_template_data_track_reminder
+msgid "Add reminder via email"
+msgstr "Ajouter un rappel par courriel"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track__contact_email
+msgid "Contact Email"
+msgstr "Courriel du contact"
+
+#. module: website_event_track
+#: model_terms:ir.ui.view,arch_db:website_event_track.event_track_proposal_contact_details
+msgid "Contact me through a different email/phone"
+msgstr "Contactez-moi via un(e) autre adresse courriel/téléphone"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_event__display_name model:ir.model.fields,field_description:website_event_track.field_event_track__display_name model:ir.model.fields,field_description:website_event_track.field_event_track_location__display_name model:ir.model.fields,field_description:website_event_track.field_event_track_stage__display_name model:ir.model.fields,field_description:website_event_track.field_event_track_tag__display_name model:ir.model.fields,field_description:website_event_track.field_event_track_tag_category__display_name model:ir.model.fields,field_description:website_event_track.field_event_track_visitor__display_name model:ir.model.fields,field_description:website_event_track.field_event_type__display_name model:ir.model.fields,field_description:website_event_track.field_res_config_settings__display_name model:ir.model.fields,field_description:website_event_track.field_website__display_name model:ir.model.fields,field_description:website_event_track.field_website_event_menu__display_name model:ir.model.fields,field_description:website_event_track.field_website_menu__display_name model:ir.model.fields,field_description:website_event_track.field_website_visitor__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track__partner_email model_terms:ir.ui.view,arch_db:website_event_track.event_track_proposal model_terms:ir.ui.view,arch_db:website_event_track.event_track_proposal_contact_details
+msgid "Email"
+msgstr "Courriel"
+
+#. module: website_event_track
+#. odoo-javascript
+#: code:addons/website_event_track/static/src/interactions/event_track_reminder.js:0
+msgid "Email Error"
+msgstr "Erreur courriel"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track_stage__mail_template_id
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: website_event_track
+#. odoo-javascript
+#: code:addons/website_event_track/static/src/xml/website_event_track_email_reminder.xml:0
+msgid "Email*"
+msgstr "Courriel*"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_event__id model:ir.model.fields,field_description:website_event_track.field_event_track__id model:ir.model.fields,field_description:website_event_track.field_event_track_location__id model:ir.model.fields,field_description:website_event_track.field_event_track_stage__id model:ir.model.fields,field_description:website_event_track.field_event_track_tag__id model:ir.model.fields,field_description:website_event_track.field_event_track_tag_category__id model:ir.model.fields,field_description:website_event_track.field_event_track_visitor__id model:ir.model.fields,field_description:website_event_track.field_event_type__id model:ir.model.fields,field_description:website_event_track.field_res_config_settings__id model:ir.model.fields,field_description:website_event_track.field_website__id model:ir.model.fields,field_description:website_event_track.field_website_event_menu__id model:ir.model.fields,field_description:website_event_track.field_website_menu__id model:ir.model.fields,field_description:website_event_track.field_website_visitor__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_event_track
+#: model:ir.model.fields,help:website_event_track.field_event_track_stage__mail_template_id
+msgid "If set an email will be sent to the customer when the track reaches this step."
+msgstr "Si cette option est active, un courriel sera envoyé au client lorsque la session atteindra cette étape."
+
+#. module: website_event_track
+#. odoo-javascript
+#: code:addons/website_event_track/static/src/interactions/event_track_reminder.js:0
+msgid "Invalid email"
+msgstr "Courriel invalide"
+
+#. module: website_event_track
+#. odoo-python
+#: code:addons/website_event_track/controllers/event_track.py:0
+msgid "Invalid email."
+msgstr "Courriel invalide."
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track__write_uid model:ir.model.fields,field_description:website_event_track.field_event_track_location__write_uid model:ir.model.fields,field_description:website_event_track.field_event_track_stage__write_uid model:ir.model.fields,field_description:website_event_track.field_event_track_tag__write_uid model:ir.model.fields,field_description:website_event_track.field_event_track_tag_category__write_uid model:ir.model.fields,field_description:website_event_track.field_event_track_visitor__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track__write_date model:ir.model.fields,field_description:website_event_track.field_event_track_location__write_date model:ir.model.fields,field_description:website_event_track.field_event_track_stage__write_date model:ir.model.fields,field_description:website_event_track.field_event_track_tag__write_date model:ir.model.fields,field_description:website_event_track.field_event_track_tag_category__write_date model:ir.model.fields,field_description:website_event_track.field_event_track_visitor__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: website_event_track
+#. odoo-javascript
+#: code:addons/website_event_track/static/src/interactions/website_event_track_proposal_form.js:0
+msgid "Please enter either a contact email address or a contact phone number."
+msgstr "Veuillez saisir soit une adresse courriel de contact, soit un numéro de téléphone de contact."
+
+#. module: website_event_track
+#: model:ir.model.fields,field_description:website_event_track.field_event_track__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: website_event_track
+#: model_terms:ir.ui.view,arch_db:website_event_track.view_event_track_search
+msgid "Unread Messages"
+msgstr "Messages non lus"

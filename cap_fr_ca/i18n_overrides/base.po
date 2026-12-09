@@ -1,0 +1,2151 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module base)\n"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_users_apikeys_description__scope
+msgid ""
+"\n"
+"        A token with scope 'A' can only be used for endpoints requiring a bearer token of scope 'A' and\n"
+"        can't be used for endpoints requiring any other scope than 'A'.\n"
+"        "
+msgstr ""
+"\n"
+"        Un jeton de portée 'A' ne peut être utilisé que pour les points de terminaison qui exigent un jeton porteur de portée 'A' et\n"
+"        ne peut pas être utilisé pour les points de terminaison qui exigent une autre portée que 'A'.\n"
+"        "
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid ""
+"\n"
+"Example: %(example)s"
+msgstr ""
+"\n"
+"Exemple : %(example)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "%(date_label)s - %(author)s"
+msgstr "%(date_label)s - %(author)s"
+
+#. module: base
+#: model:website,contact_us_link_url:base.default_website
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "0123456789016 or 1234545678781 [13 digits]"
+msgstr "0123456789016 ou 1234545678781 [13 chiffres]"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "1-01-85004-3 or 101850043"
+msgstr "1-01-85004-3 ou 101850043"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
+msgstr "10XXXXXXXXY ou 20XXXXXXXXY ou 15XXXXXXXXY ou 16XXXXXXXXY ou 17XXXXXXXXY"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "11111111111 (NIN) or 2222222222 (VKN)"
+msgstr "11111111111 (NIN) ou 2222222222 (VKN)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "123-45-67890 or 1234567890"
+msgstr "123-45-67890 ou 1234567890"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "1234567 or 1234567-8 or 12345-1234567-8"
+msgstr "1234567 ou 1234567-8 ou 12345-1234567-8"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
+msgstr "12345678 ou UA12345678 (EDRPOU), 1234567890 (RNOPP) ou 123456789012 (IPN)"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "123456782 or 123456782RT0001"
+msgstr "123456782 ou 123456782RT0001"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "123456789 (TIN) or 12345678901234 (PINFL)"
+msgstr "123456789 (TIN) ou 12345678901234 (PINFL)"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "1792060346001 or 1792060346"
+msgstr "1792060346001 ou 1792060346"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "3002707692 [Tax identification number]"
+msgstr "3002707692 [numéro d'identification fiscale]"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
+msgstr "310175397400003 [quinze chiffres, le premier et le dernier chiffre doivent être \"3\"]"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "49-098-576 or 49098576"
+msgstr "49-098-576 ou 49098576"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "700 Number"
+msgstr "Numéro 700"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form
+msgid "<i class=\"oi d-none d-md-block\" data-icon=\"luggage\" title=\"Position\"/>"
+msgstr "<i class=\"oi d-none d-md-block\" data-icon=\"luggage\" title=\"Poste\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_simple_form
+msgid "<i class=\"oi d-none d-md-inline-flex\" data-icon=\"business\" title=\"Company\"/>"
+msgstr "<i class=\"oi d-none d-md-inline-flex\" data-icon=\"business\" title=\"Société\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_form
+msgid "<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"mail\" title=\"Email\"/>"
+msgstr "<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"mail\" title=\"Courriel\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_users_form
+msgid ""
+"<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"mail\" title=\"Login / Email\" invisible=\"login != email\"/>\n"
+"                                    <i class=\"oi d-none d-md-block\" data-icon=\"key\" title=\"Login\" invisible=\"login == email\"/>"
+msgstr ""
+"<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"mail\" title=\"Identifiant / courriel\" invisible=\"login != email\"/>\n"
+"                                    <i class=\"oi d-none d-md-block\" data-icon=\"key\" title=\"Identifiant\" invisible=\"login == email\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_form
+msgid "<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-filled d-none d-md-block\" data-icon=\"phone\" title=\"Téléphone\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_simple_form
+msgid "<i class=\"oi oi-filled d-none d-md-inline-flex\" data-icon=\"mail\" title=\"Email\"/>"
+msgstr "<i class=\"oi oi-filled d-none d-md-inline-flex\" data-icon=\"mail\" title=\"Courriel\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_simple_form
+msgid "<i class=\"oi oi-filled d-none d-md-inline-flex\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-filled d-none d-md-inline-flex\" data-icon=\"phone\" title=\"Téléphone\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"mail\" role=\"img\" aria-label=\"Login\"/>"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"mail\" role=\"img\" aria-label=\"Identifiant\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
+msgid "<i class=\"oi oi-filled\" data-icon=\"circle\" role=\"img\" aria-label=\"Invalid\" title=\"Invalid\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"circle\" role=\"img\" aria-label=\"Invalide\" title=\"Invalide\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
+msgid "<i class=\"oi oi-filled\" data-icon=\"circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"circle\" role=\"img\" aria-label=\"OK\" title=\"OK\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.res_partner_kanban_view model_terms:ir.ui.view,arch_db:base.view_partner_form
+msgid "<i class=\"oi oi-fw me-1\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi oi-fw me-1\" data-icon=\"location_on\" title=\"Emplacement\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form
+msgid "<i class=\"oi oi-fw me-1\" data-icon=\"luggage\" title=\"Position\"/>"
+msgstr "<i class=\"oi oi-fw me-1\" data-icon=\"luggage\" title=\"Poste\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid ""
+"<i class=\"oi oi-fw o_button_icon\" data-icon=\"east\"/>\n"
+"                                Access rights documentation"
+msgstr ""
+"<i class=\"oi oi-fw o_button_icon\" data-icon=\"east\"/>\n"
+"                                Documentation sur les droits d'accès"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_users_form_simple_modif
+msgid "<i class=\"oi oi-fw oi-filled d-none d-md-inline-flex\" data-icon=\"mail\" title=\"Email\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled d-none d-md-inline-flex\" data-icon=\"mail\" title=\"Courriel\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_users_form_simple_modif
+msgid "<i class=\"oi oi-fw oi-filled d-none d-md-inline-flex\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled d-none d-md-inline-flex\" data-icon=\"phone\" title=\"Téléphone\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.res_partner_kanban_view
+msgid "<i class=\"oi oi-fw oi-filled me-1 text-muted\" data-icon=\"mail\" title=\"Email\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled me-1 text-muted\" data-icon=\"mail\" title=\"Courriel\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.res_partner_kanban_view
+msgid "<i class=\"oi oi-fw oi-filled me-1 text-muted\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled me-1 text-muted\" data-icon=\"phone\" title=\"Téléphone\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_res_company_kanban
+msgid "<i class=\"oi oi-fw oi-filled me-1\" data-icon=\"mail\" title=\"Email\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled me-1\" data-icon=\"mail\" title=\"Courriel\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_res_company_kanban
+msgid "<i class=\"oi oi-fw oi-filled me-1\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled me-1\" data-icon=\"phone\" title=\"Téléphone\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_server_action_form
+msgid "<i class=\"oi pe-2\" data-icon=\"warning\" title=\"Warning\"/>"
+msgstr "<i class=\"oi pe-2\" data-icon=\"warning\" title=\"Avertissement\"/>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_kanban_view
+msgid "<span class=\"me-1\">For</span>"
+msgstr "<span class=\"me-1\">Pour</span>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_kanban_view
+msgid "<span class=\"me-1\">On</span>"
+msgstr "<span class=\"me-1\">Sur</span>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_server_action_form
+msgid "<span invisible=\"evaluation_type != 'value' or value_field_to_show != 'x2many'\">by</span>"
+msgstr "<span invisible=\"evaluation_type != 'value' or value_field_to_show != 'x2many'\">par</span>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_server_action_form
+msgid ""
+"<span invisible=\"evaluation_type != 'value' or value_field_to_show == 'x2many'\">to</span>\n"
+"                                <span invisible=\"evaluation_type != 'sequence'\">with</span>"
+msgstr ""
+"<span invisible=\"evaluation_type != 'value' or value_field_to_show == 'x2many'\">à</span>\n"
+"                                <span invisible=\"evaluation_type != 'sequence'\">avec</span>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "<span> days</span>"
+msgstr "<span> jours</span>"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "A restriction is an access rights without group that is globally applied                                             and that cannot be bypassed. A permission is an access right associated with a group                                             that is constrained by their domain and the restrictions"
+msgstr "Une restriction est un droit d'accès sans groupe qui s'applique globalement                                             et qui ne peut pas être contourné. Une permission est un droit d'accès associé à un groupe                                             qui est limité par son domaine et par les restrictions"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "A sequence must only be used with character fields."
+msgstr "Une séquence ne peut être utilisée qu'avec des champs de type caractère."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "A valid email is required for find_or_create to work properly."
+msgstr "Un courriel valide est nécessaire pour que find_or_create fonctionne correctement."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "ACN"
+msgstr "ACN"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_groups__access_count
+msgid "Access Count"
+msgstr "Nombre d'accès"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_search_view
+msgid "Access Right"
+msgstr "Droit d'accès"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_groups.py:0 model:ir.model.fields,field_description:base.field_res_groups__access_ids
+msgid "Access Rules"
+msgstr "Règles d'accès"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid "Access name..."
+msgstr "Nom de l'accès..."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid ""
+"Access rights without group apply global restrictions that cannot be bypassed.<br/>\n"
+"                            Access rights associated with a group grant permissions. These are constrained by their domain and the restrictions."
+msgstr ""
+"Les droits d'accès sans groupe appliquent des restrictions globales qui ne peuvent pas être contournées.<br/>\n"
+"                            Les droits d'accès associés à un groupe accordent des permissions. Celles-ci sont limitées par leur domaine et par les restrictions."
+
+#. module: base
+#: model:res.groups,comment:base.group_user
+msgid "Access to the home menu with limited access"
+msgstr "Accès au menu d'accueil avec un accès limité"
+
+#. module: base
+#: model:res.groups,comment:base.group_user_regular
+msgid "Access to the home menu with regular access"
+msgstr "Accès au menu d'accueil avec un accès standard"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid "Accesses with domain can not be applied on model Access itself."
+msgstr "Les accès avec domaine ne peuvent pas s'appliquer au modèle Accès lui-même."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Add to the 'Print' menu"
+msgstr "Ajouter au menu 'Imprimer'"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_company__additional_identifiers model:ir.model.fields,field_description:base.field_res_partner__additional_identifiers model:ir.model.fields,field_description:base.field_res_users__additional_identifiers
+msgid "Additional Identifiers"
+msgstr "Identifiants supplémentaires"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/wizard/base_partner_merge.py:0
+msgid "All contacts must have the same email. Only the Administrator can merge contacts with different emails."
+msgstr "Tous les contacts doivent avoir la même adresse courriel. Seul l'administrateur peut fusionner des contacts avec des adresses courriel différentes."
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "All our contractual relations will be governed exclusively by Indonesia law."
+msgstr "Toutes nos relations contractuelles seront régies exclusivement par le droit indonésien."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_partner__lang model:ir.model.fields,help:base.field_res_users__lang
+msgid "All the emails and documents sent to this contact will be translated in this language."
+msgstr "Tous les courriels et documents envoyés à ce contact seront traduits dans cette langue."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_model_fields__allowed_index_types
+msgid "Allowed Index Types"
+msgstr "Types d'index autorisés"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "An email is required for find_or_create to work"
+msgstr "Un courriel est demandé pour trouver_ou_créer du travail"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__attachment
+msgid "Attachment Name"
+msgstr "Nom de la pièce jointe"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Australian Company Number."
+msgstr "Numéro d'entreprise australien."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Austrian company ID number (UID)."
+msgstr "Numéro d'identification d'entreprise autrichien (UID)."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_company__available_additional_identifiers_metadata model:ir.model.fields,field_description:base.field_res_partner__available_additional_identifiers_metadata model:ir.model.fields,field_description:base.field_res_users__available_additional_identifiers_metadata
+msgid "Available Additional Identifiers Metadata"
+msgstr "Métadonnées des identifiants supplémentaires disponibles"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_users_apikeys_description__available_scopes_count
+msgid "Available Scopes Count"
+msgstr "Nombre de portées disponibles"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_model_fields__index__btree
+msgid "B-tree"
+msgstr "B-tree"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_model_fields__index__btree_not_null
+msgid "B-tree, excluding nulls"
+msgstr "B-tree, sans les valeurs nulles"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "BCE/KBO"
+msgstr "BCE/KBO"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Belgian Crossroads Bank for Enterprises number."
+msgstr "Numéro de la Banque-Carrefour des Entreprises (Belgique)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Belgian national identification number."
+msgstr "Numéro d'identification national belge."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid ""
+"Blame the following accesses:\n"
+"%s"
+msgstr ""
+"Accès en cause :\n"
+"%s"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Branch Code"
+msgstr "Code de succursale"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Branch Number"
+msgstr "Numéro de succursale"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Branch Number of your company, leave empty for headquarters."
+msgstr "Numéro de succursale de votre entreprise; laissez vide pour le siège social."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Brazilian company identification number. 14 digits."
+msgstr "Numéro d'identification d'entreprise brésilien. 14 chiffres."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Brønnøysund nr"
+msgstr "N° Brønnøysund"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Business ID"
+msgstr "Numéro d'entreprise"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Business ID (Y-tunnus)."
+msgstr "Numéro d'entreprise (Y-tunnus)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Business Registration Number."
+msgstr "Numéro d'immatriculation de l'entreprise."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
+msgstr "CHE-123.456.788 TVA ou CHE-123.456.788 MWST ou CHE-123.456.788 IVA"
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid "CLABE should be a string of 18 digits."
+msgstr "Le CLABE doit être une chaîne de 18 chiffres."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0 model:res.country,vat_label:base.br
+msgid "CNPJ"
+msgstr "CNPJ"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "CVR"
+msgstr "CVR"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_ui_view__type__card
+msgid "Card"
+msgstr "Carte"
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "Certain countries apply withholding at source on the amount of invoices, in accordance with their internal legislation. Any withholding at source will be paid by the client to the tax authorities. Under no circumstances can ID Company become involved in costs related to a country's legislation. The amount of the invoice will therefore be due to ID Company in its entirety and does not include any costs relating to the legislation of the country in which the client is located."
+msgstr "Certains pays appliquent une retenue à la source sur le montant des factures, conformément à leur législation interne. Toute retenue à la source sera payée par le client aux autorités fiscales. En aucun cas ID Company ne peut assumer des coûts liés à la législation d'un pays. Le montant de la facture sera donc dû à ID Company dans son intégralité et ne comprend aucun coût lié à la législation du pays dans lequel le client est situé."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Citizen Identification"
+msgstr "Identification du citoyen"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Commercial Registration Number"
+msgstr "Numéro d'enregistrement commercial"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__res_company__report_tables_id__compact
+msgid "Compact"
+msgstr "Compact"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Company identification number"
+msgstr "Numéro d'identification de l'entreprise"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Consumer Identification"
+msgstr "Identification du consommateur"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "Couldn't create contact without email address!"
+msgstr "Impossible de créer un contact sans adresse courriel !"
+
+#. module: base
+#: model:ir.model,name:base.model_format_vat_label_mixin
+msgid "Country Specific VAT Label"
+msgstr "Libellé taxe spécifique au pays"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Create %(model_name)s"
+msgstr "Créer %(model_name)s"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__cd
+msgid "Create, Delete"
+msgstr "Créer, supprimer"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__cr
+msgid "Create, Read"
+msgstr "Créer, lire"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__crd
+msgid "Create, Read, Delete"
+msgstr "Créer, lire, supprimer"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__cru
+msgid "Create, Read, Update"
+msgstr "Créer, lire, mettre à jour"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__crud
+msgid "Create, Read, Update, Delete"
+msgstr "Créer, lire, mettre à jour, supprimer"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__cu
+msgid "Create, Update"
+msgstr "Créer, mettre à jour"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__cud
+msgid "Create, Update, Delete"
+msgstr "Créer, mettre à jour, supprimer"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Croatian company ID number."
+msgstr "Numéro d'identification d'entreprise croate."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_cron.py:0
+msgid "Cron job %(name)s (%(id)s) is failing and will be deactivated if you don't take action. More information can be found in the server logs around %(time)s."
+msgstr "La tâche cron %(name)s (%(id)s) échoue et sera désactivée si vous n'intervenez pas. Vous trouverez plus d'informations dans les journaux du serveur autour de %(time)s."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view model_terms:ir.ui.view,arch_db:base.view_model_form
+msgid "Customize"
+msgstr "Personnaliser"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Czech business identification number (IČO)."
+msgstr "Numéro d'identification d'entreprise tchèque (IČO)."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "DE123456788 or 12/345/67890"
+msgstr "DE123456788 ou 12/345/67890"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "DUNS"
+msgstr "DUNS"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Danish Central Business Register number."
+msgstr "Numéro du registre central des entreprises du Danemark."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Danish tax entity number (SE-nummer)."
+msgstr "Numéro d'entité fiscale danois (SE-nummer)."
+
+#. module: base
+#: model:res.groups,name:base.default_user_group
+msgid "Default access for new light users"
+msgstr "Accès par défaut des nouveaux utilisateurs légers"
+
+#. module: base
+#: model:res.groups,name:base.default_user_regular_group
+msgid "Default access for new regular users"
+msgstr "Accès par défaut des nouveaux utilisateurs standards"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Defined in the general settings"
+msgstr "Défini dans les paramètres généraux"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "Defines the number of days the API keys will be alive for users in this group"
+msgstr "Définit le nombre de jours pendant lesquels les clés API restent valides pour les utilisateurs de ce groupe"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field__unknown__display_name model:ir.model.fields,field_description:base.field_avatar_mixin__display_name model:ir.model.fields,field_description:base.field_base__display_name model:ir.model.fields,field_description:base.field_base_enable_profiling_wizard__display_name model:ir.model.fields,field_description:base.field_base_language_export__display_name model:ir.model.fields,field_description:base.field_base_language_import__display_name model:ir.model.fields,field_description:base.field_base_language_install__display_name model:ir.model.fields,field_description:base.field_base_module_uninstall__display_name model:ir.model.fields,field_description:base.field_base_module_update__display_name model:ir.model.fields,field_description:base.field_base_module_upgrade__display_name model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__display_name model:ir.model.fields,field_description:base.field_base_partner_merge_line__display_name model:ir.model.fields,field_description:base.field_change_password_own__display_name model:ir.model.fields,field_description:base.field_change_password_user__display_name model:ir.model.fields,field_description:base.field_change_password_wizard__display_name model:ir.model.fields,field_description:base.field_clearing_label__display_name model:ir.model.fields,field_description:base.field_decimal_precision__display_name model:ir.model.fields,field_description:base.field_format_address_mixin__display_name model:ir.model.fields,field_description:base.field_format_vat_label_mixin__display_name model:ir.model.fields,field_description:base.field_image_mixin__display_name model:ir.model.fields,field_description:base.field_ir_access__display_name model:ir.model.fields,field_description:base.field_ir_actions_act_url__display_name model:ir.model.fields,field_description:base.field_ir_actions_act_window__display_name model:ir.model.fields,field_description:base.field_ir_actions_act_window_close__display_name model:ir.model.fields,field_description:base.field_ir_actions_act_window_view__display_name model:ir.model.fields,field_description:base.field_ir_actions_actions__display_name model:ir.model.fields,field_description:base.field_ir_actions_client__display_name model:ir.model.fields,field_description:base.field_ir_actions_report__display_name model:ir.model.fields,field_description:base.field_ir_actions_server__display_name model:ir.model.fields,field_description:base.field_ir_actions_server_history__display_name model:ir.model.fields,field_description:base.field_ir_actions_todo__display_name model:ir.model.fields,field_description:base.field_ir_asset__display_name model:ir.model.fields,field_description:base.field_ir_attachment__display_name model:ir.model.fields,field_description:base.field_ir_autovacuum__display_name model:ir.model.fields,field_description:base.field_ir_binary__display_name model:ir.model.fields,field_description:base.field_ir_config_parameter__display_name model:ir.model.fields,field_description:base.field_ir_cron__display_name model:ir.model.fields,field_description:base.field_ir_cron_progress__display_name model:ir.model.fields,field_description:base.field_ir_cron_trigger__display_name model:ir.model.fields,field_description:base.field_ir_default__display_name model:ir.model.fields,field_description:base.field_ir_demo__display_name model:ir.model.fields,field_description:base.field_ir_demo_failure__display_name model:ir.model.fields,field_description:base.field_ir_demo_failure_wizard__display_name model:ir.model.fields,field_description:base.field_ir_embedded_actions__display_name model:ir.model.fields,field_description:base.field_ir_exports__display_name model:ir.model.fields,field_description:base.field_ir_exports_line__display_name model:ir.model.fields,field_description:base.field_ir_fields_converter__display_name model:ir.model.fields,field_description:base.field_ir_filters__display_name model:ir.model.fields,field_description:base.field_ir_http__display_name model:ir.model.fields,field_description:base.field_ir_logging__display_name model:ir.model.fields,field_description:base.field_ir_mail_server__display_name model:ir.model.fields,field_description:base.field_ir_model__display_name model:ir.model.fields,field_description:base.field_ir_model_constraint__display_name model:ir.model.fields,field_description:base.field_ir_model_data__display_name model:ir.model.fields,field_description:base.field_ir_model_fields__display_name model:ir.model.fields,field_description:base.field_ir_model_fields_selection__display_name model:ir.model.fields,field_description:base.field_ir_model_inherit__display_name model:ir.model.fields,field_description:base.field_ir_model_relation__display_name model:ir.model.fields,field_description:base.field_ir_module_category__display_name model:ir.model.fields,field_description:base.field_ir_module_module__display_name model:ir.model.fields,field_description:base.field_ir_module_module_dependency__display_name model:ir.model.fields,field_description:base.field_ir_module_module_exclusion__display_name model:ir.model.fields,field_description:base.field_ir_profile__display_name model:ir.model.fields,field_description:base.field_ir_qweb__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_barcode__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_contact__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_date__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_datetime__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_duration__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_float__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_float_time__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_html__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_image__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_image_url__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_integer__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_many2many__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_many2one__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_monetary__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_one2many__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_qweb__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_relative__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_selection__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_text__display_name model:ir.model.fields,field_description:base.field_ir_qweb_field_time__display_name model:ir.model.fields,field_description:base.field_ir_sequence__display_name model:ir.model.fields,field_description:base.field_ir_sequence_date_range__display_name model:ir.model.fields,field_description:base.field_ir_ui_menu__display_name model:ir.model.fields,field_description:base.field_ir_ui_view__display_name model:ir.model.fields,field_description:base.field_ir_ui_view_custom__display_name model:ir.model.fields,field_description:base.field_properties_base_definition__display_name model:ir.model.fields,field_description:base.field_properties_base_definition_mixin__display_name model:ir.model.fields,field_description:base.field_report_base_report_irmodulereference__display_name model:ir.model.fields,field_description:base.field_report_layout__display_name model:ir.model.fields,field_description:base.field_report_paperformat__display_name model:ir.model.fields,field_description:base.field_res_company__display_name model:ir.model.fields,field_description:base.field_res_config__display_name model:ir.model.fields,field_description:base.field_res_config_settings__display_name model:ir.model.fields,field_description:base.field_res_country__display_name model:ir.model.fields,field_description:base.field_res_country_group__display_name model:ir.model.fields,field_description:base.field_res_country_state__display_name model:ir.model.fields,field_description:base.field_res_currency__display_name model:ir.model.fields,field_description:base.field_res_currency_rate__display_name model:ir.model.fields,field_description:base.field_res_device__display_name model:ir.model.fields,field_description:base.field_res_device_log__display_name model:ir.model.fields,field_description:base.field_res_groups__display_name model:ir.model.fields,field_description:base.field_res_groups_privilege__display_name model:ir.model.fields,field_description:base.field_res_lang__display_name model:ir.model.fields,field_description:base.field_res_partner__display_name model:ir.model.fields,field_description:base.field_res_partner_bank__display_name model:ir.model.fields,field_description:base.field_res_partner_category__display_name model:ir.model.fields,field_description:base.field_res_partner_industry__display_name model:ir.model.fields,field_description:base.field_res_session__display_name model:ir.model.fields,field_description:base.field_res_users__display_name model:ir.model.fields,field_description:base.field_res_users_apikeys__display_name model:ir.model.fields,field_description:base.field_res_users_apikeys_description__display_name model:ir.model.fields,field_description:base.field_res_users_apikeys_show__display_name model:ir.model.fields,field_description:base.field_res_users_deletion__display_name model:ir.model.fields,field_description:base.field_res_users_identitycheck__display_name model:ir.model.fields,field_description:base.field_res_users_log__display_name model:ir.model.fields,field_description:base.field_res_users_settings__display_name model:ir.model.fields,field_description:base.field_reset_view_arch_wizard__display_name model:ir.model.fields,field_description:base.field_server_action_history_wizard__display_name model:ir.model.fields,field_description:base.field_website__display_name model:ir.model.fields,field_description:base.field_wizard_ir_model_menu_create__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Dun & Bradstreet unique 9-digit business identifier."
+msgstr "Identifiant d'entreprise unique à 9 chiffres de Dun & Bradstreet."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Duplicate %(record)s"
+msgstr "Dupliquer %(record)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Duplicate ..."
+msgstr "Dupliquer ..."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view model_terms:ir.ui.view,arch_db:base.view_model_form
+msgid "Duplicate this access to customize it"
+msgstr "Dupliquez cet accès pour le personnaliser"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Dutch Chamber of Commerce registration number."
+msgstr "Numéro d'inscription à la Chambre de commerce des Pays-Bas."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Dutch government Organisation Identification Number."
+msgstr "Numéro d'identification d'organisation du gouvernement néerlandais."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_website__domain
+msgid "E.g. https://www.mydomain.com"
+msgstr "p. ex. https://www.mydomain.com"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "EAN/GLN"
+msgstr "EAN/GLN"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Electronic address for French e-invoicing platforms (PDP/PPF)."
+msgstr "Adresse électronique pour les plateformes de facturation électronique françaises (PDP/PPF)."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0 code:addons/base/models/res_users.py:0 model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__group_by_email model:ir.model.fields,field_description:base.field_res_company__email model:ir.model.fields,field_description:base.field_res_partner__email model:ir.model.fields,field_description:base.field_res_users__email model:ir.ui.menu,name:base.menu_email model_terms:ir.ui.view,arch_db:base.contact model_terms:ir.ui.view,arch_db:base.view_partner_form model_terms:ir.ui.view,arch_db:base.view_users_form model_terms:ir.ui.view,arch_db:base.view_users_form_simple_modif
+msgid "Email"
+msgstr "Courriel"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_users__email_domain_placeholder
+msgid "Email Domain Placeholder"
+msgstr "Placeholder de domaine courriel"
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_marketing_email_marketing
+msgid "Email Marketing"
+msgstr "Marketing par courriel"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_users__signature
+msgid "Email Signature"
+msgstr "Signature courriel"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.form_res_users_key_description
+msgid "Enter a description of and purpose for the key. <strong>it will be the only way to identify the key once created</strong>"
+msgstr "Saisissez une description et l'objectif de la clé. <strong>ce sera le seul moyen d'identifier la clé une fois créée</strong>"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Estonian business registry code."
+msgstr "Code du registre des entreprises estonien."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "Example: '219999830019' (format: 12 digits, all numbers, valid check digit)"
+msgstr "Exemple : '219999830019' (format : 12 chiffres, uniquement des nombres, chiffre de contrôle valide)"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_currency_rate__rate
+msgid "Exchange rate expressed as reference-currency units per 1 unit of this currency"
+msgstr "Taux de change exprimé en unités de la devise de référence pour 1 unité de cette devise"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_currency_rate__inverse_company_rate
+msgid "Exchange rate from the company currency to this currency"
+msgstr "Taux de change de la devise de l'entreprise vers cette devise"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Following child actions have warnings: %(children)s"
+msgstr "Les actions enfants suivantes comportent des avertissements : %(children)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Following child actions should have the same groups (%(groups)s): %(children)s"
+msgstr "Les actions enfants suivantes doivent comporter les mêmes groupes (%(groups)s) : %(children)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Following child actions should have the same model (%(model)s): %(children)s"
+msgstr "Les actions enfants suivantes doivent utiliser le même modèle (%(model)s) : %(children)s"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_partner__email_formatted model:ir.model.fields,help:base.field_res_users__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Format d'adresse courriel \"Nom <e-mail@domain>\""
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_partner__email_formatted model:ir.model.fields,field_description:base.field_res_users__email_formatted
+msgid "Formatted Email"
+msgstr "Courriel formaté"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "France FRCTC Electronic Address"
+msgstr "Adresse électronique FRCTC (France)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "France Register of legal persons"
+msgstr "Registre des personnes morales (France)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "French 14-digit establishment identification number (SIREN + NIC)."
+msgstr "Numéro d'identification d'établissement français à 14 chiffres (SIREN + NIC)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "French 9-digit business identification number."
+msgstr "Numéro d'identification d'entreprise français à 9 chiffres."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "French national identification number (NIR)."
+msgstr "Numéro d'identification national français (NIR)."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_search_view
+msgid "Full"
+msgstr "Complet"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "GB123456782 or XI123456782"
+msgstr "GB123456782 ou XI123456782"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "GCC ID"
+msgstr "ID GCC"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "GCC ID Number"
+msgstr "Numéro d'identité GCC"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "GEBA"
+msgstr "GEBA"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "GODE561231GR8"
+msgstr "GODE561231GR8"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__attachment_use
+msgid "Generate new file each time the report is printed"
+msgstr "Générer un nouveau fichier à chaque impression du rapport"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "German Commercial Register (Handelsregister) number."
+msgstr "Numéro du registre du commerce allemand (Handelsregister)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "German Electronic Business Address."
+msgstr "Adresse électronique d'entreprise allemande."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Global Location Number, used to identify parties and locations."
+msgstr "Numéro de localisation global (GLN), utilisé pour identifier les parties et les emplacements."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid ""
+"Group-restricted fields cannot be included in webhook payloads, as it could allow any user to accidentally leak sensitive information. You will have to remove the following fields from the webhook payload:\n"
+"%(restricted_fields)s"
+msgstr ""
+"Les champs restreints par groupe ne peuvent pas être inclus dans la charge utile d'un webhook, car cela pourrait permettre à n'importe quel utilisateur de divulguer accidentellement des informations sensibles. Vous devez retirer les champs suivants de la charge utile du webhook :\n"
+"%(restricted_fields)s"
+
+#. module: base
+#: model_terms:ir.actions.act_window,help:base.action_res_groups
+msgid ""
+"Groups allow centralize and manage user access rights.<br>\n"
+"                    Define which models, menus and views the users can interact with,\n"
+"                    or enforce strict record-level security rules."
+msgstr ""
+"Les groupes permettent de centraliser et de gérer les droits d'accès des utilisateurs.<br>\n"
+"                    Définissez les modèles, menus et vues avec lesquels les utilisateurs peuvent interagir,\n"
+"                    ou imposez des règles de sécurité strictes au niveau des enregistrements."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "HRB Nr"
+msgstr "N° HRB"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "HU12345676 or 12345678-1-11 or 8071592153"
+msgstr "HU12345676 ou 12345678-1-11 ou 8071592153"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_company__has_vat model:ir.model.fields,field_description:base.field_res_partner__has_vat model:ir.model.fields,field_description:base.field_res_users__has_vat
+msgid "Has Tax ID"
+msgstr "A un numéro de taxe"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Hungarian Tax ID"
+msgstr "Numéro fiscal hongrois"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Hungarian company ID number."
+msgstr "Numéro d'identification d'entreprise hongrois."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "I'll be happy to send a webhook for you, but you really need to give me a URL to reach out to..."
+msgstr "Je serais ravi d'envoyer un webhook pour vous, mais il faut vraiment me donner une URL à contacter..."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "I'm sorry to say that JSON fields (such as '%s') are currently not supported."
+msgstr "J'ai le regret de vous annoncer que les champs JSON (comme '%s') ne sont pas pris en charge pour le moment."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "ICE"
+msgstr "ICE"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field__unknown__id model:ir.model.fields,field_description:base.field_avatar_mixin__id model:ir.model.fields,field_description:base.field_base__id model:ir.model.fields,field_description:base.field_base_enable_profiling_wizard__id model:ir.model.fields,field_description:base.field_base_language_export__id model:ir.model.fields,field_description:base.field_base_language_import__id model:ir.model.fields,field_description:base.field_base_language_install__id model:ir.model.fields,field_description:base.field_base_module_uninstall__id model:ir.model.fields,field_description:base.field_base_module_update__id model:ir.model.fields,field_description:base.field_base_module_upgrade__id model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__id model:ir.model.fields,field_description:base.field_base_partner_merge_line__id model:ir.model.fields,field_description:base.field_change_password_own__id model:ir.model.fields,field_description:base.field_change_password_user__id model:ir.model.fields,field_description:base.field_change_password_wizard__id model:ir.model.fields,field_description:base.field_clearing_label__id model:ir.model.fields,field_description:base.field_decimal_precision__id model:ir.model.fields,field_description:base.field_format_address_mixin__id model:ir.model.fields,field_description:base.field_format_vat_label_mixin__id model:ir.model.fields,field_description:base.field_image_mixin__id model:ir.model.fields,field_description:base.field_ir_access__id model:ir.model.fields,field_description:base.field_ir_actions_act_url__id model:ir.model.fields,field_description:base.field_ir_actions_act_window__id model:ir.model.fields,field_description:base.field_ir_actions_act_window_close__id model:ir.model.fields,field_description:base.field_ir_actions_act_window_view__id model:ir.model.fields,field_description:base.field_ir_actions_actions__id model:ir.model.fields,field_description:base.field_ir_actions_client__id model:ir.model.fields,field_description:base.field_ir_actions_report__id model:ir.model.fields,field_description:base.field_ir_actions_server__id model:ir.model.fields,field_description:base.field_ir_actions_server_history__id model:ir.model.fields,field_description:base.field_ir_actions_todo__id model:ir.model.fields,field_description:base.field_ir_asset__id model:ir.model.fields,field_description:base.field_ir_attachment__id model:ir.model.fields,field_description:base.field_ir_autovacuum__id model:ir.model.fields,field_description:base.field_ir_binary__id model:ir.model.fields,field_description:base.field_ir_config_parameter__id model:ir.model.fields,field_description:base.field_ir_cron__id model:ir.model.fields,field_description:base.field_ir_cron_progress__id model:ir.model.fields,field_description:base.field_ir_cron_trigger__id model:ir.model.fields,field_description:base.field_ir_default__id model:ir.model.fields,field_description:base.field_ir_demo__id model:ir.model.fields,field_description:base.field_ir_demo_failure__id model:ir.model.fields,field_description:base.field_ir_demo_failure_wizard__id model:ir.model.fields,field_description:base.field_ir_embedded_actions__id model:ir.model.fields,field_description:base.field_ir_exports__id model:ir.model.fields,field_description:base.field_ir_exports_line__id model:ir.model.fields,field_description:base.field_ir_fields_converter__id model:ir.model.fields,field_description:base.field_ir_filters__id model:ir.model.fields,field_description:base.field_ir_http__id model:ir.model.fields,field_description:base.field_ir_logging__id model:ir.model.fields,field_description:base.field_ir_mail_server__id model:ir.model.fields,field_description:base.field_ir_model__id model:ir.model.fields,field_description:base.field_ir_model_constraint__id model:ir.model.fields,field_description:base.field_ir_model_data__id model:ir.model.fields,field_description:base.field_ir_model_fields__id model:ir.model.fields,field_description:base.field_ir_model_fields_selection__id model:ir.model.fields,field_description:base.field_ir_model_inherit__id model:ir.model.fields,field_description:base.field_ir_model_relation__id model:ir.model.fields,field_description:base.field_ir_module_category__id model:ir.model.fields,field_description:base.field_ir_module_module__id model:ir.model.fields,field_description:base.field_ir_module_module_dependency__id model:ir.model.fields,field_description:base.field_ir_module_module_exclusion__id model:ir.model.fields,field_description:base.field_ir_profile__id model:ir.model.fields,field_description:base.field_ir_qweb__id model:ir.model.fields,field_description:base.field_ir_qweb_field__id model:ir.model.fields,field_description:base.field_ir_qweb_field_barcode__id model:ir.model.fields,field_description:base.field_ir_qweb_field_contact__id model:ir.model.fields,field_description:base.field_ir_qweb_field_date__id model:ir.model.fields,field_description:base.field_ir_qweb_field_datetime__id model:ir.model.fields,field_description:base.field_ir_qweb_field_duration__id model:ir.model.fields,field_description:base.field_ir_qweb_field_float__id model:ir.model.fields,field_description:base.field_ir_qweb_field_float_time__id model:ir.model.fields,field_description:base.field_ir_qweb_field_html__id model:ir.model.fields,field_description:base.field_ir_qweb_field_image__id model:ir.model.fields,field_description:base.field_ir_qweb_field_image_url__id model:ir.model.fields,field_description:base.field_ir_qweb_field_integer__id model:ir.model.fields,field_description:base.field_ir_qweb_field_many2many__id model:ir.model.fields,field_description:base.field_ir_qweb_field_many2one__id model:ir.model.fields,field_description:base.field_ir_qweb_field_monetary__id model:ir.model.fields,field_description:base.field_ir_qweb_field_one2many__id model:ir.model.fields,field_description:base.field_ir_qweb_field_qweb__id model:ir.model.fields,field_description:base.field_ir_qweb_field_relative__id model:ir.model.fields,field_description:base.field_ir_qweb_field_selection__id model:ir.model.fields,field_description:base.field_ir_qweb_field_text__id model:ir.model.fields,field_description:base.field_ir_qweb_field_time__id model:ir.model.fields,field_description:base.field_ir_sequence__id model:ir.model.fields,field_description:base.field_ir_sequence_date_range__id model:ir.model.fields,field_description:base.field_ir_ui_menu__id model:ir.model.fields,field_description:base.field_ir_ui_view__id model:ir.model.fields,field_description:base.field_ir_ui_view_custom__id model:ir.model.fields,field_description:base.field_properties_base_definition__id model:ir.model.fields,field_description:base.field_properties_base_definition_mixin__id model:ir.model.fields,field_description:base.field_report_base_report_irmodulereference__id model:ir.model.fields,field_description:base.field_report_layout__id model:ir.model.fields,field_description:base.field_report_paperformat__id model:ir.model.fields,field_description:base.field_res_company__id model:ir.model.fields,field_description:base.field_res_config__id model:ir.model.fields,field_description:base.field_res_config_settings__id model:ir.model.fields,field_description:base.field_res_country__id model:ir.model.fields,field_description:base.field_res_country_group__id model:ir.model.fields,field_description:base.field_res_country_state__id model:ir.model.fields,field_description:base.field_res_currency__id model:ir.model.fields,field_description:base.field_res_currency_rate__id model:ir.model.fields,field_description:base.field_res_device__id model:ir.model.fields,field_description:base.field_res_device_log__id model:ir.model.fields,field_description:base.field_res_groups__id model:ir.model.fields,field_description:base.field_res_groups_privilege__id model:ir.model.fields,field_description:base.field_res_lang__id model:ir.model.fields,field_description:base.field_res_partner__id model:ir.model.fields,field_description:base.field_res_partner_bank__id model:ir.model.fields,field_description:base.field_res_partner_category__id model:ir.model.fields,field_description:base.field_res_partner_industry__id model:ir.model.fields,field_description:base.field_res_session__id model:ir.model.fields,field_description:base.field_res_users__id model:ir.model.fields,field_description:base.field_res_users_apikeys__id model:ir.model.fields,field_description:base.field_res_users_apikeys_description__id model:ir.model.fields,field_description:base.field_res_users_apikeys_show__id model:ir.model.fields,field_description:base.field_res_users_deletion__id model:ir.model.fields,field_description:base.field_res_users_identitycheck__id model:ir.model.fields,field_description:base.field_res_users_log__id model:ir.model.fields,field_description:base.field_res_users_settings__id model:ir.model.fields,field_description:base.field_reset_view_arch_wizard__id model:ir.model.fields,field_description:base.field_server_action_history_wizard__id model:ir.model.fields,field_description:base.field_website__id model:ir.model.fields,field_description:base.field_wizard_ir_model_menu_create__id
+msgid "ID"
+msgstr "ID"
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "ID Company undertakes to do its best to supply performant services in due time in accordance with the agreed timeframes. However, none of its obligations can be considered as being an obligation to achieve results. ID Company cannot under any circumstances, be required by the client to appear as a third party in the context of any claim for damages filed against the client by an end consumer."
+msgstr "ID Company s'engage à faire de son mieux pour fournir des services performants en temps utile, conformément aux délais convenus. Toutefois, aucune de ses obligations ne peut être considérée comme une obligation de résultat. ID Company ne peut en aucun cas être tenue par le client de comparaître en tant que tiers dans le cadre d'une demande de dommages-intérêts déposée contre le client par un consommateur final."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "IIN"
+msgstr "IIN"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "IVA"
+msgstr "IVA"
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "If a payment is still outstanding more than sixty (60) days after the due payment date, ID Company reserves the right to call on the services of a debt recovery company. All legal expenses will be payable by the client."
+msgstr "Si un paiement est toujours en souffrance plus de soixante (60) jours après la date d'échéance, ID Company se réserve le droit de faire appel aux services d'une agence de recouvrement. Tous les frais juridiques seront à la charge du client."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "If you are trying to input a European number, this is the expected format: "
+msgstr "Si vous essayez de saisir un numéro européen, voici le format attendu : "
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_groups__implied_by_count
+msgid "Implied By Count"
+msgstr "Nombre de groupes impliquants"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_groups__implied_count
+msgid "Implied Count"
+msgstr "Nombre de groupes implicites"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_search
+msgid "Implied Group"
+msgstr "Groupe implicite"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_search
+msgid "Implying Group"
+msgstr "Groupe impliquant"
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "In order for it to be admissible, ID Company must be notified of any claim by means of a letter sent by recorded delivery to its registered office within 8 days of the delivery of the goods or the provision of the services."
+msgstr "Pour être recevable, toute réclamation doit être notifiée à ID Company par lettre recommandée envoyée à son siège social dans les 8 jours suivant la livraison des marchandises ou la prestation des services."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_model.py:0
+msgid "Inconsistent values: model=%(model)s does not match model_id=%(model_id)s."
+msgstr "Valeurs incohérentes : model=%(model)s ne correspond pas à model_id=%(model_id)s."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_model_fields__index
+msgid "Index"
+msgstr "Index"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_groups__share
+msgid "Indicates that the group is used external data sharing prupose (e.g., portal access to specific records)"
+msgstr "Indique que le groupe est utilisé à des fins de partage de données externe (p. ex. accès du portail à des enregistrements spécifiques)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Invalid identifier: %(identifier_value)s%(identifier_label)s.%(example)s"
+msgstr "Identifiant invalide : %(identifier_value)s%(identifier_label)s.%(example)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_users.py:0
+msgid "Invalid user group."
+msgstr "Groupe d'utilisateurs invalide."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Iqama ID Number"
+msgstr "Numéro d'identité Iqama"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Iqama Number"
+msgstr "Numéro Iqama"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Ireland Personal Public Service Number."
+msgstr "Numéro de service public personnel (Irlande)."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_access__is_standard
+msgid "Is Standard"
+msgstr "Est standard"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Japanese corporate number (Specified Subject to Tax)."
+msgstr "Numéro d'entreprise japonais (assujetti à l'impôt)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "KVK"
+msgstr "KVK"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid "Keep track of what this access right does and why it exists..."
+msgstr "Notez ce que fait ce droit d'accès et pourquoi il existe..."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "Keep track of what this groups does and why it exists..."
+msgstr "Notez ce que fait ce groupe et pourquoi il existe..."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Keep track of what this report action does and why it exists..."
+msgstr "Notez ce que fait cette action de rapport et pourquoi elle existe..."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_res_groups_privilege_form
+msgid "Keep track of what this scope does and why it exists..."
+msgstr "Notez ce que fait cette portée et pourquoi elle existe..."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_access__kind
+msgid "Kind"
+msgstr "Type"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "LEI"
+msgstr "LEI"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_groups_privilege__placeholder
+msgid "Label displayed when the user does not belong of any group of that scope."
+msgstr "Libellé affiché lorsque l'utilisateur n'appartient à aucun groupe de cette portée."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_base_enable_profiling_wizard__write_uid model:ir.model.fields,field_description:base.field_base_language_export__write_uid model:ir.model.fields,field_description:base.field_base_language_import__write_uid model:ir.model.fields,field_description:base.field_base_language_install__write_uid model:ir.model.fields,field_description:base.field_base_module_uninstall__write_uid model:ir.model.fields,field_description:base.field_base_module_update__write_uid model:ir.model.fields,field_description:base.field_base_module_upgrade__write_uid model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__write_uid model:ir.model.fields,field_description:base.field_base_partner_merge_line__write_uid model:ir.model.fields,field_description:base.field_change_password_own__write_uid model:ir.model.fields,field_description:base.field_change_password_user__write_uid model:ir.model.fields,field_description:base.field_change_password_wizard__write_uid model:ir.model.fields,field_description:base.field_clearing_label__write_uid model:ir.model.fields,field_description:base.field_decimal_precision__write_uid model:ir.model.fields,field_description:base.field_ir_access__write_uid model:ir.model.fields,field_description:base.field_ir_actions_act_url__write_uid model:ir.model.fields,field_description:base.field_ir_actions_act_window__write_uid model:ir.model.fields,field_description:base.field_ir_actions_act_window_close__write_uid model:ir.model.fields,field_description:base.field_ir_actions_act_window_view__write_uid model:ir.model.fields,field_description:base.field_ir_actions_actions__write_uid model:ir.model.fields,field_description:base.field_ir_actions_client__write_uid model:ir.model.fields,field_description:base.field_ir_actions_report__write_uid model:ir.model.fields,field_description:base.field_ir_actions_server__write_uid model:ir.model.fields,field_description:base.field_ir_actions_server_history__write_uid model:ir.model.fields,field_description:base.field_ir_actions_todo__write_uid model:ir.model.fields,field_description:base.field_ir_asset__write_uid model:ir.model.fields,field_description:base.field_ir_attachment__write_uid model:ir.model.fields,field_description:base.field_ir_config_parameter__write_uid model:ir.model.fields,field_description:base.field_ir_cron__write_uid model:ir.model.fields,field_description:base.field_ir_cron_progress__write_uid model:ir.model.fields,field_description:base.field_ir_cron_trigger__write_uid model:ir.model.fields,field_description:base.field_ir_default__write_uid model:ir.model.fields,field_description:base.field_ir_demo__write_uid model:ir.model.fields,field_description:base.field_ir_demo_failure__write_uid model:ir.model.fields,field_description:base.field_ir_demo_failure_wizard__write_uid model:ir.model.fields,field_description:base.field_ir_embedded_actions__write_uid model:ir.model.fields,field_description:base.field_ir_exports__write_uid model:ir.model.fields,field_description:base.field_ir_exports_line__write_uid model:ir.model.fields,field_description:base.field_ir_filters__write_uid model:ir.model.fields,field_description:base.field_ir_logging__write_uid model:ir.model.fields,field_description:base.field_ir_mail_server__write_uid model:ir.model.fields,field_description:base.field_ir_model__write_uid model:ir.model.fields,field_description:base.field_ir_model_constraint__write_uid model:ir.model.fields,field_description:base.field_ir_model_data__write_uid model:ir.model.fields,field_description:base.field_ir_model_fields__write_uid model:ir.model.fields,field_description:base.field_ir_model_fields_selection__write_uid model:ir.model.fields,field_description:base.field_ir_model_relation__write_uid model:ir.model.fields,field_description:base.field_ir_module_category__write_uid model:ir.model.fields,field_description:base.field_ir_module_module__write_uid model:ir.model.fields,field_description:base.field_ir_module_module_exclusion__write_uid model:ir.model.fields,field_description:base.field_ir_sequence__write_uid model:ir.model.fields,field_description:base.field_ir_sequence_date_range__write_uid model:ir.model.fields,field_description:base.field_ir_ui_menu__write_uid model:ir.model.fields,field_description:base.field_ir_ui_view__write_uid model:ir.model.fields,field_description:base.field_ir_ui_view_custom__write_uid model:ir.model.fields,field_description:base.field_properties_base_definition__write_uid model:ir.model.fields,field_description:base.field_report_layout__write_uid model:ir.model.fields,field_description:base.field_report_paperformat__write_uid model:ir.model.fields,field_description:base.field_res_company__write_uid model:ir.model.fields,field_description:base.field_res_config__write_uid model:ir.model.fields,field_description:base.field_res_config_settings__write_uid model:ir.model.fields,field_description:base.field_res_country__write_uid model:ir.model.fields,field_description:base.field_res_country_group__write_uid model:ir.model.fields,field_description:base.field_res_country_state__write_uid model:ir.model.fields,field_description:base.field_res_currency__write_uid model:ir.model.fields,field_description:base.field_res_currency_rate__write_uid model:ir.model.fields,field_description:base.field_res_device_log__write_uid model:ir.model.fields,field_description:base.field_res_groups__write_uid model:ir.model.fields,field_description:base.field_res_groups_privilege__write_uid model:ir.model.fields,field_description:base.field_res_lang__write_uid model:ir.model.fields,field_description:base.field_res_partner__write_uid model:ir.model.fields,field_description:base.field_res_partner_bank__write_uid model:ir.model.fields,field_description:base.field_res_partner_category__write_uid model:ir.model.fields,field_description:base.field_res_partner_industry__write_uid model:ir.model.fields,field_description:base.field_res_users__write_uid model:ir.model.fields,field_description:base.field_res_users_apikeys_description__write_uid model:ir.model.fields,field_description:base.field_res_users_deletion__write_uid model:ir.model.fields,field_description:base.field_res_users_identitycheck__write_uid model:ir.model.fields,field_description:base.field_res_users_log__write_uid model:ir.model.fields,field_description:base.field_res_users_settings__write_uid model:ir.model.fields,field_description:base.field_reset_view_arch_wizard__write_uid model:ir.model.fields,field_description:base.field_server_action_history_wizard__write_uid model:ir.model.fields,field_description:base.field_website__write_uid model:ir.model.fields,field_description:base.field_wizard_ir_model_menu_create__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_base_enable_profiling_wizard__write_date model:ir.model.fields,field_description:base.field_base_language_export__write_date model:ir.model.fields,field_description:base.field_base_language_import__write_date model:ir.model.fields,field_description:base.field_base_language_install__write_date model:ir.model.fields,field_description:base.field_base_module_uninstall__write_date model:ir.model.fields,field_description:base.field_base_module_update__write_date model:ir.model.fields,field_description:base.field_base_module_upgrade__write_date model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__write_date model:ir.model.fields,field_description:base.field_base_partner_merge_line__write_date model:ir.model.fields,field_description:base.field_change_password_own__write_date model:ir.model.fields,field_description:base.field_change_password_user__write_date model:ir.model.fields,field_description:base.field_change_password_wizard__write_date model:ir.model.fields,field_description:base.field_clearing_label__write_date model:ir.model.fields,field_description:base.field_decimal_precision__write_date model:ir.model.fields,field_description:base.field_ir_access__write_date model:ir.model.fields,field_description:base.field_ir_actions_act_url__write_date model:ir.model.fields,field_description:base.field_ir_actions_act_window__write_date model:ir.model.fields,field_description:base.field_ir_actions_act_window_close__write_date model:ir.model.fields,field_description:base.field_ir_actions_act_window_view__write_date model:ir.model.fields,field_description:base.field_ir_actions_actions__write_date model:ir.model.fields,field_description:base.field_ir_actions_client__write_date model:ir.model.fields,field_description:base.field_ir_actions_report__write_date model:ir.model.fields,field_description:base.field_ir_actions_server__write_date model:ir.model.fields,field_description:base.field_ir_actions_server_history__write_date model:ir.model.fields,field_description:base.field_ir_actions_todo__write_date model:ir.model.fields,field_description:base.field_ir_asset__write_date model:ir.model.fields,field_description:base.field_ir_attachment__write_date model:ir.model.fields,field_description:base.field_ir_config_parameter__write_date model:ir.model.fields,field_description:base.field_ir_cron__write_date model:ir.model.fields,field_description:base.field_ir_cron_progress__write_date model:ir.model.fields,field_description:base.field_ir_cron_trigger__write_date model:ir.model.fields,field_description:base.field_ir_default__write_date model:ir.model.fields,field_description:base.field_ir_demo__write_date model:ir.model.fields,field_description:base.field_ir_demo_failure__write_date model:ir.model.fields,field_description:base.field_ir_demo_failure_wizard__write_date model:ir.model.fields,field_description:base.field_ir_embedded_actions__write_date model:ir.model.fields,field_description:base.field_ir_exports__write_date model:ir.model.fields,field_description:base.field_ir_exports_line__write_date model:ir.model.fields,field_description:base.field_ir_filters__write_date model:ir.model.fields,field_description:base.field_ir_logging__write_date model:ir.model.fields,field_description:base.field_ir_mail_server__write_date model:ir.model.fields,field_description:base.field_ir_model__write_date model:ir.model.fields,field_description:base.field_ir_model_constraint__write_date model:ir.model.fields,field_description:base.field_ir_model_data__write_date model:ir.model.fields,field_description:base.field_ir_model_fields__write_date model:ir.model.fields,field_description:base.field_ir_model_fields_selection__write_date model:ir.model.fields,field_description:base.field_ir_module_category__write_date model:ir.model.fields,field_description:base.field_ir_module_module__write_date model:ir.model.fields,field_description:base.field_ir_module_module_exclusion__write_date model:ir.model.fields,field_description:base.field_ir_sequence__write_date model:ir.model.fields,field_description:base.field_ir_sequence_date_range__write_date model:ir.model.fields,field_description:base.field_ir_ui_menu__write_date model:ir.model.fields,field_description:base.field_ir_ui_view__write_date model:ir.model.fields,field_description:base.field_ir_ui_view_custom__write_date model:ir.model.fields,field_description:base.field_properties_base_definition__write_date model:ir.model.fields,field_description:base.field_report_layout__write_date model:ir.model.fields,field_description:base.field_report_paperformat__write_date model:ir.model.fields,field_description:base.field_res_company__write_date model:ir.model.fields,field_description:base.field_res_config__write_date model:ir.model.fields,field_description:base.field_res_config_settings__write_date model:ir.model.fields,field_description:base.field_res_country__write_date model:ir.model.fields,field_description:base.field_res_country_group__write_date model:ir.model.fields,field_description:base.field_res_country_state__write_date model:ir.model.fields,field_description:base.field_res_currency__write_date model:ir.model.fields,field_description:base.field_res_currency_rate__write_date model:ir.model.fields,field_description:base.field_res_device_log__write_date model:ir.model.fields,field_description:base.field_res_groups__write_date model:ir.model.fields,field_description:base.field_res_groups_privilege__write_date model:ir.model.fields,field_description:base.field_res_lang__write_date model:ir.model.fields,field_description:base.field_res_partner__write_date model:ir.model.fields,field_description:base.field_res_partner_bank__write_date model:ir.model.fields,field_description:base.field_res_partner_category__write_date model:ir.model.fields,field_description:base.field_res_partner_industry__write_date model:ir.model.fields,field_description:base.field_res_users__write_date model:ir.model.fields,field_description:base.field_res_users_apikeys_description__write_date model:ir.model.fields,field_description:base.field_res_users_deletion__write_date model:ir.model.fields,field_description:base.field_res_users_identitycheck__write_date model:ir.model.fields,field_description:base.field_res_users_log__write_date model:ir.model.fields,field_description:base.field_res_users_settings__write_date model:ir.model.fields,field_description:base.field_reset_view_arch_wizard__write_date model:ir.model.fields,field_description:base.field_server_action_history_wizard__write_date model:ir.model.fields,field_description:base.field_website__write_date model:ir.model.fields,field_description:base.field_wizard_ir_model_menu_create__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Latvian unified registration number."
+msgstr "Numéro d'enregistrement unifié letton."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Legal Entity Identifier"
+msgstr "Identifiant d'entité juridique"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Leitweg-ID"
+msgstr "Leitweg-ID"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__res_users__role__group_user
+msgid "Light User"
+msgstr "Utilisateur léger"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__linked_view_ids
+msgid "Linked View"
+msgstr "Vue liée"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__linked_view_count
+msgid "Linked View Count"
+msgstr "Nombre de vues liées"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Lithuanian legal entity code (JAK)."
+msgstr "Code d'entité juridique lituanien (JAK)."
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_website_live_chat
+msgid "Live Chat"
+msgstr "Clavardage en direct"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Luxembourg business registry number."
+msgstr "Numéro du registre des entreprises luxembourgeois."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MHRSD License"
+msgstr "Licence MHRSD"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MHRSD License Number"
+msgstr "Numéro de licence MHRSD"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MISA License"
+msgstr "Licence MISA"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MISA License Number"
+msgstr "Numéro de licence MISA"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MOMRAH License"
+msgstr "Licence MOMRAH"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "MOMRAH License Number"
+msgstr "Numéro de licence MOMRAH"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_mail_server.py:0
+msgid "Mail Delivery Failed"
+msgstr "Échec d'envoi du courriel"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_mail_server.py:0
+msgid ""
+"Mail delivery failed via SMTP server '%(server)s'.\n"
+"%(exception_name)s: %(message)s"
+msgstr ""
+"Échec de l'envoi du courriel via le serveur SMTP '%(server)s'.\n"
+"%(exception_name)s: %(message)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Malaysian company registration number."
+msgstr "Numéro d'immatriculation d'entreprise malaisien."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "Manage Scopes"
+msgstr "Gérer les portées"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Mauritian Business Registration Number."
+msgstr "Numéro d'immatriculation d'entreprise mauricien."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Mersis Number"
+msgstr "Numéro Mersis"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.contact model_terms:ir.ui.view,arch_db:base.res_session_view_kanban
+msgid "Mobile"
+msgstr "Cellulaire"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Moroccan joint business identifier (Identifiant Commun de l'Entreprise)."
+msgstr "Identifiant commun de l'entreprise (Maroc)."
+
+#. module: base
+#: model:res.country,vat_label:base.ci
+msgid "NCC"
+msgstr "NCC"
+
+#. module: base
+#: model:res.country,vat_label:base.id
+msgid "NPWP/NIK"
+msgstr "NPWP/NIK"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "NZBN"
+msgstr "NZBN"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Name in the 'Print' menu..."
+msgstr "Nom dans le menu 'Imprimer'..."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "National ID"
+msgstr "Identifiant national"
+
+#. module: base
+#. odoo-python
+#: code:addons/models.py:0
+msgid "Need groupby or aggregates."
+msgstr "Un regroupement ou des agrégats sont nécessaires."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "New Zealand Business Number."
+msgstr "Numéro d'entreprise néo-zélandais."
+
+#. module: base
+#: model_terms:res.partner,website_description:base.res_partner_address_16
+msgid ""
+"Nicole works in IT sector <b>since 20 years</b>. She\n"
+"                develops software to help develop websites.  She sold her\n"
+"                first company at 30 years old and manage to grow Azure Interior\n"
+"                from 1 to 55 employees mostly by reselling services on\n"
+"                Odoo."
+msgstr ""
+"Nicole travaille dans le secteur de l'IT <b>depuis 20 ans</b>. Elle\n"
+"développe des logiciels pour aider à la création de sites Web. Elle a vendu\n"
+"sa première entreprise à 30 ans et parvient à faire croître Azure Interior\n"
+"de 1 à 55 employés principalement en revendant des services sur\n"
+"Odoo."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_groups_privilege.py:0 model:res.groups.privilege,placeholder:base.res_groups_privilege_contact model:res.groups.privilege,placeholder:base.res_groups_privilege_export
+msgid "No"
+msgstr "Non"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_groups_privilege__placeholder
+msgid "No group label"
+msgstr "Libellé sans groupe"
+
+#. module: base
+#: model_terms:ir.actions.act_window,help:base.action_res_groups
+msgid "No groups found. Let's create one!"
+msgstr "Aucun groupe trouvé. Créons-en un !"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "No scope"
+msgstr "Aucune portée"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_sequence.py:0
+msgid "Non-ASCII characters in %s"
+msgstr "Caractères non ASCII dans %s"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Norwegian Register of Legal Entities (Brønnøysund Register Center)"
+msgstr "Registre des personnes morales de Norvège (Brønnøysund Register Center)"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "Note: the expected format is %(expected_format)s"
+msgstr "Remarque : le format attendu est %(expected_format)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid "Note: this might be a multi-company issue. Switching company may help - in Odoo, not in real life!"
+msgstr "Remarque : il s'agit peut-être d'un problème multi-entreprise. Changer d'entreprise pourrait aider, dans Odoo, pas dans la vraie vie !"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "OB"
+msgstr "OB"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "OB-number cannot be computed from the VAT for sole proprietorships."
+msgstr "Le numéro OB ne peut pas être calculé à partir du numéro de taxe pour les entreprises individuelles."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "OIN"
+msgstr "OIN"
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_supply_chain_obox
+msgid "Obox"
+msgstr "Obox"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__active
+msgid "Only active accesses are taken into account when checking access rights."
+msgstr "Seuls les accès actifs sont pris en compte lors de la vérification des droits d'accès."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_model.py:0
+msgid "Only stored fields with a database column can be indexed."
+msgstr "Seuls les champs stockés ayant une colonne dans la base de données peuvent être indexés."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_access__operation
+msgid "Operation"
+msgstr "Opération"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view model_terms:ir.ui.view,arch_db:base.ir_access_search_view
+msgid "Operations"
+msgstr "Opérations"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Other ID"
+msgstr "Autre identifiant"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Other ID Number"
+msgstr "Autre numéro d'identification"
+
+#. module: base
+#: model_terms:res.company,invoice_terms_html:base.demo_company_id
+msgid "Our invoices are payable within 21 working days, unless another payment timeframe is indicated on either the invoice or the order. In the event of non-payment by the due date, ID Company reserves the right to request a fixed interest payment amounting to 10% of the sum remaining due. ID Company will be authorized to suspend any provision of services without prior warning in the event of late payment."
+msgstr "Nos factures sont payables dans un délai de 21 jours ouvrables, sauf si un autre délai de paiement est indiqué sur la facture ou sur la commande. En cas de non-paiement à l'échéance, ID Company se réserve le droit d'exiger un paiement d'intérêts forfaitaire correspondant à 10 % de la somme restant due. ID Company sera autorisée à suspendre toute prestation de services sans préavis en cas de retard de paiement."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "PPSN"
+msgstr "PPSN"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Pakistani Computerized National Identity Card number (CNIC), 13 digits."
+msgstr "Numéro de carte d'identité nationale informatisée pakistanaise (CNIC), 13 chiffres."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__paperformat_id model_terms:ir.ui.view,arch_db:base.act_report_xml_search_view
+msgid "Paper Size"
+msgstr "Taille du papier"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Passport"
+msgstr "Passeport"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Passport ID"
+msgstr "Identifiant de passeport"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Passport number."
+msgstr "Numéro de passeport."
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__kind__permission model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid "Permission"
+msgstr "Permission"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Peruvian unique taxpayer registry number (RUC)."
+msgstr "Numéro de registre unique des contribuables péruvien (RUC)."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_mail_server.py:0
+msgid "Please configure an email on the current user to simulate sending an email message via this outgoing server"
+msgstr "Configurez un courriel sur l'utilisateur que vous utilisez pour simuler l'envoi d'un message courriel via ce serveur sortant"
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_accounting_localizations_point_of_sale model:ir.module.category,name:base.module_category_sales_point_of_sale
+msgid "Point of Sale"
+msgstr "Point de vente"
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_point_of_sale
+msgid "Point of sale"
+msgstr "Point de vente"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_server__property_selection model:ir.model.fields,field_description:base.field_ir_cron__property_selection
+msgid "Property Selection"
+msgstr "Sélection de propriété"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_server__update_property model:ir.model.fields,field_description:base.field_ir_cron__update_property
+msgid "Property to Update"
+msgstr "Propriété à mettre à jour"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_website__user_id
+msgid "Public User"
+msgstr "Utilisateur public"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_website__domain_punycode
+msgid "Punycode Domain"
+msgstr "Domaine Punycode"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "RC123456"
+msgstr "RC123456"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "RO1234567897 or 8001011234567 or 9000123456789"
+msgstr "RO1234567897 ou 8001011234567 ou 9000123456789"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__res_users_apikeys_description__scope__rpc
+msgid "RPC"
+msgstr "RPC"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__rd
+msgid "Read, Delete"
+msgstr "Lire, supprimer"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__ru
+msgid "Read, Update"
+msgstr "Lire, mettre à jour"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__rud
+msgid "Read, Update, Delete"
+msgstr "Lire, mettre à jour, supprimer"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Recursion found in child server actions"
+msgstr "Récursion détectée dans les actions de serveur enfants"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Registrikood"
+msgstr "Registrikood"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Remove from the 'Print' menu"
+msgstr "Retirer du menu 'Imprimer'"
+
+#. module: base
+#: model:ir.actions.act_window,name:base.ir_action_report model:ir.ui.menu,name:base.menu_ir_action_report
+msgid "Report Actions"
+msgstr "Actions de rapport"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__kind__restriction model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid "Restriction"
+msgstr "Restriction"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid "Restriction globally applied"
+msgstr "Restriction appliquée globalement"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.ir_access_form_view
+msgid ""
+"Restrictions are combined together with a logical AND operator.<br/>\n"
+"                            Permissions are combined together with a logical OR operator.<br/>\n"
+"                            If a user belongs to several groups, the permissions are combined with a logical OR operator."
+msgstr ""
+"Les restrictions sont combinées avec un opérateur logique ET.<br/>\n"
+"                            Les permissions sont combinées avec un opérateur logique OU.<br/>\n"
+"                            Si un utilisateur appartient à plusieurs groupes, les permissions sont combinées avec un opérateur logique OU."
+
+#. module: base
+#: model:res.groups,name:base.group_user
+msgid "Role / Light User"
+msgstr "Rôle / Utilisateur léger"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Routing ID for invoicing German public authorities."
+msgstr "Identifiant d'acheminement pour la facturation des autorités publiques allemandes."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "SE"
+msgstr "SE"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "SIREN"
+msgstr "SIREN"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "SIRET"
+msgstr "SIRET"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "SST"
+msgstr "SST"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia 700 Number"
+msgstr "Numéro 700 (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia Commercial Registration Number"
+msgstr "Numéro d'enregistrement commercial (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia GCC ID Number"
+msgstr "Numéro d'identité GCC (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia Iqama ID Number"
+msgstr "Numéro d'identité Iqama (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia MHRSD License Number"
+msgstr "Numéro de licence MHRSD (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia MISA License Number"
+msgstr "Numéro de licence MISA (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia MOMRAH License Number"
+msgstr "Numéro de licence MOMRAH (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia National ID Number"
+msgstr "Numéro d'identité national (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia Other ID Number"
+msgstr "Autre numéro d'identification (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia Passport ID Number"
+msgstr "Numéro de passeport (Arabie saoudite)"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Saudi Arabia Tax Identification Number"
+msgstr "Numéro d'identification fiscale (Arabie saoudite)"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_ir_actions_report__save_as_attachment
+msgid "Save As Attachment"
+msgstr "Enregistrer en pièce jointe"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Save as attachment"
+msgstr "Enregistrer en pièce jointe"
+
+#. module: base
+#: model:ir.actions.act_window,name:base.action_res_groups_privilege model:ir.ui.menu,name:base.menu_action_res_groups_privilege
+msgid "Scopes"
+msgstr "Portées"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.form_res_users_key_description
+msgid "Select a scope"
+msgstr "Sélectionnez une portée"
+
+#. module: base
+#: model:ir.module.category,name:base.module_category_send_sms_to_customer_for_order_confirmation
+msgid "Send sms to customer for order confirmation"
+msgstr "Envoyer un texto au clients pour confirmer la commande"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_partner_bank__allow_out_payment
+msgid "Sending fake invoices with a fraudulent account number is a common phishing practice. To protect yourself, always verify new bank account numbers, preferably by calling the vendor, as phishing usually happens when their emails are compromised. Once verified, you can activate the ability to send money."
+msgstr "L'envoi de fausses factures avec un numéro de compte frauduleux est une pratique courante de phishing. Pour vous protéger, vérifiez toujours les nouveaux numéros de compte bancaire, de préférence en appelant le fournisseur, car le phishing se produit généralement lorsque leurs courriels sont compromis. Une fois le numéro vérifié, vous pouvez activer la possibilité d'envoyer de l'argent."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Server action %(action_name)s has one or more warnings, address them first."
+msgstr "L'action de serveur %(action_name)s comporte un ou plusieurs avertissements ; veuillez d'abord les corriger."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Set a technical name to call the report in the code"
+msgstr "Définissez un nom technique pour appeler le rapport dans le code"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Set the name of the file that will be saved on the computer"
+msgstr "Définissez le nom du fichier qui sera enregistré sur l'ordinateur"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "Sets in which scope this group appears on the users access rights page"
+msgstr "Définit dans quelle portée ce groupe apparaît sur la page des droits d'accès des utilisateurs"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Singapore Unique Entity Number."
+msgstr "Numéro d'entité unique de Singapour."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Slovak company identification number (IČO)."
+msgstr "Numéro d'identification d'entreprise slovaque (IČO)."
+
+#. module: base
+#. odoo-python
+#: code:addons/fields_textual.py:0
+msgid "Some of the translations are False: %s"
+msgstr "Certaines traductions sont False : %s"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.view_res_partner_filter
+msgid "Subject to VAT"
+msgstr "Assujetti à la taxe"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Swedish organization number (Organisationsnummer)."
+msgstr "Numéro d'organisation suédois (Organisationsnummer)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Swiss company identification number (UIDB)."
+msgstr "Numéro d'identification d'entreprise suisse (UIDB)."
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "TKU"
+msgstr "TKU"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 model:ir.model.fields,field_description:base.field_res_company__vat model:ir.model.fields,field_description:base.field_res_partner__vat model:ir.model.fields,field_description:base.field_res_users__vat
+msgid "Tax ID"
+msgstr "NUMÉRO DE TAXE"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_partner__vat_label model:ir.model.fields,field_description:base.field_res_users__vat_label
+msgid "Tax ID Label"
+msgstr "Label NUMÉRO DE TAXE"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Tax Identification Number"
+msgstr "Numéro d'identification fiscale"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_company__has_vat model:ir.model.fields,help:base.field_res_partner__has_vat model:ir.model.fields,help:base.field_res_users__has_vat
+msgid "Technical field indicating whether the Tax ID is not a placeholder.Returns False for placeholder values such as '/', 'NA', 'na', or an empty string."
+msgstr "Champ technique indiquant si le numéro de taxe n'est pas une valeur fictive. Renvoie False pour les valeurs fictives comme '/', 'NA', 'na' ou une chaîne vide."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_sequence.py:0
+msgid "The %(field)s %(value)s contains non-ASCII characters. Names generated by this sequence may be printed as Code128 barcodes in reports, which only support ASCII characters."
+msgstr "La valeur %(value)s du champ %(field)s contient des caractères non ASCII. Les noms générés par cette séquence peuvent être imprimés sous forme de codes-barres Code128 dans les rapports, qui ne prennent en charge que les caractères ASCII."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "The %(vat_label)s number [%(wrong_vat)s] does not seem to be valid. %(expected_note)s"
+msgstr "Le numéro %(vat_label)s [%(wrong_vat)s] ne semble pas valide. %(expected_note)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "The %(vat_label)s number [%(wrong_vat)s] for %(record_label)s does not seem to be valid. %(expected_note)s"
+msgstr "Le numéro %(vat_label)s [%(wrong_vat)s] de %(record_label)s ne semble pas valide. %(expected_note)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "The 5-digit branch code as registered with the Revenue Department. Leave empty for Head Office."
+msgstr "Le code de succursale à 5 chiffres enregistré auprès du Revenue Department. Laissez vide pour le siège social."
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.form_res_users_key_description
+msgid "The API key will only be valid for the selected scope and can't be used for other scopes."
+msgstr "La clé API ne sera valide que pour la portée sélectionnée et ne pourra pas être utilisée pour d'autres portées."
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid ""
+"The IBAN does not seem to be correct. You should have entered something like this %s\n"
+"Where B = National bank code, S = Branch code, C = Account No, k = Check digit"
+msgstr ""
+"L'IBAN ne semble pas correct. Vous auriez dû saisir quelque chose comme %s\n"
+"Où B = code bancaire national, S = code de succursale, C = numéro de compte, k = chiffre de contrôle"
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid "The IBAN is invalid, it should begin with the country code"
+msgstr "L'IBAN est invalide, il doit commencer par le code du pays"
+
+#. module: base
+#. odoo-python
+#: code:addons/fields_textual.py:0
+msgid "The field value you're saving (%(model)s %(field)s)(%(record)s) includes content that is restricted for security reasons. It is possible that someone with higher privileges previously modified it, and you are therefore not able to modify it yourself while preserving the content."
+msgstr "La valeur du champ que vous enregistrez (%(model)s %(field)s)(%(record)s) comporte du contenu restreint pour des raisons de sécurité. Il est possible qu'une personne disposant de privilèges plus élevés l'ait modifiée auparavant ; vous ne pouvez donc pas la modifier vous-même tout en préservant ce contenu."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_model_fields__index
+msgid "The kind of database index requested for this field. B-tree indexes support equality and range searches; excluding nulls makes the index smaller when most values are empty; trigram indexes speed up text pattern searches. Leaving this empty does not remove an index that already exists."
+msgstr "Le type d'index de base de données demandé pour ce champ. Les index B-tree prennent en charge les recherches d'égalité et de plage ; l'exclusion des valeurs nulles réduit la taille de l'index lorsque la plupart des valeurs sont vides ; les index trigrammes accélèrent les recherches de motifs textuels. Laisser ce champ vide ne supprime pas un index existant."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__domain
+msgid "The operations will only be allowed for records in this domain"
+msgstr "Les opérations ne seront autorisées que pour les enregistrements de ce domaine"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "The path contained by the field '%(searched_field)s' contains a non-relational field (%(current_field)s) that is not the last field in the path. You can't traverse non-relational fields (even in the quantum realm). Make sure only the last field in the path is non-relational."
+msgstr "Le chemin contenu dans le champ '%(searched_field)s' contient un champ non relationnel (%(current_field)s) qui n'est pas le dernier champ du chemin. Vous ne pouvez pas traverser des champs non relationnels (même dans le monde quantique). Assurez-vous que seul le dernier champ du chemin est non relationnel."
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid "There is no IBAN code."
+msgstr "Il n'y a pas de code IBAN."
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid "This CLABE does not pass the checksum check, please verify it."
+msgstr "Ce CLABE ne réussit pas la vérification de la somme de contrôle, veuillez le vérifier."
+
+#. module: base
+#. odoo-python
+#: code:addons/bank_account_number.py:0
+msgid "This IBAN does not pass the validation check, please verify it."
+msgstr "Cet IBAN ne réussit pas le contrôle de validation, veuillez le vérifier."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid "This seems to be a multi-company issue, but you do not have access to the proper company to access the record anyhow."
+msgstr "Il semble s'agir d'un problème multi-entreprise, mais vous n'avez de toute façon pas accès à l'entreprise appropriée pour accéder à l'enregistrement."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid "This seems to be a multi-company issue, you might be able to access the record by switching to the company: %s."
+msgstr "Il semble s'agir d'un problème multi-entreprise ; vous pourriez accéder à l'enregistrement en passant à l'entreprise : %s."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "To explicitly indicate no (valid) VAT, use '/', 'na' or 'NA' instead. "
+msgstr "Pour indiquer explicitement l'absence de numéro de taxe (valide), utilisez plutôt '/', 'na' ou 'NA'. "
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "Trade Registry Number"
+msgstr "Numéro au registre du commerce"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_model.py:0
+msgid "Translated fields only support trigram indexes."
+msgstr "Les champs traduits ne prennent en charge que les index trigrammes."
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_model_fields__index__trigram
+msgid "Trigram"
+msgstr "Trigramme"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_model.py:0
+msgid "Trigram indexes are only supported on stored Char, Text, and HTML fields."
+msgstr "Les index trigrammes ne sont pris en charge que sur les champs Char, Text et HTML stockés."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_model.py:0
+msgid "Trigram indexes require the PostgreSQL pg_trgm extension."
+msgstr "Les index trigrammes nécessitent l'extension PostgreSQL pg_trgm."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_actions_server__state model:ir.model.fields,help:base.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server actions\n"
+msgstr ""
+"Type d'action serveur. Les valeurs suivantes sont disponibles :\n"
+"- 'Mettre à jour un enregistrement' : mettre à jours les valeurs d'un enregistrement\n"
+"- 'Créer une activité' : créer une activité (Discussion)\n"
+"- 'Envoyer un courriel' : publier un message, une note ou envoyer un courriel (Discussion)\n"
+"- 'Envoyer un texto' : envoyer des textos, les enregistrer dans les documents (Texto)\n"
+"- 'Ajouter/supprimer des abonnés' : ajouter ou supprimer des abonnés sur un enregistrement (Discussion)\n"
+"- 'Créer un enregistrement' : créer un nouvel enregistrement avec de nouvelles valeurs\n"
+"- 'Exécuter un code' : exécuter un bloc de code Python\n"
+"- 'Envoyer une notification Webhook' : envoyer une demande de PUBLICATION à un système externe, également connu sous le nom de Webhook\n"
+"- 'Multi-Action' : définir une action qui déclenche plusieurs autres actions serveur.\n"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "UEN"
+msgstr "UEN"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "UIDB"
+msgstr "UIDB"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "Update %(model_name)s"
+msgstr "Mettre à jour %(model_name)s"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_access__operation__ud
+msgid "Update, Delete"
+msgstr "Mettre à jour, supprimer"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_country__vat_label
+msgid "Use this field if you want to change vat label."
+msgstr "Utilisez ce champ si vous souhaitez modifier l'étiquette taxe."
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_groups__implied_by_ids
+msgid "Users in implying groups are implicitly part of the current group"
+msgstr "Les utilisateurs des groupes impliquants font implicitement partie du groupe actuel"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_groups__implied_ids
+msgid "Users in the current group are implicitly part of the implied groups"
+msgstr "Les utilisateurs du groupe actuel font implicitement partie des groupes implicites"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_groups__disjoint_ids
+msgid "Users in the current group cannot be added in disjoint groups. For example, a user cannot be in the \"Internal\" and \"Portal\" groups at the same time."
+msgstr "Les utilisateurs du groupe actuel ne peuvent pas être ajoutés à des groupes disjoints. Par exemple, un utilisateur ne peut pas faire partie des groupes \"Interne\" et \"Portail\" en même temps."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0 code:addons/base/models/res_partner.py:0 model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__group_by_vat model:res.country,vat_label:base.be model:res.country,vat_label:base.bg model:res.country,vat_label:base.cy model:res.country,vat_label:base.cz model:res.country,vat_label:base.de model:res.country,vat_label:base.dk model:res.country,vat_label:base.ee model:res.country,vat_label:base.es model:res.country,vat_label:base.fi model:res.country,vat_label:base.fr model:res.country,vat_label:base.gr model:res.country,vat_label:base.hr model:res.country,vat_label:base.hu model:res.country,vat_label:base.ie model:res.country,vat_label:base.it model:res.country,vat_label:base.lt model:res.country,vat_label:base.lu model:res.country,vat_label:base.lv model:res.country,vat_label:base.mt model:res.country,vat_label:base.nl model:res.country,vat_label:base.pf model:res.country,vat_label:base.pl model:res.country,vat_label:base.pt model:res.country,vat_label:base.ro model:res.country,vat_label:base.se model:res.country,vat_label:base.si model:res.country,vat_label:base.sk model:res.country,vat_label:base.uk
+msgid "VAT"
+msgstr "Taxe"
+
+#. module: base
+#. odoo-python
+#: code:addons/partner_identifiers.py:0
+msgid "VAT Registry (VAT ID)"
+msgstr "Registre des taxes (numéro de taxe)"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_currency_rate__company_rate
+msgid "Value of 1 unit of this currency in the company currency"
+msgstr "Valeur d'une unité de cette devise dans la devise de l'entreprise"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_res_country__vat_label
+msgid "Vat Label"
+msgstr "Libellé taxe"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Visible to all groups"
+msgstr "Visible pour tous les groupes"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Visible to all records"
+msgstr "Visible pour tous les enregistrements"
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_website__domain
+msgid "Website Domain"
+msgstr "Domaine du site Web"
+
+#. module: base
+#: model:ir.model.constraint,message:base.constraint_website_domain_unique
+msgid "Website Domain should be unique."
+msgstr "Le domaine du site Web doit être unique."
+
+#. module: base
+#: model:ir.model.fields,field_description:base.field_website__name
+msgid "Website Name"
+msgstr "Nom du site Web"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_mail_server__sequence
+msgid "When no specific mail server is requested for a mail, the highest priority one is used. Default priority is 10 (smaller number = higher priority)"
+msgstr "Lors qu’aucun serveur spécifique de messagerie n'est demandé pour un courriel, la priorité la plus haute est utilisée. La priorité par défaut est 10 (petit nombre = priorité élevée)"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__is_standard
+msgid "Whether the access is defined by a module"
+msgstr "Indique si l'accès est défini par un module"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_actions_report__save_as_attachment model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "Whether the report is saved as attachment when it is printed"
+msgstr "Indique si le rapport est enregistré en pièce jointe lors de son impression"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__for_create
+msgid "Whether this access record applies for operation 'create'"
+msgstr "Indique si cet enregistrement d'accès s'applique à l'opération 'create'"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__for_read
+msgid "Whether this access record applies for operation 'read'"
+msgstr "Indique si cet enregistrement d'accès s'applique à l'opération 'read'"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__for_unlink
+msgid "Whether this access record applies for operation 'unlink'"
+msgstr "Indique si cet enregistrement d'accès s'applique à l'opération 'unlink'"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__for_write
+msgid "Whether this access record applies for operation 'write'"
+msgstr "Indique si cet enregistrement d'accès s'applique à l'opération 'write'"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__kind
+msgid "Whether this record adds (permission) or restricts (restriction) access to the given model"
+msgstr "Indique si cet enregistrement ajoute (permission) ou restreint (restriction) l'accès au modèle donné"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_ir_access__operation
+msgid "Which operation(s) this access applies to, a subset of 'crud'."
+msgstr "Opération(s) auxquelles cet accès s'applique, un sous-ensemble de 'crud'."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0 code:addons/partner_identifiers.py:0
+msgid "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
+msgstr "XXXXXXXXX [9 chiffres] et doit respecter la somme de contrôle de l'algorithme de Luhn"
+
+#. module: base
+#: model:ir.model.constraint,message:base.constraint_res_users_login_key
+msgid "You can not have two users with the same login!"
+msgstr "Vous ne pouvez pas avoir deux utilisateurs avec le même identifiant !"
+
+#. module: base
+#: model:ir.model.fields,help:base.field_res_company__vat model:ir.model.fields,help:base.field_res_partner__vat model:ir.model.fields,help:base.field_res_users__vat
+msgid "You can use '/' to indicate that the customer has no Tax ID."
+msgstr "Vous pouvez utiliser '/' pour indiquer que le client n'a pas de numéro de taxe."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_attachment.py:0
+msgid ""
+"You cannot attach an attachment to itself.\n"
+"Attachment %(record)s cannot have res_id: %(res_id)s"
+msgstr ""
+"Vous ne pouvez pas joindre une pièce jointe à elle-même.\n"
+"La pièce jointe %(record)s ne peut pas utiliser res_id : %(res_id)s"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_actions.py:0
+msgid "You don't have enough access rights to run this action."
+msgstr "Vous n'avez pas les droits d'accès suffisants pour exécuter cette action."
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_access.py:0
+msgid "delete"
+msgstr "supprimer"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "e.g. 'report ' + (object.name) + '.pdf'"
+msgstr "p. ex. 'report ' + (object.name) + '.pdf'"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
+msgid "e.g. module_name.report_name"
+msgstr "p. ex. module_name.report_name"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "either 11 digits for CPF or 14 characters for CNPJ"
+msgstr "soit 11 chiffres pour le CPF, soit 14 caractères pour le CNPJ"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_partner.py:0
+msgid "partner%s"
+msgstr "partner%s"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_actions_server__value_field_to_show__property_selection
+msgid "property_selection"
+msgstr "property_selection"
+
+#. module: base
+#: model:ir.model.fields.selection,name:base.selection__ir_actions_server__value_field_to_show__x2many
+msgid "x2many"
+msgstr "x2many"

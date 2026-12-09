@@ -1,0 +1,32 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module privacy_lookup)\n"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__anonymized_email
+msgid "Anonymized Email"
+msgstr "Courriel anonyme"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+msgid "Invalid email address “%s”"
+msgstr "Adresse courriel invalide “%s”"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/models/privacy_log.py:0
+msgid "This email address is not valid (%s)"
+msgstr "Cette adresse courriel n'est pas valide (%s)"

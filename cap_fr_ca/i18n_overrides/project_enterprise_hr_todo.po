@@ -1,0 +1,75 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_enterprise_hr_todo)\n"
+
+#. module: project_enterprise_hr_todo
+#: model_terms:digest.tip,tip_description:project_enterprise_hr_todo.digest_tip_project_todo_1
+msgid "<b>Tip: Create to-dos by email</b>"
+msgstr "<b>Astuce : créez des to-dos par courriel</b>"
+
+#. module: project_enterprise_hr_todo
+#: model:ir.module.module,summary:base.module_project_enterprise_hr_todo
+msgid "Bridge module for project_enterprise_hr and project_todo"
+msgstr "Module de liaison entre project_enterprise_hr et project_todo"
+
+#. module: project_enterprise_hr_todo
+#: model_terms:ir.ui.view,arch_db:project_enterprise_hr_todo.onboarding_todo_email_alias_info
+msgid "Create To-Dos by Email"
+msgstr "Créer des tâches par courriel"
+
+#. module: project_enterprise_hr_todo
+#. odoo-python
+#: code:addons/project_enterprise_hr_todo/models/project_task.py:0
+msgid "Create new to-dos by sending an email to %s"
+msgstr "Créer de nouvelles to-dos en envoyant un courriel à %s"
+
+#. module: project_enterprise_hr_todo
+#: model:ir.module.module,shortdesc:base.module_project_enterprise_hr_todo
+msgid "Project Enterprise HR To-Do"
+msgstr "Projet entreprise RH To-Do"
+
+#. module: project_enterprise_hr_todo
+#: model_terms:digest.tip,tip_description:project_enterprise_hr_todo.digest_tip_project_todo_1 model_terms:ir.ui.view,arch_db:project_enterprise_hr_todo.onboarding_todo_email_alias_info
+msgid "Send an email to"
+msgstr "Envoyer un courriel à"
+
+#. module: project_enterprise_hr_todo
+#: model_terms:digest.tip,tip_description:project_enterprise_hr_todo.digest_tip_project_todo_1
+msgid ""
+"Send an email to your To-Do alias to create a to-do for yourself.\n"
+"                        Want to include others? Add their email addresses to the <b>To</b> field — they'll be added as assignees."
+msgstr ""
+"Envoyez un courriel à votre alias To-Do pour créer une to-do pour vous-même.\n"
+"                        Vous voulez inclure d'autres personnes ? Ajoutez leurs adresses courriel au champ <b>À</b> : elles seront ajoutées comme responsables."
+
+#. module: project_enterprise_hr_todo
+#: model:digest.tip,name:project_enterprise_hr_todo.digest_tip_project_todo_1
+msgid "Tip: Create to-dos by email"
+msgstr "Astuce : créez des to-dos par courriel"
+
+#. module: project_enterprise_hr_todo
+#: model_terms:ir.ui.view,arch_db:project_enterprise_hr_todo.onboarding_todo_email_alias_info
+msgid ""
+"to create a to-do for yourself.\n"
+"                            <br/>\n"
+"                            Want to include others? Add their email addresses in the <strong>To</strong> field — they'll be added as assignees."
+msgstr ""
+"pour créer une tâche pour vous-même.\n"
+"<br/>\n"
+"Vous souhaitez inclure d’autres personnes ? Ajoutez leurs adresses courriel dans le champ <strong>À</strong> — elles seront ajoutées comme personnes assignées."
+
+#. module: project_enterprise_hr_todo
+#: model_terms:digest.tip,tip_description:project_enterprise_hr_todo.digest_tip_project_todo_1
+msgid ""
+"to create a to-do for yourself.\n"
+"                        Want to include others? Add their email addresses to the <b>To</b> field — they'll be added as assignees."
+msgstr ""
+"pour créer une to-do pour vous-même.\n"
+"                        Vous voulez inclure d'autres personnes ? Ajoutez leurs adresses courriel au champ <b>À</b> : elles seront ajoutées comme responsables."

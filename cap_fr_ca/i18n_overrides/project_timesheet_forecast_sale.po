@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_timesheet_forecast_sale)\n"
+
+#. module: project_timesheet_forecast_sale
+#. odoo-python
+#: code:addons/project_timesheet_forecast_sale/models/project_project.py:0
+msgid "%(name)s's Timesheets and Planning Analysis"
+msgstr "Analyse de la planification et des feuilles de temps de %(name)s"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_planning_slot
+msgid "Planning Shift"
+msgstr "Créneau de planification"
+
+#. module: project_timesheet_forecast_sale
+#: model_terms:ir.ui.view,arch_db:project_timesheet_forecast_sale.project_timesheet_forecast_view_card_inherit_sale_timesheet
+msgid "Timesheets and Planning Analysis"
+msgstr "Analyse des feuilles de temps et de la planification"

@@ -1,0 +1,21 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module html_builder)\n"
+
+#. module: html_builder
+#: model:ir.module.module,description:base.module_html_builder
+msgid ""
+"\n"
+"This addon contains a generic html builder application. It is designed to be\n"
+"used by the website builder and mass mailing editor.\n"
+msgstr ""
+"\n"
+"Ce module complémentaire contient une application générique de création HTML. Elle est conçue pour être\n"
+"utilisée par l’éditeur de site web et l’éditeur de marketing par courriel.\n"

@@ -1,0 +1,28 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module marketing_automation_crm)\n"
+
+#. module: marketing_automation_crm
+#. odoo-python
+#: code:addons/marketing_automation_crm/models/marketing_campaign.py:0
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: marketing_automation_crm
+#. odoo-python
+#: code:addons/marketing_automation_crm/models/marketing_campaign.py:0
+msgid "Send an email to new leads and assign them a high priority if they open it."
+msgstr "Envoyez un courriel aux nouvelles pistes et assignez-les une priorité élevée si elles l'ouvrent."
+
+#. module: marketing_automation_crm
+#. odoo-python
+#: code:addons/marketing_automation_crm/models/marketing_campaign.py:0
+msgid "Send welcome Email"
+msgstr "Envoyer un courriel de bienvenue"

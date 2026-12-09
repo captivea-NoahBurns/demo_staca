@@ -1,0 +1,139 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module web_enterprise)\n"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Sign up to MapBox to get a free token"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Inscrivez-vous à MapBox pour obtenir un jeton gratuit"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Auto-fill fields with AI"
+msgstr "Remplir automatiquement les champs avec l'IA"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Automate jobs"
+msgstr "Automatiser des tâches"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Buy phone numbers in a few clicks"
+msgstr "Achetez des numéros de téléphone en quelques clics"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Customize or build new reports"
+msgstr "Personnaliser ou créer des rapports"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Design call flows with menus and queues"
+msgstr "Concevez des flux d'appels avec menus et files d'attente"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid "Enable the optimal routing features and the map style provided by Mapbox on the map view"
+msgstr "Activer les fonctionnalités d'itinéraire optimal et le style de carte fournis par Mapbox dans la vue carte"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Give your team phone numbers and manage business calls in one place."
+msgstr "Donnez des numéros de téléphone à votre équipe et gérez les appels d'affaires en un seul endroit."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Install App"
+msgstr "Installer l'application"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "International calls at low prices"
+msgstr "Appels internationaux à bas prix"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Log calls on any record"
+msgstr "Consignez les appels sur n'importe quel enregistrement"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Make and receive calls right from Odoo"
+msgstr "Passez et recevez des appels directement depuis Odoo"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Odoo Phone keypad showing Willie Burke"
+msgstr "Clavier Odoo Phone affichant Willie Burke"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Odoo Phone production call"
+msgstr "Appel de production Odoo Phone"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Record and transcribe calls"
+msgstr "Enregistrez et transcrivez les appels"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Routing is limited to %s addresses"
+msgstr "L'itinéraire est limité à %s adresses"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Send an email"
+msgstr "Envoyer un courriel"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Sending the instructions by email ..."
+msgstr "Envoi des instructions par courriel ..."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Unable to send the instructions by email, please contact the"
+msgstr "Impossible d'envoyer les instructions par courriel, veuillez contacter le"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Use multiple devices"
+msgstr "Utilisez plusieurs appareils"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Watch Video"
+msgstr "Regarder la vidéo"
+
+#. module: web_enterprise
+#: model:ir.module.module,shortdesc:base.module_web_enterprise
+msgid "Web Enterprise"
+msgstr "Web Enterprise"

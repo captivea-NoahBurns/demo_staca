@@ -1,0 +1,451 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_reports)\n"
+
+#. module: account_reports
+#: model:mail.template,body_html:account_reports.email_template_tax_return_deadline
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px;\">\n"
+"                    Hi <span t-out=\"ctx.get('partner') and ctx['partner'].name\"></span>,<br><br>\n"
+"                    The deadline to submit <strong t-out=\"object.name\"></strong> is <strong t-out=\"format_date(object.date_deadline)\"></strong>.<br>\n"
+"                    To avoid any potential fine, please ensure all remaining documents are sent over as soon as possible.<br>\n"
+"                    If you've already submitted everything but still received this email, it's likely the tax return hasn't been marked as submitted in Odoo.<br>\n"
+"                    Should you have any question or need assistance, feel free to get in touch.<br><br>\n"
+"                    Best regards,<br>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px;\">\n"
+"                    Bonjour <span t-out=\"ctx.get('partner') and ctx['partner'].name\"></span>,<br><br>\n"
+"                    La date limite de dépôt de <strong t-out=\"object.name\"></strong> est le <strong t-out=\"format_date(object.date_deadline)\"></strong>.<br>\n"
+"                    Afin d'éviter toute pénalité éventuelle, veuillez vous assurer de transmettre tous les documents manquants dans les meilleurs délais.<br>\n"
+"                    Si vous avez déjà tout transmis mais avez tout de même reçu ce courriel, il est probable que la déclaration fiscale n'ait pas été marquée comme déposée dans Odoo.<br>\n"
+"                    Si vous avez des questions ou besoin d'aide, n'hésitez pas à nous contacter.<br><br>\n"
+"                    Cordialement,<br>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_cash_flow_report.py:0
+msgid "Advance Payments received from customers"
+msgstr "Dépôts reçus des clients"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_cash_flow_report.py:0
+msgid "Advance payments made to suppliers"
+msgstr "Dépôts réglés aux fournisseurs"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_aged_partner_balance_report_handler
+msgid "Aged Partner Balance Custom Handler"
+msgstr "Gestionnaire personnalisé de l'âge des comptes des tiers"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_aged_payable_report_handler
+msgid "Aged Payable Custom Handler"
+msgstr "Gestionnaire personnalisé de l'âge des comptes fournisseurs"
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.account_reports_journal_dashboard_kanban_view
+msgid "Aged Payables"
+msgstr "Âge des comptes fournisseurs"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_aged_receivable_report_handler
+msgid "Aged Receivable Custom Handler"
+msgstr "Gestionnaire personnalisé de l'âge des comptes clients"
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.account_reports_journal_dashboard_kanban_view
+msgid "Aged Receivables"
+msgstr "Âge des comptes clients"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Aged payables per partner"
+msgstr "Âge des comptes fournisseurs par partenaire"
+
+#. module: account_reports
+#: model:account.return.check.template,name:account_reports.account_return_check_template_aged_receivable_followup
+msgid "Aged receivables and follow-up"
+msgstr "Échéanciers clients et rappel"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Aged receivables per partner"
+msgstr "Âge des comptes clients par partenaire"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "All customer VAT numbers are valid under %s."
+msgstr "Tous les numéros de taxe des clients sont valides selon %s."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "All customers have a VAT number."
+msgstr "Tous les clients ont un numéro de taxe."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "All customers have a different VAT number."
+msgstr "Tous les clients ont un numéro de taxe différent."
+
+#. module: account_reports
+#: model:account.report.line,name:account_reports.account_financial_report_allocations_withdrawals0
+msgid "Allocations and Withdrawals"
+msgstr "Affectations et débits préautorisés"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Bank Reconciliation"
+msgstr "Rapprochement bancaire"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/wizard/account_report_send.py:0
+msgid "Check Partner(s) Email(s)"
+msgstr "Vérifier le(s) courriel(s) de partenaire(s)"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return_type__company_advance_tax_payment_account_id
+msgid "Company Advance Tax Payment Account"
+msgstr "Compte de dépôt fiscal de la société"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_report_send__display_mail_composer
+msgid "Display Mail Composer"
+msgstr "Afficher le compositeur de courriels"
+
+#. module: account_reports
+#: model:ir.model.fields,help:account_reports.field_account_return_type__advance_tax_payment_account_id
+msgid "Downpayments posted on this account will be considered by the Tax Closing Entry."
+msgstr "Les dépôts comptabilisés sur ce compte seront pris en compte par l’écriture de clôture de taxes."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Duplicate VAT"
+msgstr "Taxe en double"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_report_send__checkbox_send_mail
+msgid "Email"
+msgstr "Courriel"
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.account_report_send_form
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_mail_thread
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_mail_compose_message
+msgid "Email composition wizard"
+msgstr "Assistant de composition de courriels"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_report_send__mail_template_id
+msgid "Email template"
+msgstr "Modèle de courriel"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_report_send__enable_send_mail
+msgid "Enable Send Mail"
+msgstr "Activer l'envoi de courriels"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_report.py:0
+msgid "End of Fiscal Year"
+msgstr "Fin de l'exercice financier"
+
+#. module: account_reports
+#: model:account.return.check.template,description:account_reports.account_return_check_template_vat_rate_compliance
+msgid "Ensure VAT rates applied are consistent with the company's activity."
+msgstr "Assurez-vous que les taux de taxe appliqués sont cohérents avec l'activité de l'entreprise."
+
+#. module: account_reports
+#: model:account.return.check.template,description:account_reports.account_return_check_template_non_recoverable_vat_gross_accounting
+msgid "Ensure that non-deductible VAT expenses are recorded including VAT (gross amount)."
+msgstr "Assurez-vous que les dépenses de taxe non déductible sont enregistrées taxes incluses (montant brut)."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_sales_report.py:0
+msgid "Entries with partners with no VAT"
+msgstr "Entrées avec des partenaires sans taxe"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_report.py:0 model:ir.model.fields.selection,name:account_reports.selection__account_return_type__deadline_periodicity__fiscalyear model:ir.model.fields.selection,name:account_reports.selection__account_return_type__default_deadline_periodicity__fiscalyear model:ir.model.fields.selection,name:account_reports.selection__res_company__account_return_periodicity__fiscalyear
+msgid "Fiscal Year"
+msgstr "Exercice financier"
+
+#. module: account_reports
+#: model:mail.template,name:account_reports.email_template_customer_follow_up_report
+msgid "Follow Up Report"
+msgstr "Rapport de rappel"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_followup_report_handler
+msgid "Follow-Up Report Custom Handler"
+msgstr "Gestionnaire personnalisé du rapport de rappel"
+
+#. module: account_reports
+#: model:account.return.check.template,description:account_reports.account_return_check_template_aged_receivable_followup
+msgid ""
+"For each high risk receivables (>60 days), verify the following:\n"
+"- Is there documented follow-up?\n"
+"- Has a payment plan been negotiated?\n"
+"- Is a provision recorded if recovery is doubtful?"
+msgstr ""
+"Pour chaque créance à risque élevé (> 60 jours), vérifiez les points suivants :\n"
+"– Un rappel documenté a-t-il été effectué ?\n"
+"– Un plan de paiement a-t-il été négocié ?\n"
+"– Une provision a-t-elle été enregistrée si le recouvrement est incertain ?"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_chart_template.py:0
+msgid "Foreign advance tax payment account (%s)"
+msgstr "Compte de dépôt fiscal étranger (%s)"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return__is_tax_return model:ir.model.fields,field_description:account_reports.field_account_return_type__is_tax_return_type
+msgid "Is a Tax Return Return Type"
+msgstr "Est un type de déclaration de taxe"
+
+#. module: account_reports
+#: model:account.report.column,name:account_reports.partner_ledger_report_matching_number
+msgid "Matching"
+msgstr "Rapprochement"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_report.py:0
+msgid "No VAT number associated with your company. Please define one."
+msgstr "Aucun numéro de taxe n'est associé à votre entreprise. Veuillez en définir un."
+
+#. module: account_reports
+#: model:account.return.check.template,name:account_reports.account_return_check_template_non_recoverable_vat_gross_accounting
+msgid "Non-recoverable VAT: gross accounting"
+msgstr "Taxe non récupérable : comptabilisation brute"
+
+#. module: account_reports
+#: model:account.report.line,name:account_reports.cash_flow_indirect_cash_flow_not_reconciled
+msgid "Not reconciled yet"
+msgstr "Pas encore rapproché"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/res_partner.py:0
+msgid "Only a partner with a Tax ID can be set as main."
+msgstr "Seul un partenaire ayant un numéro de taxe peut être défini comme principal."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Only an Accounting Administrator can reset a tax return"
+msgstr "Seul un administrateur comptable peut réinitialiser une déclaration de taxe"
+
+#. module: account_reports
+#: model:ir.actions.server,name:account_reports.action_server_open_view_account_return model:ir.actions.server,name:account_reports.action_server_open_view_account_return_with_additional_params
+msgid "Open Tax Return"
+msgstr "Ouvrir la déclaration de taxe"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_financial_year_op
+msgid "Opening Balance of Financial Year"
+msgstr "Solde initial de l'exercice financier"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/wizard/account_report_send.py:0
+msgid "Partner(s) should have an email address."
+msgstr "Les partenaires doivent avoir une adresse courriel."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_sales_report.py:0
+msgid "Partners with duplicate VAT numbers"
+msgstr "Partenaires avec des numéros de taxe en double"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Partners without VAT"
+msgstr "Partenaires sans numéro de taxe"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Payable tax amount"
+msgstr "Montant de la taxe dû"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/wizard/account_report_send.py:0
+msgid "Please select a mail template to send multiple statements."
+msgstr "Veuillez sélectionner un modèle de courriel pour envoyer plusieurs relevés."
+
+#. module: account_reports
+#: model:account.report,name:account_reports.profit_and_loss model:ir.actions.client,name:account_reports.action_account_report_pl
+msgid "Profit and Loss"
+msgstr "État des résultats"
+
+#. module: account_reports
+#: model:ir.actions.client,name:account_reports.action_account_report_pl_generic
+msgid "Profit and Loss - Generic"
+msgstr "État des résultats - Générique"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Receivable tax amount"
+msgstr "Montant de la taxe à recevoir"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return__message_has_sms_error model:ir.model.fields,field_description:account_reports.field_account_return_type__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_report_send__send_mail_readonly
+msgid "Send Mail Readonly"
+msgstr "Envoyer courriel en lecture seule"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return_payment_wizard__show_vat_balance model:ir.model.fields,field_description:account_reports.field_qr_code_payment_wizard__show_vat_balance
+msgid "Show Vat Balance"
+msgstr "Afficher le solde de taxe"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_qr_code_payment_wizard__show_warning_missing_vat_number
+msgid "Show Warning Missing Vat Number"
+msgstr "Afficher l’avertissement de numéro de taxe manquant"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_tax_unit__vat
+msgid "Tax ID"
+msgstr "NUMÉRO DE TAXE"
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.company_information model_terms:ir.ui.view,arch_db:account_reports.tax_information_customer_report
+msgid "Tax ID:"
+msgstr "NUMÉRO DE TAXE"
+
+#. module: account_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0 code:addons/account_reports/static/src/components/account_report/warnings.xml:0 code:addons/account_reports/static/src/components/account_return/widgets/account_return_dashboard_list.js:0 model:ir.actions.client,name:account_reports.action_account_report_gt model:ir.model.fields.selection,name:account_reports.selection__account_return_creation_wizard__category__account_return model:ir.model.fields.selection,name:account_reports.selection__account_return_type__category__account_return model_terms:ir.ui.view,arch_db:account_reports.account_return_calendar_view model_terms:ir.ui.view,arch_db:account_reports.account_return_type_form_view model_terms:ir.ui.view,arch_db:account_reports.account_return_type_search_view model_terms:ir.ui.view,arch_db:account_reports.view_move_form_vat_return
+msgid "Tax Return"
+msgstr "Déclaration de taxe"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return_check_template__return_type
+msgid "Tax Return/Audit"
+msgstr "Déclaration de taxe / Audit"
+
+#. module: account_reports
+#: model:mail.template,subject:account_reports.email_template_generic_tax_instructions
+msgid "Tax return payment instructions"
+msgstr "Instructions de paiement de la déclaration de taxe"
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.return_generic_payment_wizard_form
+msgid "The VAT balance is"
+msgstr "Le solde de taxe est"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_tax.py:0
+msgid "The country detected for this VAT number does not match the one set on this Tax Unit."
+msgstr "Le pays détecté pour ce numéro de taxe ne correspond pas à celui qui est défini sur cette unité fiscale."
+
+#. module: account_reports
+#: model:account.report,name:account_reports.trial_balance_report model:account.report.line,name:account_reports.trial_balance_report_all model:ir.actions.client,name:account_reports.action_account_report_coa
+msgid "Trial Balance"
+msgstr "Balance de vérification"
+
+#. module: account_reports
+#: model:ir.model,name:account_reports.model_account_trial_balance_report_handler
+msgid "Trial Balance Custom Handler"
+msgstr "Traitement personnalisé de la balance de vérification"
+
+#. module: account_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_reports/models/account_report.py:0 code:addons/account_reports/static/src/components/account_report/filters/filters.js:0 model_terms:ir.ui.view,arch_db:account_reports.pdf_export_filter_extra_options_template
+msgid "Unreconciled Entries"
+msgstr "Écritures non rapprochées"
+
+#. module: account_reports
+#: model:ir.model.fields,help:account_reports.field_account_financial_year_op__vat_label
+msgid "Use this field if you want to change vat label."
+msgstr "Utilisez ce champ si vous souhaitez modifier l'étiquette taxe."
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "VAT Numbers"
+msgstr "Numéros de taxe"
+
+#. module: account_reports
+#: model:account.return.check.template,name:account_reports.account_return_check_template_vat_rate_compliance
+msgid "VAT rate compliance"
+msgstr "Conformité des taux de taxe"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "Valid VAT Numbers"
+msgstr "Numéros de taxe valides"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_return_payment_wizard__vat_balance model:ir.model.fields,field_description:account_reports.field_qr_code_payment_wizard__vat_balance
+msgid "Vat Balance"
+msgstr "Solde de taxe"
+
+#. module: account_reports
+#: model:ir.model.fields,field_description:account_reports.field_account_financial_year_op__vat_label
+msgid "Vat Label"
+msgstr "Libellé taxe"
+
+#. module: account_reports
+#. odoo-python
+#: code:addons/account_reports/models/account_return.py:0
+msgid "You cannot reset this closing entry to draft, as it would delete carryover values impacting the tax report of a locked period. Please change the following lock dates to proceed: %(lock_date_info)s."
+msgstr "Vous ne pouvez pas réinitialiser cette écriture de clôture en brouillon, car cela supprimerait des valeurs reportées impactant la déclaration de taxe d'une période verrouillée. Veuillez modifier les dates de verrouillage suivantes pour continuer : %(lock_date_info)s."
+
+#. module: account_reports
+#: model_terms:ir.ui.view,arch_db:account_reports.return_generic_payment_wizard_form
+msgid "due to prior VAT credit."
+msgstr "en raison d'un crédit de taxe antérieur."
+
+#. module: account_reports
+#: model:mail.template,subject:account_reports.email_template_customer_follow_up_report
+msgid "{{ (object.company_id or object._get_followup_responsible().company_id).name }} Follow Up - {{ object.commercial_company_name }}"
+msgstr "{{ (object.company_id or object._get_followup_responsible().company_id).name }} Rappel – {{ object.commercial_company_name }}"

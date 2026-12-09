@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module account_qr_code_emv)\n"
+
+#. module: account_qr_code_emv
+#: model:ir.model.fields,help:account_qr_code_emv.field_account_setup_bank_manual_config__proxy_type model:ir.model.fields,help:account_qr_code_emv.field_res_partner_bank__proxy_type
+msgid "The identification method linked to this bank account (e.g., Mobile Number, Company ID) used to route QR payments to this account."
+msgstr "La méthode d’identification liée à ce compte bancaire (par ex. numéro de cellulaire, ID de société) utilisée pour acheminer les paiements par QR code vers ce compte."

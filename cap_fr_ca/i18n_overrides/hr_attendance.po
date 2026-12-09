@@ -1,0 +1,40 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_attendance)\n"
+
+#. module: hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__display_name model:ir.model.fields,field_description:hr_attendance.field_hr_employee__display_name model:ir.model.fields,field_description:hr_attendance.field_hr_employee_public__display_name model:ir.model.fields,field_description:hr_attendance.field_hr_time_rule__display_name model:ir.model.fields,field_description:hr_attendance.field_hr_version__display_name model:ir.model.fields,field_description:hr_attendance.field_ir_http__display_name model:ir.model.fields,field_description:hr_attendance.field_ir_websocket__display_name model:ir.model.fields,field_description:hr_attendance.field_res_company__display_name model:ir.model.fields,field_description:hr_attendance.field_res_config_settings__display_name model:ir.model.fields,field_description:hr_attendance.field_res_groups__display_name model:ir.model.fields,field_description:hr_attendance.field_res_users__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__id model:ir.model.fields,field_description:hr_attendance.field_hr_employee__id model:ir.model.fields,field_description:hr_attendance.field_hr_employee_public__id model:ir.model.fields,field_description:hr_attendance.field_hr_time_rule__id model:ir.model.fields,field_description:hr_attendance.field_hr_version__id model:ir.model.fields,field_description:hr_attendance.field_ir_http__id model:ir.model.fields,field_description:hr_attendance.field_ir_websocket__id model:ir.model.fields,field_description:hr_attendance.field_res_company__id model:ir.model.fields,field_description:hr_attendance.field_res_config_settings__id model:ir.model.fields,field_description:hr_attendance.field_res_groups__id model:ir.model.fields,field_description:hr_attendance.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: hr_attendance
+#: model:ir.model.fields,help:hr_attendance.field_hr_employee__attendance_based model:ir.model.fields,help:hr_attendance.field_hr_version__attendance_based
+msgid "When enabled, payslips are computed from badge records rather than the employee's work schedule. Time off is always accounted for."
+msgstr "Lorsque cette option est activée, les talons de paie sont calculés à partir des enregistrements de pointage plutôt que de l’horaire de travail de l’employé. Les congés sont toujours pris en compte."

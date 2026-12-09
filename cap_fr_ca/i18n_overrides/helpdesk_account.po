@@ -1,0 +1,57 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk_account)\n"
+
+#. module: helpdesk_account
+#: model:ir.module.module,description:base.module_helpdesk_account
+msgid ""
+"\n"
+"Create Credit Notes from Helpdesk tickets\n"
+msgstr ""
+"\n"
+"Créer des notes de crédit depuis les billets d'assistance\n"
+
+#. module: helpdesk_account
+#: model_terms:ir.ui.view,arch_db:helpdesk_account.view_move_form_helpdesk
+msgid "<span class=\"o_stat_text\">Ticket</span>"
+msgstr "<span class=\"o_stat_text\">Billet</span>"
+
+#. module: helpdesk_account
+#: model:ir.model,website_form_label:helpdesk_account.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: helpdesk_account
+#. odoo-python
+#: code:addons/helpdesk_account/controllers/portal.py:0
+msgid "Credit Note"
+msgstr "Note de crédit"
+
+#. module: helpdesk_account
+#. odoo-python
+#: code:addons/helpdesk_account/controllers/portal.py:0 code:addons/helpdesk_account/models/helpdesk_ticket.py:0 model:ir.model.fields,field_description:helpdesk_account.field_helpdesk_ticket__invoice_ids model_terms:ir.ui.view,arch_db:helpdesk_account.helpdesk_ticket_view_form_inherit_helpdesk_invoicing
+msgid "Credit Notes"
+msgstr "Notes de crédit"
+
+#. module: helpdesk_account
+#: model:ir.model.fields,field_description:helpdesk_account.field_helpdesk_ticket__invoices_count
+msgid "Credit Notes Count"
+msgstr "Nombre de notes de crédit"
+
+#. module: helpdesk_account
+#: model:ir.model,name:helpdesk_account.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: helpdesk_account
+#. odoo-python
+#: code:addons/helpdesk_account/wizard/account_move_reversal.py:0
+msgid "Helpdesk Ticket #%s"
+msgstr "# Billets d'assistance %s"

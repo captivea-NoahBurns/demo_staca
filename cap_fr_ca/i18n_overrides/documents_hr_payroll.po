@@ -1,0 +1,172 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module documents_hr_payroll)\n"
+
+#. module: documents_hr_payroll
+#: model:ir.module.module,description:base.module_documents_hr_payroll
+msgid ""
+"\n"
+"Employee payslips will be automatically integrated to the Document app.\n"
+msgstr ""
+"\n"
+"Les talons de paie des employés seront automatiquement intégrés à l'app Documents.\n"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.documents_hr_payroll_resend_payslip_template
+msgid ", <br/><br/>Please find the following payslip(s):<br/><br/>"
+msgstr ", <br/><br/>Veuillez trouver la ou les talons de paie suivants :<br/><br/>"
+
+#. module: documents_hr_payroll
+#: model:mail.template,body_html:documents_hr_payroll.mail_template_new_payslip
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0px auto;\"><tbody>\n"
+"        <t t-set=\"document_access_link\" t-value=\"object.document_access_url\"></t>\n"
+"        <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">\n"
+"            Dear <t t-out=\"object.employee_id.name\"></t>, a new payslip is available for you.<br><br>\n"
+"            <t t-if=\"object.employee_id.user_id\">Please find the PDF in your employee portal.<br><br></t>\n"
+"            <div t-if=\"document_access_link\" style=\"text-align: center; padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                <a t-attf-href=\"{{ document_access_link }}\" target=\"_blank\" style=\"background-color: #875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px; font-size:13px;\">\n"
+"                    Your Payslip\n"
+"                </a>\n"
+"            </div>\n"
+"            Have a nice day,<br>\n"
+"            The HR Team\n"
+"        </td></tr>\n"
+"    </tbody></table>\n"
+"                "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0px auto;\"><tbody>\n"
+"        <t t-set=\"document_access_link\" t-value=\"object.document_access_url\"></t>\n"
+"        <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">\n"
+"            Bonjour <t t-out=\"object.employee_id.name\"></t>, un nouveau talon de paie est disponible pour vous.<br><br>\n"
+"            <t t-if=\"object.employee_id.user_id\">Vous trouverez le PDF sur votre portail employé.<br><br></t>\n"
+"            <div t-if=\"document_access_link\" style=\"text-align: center; padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                <a t-attf-href=\"{{ document_access_link }}\" target=\"_blank\" style=\"background-color: #875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px; font-size:13px;\">\n"
+"                    Votre talon de paie\n"
+"                </a>\n"
+"            </div>\n"
+"            Bonne journée,<br>\n"
+"            L'équipe RH\n"
+"        </td></tr>\n"
+"    </tbody></table>\n"
+"                "
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "A payslip should be validated or paid to be sent to the employee."
+msgstr "Un talon de paie doit être validé ou payé pour être envoyé à l’employé."
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid ""
+"Employee's private or work email must be set to use \"Send By Email\" function:\n"
+"%s"
+msgstr ""
+"L’adresse courriel privée ou professionnelle de l’employé doit être définie pour utiliser la fonction \"Envoyer par courriel\" :\n"
+"%s"
+
+#. module: documents_hr_payroll
+#: model:hr.payroll.warning,description:documents_hr_payroll.hr_payroll_warning_employee_without_contact
+msgid "It will not be possible to send payslips to the employee"
+msgstr "Il ne sera pas possible d'envoyer les talons de paie à l'employé"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: documents_hr_payroll
+#: model:mail.template,name:documents_hr_payroll.mail_template_new_payslip
+msgid "Payroll: New Payslip Document"
+msgstr "Paie : Nouveau document talon de paie"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "Payslip %(date_from)s - %(date_to)s"
+msgstr "Talon de paie %(date_from)s - %(date_to)s"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__payslip_ids
+msgid "Payslips"
+msgstr "Talons de paie"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid "Resend All Employee's Payslips"
+msgstr "Renvoyer tous les talons de paie de l’employé"
+
+#. module: documents_hr_payroll
+#: model:ir.actions.server,name:documents_hr_payroll.ir_actions_server_send_payslip_by_employee_by_email
+msgid "Resend All Payslips"
+msgstr "Renvoyer tous les talons de paie"
+
+#. module: documents_hr_payroll
+#: model:ir.actions.server,name:documents_hr_payroll.ir_actions_server_send_payslip_by_email model_terms:ir.ui.view,arch_db:documents_hr_payroll.view_hr_payslip_form_inherit_documents
+msgid "Send By Email"
+msgstr "Envoyer par courriel"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0 code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Send Email"
+msgstr "Envoyer le courriel"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Send Payslip By Email"
+msgstr "Envoyer le talon de paie par courriel"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.hr_payslip_send_mail_view_form
+msgid "Send Payslips"
+msgstr "Envoyer les talons de paie"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip_send_mail
+msgid "Send payslips to Employee by email"
+msgstr "Envoyer les talons de paie par courriel à l’employé"
+
+#. module: documents_hr_payroll
+#: model:mail.template,description:documents_hr_payroll.mail_template_new_payslip
+msgid "Sent to employee to notify them about their new payslip"
+msgstr "Envoyé à l'employé pour l'informer de son nouveau talon de paie"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Some payslips could not be resend as they do not have related document"
+msgstr "Certains talons de paie n’ont pas pu être renvoyés car ils n’ont pas de document associé"
+
+#. module: documents_hr_payroll
+#: model:ir.module.module,summary:base.module_documents_hr_payroll
+msgid "Store employee payslips in the Document app"
+msgstr "Stocker les talons de paie des employés dans l'app Documents"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "The payslip has been sent to the employee by email."
+msgstr "Le talon de paie a été envoyé à l'employé par courriel."
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid "There is no valid payslip to send to the employee."
+msgstr "Aucun talon de paie valide à envoyer à l’employé."
+
+#. module: documents_hr_payroll
+#: model:mail.template,subject:documents_hr_payroll.mail_template_new_payslip
+msgid "{{ object.employee_id.name }}, a new payslip is available for you"
+msgstr "{{ object.employee_id.name }}, un nouveau talon de paie est disponible pour vous"

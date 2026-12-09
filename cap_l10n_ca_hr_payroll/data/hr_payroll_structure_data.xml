@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="structure_quebec" model="hr.payroll.structure">
+        <field name="name">Québec</field>
+        <field name="code">CAQC</field>
+        <field name="country_id" ref="base.ca"/>
+        <field name="cap_state_id" ref="base.state_ca_qc"/>
+        <field name="type_id" ref="structure_type_employee_ca"/>
+        <field name="ytd_computation" eval="True"/>
+        <field name="rule_ids" eval="[]"/>
+    </record>
+    <record id="structure_type_employee_ca" model="hr.payroll.structure.type">
+        <field name="default_struct_id" ref="structure_quebec"/>
+    </record>
+</odoo>

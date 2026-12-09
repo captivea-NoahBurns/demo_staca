@@ -1,0 +1,8 @@
+id,name,model_id,group_id/id,operation,domain
+access_cap_ca_pay_period_user,cap.ca.pay.period.user,cap.ca.pay.period,hr_payroll.group_hr_payroll_user,cru,
+access_cap_ca_pay_period_officer,cap.ca.pay.period.officer,cap.ca.pay.period,hr_payroll.group_hr_payroll_officer,crud,
+ir_rule_cap_ca_pay_period_multi_company,Pay Period: Multi Company,cap.ca.pay.period,,crud,"[('company_id', 'in', company_ids)]"
+access_cap_ca_pay_calendar_wizard,cap.ca.pay.calendar.wizard,cap.ca.pay.calendar.wizard,hr_payroll.group_hr_payroll_user,crud,
+access_cap_ca_payrun_comparison,cap.ca.payrun.comparison,cap.ca.payrun.comparison,hr_payroll.group_hr_payroll_user,crud,
+access_cap_ca_payrun_comparison_line,cap.ca.payrun.comparison.line,cap.ca.payrun.comparison.line,hr_payroll.group_hr_payroll_user,crud,
+access_cap_ca_hour_bank_balance,cap.ca.hour.bank.balance,cap.ca.hour.bank.balance,hr_payroll.group_hr_payroll_user,crud,

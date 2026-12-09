@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module iap)\n"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__display_name model:ir.model.fields,field_description:iap.field_iap_enrich_api__display_name model:ir.model.fields,field_description:iap.field_iap_service__display_name model:ir.model.fields,field_description:iap.field_iap_service_pack__display_name model:ir.model.fields,field_description:iap.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: iap
+#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
+msgid "Email Alert"
+msgstr "Alerte par courriel"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__warning_user_ids
+msgid "Email Alert Recipients"
+msgstr "Destinataires des alertes courriel"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__warning_threshold
+msgid "Email Alert Threshold"
+msgstr "Seuil d'alerte courriel"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__id model:ir.model.fields,field_description:iap.field_iap_enrich_api__id model:ir.model.fields,field_description:iap.field_iap_service__id model:ir.model.fields,field_description:iap.field_iap_service_pack__id model:ir.model.fields,field_description:iap.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__write_uid model:ir.model.fields,field_description:iap.field_iap_service__write_uid model:ir.model.fields,field_description:iap.field_iap_service_pack__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: iap
+#: model:ir.model.fields,field_description:iap.field_iap_account__write_date model:ir.model.fields,field_description:iap.field_iap_service__write_date model:ir.model.fields,field_description:iap.field_iap_service_pack__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: iap
+#: model:ir.model.fields,help:iap.field_iap_account__warning_threshold
+msgid "Once you have this many credits or less, the system will automatically notify the following recipients by email. Set to 0 to disable email warnings."
+msgstr "Une fois que vous atteignez ce nombre de crédits ou moins, le système avertira automatiquement par courriel les destinataires suivants. Définissez la valeur sur 0 pour désactiver les alertes par courriel."
+
+#. module: iap
+#. odoo-python
+#: code:addons/iap/models/iap_account.py:0
+msgid "One of the email alert recipients doesn't have an email address set. Users: %s"
+msgstr "L'un des destinataires de l'alerte courriel n'a pas d'adresse courriel définie. Utilisateurs :%s"
+
+#. module: iap
+#. odoo-python
+#: code:addons/iap/models/iap_account.py:0
+msgid "Please set a positive email alert threshold."
+msgstr "Veuillez fixer un seuil d'alerte positif par courriel."

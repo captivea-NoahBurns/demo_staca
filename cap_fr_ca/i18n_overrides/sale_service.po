@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_service)\n"
+
+#. module: sale_service
+#: model:ir.module.module,summary:base.module_sale_service
+msgid "Interaction between Sales and services apps (project and planning)"
+msgstr "Interaction entre les applications Ventes et de services (projet et planification)"
+
+#. module: sale_service
+#: model:ir.module.module,shortdesc:base.module_sale_service
+msgid "Sales - Service"
+msgstr "Ventes - Service"

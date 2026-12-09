@@ -1,0 +1,46 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_self_order_event)\n"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/order_history_page/order_history_page.xml:0
+msgid "Download Ticket"
+msgstr "Télécharger le billet"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/event_page/event_page.xml:0
+msgid "Ticket #"
+msgstr "Billet #"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/event_page/event_page.xml:0
+msgid "Ticket Image"
+msgstr "Image du billet"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/event_page/event_page.js:0
+msgid "Ticket selection"
+msgstr "Sélection des billets"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/order_history_page/order_history_page.js:0
+msgid "Unable to download your ticket. Something went wrong"
+msgstr "Impossible de télécharger votre billet. Une erreur est survenue"
+
+#. module: pos_self_order_event
+#. odoo-javascript
+#: code:addons/pos_self_order_event/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "You will soon receive an email with your ticket details."
+msgstr "Vous recevrez bientôt un courriel avec les détails de votre billet."

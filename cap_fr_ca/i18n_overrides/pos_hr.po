@@ -1,0 +1,115 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module pos_hr)\n"
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_res_config_settings__pos_manager_employee_ids
+msgid " Full access, including reporting, cash management, and session close."
+msgstr " Accès complet, y compris les rapports, la gestion de la caisse et la clôture de session."
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_res_config_settings__pos_cashier_employee_ids
+msgid " Full register access. Can process sales, discounts, refunds, and close out payments."
+msgstr " Accès complet à la caisse. Peut traiter les ventes, les rabais et les remboursements, et finaliser les paiements."
+
+#. module: pos_hr
+#: model:ir.model,name:pos_hr.model_account_bank_statement_line
+msgid "Bank Transaction"
+msgstr "Transaction bancaire"
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_pos_config__restrictive_employee_ids model:ir.model.fields,help:pos_hr.field_res_config_settings__pos_restrictive_employee_ids
+msgid "Can process sales and close payments, but not apply discounts, refunds, or cancel orders."
+msgstr "Peut traiter les ventes et finaliser les paiements, mais ne peut pas appliquer de rabais, effectuer de remboursements ni annuler de commandes."
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_pos_config__supervised_employee_ids
+msgid "Can process sales, but a higher level must approve before payment is closed"
+msgstr "Peut traiter les ventes, mais un niveau supérieur doit approuver avant la finalisation du paiement"
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_res_config_settings__pos_supervised_employee_ids
+msgid "Can process sales, but a higher level must approve before payment is closed."
+msgstr "Peut traiter les ventes, mais un niveau supérieur doit approuver avant la finalisation du paiement."
+
+#. module: pos_hr
+#: model:ir.model,name:pos_hr.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: pos_hr
+#: model:ir.model,website_form_label:pos_hr.model_res_partner
+msgid "Create a Customer"
+msgstr "Créer un client"
+
+#. module: pos_hr
+#: model:ir.model.fields,field_description:pos_hr.field_pos_config__cashier_employee_ids model:ir.model.fields,field_description:pos_hr.field_res_config_settings__pos_cashier_employee_ids
+msgid "Employees with cashier level access"
+msgstr "Employés avec un accès de niveau caissier"
+
+#. module: pos_hr
+#: model:ir.model.fields,field_description:pos_hr.field_pos_config__manager_employee_ids model:ir.model.fields,field_description:pos_hr.field_res_config_settings__pos_manager_employee_ids
+msgid "Employees with manager level access"
+msgstr "Employés avec un accès de niveau gestionnaire"
+
+#. module: pos_hr
+#: model:ir.model.fields,field_description:pos_hr.field_pos_config__restrictive_employee_ids model:ir.model.fields,field_description:pos_hr.field_res_config_settings__pos_restrictive_employee_ids
+msgid "Employees with restrictive level access"
+msgstr "Employés avec un accès de niveau restreint"
+
+#. module: pos_hr
+#: model:ir.model.fields,field_description:pos_hr.field_pos_config__supervised_employee_ids model:ir.model.fields,field_description:pos_hr.field_res_config_settings__pos_supervised_employee_ids
+msgid "Employees with supervised level access"
+msgstr "Employés avec un accès de niveau supervisé"
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_pos_config__manager_employee_ids
+msgid "Full access, including reporting, cash management, and session close."
+msgstr "Accès complet, y compris les rapports, la gestion de la caisse et la clôture de session."
+
+#. module: pos_hr
+#: model:ir.model.fields,help:pos_hr.field_pos_config__cashier_employee_ids
+msgid "Full register access. Can process sales, discounts, refunds, and close out payments."
+msgstr "Accès complet à la caisse. Peut traiter les ventes, les rabais et les remboursements, et finaliser les paiements."
+
+#. module: pos_hr
+#: model:ir.module.module,summary:base.module_pos_hr
+msgid "Link module between Point of Sale and HR"
+msgstr "Module de liaison entre le Point de vente et les RH"
+
+#. module: pos_hr
+#: model_terms:ir.ui.view,arch_db:pos_hr.pos_config_form_view_inherit model_terms:ir.ui.view,arch_db:pos_hr.res_config_settings_view_form
+msgid "Manager"
+msgstr "Gestionnaire"
+
+#. module: pos_hr
+#: model:ir.module.module,shortdesc:base.module_pos_hr
+msgid "POS - HR"
+msgstr "PdV - RH"
+
+#. module: pos_hr
+#: model_terms:ir.ui.view,arch_db:pos_hr.pos_config_form_view_inherit model_terms:ir.ui.view,arch_db:pos_hr.res_config_settings_view_form
+msgid "Restrictive"
+msgstr "Restreint"
+
+#. module: pos_hr
+#: model_terms:ir.ui.view,arch_db:pos_hr.pos_config_form_view_inherit model_terms:ir.ui.view,arch_db:pos_hr.res_config_settings_view_form
+msgid "Supervised"
+msgstr "Supervisé"
+
+#. module: pos_hr
+#. odoo-python
+#: code:addons/pos_hr/models/hr_employee.py:0
+msgid ""
+"You cannot delete an employee that may be used in an active PoS session. Close the session(s) first:\n"
+"Employee: %(employee)s - PoS Config(s): %(config_list)s"
+msgstr ""
+"Vous ne pouvez pas supprimer un employé qui pourrait être utilisé dans une session PdV active. Fermez d'abord la ou les sessions :\n"
+"Employé : %(employee)s - Configuration(s) PdV : %(config_list)s"

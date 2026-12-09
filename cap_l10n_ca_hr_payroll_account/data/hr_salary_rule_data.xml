@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_fed_tax" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_cra"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_ei" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_cra"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_ei_er" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_cra"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_prov_tax" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_qpp" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_qpp2" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_qpip" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_qpp_er" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_qpip_er" model="hr.salary.rule">
+        <field name="partner_id" ref="res_partner_revenu_quebec"/>
+    </record>
+    <record id="cap_l10n_ca_hr_payroll.rule_qc_net" model="hr.salary.rule">
+        <field name="employee_move_line" eval="True"/>
+    </record>
+</odoo>

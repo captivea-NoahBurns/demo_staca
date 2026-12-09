@@ -1,0 +1,183 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_helpdesk_livechat)\n"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/chatbot_script_step.py:0
+msgid "%(name)s's Ticket"
+msgstr "Billet de %(name)s"
+
+#. module: website_helpdesk_livechat
+#: model_terms:ir.ui.view,arch_db:website_helpdesk_livechat.helpdesk_tiket_view_form_inherit_website_helpdesk_livechat
+msgid "<span class=\"o_stat_text\">View Live Chat</span>"
+msgstr "<span class=\"o_stat_text\">Voir le clavardage en direct</span>"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/chatbot_script.py:0
+msgid "An \"Email\" step type must exist before the \"Create Ticket\" step for a ticket to be created."
+msgstr "Une étape de type \" Courriel \" doit précéder l'étape \" Créer un billet \" pour permettre la création d'un billet."
+
+#. module: website_helpdesk_livechat
+#: model:ir.model,name:website_helpdesk_livechat.model_chatbot_script
+msgid "Chatbot Script"
+msgstr "Script de l'agent conversationnel"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model,name:website_helpdesk_livechat.model_chatbot_script_step
+msgid "Chatbot Script Step"
+msgstr "Étape de script de l'agent conversationnel"
+
+#. module: website_helpdesk_livechat
+#: model:ir.ui.menu,name:website_helpdesk_livechat.chatbot_config
+msgid "Chatbots"
+msgstr "Agents conversationnels"
+
+#. module: website_helpdesk_livechat
+#: model_terms:ir.ui.view,arch_db:website_helpdesk_livechat.helpdesk_team_view_form_inherit_website_helpdesk_livechat
+msgid "Configure Chatbots"
+msgstr "Configurer des agents conversationnels"
+
+#. module: website_helpdesk_livechat
+#: model_terms:ir.ui.view,arch_db:website_helpdesk_livechat.helpdesk_team_view_form_inherit_website_helpdesk_livechat
+msgid "Configure Live Chat Channel"
+msgstr "Configurer le canal de clavardage en direct"
+
+#. module: website_helpdesk_livechat
+#. odoo-javascript
+#: code:addons/website_helpdesk_livechat/static/src/core/common/thread_actions.js:0 model:ir.model.fields.selection,name:website_helpdesk_livechat.selection__chatbot_script_step__step_type__create_ticket
+msgid "Create Ticket"
+msgstr "Créer un billet"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model,website_form_label:website_helpdesk_livechat.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: website_helpdesk_livechat
+#. odoo-javascript
+#: code:addons/website_helpdesk_livechat/static/src/core/web/website_helpdesk_livechat_core_web_service.js:0
+msgid "Create a new helpdesk ticket (/ticket ticket title)"
+msgstr "Créer un nouveau billet d'assistance (/ticket titre du billet)"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/discuss_channel.py:0
+msgid "Create a new helpdesk ticket with: %(pre_start)s%(ticket_command)s %(i_start)sticket title%(i_end)s%(pre_end)s"
+msgstr "Créez un nouveau billet d’assistance avec : %(pre_start)s%(ticket_command)s %(i_start)stitre du billet%(i_end)s%(pre_end)s"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,field_description:website_helpdesk_livechat.field_discuss_channel__has_helpdesk_ticket
+msgid "Has Helpdesk Ticket"
+msgstr "A un billet d'assistance"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model,name:website_helpdesk_livechat.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: website_helpdesk_livechat
+#: model_terms:chatbot.script.step,message:website_helpdesk_livechat.chatbot_script_helpdesk_step_email
+msgid "Just a last thing, can we please have your email address?"
+msgstr "Juste une dernière chose, pouvons-nous avoir votre adresse courriel s'il vous plaît ?"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,field_description:website_helpdesk_livechat.field_helpdesk_team__use_website_helpdesk_livechat
+msgid "Live Chat"
+msgstr "Clavardage en direct"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,field_description:website_helpdesk_livechat.field_helpdesk_ticket__origin_channel_id
+msgid "Live chat from which the ticket was created"
+msgstr "Clavardage en direct à partir duquel le billet a été créé"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/discuss_channel.py:0
+msgid "No tickets found for %(b_start)s%(keywords)s%(b_end)s.%(br)sMake sure you are using the right format: %(pre_start)s%(search_tickets_command)s %(i_start)skeywords%(i_end)s%(pre_end)s"
+msgstr "Aucun billet trouvé pour %(b_start)s%(keywords)s%(b_end)s.%(br)s Assurez-vous d'utiliser le bon format : %(pre_start)s%(search_tickets_command)s %(i_start)s mots-clés %(i_end)s%(pre_end)s"
+
+#. module: website_helpdesk_livechat
+#: model_terms:chatbot.script.step,message:website_helpdesk_livechat.chatbot_script_helpdesk_step_ticket
+msgid "OK, I just created a ticket for you. You should receive an email confirmation very soon."
+msgstr "OK, je viens de créer un billet pour vous. Vous devriez recevoir un courriel de confirmation très prochainement."
+
+#. module: website_helpdesk_livechat
+#. odoo-javascript
+#: code:addons/website_helpdesk_livechat/static/src/core/web/livechat_channel_info_list_patch.xml:0
+msgid "Open tickets"
+msgstr "Billets ouverts"
+
+#. module: website_helpdesk_livechat
+#. odoo-javascript
+#: code:addons/website_helpdesk_livechat/static/src/core/web/website_helpdesk_livechat_core_web_service.js:0
+msgid "Search helpdesk tickets (/search_tickets keyword)"
+msgstr "Rechercher des billets d'assistance (/search_tickets mot-clé)"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/discuss_channel.py:0
+msgid "Search helpdesk tickets by typing: %(pre_start)s%(search_tickets_command)s %(i_start)skeywords%(i_end)s%(pre_end)s"
+msgstr "Recherchez des billets d'assistance en saisissant : %(pre_start)s%(search_tickets_command)s %(i_start)s mots-clés %(i_end)s%(pre_end)s"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,help:website_helpdesk_livechat.field_discuss_channel__ticket_ids
+msgid "The channel becomes accessible to helpdesk users when tickets are set."
+msgstr "Le canal devient accessible aux utilisateurs de l'assistance lorsque des billets sont définis."
+
+#. module: website_helpdesk_livechat
+#: model:ir.module.module,summary:base.module_website_helpdesk_livechat
+msgid "Ticketing, Support, Livechat"
+msgstr "Gestion des billets, soutien, clavardage en direct"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,field_description:website_helpdesk_livechat.field_discuss_channel__ticket_ids model_terms:ir.ui.view,arch_db:website_helpdesk_livechat.chatbot_script_view_form
+msgid "Tickets"
+msgstr "Billets"
+
+#. module: website_helpdesk_livechat
+#: model:ir.model.fields,field_description:website_helpdesk_livechat.field_im_livechat_report_channel__tickets_created
+msgid "Tickets created"
+msgstr "Billets créés"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/discuss_channel.py:0
+msgid "Tickets search results for %(b_start)s%(keywords)s%(b_end)s: %(br)s%(tickets)s"
+msgstr "Résultats de la recherche des billets pour %(b_start)s%(keywords)s%(b_end)s: %(br)s%(tickets)s"
+
+#. module: website_helpdesk_livechat
+#: model:res.groups,name:website_helpdesk_livechat.group_use_website_helpdesk_livechat
+msgid "Use Live Chat"
+msgstr "Utiliser le clavardage en direct"
+
+#. module: website_helpdesk_livechat
+#: model:ir.module.module,shortdesc:base.module_website_helpdesk_livechat
+msgid "Website IM Livechat Helpdesk"
+msgstr "Site Web Clavardage en direct Assistance"
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/helpdesk_ticket.py:0
+msgid "You cannot create tickets linked to channels you don't have access to."
+msgstr "Vous ne pouvez pas créer de billets liés à des canaux auxquels vous n’avez pas accès."
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/helpdesk_ticket.py:0
+msgid "You cannot update a ticket and link it to a channel you don't have access to."
+msgstr "Vous ne pouvez pas mettre à jour un billet et le lier à un canal auquel vous n’avez pas accès."
+
+#. module: website_helpdesk_livechat
+#. odoo-python
+#: code:addons/website_helpdesk_livechat/models/discuss_channel.py:0
+msgid "created a new ticket: %s"
+msgstr "a créé un nouveau billet : %s"

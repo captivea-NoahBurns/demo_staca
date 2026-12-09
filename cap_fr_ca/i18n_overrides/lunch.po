@@ -1,0 +1,96 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module lunch)\n"
+
+#. module: lunch
+#: model:ir.model.constraint,message:lunch.constraint_lunch_supplier_automatic_email_time_range
+msgid "Automatic Email Sending Time should be between 0 and 24"
+msgstr "L’heure d’envoi automatique des courriels doit être comprise entre 0 et 24"
+
+#. module: lunch
+#. odoo-python
+#: code:addons/lunch/models/lunch_supplier.py:0
+msgid "Cannot send an email to this supplier!"
+msgstr "Impossible d'envoyer un courriel à ce fournisseur !"
+
+#. module: lunch
+#: model:ir.model.fields.selection,name:lunch.selection__lunch_alert__mode__chat
+msgid "Chat notification"
+msgstr "Notification via Clavardage"
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_alert__display_name model:ir.model.fields,field_description:lunch.field_lunch_cashmove__display_name model:ir.model.fields,field_description:lunch.field_lunch_cashmove_report__display_name model:ir.model.fields,field_description:lunch.field_lunch_location__display_name model:ir.model.fields,field_description:lunch.field_lunch_order__display_name model:ir.model.fields,field_description:lunch.field_lunch_product__display_name model:ir.model.fields,field_description:lunch.field_lunch_product_category__display_name model:ir.model.fields,field_description:lunch.field_lunch_supplier__display_name model:ir.model.fields,field_description:lunch.field_lunch_topping__display_name model:ir.model.fields,field_description:lunch.field_res_company__display_name model:ir.model.fields,field_description:lunch.field_res_config_settings__display_name model:ir.model.fields,field_description:lunch.field_res_groups__display_name model:ir.model.fields,field_description:lunch.field_res_users__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_supplier__email model:ir.model.fields.selection,name:lunch.selection__lunch_supplier__send_by__mail
+msgid "Email"
+msgstr "Courriel"
+
+#. module: lunch
+#: model:ir.model.fields,help:lunch.field_lunch_supplier__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Format d'adresse courriel \"Nom <e-mail@domain>\""
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_supplier__email_formatted
+msgid "Formatted Email"
+msgstr "Courriel formaté"
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_alert__id model:ir.model.fields,field_description:lunch.field_lunch_cashmove__id model:ir.model.fields,field_description:lunch.field_lunch_cashmove_report__id model:ir.model.fields,field_description:lunch.field_lunch_location__id model:ir.model.fields,field_description:lunch.field_lunch_order__id model:ir.model.fields,field_description:lunch.field_lunch_product__id model:ir.model.fields,field_description:lunch.field_lunch_product_category__id model:ir.model.fields,field_description:lunch.field_lunch_supplier__id model:ir.model.fields,field_description:lunch.field_lunch_topping__id model:ir.model.fields,field_description:lunch.field_res_company__id model:ir.model.fields,field_description:lunch.field_res_config_settings__id model:ir.model.fields,field_description:lunch.field_res_groups__id model:ir.model.fields,field_description:lunch.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_alert__write_uid model:ir.model.fields,field_description:lunch.field_lunch_cashmove__write_uid model:ir.model.fields,field_description:lunch.field_lunch_location__write_uid model:ir.model.fields,field_description:lunch.field_lunch_order__write_uid model:ir.model.fields,field_description:lunch.field_lunch_product__write_uid model:ir.model.fields,field_description:lunch.field_lunch_product_category__write_uid model:ir.model.fields,field_description:lunch.field_lunch_supplier__write_uid model:ir.model.fields,field_description:lunch.field_lunch_topping__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: lunch
+#: model:ir.model.fields,field_description:lunch.field_lunch_alert__write_date model:ir.model.fields,field_description:lunch.field_lunch_cashmove__write_date model:ir.model.fields,field_description:lunch.field_lunch_location__write_date model:ir.model.fields,field_description:lunch.field_lunch_order__write_date model:ir.model.fields,field_description:lunch.field_lunch_product__write_date model:ir.model.fields,field_description:lunch.field_lunch_product_category__write_date model:ir.model.fields,field_description:lunch.field_lunch_supplier__write_date model:ir.model.fields,field_description:lunch.field_lunch_topping__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_alert_cron_sa_245
+msgid "Lunch: alert chat notification (Alert for Office 3)"
+msgstr "Déjeuner : Alerte notification via Clavardage (Alerte pour le bureau 3)"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_246
+msgid "Lunch: send automatic email to Coin gourmand"
+msgstr "Déjeuner : Envoyer un courriel automatique à Coin gourmand"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_241
+msgid "Lunch: send automatic email to Lunch Supplier"
+msgstr "Déjeuner : Envoyer un courriel automatique au fournisseur de déjeuner"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_247
+msgid "Lunch: send automatic email to Pizza Inn"
+msgstr "Déjeuner : Envoyer un courriel automatique à Pizza Inn"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_249
+msgid "Lunch: send automatic email to Sushi Shop"
+msgstr "Déjeuner : Envoyer un courriel automatique à Sushi Shop"
+
+#. module: lunch
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_248
+msgid "Lunch: send automatic email to The Corner"
+msgstr "Déjeuner : Envoyer un courriel automatique à The Corner"
+
+#. module: lunch
+#: model:ir.model.fields,help:lunch.field_lunch_supplier__responsible_id
+msgid "The responsible is the person that will order lunch for everyone. It will be used as the 'from' when sending the automatic email."
+msgstr "Le responsable est la personne qui commandera le déjeuner pour tout le monde. Cette personne sera utilisée dans le champ \"De\" lors de l'envoi du courriel automatique."

@@ -1,0 +1,22 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module payment_mercado_pago)\n"
+
+#. module: payment_mercado_pago
+#. odoo-python
+#: code:addons/payment_mercado_pago/const.py:0
+msgid "We are processing your payment. Don't worry, in less than 2 business days, we will notify you by e-mail if your payment has been credited."
+msgstr "Votre paiement est en cours de traitement. En moins de 2 jours ouvrables, nous vous informerons par courriel si votre paiement a été crédité."
+
+#. module: payment_mercado_pago
+#. odoo-python
+#: code:addons/payment_mercado_pago/const.py:0
+msgid "We are processing your payment. Don't worry, less than 2 business days we will notify you by e-mail if your payment has been credited or if we need more information."
+msgstr "Votre paiement est en cours de traitement. En moins de 2 jours ouvrables, nous vous informerons par courriel si votre paiement a été crédité ou si nous avons besoin de plus d'informations."

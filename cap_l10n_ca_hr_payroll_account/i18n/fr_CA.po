@@ -1,0 +1,69 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e-20261207\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 12:39+0000\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.module.module,description:base.module_cap_l10n_ca_hr_payroll_account
+msgid ""
+"\n"
+"Accounting of the Canadian payroll (cap_l10n_ca_hr_payroll)\n"
+"===========================================================\n"
+"\n"
+"- On the Canadian chart of accounts, the payroll journal and the accounts of the salary rules are\n"
+"  set up automatically (Odoo's standard payroll accounting).\n"
+"- Salaries and the employer contributions are expenses; the source deductions and employer\n"
+"  contributions are owed to the Canada Revenue Agency (federal tax, EI) or to Revenu Québec\n"
+"  (Québec tax, QPP, QPIP), each on a line with the agency as partner; the net pay is owed to each\n"
+"  employee; group RRSP, union dues and garnishments are owed to third parties.\n"
+msgstr ""
+"\n"
+"Comptabilité de la paie canadienne (cap_l10n_ca_hr_payroll)\n"
+"============================================================\n"
+"\n"
+"- Sur le plan comptable canadien, le journal de paie et les comptes des règles salariales sont\n"
+"  configurés automatiquement (comptabilité de paie standard d'Odoo).\n"
+"- Les salaires et les cotisations de l'employeur sont des charges; les retenues à la source et les\n"
+"  cotisations de l'employeur sont dues à l'Agence du revenu du Canada (impôt fédéral, AE) ou à\n"
+"  Revenu Québec (impôt du Québec, RRQ, RQAP), chacune sur une ligne avec l'organisme comme\n"
+"  partenaire; le salaire net est dû à chaque employé; le REER collectif, les cotisations syndicales\n"
+"  et les saisies sont dus à des tiers.\n"
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.model,name:cap_l10n_ca_hr_payroll_account.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modèle de plan comptable"
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.module.module,shortdesc:base.module_cap_l10n_ca_hr_payroll_account
+msgid "Canada - Payroll with Accounting"
+msgstr "Canada - Paie avec comptabilité"
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll_account.field_account_chart_template__display_name
+msgid "Display Name"
+msgstr "Nom affiché"
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.model.fields,field_description:cap_l10n_ca_hr_payroll_account.field_account_chart_template__id
+msgid "ID"
+msgstr ""
+
+#. module: cap_l10n_ca_hr_payroll_account
+#: model:ir.module.module,summary:base.module_cap_l10n_ca_hr_payroll_account
+msgid ""
+"Journal entries of the Canadian payroll: salaries, source deductions per "
+"agency, employer contributions"
+msgstr ""
+"Écritures de la paie canadienne : salaires, retenues à la source par "
+"organisme, cotisations de l'employeur"

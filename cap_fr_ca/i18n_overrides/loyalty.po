@@ -1,0 +1,320 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module loyalty)\n"
+
+#. module: loyalty
+#: model:ir.model.fields,help:loyalty.field_loyalty_program__portal_visible
+msgid ""
+"\n"
+"        Show in web portal, PoS customer ticket, eCommerce checkout, the number of points available\n"
+"         and used by reward.\n"
+"        "
+msgstr ""
+"\n"
+"        Afficher dans le portail web, le billet client du point de vente et le paiement commerce électronique, le nombre de points disponibles\n"
+"          et utilisés par récompense.\n"
+"        "
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "(tax excluded)"
+msgstr "(avant taxes)"
+
+#. module: loyalty
+#: model:loyalty.program,name:loyalty.10_percent_coupon
+msgid "10% Discount Coupons"
+msgstr "Coupon de 10%"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid ""
+"<span class=\"o_stat_text\" invisible=\"program_type not in ('coupons', 'next_order_coupons')\">Coupons</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'loyalty'\">Loyalty Cards</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type not in ('promotion', 'buy_x_get_y')\">Promos</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'promo_code'\">Discount</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'gift_card'\">Gift Cards</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'ewallet'\">eWallets</span>"
+msgstr ""
+"<span class=\"o_stat_text\" invisible=\"program_type not in ('coupons', 'next_order_coupons')\">Coupons</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'loyalty'\">Cartes de fidélité</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type not in ('promotion', 'buy_x_get_y')\">Promotions</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'promo_code'\">Rabais</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'gift_card'\">Cartes-cadeaux</span>\n"
+"                                <span class=\"o_stat_text\" invisible=\"program_type != 'ewallet'\">E-wallets</span>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_form
+msgid "<span colspan=\"2\" invisible=\"program_type != 'coupons'\">Grant the amount of coupon points defined as the coupon value</span>"
+msgstr "<span colspan=\"2\" invisible=\"program_type != 'coupons'\">Octroyer le nombre de points de réduction défini comme la valeur du coupon</span>"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_rule.py:0
+msgid "A coupon with the same code was found."
+msgstr "Un coupon avec le même code a été trouvé."
+
+#. module: loyalty
+#: model:ir.model.constraint,message:loyalty.constraint_loyalty_card_card_code_unique
+msgid "A coupon/loyalty card must have a unique code."
+msgstr "Un coupon/carte de fidélité doit avoir un code unique."
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_card.py:0
+msgid "A trigger with the same code as one of your coupon already exists."
+msgstr "Un déclencheur avec le même code que l'un de vos coupons existe déjà."
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__all_discount_product_ids
+msgid "All Discount Product"
+msgstr "Tous les produits faisant l'objet d'un rabais"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/wizard/loyalty_generate_wizard.py:0
+msgid "Can not generate coupon, no program is set."
+msgstr "Impossible de générer le coupon, aucun programme n'est défini."
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_card.py:0
+msgid "Compose Email"
+msgstr "Rédiger un courriel"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0 model:ir.model.fields,field_description:loyalty.field_loyalty_program__coupon_ids
+msgid "Coupon"
+msgstr "Coupon"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_program__coupon_count
+msgid "Coupon Count"
+msgstr "Nombre de coupons"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_generate_wizard_view_form
+msgid "Coupon value"
+msgstr "Valeur du coupon"
+
+#. module: loyalty
+#: model:mail.template,name:loyalty.mail_template_loyalty_card
+msgid "Coupon: Coupon Information"
+msgstr "Coupon : Informations sur le coupon"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0 model:ir.actions.act_window,name:loyalty.loyalty_card_action model:ir.model.fields.selection,name:loyalty.selection__loyalty_program__program_type__coupons model_terms:ir.ui.view,arch_db:loyalty.loyalty_card_view_tree
+msgid "Coupons"
+msgstr "Coupons"
+
+#. module: loyalty
+#: model:ir.module.module,shortdesc:base.module_loyalty
+msgid "Coupons & Loyalty"
+msgstr "Coupons & Fidélité"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "Define Discount codes on conditional rules then share it with your customers for rewards."
+msgstr "Définissez des codes de rabais sur des règles conditionnelles, puis partagez-les avec vos clients pour obtenir des récompenses."
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount model:ir.model.fields.selection,name:loyalty.selection__loyalty_reward__reward_type__discount model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_form
+msgid "Discount"
+msgstr "Rabais"
+
+#. module: loyalty
+#: model:ir.actions.act_window,name:loyalty.loyalty_program_discount_loyalty_action model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "Discount & Loyalty"
+msgstr "Rabais & Fidélité"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount_applicability
+msgid "Discount Applicability"
+msgstr "Applicabilité du rabais"
+
+#. module: loyalty
+#: model:ir.model.fields.selection,name:loyalty.selection__loyalty_program__program_type__promo_code
+msgid "Discount Code"
+msgstr "Code de rabais"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount_line_product_id
+msgid "Discount Line Product"
+msgstr "Ligne de rabais du produit"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount_mode
+msgid "Discount Mode"
+msgstr "Mode de rabais"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_program__payment_program_discount_product_id
+msgid "Discount Product"
+msgstr "Produit de rabais"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount_product_domain
+msgid "Discount Product Domain"
+msgstr "Domaine du produit de rabais"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0 model:ir.model.fields,field_description:loyalty.field_loyalty_rule__code model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "Discount code"
+msgstr "Code de rabais"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0 model:loyalty.program,portal_point_name:loyalty.10_percent_with_code
+msgid "Discount point(s)"
+msgstr "Point(s) du rabais"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0
+msgid "Discounts"
+msgstr "Rabais"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_mail__mail_template_id
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_program__mail_template_id
+msgid "Email template"
+msgstr "Modèle de courriel"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "Generate &amp; share coupon codes manually. It can be used in eCommerce, Point of Sale or regular orders to claim the Reward. You can define constraints on its usage through conditional rule."
+msgstr "Générez et partagez des codes promo manuellement. Ils peuvent être utilisés dans le commerce électronique, le Point de Vente ou les commandes régulières pour réclamer la récompense. Vous pouvez définir des contraintes d'utilisation via une règle conditionnelle."
+
+#. module: loyalty
+#: model:ir.model,name:loyalty.model_loyalty_generate_wizard model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "Generate Coupons"
+msgstr "Générer des coupons"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0
+msgid "Generate and share unique coupons with your customers"
+msgstr "Générez et partagez des coupons uniques avec vos clients"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid ""
+"Gift Cards are created manually or automatically sent by email when the customer orders a gift card product.\n"
+"                                    <br/>\n"
+"                                    Then, Gift Cards can be used to pay orders."
+msgstr ""
+"Les cartes-cadeaux sont créées manuellement ou envoyées automatiquement par courriel lorsque le client commande un produit de type carte-cadeau.\n"
+"<br/>\n"
+"Ensuite, les cartes-cadeaux peuvent être utilisées pour payer les commandes."
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__is_global_discount
+msgid "Is Global Discount"
+msgstr "Est un rabais global"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_reward__discount_max_amount
+msgid "Max Discount"
+msgstr "Rabais maximale"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0
+msgid "Next Order Coupon"
+msgstr "Coupon pour la prochaine commande"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0 model:ir.model.fields.selection,name:loyalty.selection__loyalty_program__program_type__next_order_coupons
+msgid "Next Order Coupons"
+msgstr "Coupons pour la prochaine commande"
+
+#. module: loyalty
+#: model_terms:ir.actions.act_window,help:loyalty.loyalty_card_action
+msgid "No Coupons Found."
+msgstr "Aucun coupon trouvé."
+
+#. module: loyalty
+#: model:ir.model.fields,help:loyalty.field_loyalty_program__payment_program_discount_product_id
+msgid "Product used in the sales order to apply the discount."
+msgstr "Le produit utilisé dans la commande client pour appliquer le rabais."
+
+#. module: loyalty
+#: model:ir.model.fields,help:loyalty.field_loyalty_reward__discount_line_product_id
+msgid "Product used in the sales order to apply the discount. Each reward has its own product for reporting purpose"
+msgstr "Produit utilisé dans la commande client à laquelle s'applique le rabais. Chaque récompense a son propre produit pour l'établissement de rapports"
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_card__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/loyalty_program.py:0
+msgid "Send a coupon after an order, valid for next purchase"
+msgstr "Envoyez un coupon après une commande, valable pour un prochain achat"
+
+#. module: loyalty
+#: model:mail.template,description:loyalty.mail_template_loyalty_card
+msgid "Sent to customer with coupon information"
+msgstr "Envoyé au client avec les informations du coupon"
+
+#. module: loyalty
+#: model:ir.model.constraint,message:loyalty.constraint_loyalty_reward_discount_positive
+msgid "The discount must be strictly positive."
+msgstr "Le rabais doit être strictement positive."
+
+#. module: loyalty
+#: model_terms:ir.actions.act_window,help:loyalty.loyalty_card_action
+msgid "There haven't been any coupons generated yet."
+msgstr "Aucun coupon n'a encore été généré."
+
+#. module: loyalty
+#: model:ir.module.module,summary:base.module_loyalty
+msgid "Use discounts, gift cards, eWallets and loyalty programs in your sales channels"
+msgstr "Utilisez les rabais, les cartes-cadeaux, les e-wallets et les programmes de fidélité dans vos canaux de vente"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "When generating coupon, you can define a specific points value that can be exchanged for rewards."
+msgstr "Lors de la génération du coupon, vous pouvez définir une valeur de points spécifique qui peut être échangée contre des récompenses."
+
+#. module: loyalty
+#: model:ir.model.fields,field_description:loyalty.field_loyalty_generate_wizard__will_send_mail
+msgid "Will Send Mail"
+msgstr "Enverra un courriel"
+
+#. module: loyalty
+#. odoo-python
+#: code:addons/loyalty/models/product_product.py:0 code:addons/loyalty/models/product_template.py:0
+msgid "You cannot delete %(name)s as it is used in 'Coupons & Loyalty'. Please archive it instead."
+msgstr "Vous ne pouvez pas supprimer %(name)s, car il est utilisé dans 'Coupons & Fidélité'. Veuillez plutôt l'archiver."
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+msgid "discount"
+msgstr "de rabais"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_program_view_form
+msgid "e.g. 10% discount on laptops"
+msgstr "par ex. 10% de rabais sur les ordinateurs portables"
+
+#. module: loyalty
+#: model:ir.model.fields.selection,name:loyalty.selection__loyalty_rule__minimum_amount_tax_mode__excl
+msgid "tax excluded"
+msgstr "avant taxes"

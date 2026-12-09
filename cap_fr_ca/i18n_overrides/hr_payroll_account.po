@@ -1,0 +1,100 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_payroll_account)\n"
+
+#. module: hr_payroll_account
+#: model:ir.module.module,description:base.module_hr_payroll_account
+msgid ""
+"\n"
+"Generic Payroll system Integrated with Accounting.\n"
+"==================================================\n"
+"\n"
+"    * Expense Encoding\n"
+"    * Payment Encoding\n"
+"    * Company Contribution Management\n"
+msgstr ""
+"\n"
+"Système de paie générique intégré à la comptabilité.\n"
+"==================================================\n"
+"\n"
+"    * Saisie des comptes de dépenses\n"
+"    * Saisie des paiements\n"
+"    * Gestion des cotisations patronales\n"
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,field_description:hr_payroll_account.field_account_bank_statement_line__payslip_count model:ir.model.fields,field_description:hr_payroll_account.field_account_move__payslip_count
+msgid "# of Payslips"
+msgstr "# de talons de paie"
+
+#. module: hr_payroll_account
+#: model_terms:ir.ui.view,arch_db:hr_payroll_account.view_move_form_inherit
+msgid "<span class=\"o_stat_text\">Payslip</span>"
+msgstr "<span class=\"o_stat_text\">Talon de paie</span>"
+
+#. module: hr_payroll_account
+#: model_terms:ir.ui.view,arch_db:hr_payroll_account.res_config_settings_view_form
+msgid "Enable this option to merge journal entries when processing a payrun, so individual employee amount are not distinguishable in accounting. This also disables the pay button on individual payslips."
+msgstr "Activez cette option pour fusionner les pièces comptables lors du traitement de paie, afin que les montants individuels des employés ne puissent pas être distingués dans la comptabilité. Cela désactive également le bouton de paiement sur les talons de paie individuelles."
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,help:hr_payroll_account.field_hr_salary_rule__employee_move_line
+msgid "Enable this option to set the employee on the journal items of the payslips."
+msgstr "Activez cette option pour indiquer l’employé sur les écritures comptables des talons de paie."
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,help:hr_payroll_account.field_hr_salary_rule__split_move_lines
+msgid "Enable this option to split the accountig entries for this rule according to the payslip line name. It could be useful for deduction/reimbursement or payslip adjustments for instance."
+msgstr "Activez cette option pour ventiler les écritures comptables de cette règle selon le nom de la ligne du talon de paie. Cela peut être utile, par exemple, pour les retenues, les remboursements ou les ajustements de talon de paie."
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,help:hr_payroll_account.field_hr_payslip__date
+msgid "Keep empty to use the period of the validation(Payslip) date."
+msgstr "Laisser vide si vous voulez utiliser la période de la date de validation (du talon de paie)"
+
+#. module: hr_payroll_account
+#: model:ir.model,name:hr_payroll_account.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Talon de paie"
+
+#. module: hr_payroll_account
+#: model:ir.model,name:hr_payroll_account.model_hr_payslip_line
+msgid "Payslip Line"
+msgstr "Ligne du talon de paie"
+
+#. module: hr_payroll_account
+#: model:hr.payroll.warning,description:hr_payroll_account.hr_payroll_warning_no_journal
+msgid "Payslip has no journal defined"
+msgstr "Aucun journal n'est défini pour le talon de paie"
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,field_description:hr_payroll_account.field_account_bank_statement_line__payslip_ids model:ir.model.fields,field_description:hr_payroll_account.field_account_move__payslip_ids
+msgid "Payslips"
+msgstr "Talons de paie"
+
+#. module: hr_payroll_account
+#: model:ir.model.fields,field_description:hr_payroll_account.field_mock_account_move_line__tax_tag_ids
+msgid "Tax Grids"
+msgstr "Grilles de taxe"
+
+#. module: hr_payroll_account
+#. odoo-python
+#: code:addons/hr_payroll_account/models/hr_payslip.py:0
+msgid ""
+"The following payslips are linked to a posted journal entry, only a user with accounting rights can cancel them:\n"
+"%s"
+msgstr ""
+"Les talons de paie suivants sont liés à une écriture comptable comptabilisée. Seul un utilisateur disposant des droits comptables peut les annuler :\n"
+"%s"
+
+#. module: hr_payroll_account
+#. odoo-python
+#: code:addons/hr_payroll_account/models/hr_payslip.py:0
+msgid "You can't create a journal entry for a paid payslip."
+msgstr "Vous ne pouvez pas créer une pièce comptable pour un talon de paie déjà payé."

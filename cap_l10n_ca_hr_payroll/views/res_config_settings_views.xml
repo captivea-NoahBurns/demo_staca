@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_cap_ca_rule_parameters" model="ir.actions.act_window">
+        <field name="name">Canadian Legal Values</field>
+        <field name="res_model">hr.rule.parameter</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('code', '=like', 'cap_ca_%')]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No Canadian legal values yet.</p>
+            <p>They are installed with the module, one value per year, from the official sources
+               (CRA T4127, Revenu Québec TP-1015.F, labour standards). Open one to see its yearly
+               values; a changed value can be put back with "Reset".</p>
+        </field>
+    </record>
+
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.cap.l10n.ca.hr.payroll</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="hr_payroll.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='hr_payroll']" position="inside">
+                <block title="Canada" id="cap_l10n_ca_hr_payroll_settings" invisible="company_country_code != 'CA'">
+                    <setting string="Provinces" id="cap_payroll_provinces"
+                             help="Provinces where the company employs people. Their legal values (tax brackets, rates, maximums) are filled from the official sources and can be reviewed in Configuration › Rule Parameters.">
+                        <field name="cap_available_payroll_state_ids" invisible="1"/>
+                        <field name="cap_payroll_state_ids" widget="many2many_checkboxes"
+                               domain="[('id', 'in', cap_available_payroll_state_ids)]"/>
+                        <div class="text-muted small">Other provinces: coming soon.</div>
+                        <button name="%(action_cap_ca_rule_parameters)d" type="action" icon="oi-arrow-right"
+                                string="Legal Values" class="btn-link" groups="hr_payroll.group_hr_payroll_manager"/>
+                    </setting>
+                    <setting string="CRA Payroll Account" id="cap_cra_payroll_account"
+                             help="Business number and payroll program account (RP) used for the federal remittances.">
+                        <field name="cap_cra_payroll_account" placeholder="123456789RP0001"/>
+                    </setting>
+                    <setting string="Revenu Québec" id="cap_qc_rq" invisible="not cap_payroll_quebec"
+                             help="Numbers of the Québec source deductions account.">
+                        <div class="row mt8">
+                            <label for="cap_qc_rq_identification" class="col-lg-5 o_light_label"/>
+                            <field name="cap_qc_rq_identification" placeholder="1234567890"/>
+                        </div>
+                        <div class="row">
+                            <label for="cap_qc_rq_file" class="col-lg-5 o_light_label"/>
+                            <field name="cap_qc_rq_file" placeholder="RS0001"/>
+                        </div>
+                    </setting>
+                    <setting string="CNESST" id="cap_qc_cnesst" invisible="not cap_payroll_quebec"
+                             help="Occupational health and safety account and contribution rate of the company.">
+                        <div class="row mt8">
+                            <label for="cap_qc_cnesst_number" class="col-lg-5 o_light_label"/>
+                            <field name="cap_qc_cnesst_number"/>
+                        </div>
+                        <div class="row">
+                            <label for="cap_qc_cnesst_rate" class="col-lg-5 o_light_label"/>
+                            <field name="cap_qc_cnesst_rate"/>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

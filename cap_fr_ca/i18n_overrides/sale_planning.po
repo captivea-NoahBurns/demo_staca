@@ -1,0 +1,66 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module sale_planning)\n"
+
+#. module: sale_planning
+#. odoo-javascript
+#: code:addons/sale_planning/static/src/views/sale_planning_gantt/sale_planning_gantt_renderer.js:0
+msgid "Assign your sales orders to the right people based on their roles and availability."
+msgstr "Assignez vos commandes clients aux bonnes personnes en fonction de leurs rôles et de leurs disponibilités."
+
+#. module: sale_planning
+#. odoo-javascript
+#: code:addons/sale_planning/static/src/views/sale_planning_gantt/sale_planning_gantt_renderer.js:0
+msgid "No shifts found!"
+msgstr "Aucun créneau trouvé !"
+
+#. module: sale_planning
+#: model:ir.model,name:sale_planning.model_planning_role model:ir.model.fields,field_description:sale_planning.field_product_product__planning_role_id model:ir.model.fields,field_description:sale_planning.field_product_template__planning_role_id
+msgid "Planning Role"
+msgstr "Rôle de planification"
+
+#. module: sale_planning
+#: model:ir.model,name:sale_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "Poste de la planification"
+
+#. module: sale_planning
+#: model:ir.model.fields,field_description:sale_planning.field_planning_analysis_report__role_ids model:ir.model.fields,field_description:sale_planning.field_planning_slot__role_ids
+msgid "Roles"
+msgstr "Rôles"
+
+#. module: sale_planning
+#: model:ir.module.module,shortdesc:base.module_sale_planning
+msgid "Sale Planning"
+msgstr "Planification des ventes"
+
+#. module: sale_planning
+#. odoo-python
+#: code:addons/sale_planning/models/sale_order_line.py:0
+msgid "This shift was automatically generated from a Sales Order and cannot be unscheduled this way. To unschedule it, move it back to \"To Schedule\" from the Gantt or Calendar view, or remove its link to the Sales Order first."
+msgstr "Ce créneau a été généré automatiquement à partir d'une commande client et ne peut pas être déplanifié de cette façon. Pour le déplanifier, replacez-le dans « À planifier » depuis la vue Gantt ou Calendrier, ou supprimez d'abord son lien avec la commande client."
+
+#. module: sale_planning
+#. odoo-python
+#: code:addons/sale_planning/models/sale_order.py:0
+msgid "View Planning"
+msgstr "Voir la planification"
+
+#. module: sale_planning
+#. odoo-python
+#: code:addons/sale_planning/models/sale_order.py:0
+msgid "[Planning] Shift - %(planning_shift_start_date)s"
+msgstr "[Planification] Créneau - %(planning_shift_start_date)s"
+
+#. module: sale_planning
+#. odoo-python
+#: code:addons/sale_planning/models/sale_order.py:0
+msgid "start_datetime"
+msgstr "start_datetime"

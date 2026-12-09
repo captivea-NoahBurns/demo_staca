@@ -1,0 +1,1275 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module helpdesk)\n"
+
+#. module: helpdesk
+#: model:ir.module.module,description:base.module_helpdesk
+msgid ""
+"\n"
+"Helpdesk - Ticket Management App\n"
+"================================\n"
+"\n"
+"Features:\n"
+"\n"
+"    - Process tickets through different stages to solve them.\n"
+"    - Add priorities, types, descriptions and tags to define your tickets.\n"
+"    - Use the chatter to communicate additional information and ping co-workers on tickets.\n"
+"    - Enjoy the use of an adapted dashboard, and an easy-to-use kanban view to handle your tickets.\n"
+"    - Make an in-depth analysis of your tickets through the pivot view in the reports menu.\n"
+"    - Create a team and define its members, use an automatic assignment method if you wish.\n"
+"    - Use a mail alias to automatically create tickets and communicate with your customers.\n"
+"    - Add Service Level Agreement deadlines automatically to your tickets.\n"
+"    - Get customer feedback by using ratings.\n"
+"    - Install additional features easily using your team form view.\n"
+"\n"
+msgstr ""
+"\n"
+"Assistance - Application de gestion des billets\n"
+"========================================\n"
+"\n"
+"Fonctionnalités :\n"
+"\n"
+"    - Traitez les billets à travers différentes étapes pour les résoudre.\n"
+"    - Ajoutez des priorités, des types, des descriptions et des étiquettes pour définir vos billets.\n"
+"    - Utilisez le chatter pour communiquer des informations supplémentaires et mentionner des collègues dans les billets.\n"
+"    - Profitez d'un tableau de bord adapté et d'une vue Kanban facile à utiliser pour gérer vos billets.\n"
+"    - Analysez vos billets en détail grâce à la vue pivot dans le menu Rapports.\n"
+"    - Créez une équipe, définissez ses membres et utilisez une méthode d'attribution automatique si vous le souhaitez.\n"
+"    - Utilisez un alias de messagerie pour créer automatiquement des billets et communiquer avec vos clients.\n"
+"    - Ajoutez automatiquement des échéances d'accords de niveau de service (SLA) à vos billets.\n"
+"    - Recueillez les avis de vos clients grâce aux évaluations.\n"
+"    - Installez facilement des fonctionnalités supplémentaires depuis la vue formulaire de votre équipe.\n"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__open_ticket_count
+msgid "# Open Tickets"
+msgstr "# Billets ouverts"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__urgent_ticket
+msgid "# Urgent Ticket"
+msgstr "# Billet urgent"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/res_partner.py:0
+msgid "%(partner_name)s's Tickets"
+msgstr "Billets de %(partner_name)s"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "<b>Drag &amp; drop</b> the card to change the stage of your ticket."
+msgstr "<b>Glissez &amp; déposez</b> la carte pour modifier l'étape de votre billet."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_0
+msgid "<b>Tip: Create tickets from incoming emails</b>"
+msgstr "<b>Astuce : Créez des billets à partir des courriels entrants</b>"
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_4
+msgid "<b>Tip: Don't let stalled tickets slip under the radar</b>"
+msgstr "<b>Astuce : Ne laissez pas les billets en attente passer inaperçus</b>"
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_3
+msgid "<b>Tip: Filter your tickets with one click</b>"
+msgstr "<b>Astuce : Filtrez vos billets en un clic</b>"
+
+#. module: helpdesk
+#: model:mail.template,body_html:helpdesk.auto_close_reminder_email_template
+msgid ""
+"<div>\n"
+"                Hello <t t-out=\"object.sudo().partner_id.name\"></t>,<br><br>\n"
+"                We noticed there hasn’t been any activity on your support ticket\n"
+"                <t t-if=\"object.team_id.privacy_visibility == 'portal'\">\n"
+"                    <a t-att-href=\"object.get_portal_url()\">#<t t-out=\"object.id\"></t> (<t t-out=\"object.name\"></t>)</a>\n"
+"                </t>\n"
+"                <t t-else=\"\">\n"
+"                    <strong>#<t t-out=\"object.id\"></t> (<t t-out=\"object.name\"></t>)</strong>\n"
+"                </t>\n"
+"                for a while.<br><br>\n"
+"                If your issue has been resolved, no action is needed - the ticket will automatically close in <t t-out=\"object.team_id.auto_close_reminder_delay\"></t> days.<br><br>\n"
+"                If you still need help, simply reply to this email and we will keep your ticket open.<br><br>\n"
+"                <t t-out=\"object.company_id.name\"></t> Support Team\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"                Bonjour <t t-out=\"object.sudo().partner_id.name\"></t>,<br><br>\n"
+"                Nous avons constaté qu'il n'y a eu aucune activité sur votre billet d'assistance\n"
+"                <t t-if=\"object.team_id.privacy_visibility == 'portal'\">\n"
+"                    <a t-att-href=\"object.get_portal_url()\">#<t t-out=\"object.id\"></t> (<t t-out=\"object.name\"></t>)</a>\n"
+"                </t>\n"
+"                <t t-else=\"\">\n"
+"                    <strong>#<t t-out=\"object.id\"></t> (<t t-out=\"object.name\"></t>)</strong>\n"
+"                </t>\n"
+"                depuis un certain temps.<br><br>\n"
+"                Si votre problème est résolu, aucune action n'est nécessaire : le billet sera automatiquement clôturé dans <t t-out=\"object.team_id.auto_close_reminder_delay\"></t> jours.<br><br>\n"
+"                Si vous avez encore besoin d'aide, il vous suffit de répondre à ce courriel et nous garderons votre billet ouvert.<br><br>\n"
+"                <t t-out=\"object.company_id.name\"></t> L'équipe du Support\n"
+"            </div>\n"
+"        "
+
+#. module: helpdesk
+#: model:mail.template,body_html:helpdesk.solved_ticket_request_email_template
+msgid ""
+"<div>\n"
+"        Dear <t t-out=\"object.sudo().partner_id.name or 'Madam/Sir'\">Madam/Sir</t>,<br><br>\n"
+"        We would like to inform you that we have closed your ticket (reference <t t-out=\"object.ticket_ref or ''\">15</t>).\n"
+"        We trust that the services provided have met your expectations and that you have found a satisfactory resolution to your issue.<br><br>\n"
+"        However, if you have any further questions or comments, please do not hesitate to reply to this email to re-open your ticket.\n"
+"        Our team is always here to help you and we will be happy to assist you with any further concerns you may have.<br><br>\n"
+"        Thank you for choosing our services and for your cooperation throughout this process. We truly value your business and appreciate the opportunity to serve you.<br><br>\n"
+"        Kind regards,<br><br>\n"
+"        <t t-out=\"object.team_id.name or 'Helpdesk'\">Helpdesk</t> Team.\n"
+"    </div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"        Bonjour <t t-out=\"object.sudo().partner_id.name or 'Madam/Sir'\">Madame, Monsieur</t>,<br><br>\n"
+"        Nous vous informons que nous avons clôturé votre billet (référence <t t-out=\"object.ticket_ref or ''\">15</t>).\n"
+"        Nous espérons que nos services ont répondu à vos attentes et que votre problème a été résolu de manière satisfaisante.<br><br>\n"
+"        Si vous avez d'autres questions ou remarques, n'hésitez pas à répondre à ce courriel pour rouvrir votre billet.\n"
+"        Notre équipe reste à votre disposition pour vous aider et répondre à toute autre demande.<br><br>\n"
+"        Merci d'avoir fait appel à nos services et de votre collaboration tout au long de ce processus. Nous vous remercions de votre confiance et sommes ravis d'avoir pu vous accompagner.<br><br>\n"
+"        Cordialement,<br><br>\n"
+"        L'équipe <t t-out=\"object.team_id.name or 'Helpdesk'\">Assistance</t>.\n"
+"        </div>\n"
+"        "
+
+#. module: helpdesk
+#: model:mail.template,body_html:helpdesk.rating_ticket_request_email_template
+msgid ""
+"<div>\n"
+"    <t t-set=\"access_token\" t-value=\"object._rating_get_access_token()\"></t>\n"
+"    <t t-set=\"partner\" t-value=\"object._rating_get_partner()\"></t>\n"
+"    <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0;\">\n"
+"    <tbody>\n"
+"        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"            <t t-if=\"partner.name\">\n"
+"                Hello <t t-out=\"partner.name or ''\">Brandon Freeman</t>,<br><br>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                Hello,<br>\n"
+"            </t>\n"
+"            Please take a moment to rate our services related to the ticket \"<strong t-out=\"object.name or ''\">Table legs are unbalanced</strong>\"\n"
+"            <t t-if=\"object._rating_get_operator().name\">\n"
+"                assigned to <strong t-out=\"object._rating_get_operator().name or ''\">Mitchell Admin</strong>.<br>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                .<br><br>\n"
+"            </t>\n"
+"        </td></tr>\n"
+"        <tr><td style=\"text-align: center;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin: 32px 0px 32px 0px; display: inline-table;\">\n"
+"                <tr><td style=\"font-size: 14px; text-align:center;\">\n"
+"                    <strong>Tell us how you feel about our services</strong><br>\n"
+"                    <span style=\"text-color: #888888\">(click on one of these smileys)</span>\n"
+"                </td></tr>\n"
+"                <tr><td style=\"font-size: 14px;\">\n"
+"                    <table style=\"width:100%;text-align:center;margin-top:2rem;\">\n"
+"                        <tr>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/5\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Happy\" src=\"/rating/static/src/img/rating_5.png\" title=\"Happy\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/3\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Neutral\" src=\"/rating/static/src/img/rating_3.png\" title=\"Neutral\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/1\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Unhappy\" src=\"/rating/static/src/img/rating_1.png\" title=\"Unhappy\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                </td></tr>\n"
+"            </table>\n"
+"        </td></tr>\n"
+"        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"            We appreciate your feedback. It helps us improve continuously.\n"
+"            <br><br><span style=\"margin: 0px 0px 0px 0px; font-size: 12px; opacity: 0.5; color: #454748;\">This customer survey has been sent because your ticket has been moved to the stage <b t-out=\"object.stage_id.name or ''\">In Progress</b>.</span>\n"
+"        </td></tr>\n"
+"    </tbody>\n"
+"    </table>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"    <t t-set=\"access_token\" t-value=\"object._rating_get_access_token()\"></t>\n"
+"    <t t-set=\"partner\" t-value=\"object._rating_get_partner()\"></t>\n"
+"    <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0;\">\n"
+"    <tbody>\n"
+"        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"            <t t-if=\"partner.name\">\n"
+"                Bonjour <t t-out=\"partner.name or ''\">Brandon Freeman</t>,<br><br>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                Bonjour,<br>\n"
+"            </t>\n"
+"            Veuillez prendre un instant pour évaluer nos services concernant le billet \"<strong t-out=\"object.name or ''\">Les pieds de la table sont déséquilibrés</strong>\"\n"
+"            <t t-if=\"object._rating_get_operator().name\">\n"
+"                assigné à <strong t-out=\"object._rating_get_operator().name or ''\">Mitchell Admin</strong>.<br>\n"
+"            </t>\n"
+"            <t t-else=\"\">\n"
+"                .<br><br>\n"
+"            </t>\n"
+"        </td></tr>\n"
+"        <tr><td style=\"text-align: center;\">\n"
+"            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin: 32px 0px 32px 0px; display: inline-table;\">\n"
+"                <tr><td style=\"font-size: 14px; text-align:center;\">\n"
+"                    <strong>Donnez-nous votre avis sur nos services</strong><br>\n"
+"                    <span style=\"text-color: #888888\">(cliquez sur l'un de ces smileys)</span>\n"
+"                </td></tr>\n"
+"                <tr><td style=\"font-size: 14px;\">\n"
+"                    <table style=\"width:100%;text-align:center;margin-top:2rem;\">\n"
+"                        <tr>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/5\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Happy\" src=\"/rating/static/src/img/rating_5.png\" title=\"Satisfait\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/3\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Neutral\" src=\"/rating/static/src/img/rating_3.png\" title=\"Neutre\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                            <td>\n"
+"                                <a t-attf-href=\"/rate/{{ access_token }}/1\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                    <img alt=\"Unhappy\" src=\"/rating/static/src/img/rating_1.png\" title=\"Pas Satisfait\">\n"
+"                                </a>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </table>\n"
+"                </td></tr>\n"
+"            </table>\n"
+"        </td></tr>\n"
+"        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"            Nous vous remercions pour votre avis. Il nous aide à nous améliorer continuellement.\n"
+"            <br><br><span style=\"margin: 0px 0px 0px 0px; font-size: 12px; opacity: 0.5; color: #454748;\">Cette enquête de satisfaction vous a été envoyée parce que votre billet est passé à l'étape <b t-out=\"object.stage_id.name or ''\">En cours</b>.</span>\n"
+"        </td></tr>\n"
+"    </tbody>\n"
+"    </table>\n"
+"</div>\n"
+"        "
+
+#. module: helpdesk
+#: model:mail.template,body_html:helpdesk.new_ticket_request_email_template
+msgid ""
+"<div>\n"
+"    Dear <t t-out=\"object.sudo().partner_id.name or object.sudo().partner_name or 'Madam/Sir'\">Madam/Sir</t>,<br><br>\n"
+"    Your request\n"
+"    <t t-if=\"hasattr(object.team_id, 'website_id') and object.get_portal_url()\">\n"
+"        <a t-attf-href=\"{{ object.team_id.website_id.domain }}/my/ticket/{{ object.id }}/{{ object.access_token }}\" t-out=\"object.name or ''\">Table legs are unbalanced</a>\n"
+"    </t>\n"
+"    has been received and is being reviewed by our <t t-out=\"object.team_id.name or ''\">VIP Support</t> team.<br><br>\n"
+"    The reference for your ticket is <strong><t t-out=\"object.ticket_ref or ''\">15</t></strong>.<br><br>\n"
+"\n"
+"    To provide any additional information, simply reply to this email.<br><br>\n"
+"    <t t-if=\"object.team_id.show_knowledge_base\">\n"
+"        Don't hesitate to visit our <a t-attf-href=\"{{ object.team_id.get_knowledge_base_url() }}\">Help Center</a>. You might find the answer to your question.\n"
+"        <br><br>\n"
+"    </t>\n"
+"    <t t-if=\"object.team_id.allow_portal_ticket_closing\">\n"
+"        Feel free to close your ticket if our help is no longer needed. Thank you for your collaboration.<br><br>\n"
+"    </t>\n"
+"\n"
+"    <div style=\"text-align: center; padding: 16px 0px 16px 0px;\">\n"
+"        <t t-if=\"hasattr(object.team_id, 'website_id') and object.team_id.use_website_helpdesk_form\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'%s%s' % (object.team_id.website_id.domain or '', object.get_portal_url())\" target=\"_blank\">View Ticket</a>\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"object.get_portal_url()\" target=\"_blank\">View Ticket</a>\n"
+"        </t>\n"
+"        <t t-if=\"hasattr(object.team_id, 'website_id') and object.team_id.allow_portal_ticket_closing\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'%s/my/ticket/close/%s/%s' % (object.team_id.website_id.domain or '', object.id, object.access_token)\" target=\"_blank\">Close Ticket</a>\n"
+"        </t>\n"
+"        <t t-elif=\"object.team_id.allow_portal_ticket_closing\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'/my/ticket/close/%s/%s' % (object.id, object.access_token)\" target=\"_blank\">Close Ticket</a>\n"
+"        </t>\n"
+"        <t t-if=\"object.team_id.use_website_helpdesk_forum or object.team_id.use_website_helpdesk_knowledge or object.team_id.use_website_helpdesk_slides\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"object.team_id.feature_form_url\" target=\"_blank\">Visit Help Center</a>\n"
+"        </t><br><br>\n"
+"    </div>\n"
+"\n"
+"    Best regards,<br><br>\n"
+"    <t t-out=\"object.team_id.name or 'Helpdesk'\">Helpdesk</t> Team\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"    Bonjour <t t-out=\"object.sudo().partner_id.name or object.sudo().partner_name or 'Madam/Sir'\">Madam/Sir</t>,<br><br>\n"
+"    Votre demande\n"
+"    <t t-if=\"hasattr(object.team_id, 'website_id') and object.get_portal_url()\">\n"
+"        <a t-attf-href=\"{{ object.team_id.website_id.domain }}/my/ticket/{{ object.id }}/{{ object.access_token }}\" t-out=\"object.name or ''\">Les pieds de la table sont déséquilibrés</a>\n"
+"    </t>\n"
+"    a bien été reçue et est en cours d'examen par notre équipe<t t-out=\"object.team_id.name or ''\">Assistance VIP</t>.<br><br>\n"
+"    La référence de votre billet d'assistance est <strong><t t-out=\"object.ticket_ref or ''\">15</t></strong>.<br><br>\n"
+"\n"
+"    Pour nous transmettre des informations supplémentaires, il vous suffit de répondre à ce courriel.<br><br>\n"
+"    <t t-if=\"object.team_id.show_knowledge_base\">\n"
+"        N'hésitez pas à consulter notre <a t-attf-href=\"{{ object.team_id.get_knowledge_base_url() }}\">Centre d'aide</a>. Vous y trouverez peut-être la réponse à votre question.\n"
+"        <br><br>\n"
+"    </t>\n"
+"    <t t-if=\"object.team_id.allow_portal_ticket_closing\">\n"
+"        Vous pouvez clôturer votre billet si vous n'avez plus besoin de notre aide. Merci de votre collaboration.<br><br>\n"
+"    </t>\n"
+"\n"
+"    <div style=\"text-align: center; padding: 16px 0px 16px 0px;\">\n"
+"        <t t-if=\"hasattr(object.team_id, 'website_id') and object.team_id.use_website_helpdesk_form\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'%s%s' % (object.team_id.website_id.domain or '', object.get_portal_url())\" target=\"_blank\">Voir le billet</a>\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"object.get_portal_url()\" target=\"_blank\">Voir le billet</a>\n"
+"        </t>\n"
+"        <t t-if=\"hasattr(object.team_id, 'website_id') and object.team_id.allow_portal_ticket_closing\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'%s/my/ticket/close/%s/%s' % (object.team_id.website_id.domain or '', object.id, object.access_token)\" target=\"_blank\">Fermer le billet</a>\n"
+"        </t>\n"
+"        <t t-elif=\"object.team_id.allow_portal_ticket_closing\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"'/my/ticket/close/%s/%s' % (object.id, object.access_token)\" target=\"_blank\">Fermer le billet</a>\n"
+"        </t>\n"
+"        <t t-if=\"object.team_id.use_website_helpdesk_forum or object.team_id.use_website_helpdesk_knowledge or object.team_id.use_website_helpdesk_slides\">\n"
+"            <a class=\"btn btn-fill-primary\" t-attf-style=\"background-color: {{object.company_id.email_secondary_color or 'rgb(113, 75, 103)'}}; padding: 5px 10px; text-decoration: none; color: {{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 4px; font-size: 14px;\" t-att-href=\"object.team_id.feature_form_url\" target=\"_blank\">Visiter le Centre d'aide</a>\n"
+"        </t><br><br>\n"
+"    </div>\n"
+"\n"
+"    Cordialement,<br><br>\n"
+"    L'équipe <t t-out=\"object.team_id.name or 'Helpdesk'\">Assistance</t>\n"
+"</div>\n"
+"        "
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                                    <span class=\"ms-2\">A rating request will be automatically sent to customers by email when their ticket reaches a stage where ratings are enabled.</span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                                    <span class=\"ms-2\">Une demande d'évaluation sera automatiquement envoyée aux clients par courriel lorsque leur billet atteindra une étape pour laquelle les évaluations sont activées.</span>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                                <span class=\"ms-2\">\n"
+"                                    Type <b>/ticket</b> to create tickets<br/>\n"
+"                                    Type <b>/search_tickets</b> to find tickets<br/>\n"
+"                                </span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                                <span class=\"ms-2\">\n"
+"                                    Tapez <b>/ticket</b> pour créer des billets<br/>\n"
+"                                    Tapez <b>/search_tickets</b> pour trouver des billets<br/>\n"
+"                                </span>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_form
+msgid "<span class=\"o_stat_text order-2\">Tickets</span>"
+msgstr "<span class=\"o_stat_text order-2\">Billets</span>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.view_partner_form_inherit_helpdesk
+msgid "<span class=\"o_stat_text\"> Tickets</span>"
+msgstr "<span class=\"o_stat_text\"> Billets</span>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban
+msgid "<span>Tickets Closed</span>"
+msgstr "<span>Billets clôturés</span>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.tickets_followup
+msgid "<span>Your ticket has successfully been closed. Thank you for your collaboration.</span>"
+msgstr "<span>Votre billet a été clôturé avec succès. Merci pour votre collaboration.</span>"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_stage_action model_terms:ir.actions.act_window,help:helpdesk.helpdesk_stage_team_action
+msgid "Adapt your pipeline to your workflow and track the progress of your tickets."
+msgstr "Adaptez votre pipeline à votre flux de travail et suivez l'évolution de vos billets."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_form
+msgid "Add details about this ticket..."
+msgstr "Ajouter des détails sur ce billet..."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_2
+msgid "Add team-specific property fields to tickets to better customize your helpdesk management process."
+msgstr "Ajoutez des champs de propriété spécifiques à chaque équipe dans les billets pour mieux personnaliser votre processus de gestion de l'assistance."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__alias_contact
+msgid "Alias Contact Security"
+msgstr "Sécurité du contact de l'alias"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__alias_full_name
+msgid "Alias Email"
+msgstr "Courriel de l'alias"
+
+#. module: helpdesk
+#: model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_main_tree model:ir.ui.menu,name:helpdesk.helpdesk_ticket_menu_all
+msgid "All Tickets"
+msgstr "Tous les billets"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Allow customers to help each other on a forum. Share answers from your tickets directly."
+msgstr "Donnez la possibilité aux clients de s'entraider sur un forum. Partagez directement les réponses de vos billets."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Allow your customers to close their own tickets"
+msgstr "Autorisez les clients à clôturer leurs propres billets"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.action_helpdesk_tag_assignment
+msgid "Assign tickets to the appropriate team members by defining who can work on tickets with certain tags."
+msgstr "Attribuez des billets aux membres appropriés de l'équipe en définissant qui peut travailler sur les billets avec certains tags."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_ticket.py:0
+msgid "At this time, there is no preview available to show. The current ticket cannot be accessed by the customer, as it belongs to a helpdesk team that is not publicly available, or there is no customer associated with the ticket."
+msgstr "Pour le moment, aucun aperçu n’est disponible. Le client ne peut pas accéder à ce billet, car il appartient à une équipe de support non publique ou aucun client n’y est associé."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Automate the assignment of new tickets to the right people, and make sure all tickets are being handled"
+msgstr "Automatisez l'assignation des nouveaux billets aux bonnes personnes et assurez-vous que tous les billets sont traités"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Bill the time spent on your tickets to your customers"
+msgstr "Facturez le temps passé sur vos billets à vos clients"
+
+#. module: helpdesk
+#: model:res.groups,comment:helpdesk.group_helpdesk_user
+msgid "Can manage tickets in helpdesk teams they have access to."
+msgstr "Peut gérer les billets des équipes d'assistance auxquelles il a accès."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_1
+msgid "Check the stage tracker on tickets to quickly spot bottlenecks in your helpdesk workflow."
+msgstr "Consultez le suivi des étapes des billets pour repérer rapidement les goulots d'étranglement dans votre processus d'assistance."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_3
+msgid "Click the Kanban progress bar to quickly filter tickets by status within the current stage."
+msgstr "Cliquez sur la barre de progression Kanban pour filtrer rapidement les billets par statut au sein de l'étape actuelle."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.tickets_followup
+msgid "Close Ticket"
+msgstr "Clôturer le billet"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Close inactive tickets automatically"
+msgstr "Clôturer automatiquement les billets inactifs"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.tickets_followup
+msgid "Close ticket"
+msgstr "Clôturer le billet"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0 model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_7days_tickets model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis
+msgid "Closed Tickets"
+msgstr "Billets clôturés"
+
+#. module: helpdesk
+#: model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_close_analysis
+msgid "Closed Tickets Analysis"
+msgstr "Analyse des billets clôturés"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__use_coupons
+msgid "Coupons"
+msgstr "Coupons"
+
+#. module: helpdesk
+#: model:ir.model,website_form_label:helpdesk.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_team_action model_terms:ir.actions.act_window,help:helpdesk.helpdesk_team_dashboard_action_main
+msgid "Create teams to organize your tickets by expertise or geographical region, and define a different workflow for each team."
+msgstr "Créez des équipes pour organiser vos billets par expertise ou par zone géographique, et définissez un flux de travail différent pour chaque équipe."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Create tickets by sending an email to an alias"
+msgstr "Créez des billets en envoyant un courriel à un alias"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_7days_success model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_7days_tickets model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_7dayssuccess model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_close_analysis model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_dashboard model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_success model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_team_performance
+msgid "Create tickets to get statistics."
+msgstr "Créez des billets pour obtenir des statistiques."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__partner_email model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__partner_email model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__partner_email
+msgid "Customer Email"
+msgstr "Courriel client"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0
+msgid "Customers will be added to the followers of their tickets."
+msgstr "Les clients seront ajoutés comme abonnés de leurs billets."
+
+#. module: helpdesk
+#: model:ir.model,name:helpdesk.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: helpdesk
+#: model:ir.model.fields.selection,name:helpdesk.selection__helpdesk_team__assign_method__tags
+msgid "Dispatch tickets based on tags"
+msgstr "Répartir les billets selon les étiquettes"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_sla__criteria_domain
+msgid "Domain to filter the tickets to which this SLA policy will be applied."
+msgstr "Domaine permettant de filtrer les billets auxquels cette politique SLA sera appliquée."
+
+#. module: helpdesk
+#: model:ir.model.fields.selection,name:helpdesk.selection__helpdesk_team__assign_method__balanced
+msgid "Each user has an equal number of open tickets"
+msgstr "Chaque utilisateur a un nombre égal de billets ouverts"
+
+#. module: helpdesk
+#: model:ir.model.fields.selection,name:helpdesk.selection__helpdesk_team__assign_method__randomly
+msgid "Each user is assigned an equal number of tickets"
+msgstr "Chaque utilisateur se voit attribuer un nombre égal de billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__alias_email model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_tree
+msgid "Email Alias"
+msgstr "Alias de courriel"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_stage__template_id model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__reminder_email_template_id
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_stage__template_id
+msgid ""
+"Email automatically sent to the customer when the ticket reaches this stage.\n"
+"By default, the email will be sent from the email alias of the helpdesk team.\n"
+"Otherwise it will be sent from the company's email address, or from the catchall (as defined in the System Parameters)."
+msgstr ""
+"Courriel envoyé automatiquement au client lorsque le billet atteint cette étape.\n"
+"Par défaut, le courriel sera envoyé à partir de l'alias de l'équipe d'assistance.\n"
+"Sinon, il sera envoyé à partir de l'adresse courriel de l'entreprise ou du catchall (tel que défini dans les paramètres système)."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__alias_domain
+msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
+msgstr "Domaine du courriel e.g. 'example.com' dans 'odoo@example.com'"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__reminder_email_template_id
+msgid "Email template used for the auto-close reminder."
+msgstr "Modèle de courriel utilisé pour le rappel de clôture automatique."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_stage__rating_template_id
+msgid "Email template used to send rating requests for helpdesk tickets."
+msgstr "Modèle de courriel utilisé pour envoyer des demandes d'évaluation concernant les billets d'assistance."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_0
+msgid "Emails sent to your Helpdesk Team's email address automatically create tickets in your pipeline."
+msgstr "Les courriels envoyés à l'adresse courriel de votre équipe d'assistance créent automatiquement des billets dans votre pipeline."
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Enter the <b>subject</b> of your ticket <br/><i>(e.g. Problem with my installation, Wrong order, etc.).</i>"
+msgstr "Entrez le <b>sujet</b> de votre billet <br/><i>(par ex. Problème avec mon installation, Mauvaise commande, etc.).</i>"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__sla_failed
+msgid "Failed SLA Ticket"
+msgstr "Billet de SLA en échec"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0
+msgid "Failed Tickets"
+msgstr "Billets en échec"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Follow All Team's Tickets"
+msgstr "Suivez tous les billets de l'équipe"
+
+#. module: helpdesk
+#: model:portal.entry,description:helpdesk.portal_helpdesk_ticket_entry
+msgid "Follow all your helpdesk tickets"
+msgstr "Suivez tous vos billets d'assistance"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Get in touch with your website visitors, and engage them with scripted chatbot conversations. Create and search tickets from your conversations."
+msgstr "Entrez en contact avec les visiteurs de votre site web et engagez avec eux des conversations par agent conversationnel. Créez et recherchez des billets à partir de vos conversations."
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_analysis_action model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_analysis_dashboard_action
+msgid "Get statistics on your tickets and how long it takes to assign and resolve them."
+msgstr "Obtenez des statistiques sur vos billets et le temps qu'il faut pour les assigner et les résoudre."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Get tickets through an online form"
+msgstr "Recevez des billets via un formulaire en ligne"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Grant discounts, free products or free shipping"
+msgstr "Accordez des rabais, des produits gratuits ou l'expédition gratuite"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0
+msgid "Grant employees access to your helpdesk team or tickets by adding them as followers. Employees automatically get access to the tickets they are assigned to."
+msgstr "Accordez à vos employés l'accès à votre équipe d'assistance ou à vos billets en les ajoutant en tant qu'abonnés. Les employés ont automatiquement accès aux billets auxquels ils sont assignés."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0
+msgid "Grant portal users access to your helpdesk team or tickets by adding them as followers. Customers automatically get access to their tickets in their portal."
+msgstr "Accordez à vos employés l'accès à votre équipe d'assistance ou à vos billets en les ajoutant en tant qu'abonnés. Les clients ont automatiquement accès à leurs billets dans leur portail."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Help Center"
+msgstr "Centre d'aide"
+
+#. module: helpdesk
+#: model:ir.model,name:helpdesk.model_helpdesk_ticket model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_form
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"
+
+#. module: helpdesk
+#: model:ir.actions.server,name:helpdesk.ir_cron_auto_close_ticket_ir_actions_server
+msgid "Helpdesk Ticket: Automatically close the tickets"
+msgstr "Billet d'assistance : clôturez automatiquement les billets"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_graph_main model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_pivot_main
+msgid "Helpdesk Tickets"
+msgstr "Billets d'assistance"
+
+#. module: helpdesk
+#: model:mail.template,name:helpdesk.solved_ticket_request_email_template
+msgid "Helpdesk: Ticket Closed"
+msgstr "Assistance : Billet clôturé"
+
+#. module: helpdesk
+#: model:mail.template,name:helpdesk.rating_ticket_request_email_template
+msgid "Helpdesk: Ticket Rating Request"
+msgstr "Assistance : Demande d'évaluation du billet"
+
+#. module: helpdesk
+#: model:mail.template,name:helpdesk.new_ticket_request_email_template
+msgid "Helpdesk: Ticket Received"
+msgstr "Assistance : Billet reçu"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_stage__rotting_threshold_days
+msgid "Highlight tickets that haven't been updated for this many days."
+msgstr "Mettre en évidence les billets qui n’ont pas été mis à jour depuis ce nombre de jours."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_digest_digest__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_status__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_stage__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_stage_delete_wizard__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_tag__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_tag_assignment__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__id model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__id model:ir.model.fields,field_description:helpdesk.field_ir_module_module__id model:ir.model.fields,field_description:helpdesk.field_mail_message__id model:ir.model.fields,field_description:helpdesk.field_portal_share__id model:ir.model.fields,field_description:helpdesk.field_rating_rating__id model:ir.model.fields,field_description:helpdesk.field_res_company__id model:ir.model.fields,field_description:helpdesk.field_res_partner__id model:ir.model.fields,field_description:helpdesk.field_res_users__id model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_tickets_view_tree
+msgid "ID"
+msgstr "ID"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Issue credits notes"
+msgstr "Émettre des notes de crédit"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Let's create your first <b>ticket</b>."
+msgstr "Créons votre premier <b>billet</b>."
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Let's go back to the <b>kanban view</b> to get an overview of your next tickets."
+msgstr "Retournons en <b>vue kanban</b> pour avoir une vue d'ensemble de vos prochains billets."
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Let's view your <b>team's tickets</b>."
+msgstr "Visualisons les <b>billets de votre équipe</b>."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__use_website_helpdesk_livechat
+msgid "Live Chat"
+msgstr "Clavardage en direct"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_sla_action
+msgid "Make sure tickets are handled in a timely manner by using SLA Policies.<br>"
+msgstr "Assurez-vous que les billets soient gérés en temps voulu en utilisant des politiques de SLA.<br>"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Make sure tickets are handled on time"
+msgstr "Assurez-vous que les billets soient traités en temps utile"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_sla_action_main
+msgid "Make sure tickets are handled on time by using SLA Policies.<br>"
+msgstr "Assurez-vous que les billets soient traités en temps utile en utilisant des politiques SLA.<br>"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_sla__time
+msgid "Maximum number of working hours a ticket should take to reach the target stage, starting from the date it was created."
+msgstr "Nombre maximum d'heures de travail qu'un billet doit prendre pour atteindre l'étape cible, à partir de la date à laquelle il a été créé."
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.rating_rating_action_helpdesk
+msgid "Measure your customer satisfaction by sending rating requests when your tickets are solved."
+msgstr "Mesurez la satisfaction de vos clients en envoyant des demandes de notation lorsque vos billets sont résolus."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_sla__stage_id model:ir.model.fields,help:helpdesk.field_helpdesk_sla_status__sla_stage_id
+msgid "Minimum stage a ticket needs to reach in order to satisfy this SLA."
+msgstr "Étape minimale qu'un billet doit atteindre pour satisfaire à cette SLA."
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0 model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_main_my model:ir.ui.menu,name:helpdesk.helpdesk_ticket_menu_my model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis_closed model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_tickets_view_search_base
+msgid "My Tickets"
+msgstr "Mes billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__assign_method
+msgid "New tickets will automatically be assigned to the team members that are available, according to their working hours and their time off."
+msgstr "Les nouveaux billets seront automatiquement assignés aux membres de l'équipe disponibles, en fonction de leurs heures de travail et de leurs congés."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_stage_view_form
+msgid "No email"
+msgstr "Aucun courriel"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_my_ticket_action_no_create
+msgid "No tickets found"
+msgstr "Aucun billet trouvé"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_main_my model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_main_tree model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_team model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_unassigned
+msgid "No tickets found. Let's create one!"
+msgstr "Aucun billet trouvé. Créons-en un !"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_stage_delete_wizard__ticket_count
+msgid "Number of Tickets"
+msgstr "Nombre de billets"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban
+msgid "Number of open tickets with at least one SLA failed."
+msgstr "Le nombre de billets ouverts avec au moins un SLA en échec."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__partner_open_ticket_count
+msgid "Number of other open tickets from the same partner"
+msgstr "Nombre d'autres billets ouverts du même partenaire"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__partner_ticket_count
+msgid "Number of other tickets from the same partner"
+msgstr "Nombre d'autres billets du même partenaire"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban
+msgid "Number of tickets closed in the past 7 days."
+msgstr "Nombre de billets clôturés au cours des 7 derniers jours."
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0 model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis
+msgid "Open Tickets"
+msgstr "Billets ouverts"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Open the ticket."
+msgstr "Ouvrir le billet."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__partner_ticket_ids
+msgid "Partner Tickets"
+msgstr "Billets du partenaire"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__privacy_visibility model:ir.model.fields,help:helpdesk.field_helpdesk_ticket__team_privacy_visibility
+msgid ""
+"People to whom this helpdesk team and its tickets will be visible.\n"
+"\n"
+"- Invited internal users: internal users can access the team and the tickets they are following. This access can be modified on each ticket individually by adding or removing the user as follower.\n"
+"A user with the helpdesk > administrator access right level can still access this team and its tickets, even if they are not explicitely part of the followers.\n"
+"\n"
+"- All internal users: all internal users can access the team and all of its tickets without distinction.\n"
+"\n"
+"- Invited portal users and all internal users: all internal users can access the team and all of its tickets without distinction.\n"
+"Portal users can only access the tickets they are following. This access can be modified on each ticket individually by adding or removing the portal user as follower."
+msgstr ""
+"Personnes pour qui cette équipe d'assistance et ses billets seront visibles.\n"
+"\n"
+"- Utilisateurs internes invités : les utilisateurs internes peuvent accéder à l'équipe et aux billets qu'ils suivent. Cet accès peut être modifié sur chaque billet individuellement en ajoutant ou supprimant l'utilisateur en tant qu'abonné.\n"
+"Un utilisateur avec le niveau de droit d'accès assistance > administrateur peut toujours accéder à cette équipe et à ses billets, même s'il ne fait pas explicitement partie des abonnés.\n"
+"\n"
+"- Tous les utilisateurs internes : tous les utilisateurs internes peuvent accéder à l'équipe et à tous ses billets sans distinction.\n"
+"\n"
+"- Utilisateurs invités du portail et tous les utilisateurs internes : tous les utilisateurs internes peuvent accéder à l'équipe et à tous ses billets sans distinction.\n"
+"Les utilisateurs du portail ne peuvent accéder qu'aux billets qu'ils suivent. Cet accès peut être modifié sur chaque billet individuellement en ajoutant ou supprimant l'utilisateur du portail en tant qu'abonné."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "People to whom this team and its tickets will be visible"
+msgstr "Personnes auxquelles cette équipe et ces billets seront visibles"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0
+msgid "Percentage of tickets that were closed without failing any SLAs."
+msgstr "Pourcentage de billets qui ont été clôturés sans échec de SLA."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban
+msgid "Percentage of tickets whose SLAs have successfully been reached on time over the total number of tickets closed within the past 7 days."
+msgstr "Pourcentage de billets dont le SLA a été atteint à temps par rapport au nombre total de billets clôturés au cours des 7 derniers jours."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__auto_close_day
+msgid "Period of inactivity after which tickets will be automatically closed."
+msgstr "Période d'inactivité après laquelle les billets seront automatiquement clôturés."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__alias_contact
+msgid ""
+"Policy to post a message on the document using the mailgateway.\n"
+"- everyone: everyone can post\n"
+"- partners: only authenticated partners\n"
+"- followers: only followers of the related document or members of following channels\n"
+msgstr ""
+"Politique de publication d'un message sur le document via la passerelle de courriels.\n"
+"- tout le monde : tout le monde peut publier\n"
+"- partenaires : seulement les partenaires authentifiés\n"
+"- abonnés : seulement les abonnés aux canaux suivis\n"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0
+msgid "Portal users will be removed from the followers of the team and its tickets."
+msgstr "Les utilisateurs du portail seront supprimés des abonnés de l'équipe et de ses billets."
+
+#. module: helpdesk
+#: model_terms:digest.tip,tip_description:helpdesk.digest_tip_helpdesk_4
+msgid "Quickly identify tickets that have been stuck in the same stage for too long instead of progressing."
+msgstr "Identifiez rapidement les billets qui restent bloqués trop longtemps à la même étape au lieu de progresser."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_stage__rating_template_id
+msgid "Rating Email"
+msgstr "Courriel d'évaluation"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Receive notifications whenever tickets are created, rated or discussed on in this team"
+msgstr "Recevez des notifications chaque fois que des billets sont créés, notés ou discutés dans cette équipe"
+
+#. module: helpdesk
+#: model:mail.template,description:helpdesk.auto_close_reminder_email_template
+msgid "Reminder sent to customers before their ticket is closed due to inactivity"
+msgstr "Rappel envoyé aux clients avant la fermeture de leur billet pour cause d’inactivité"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__message_has_sms_error model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Save this ticket and the modifications you've made to it."
+msgstr "Sauvegarder ce billet et les modifications que vous avez apportées."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/controllers/portal.py:0
+msgid "Search%(left)s Tickets%(right)s"
+msgstr "Chercher%(left)s Billets%(right)s"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Self-Service"
+msgstr "Libre-service"
+
+#. module: helpdesk
+#: model:ir.actions.act_window,name:helpdesk.action_helpdesk_ticket_mass_mail
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Send an automatic reminder email to customers before their ticket is closed due to inactivity"
+msgstr "Envoyer automatiquement un courriel de rappel aux clients avant la clôture de leur billet en raison de l’inactivité"
+
+#. module: helpdesk
+#: model:mail.template,description:helpdesk.new_ticket_request_email_template
+msgid "Send customers a confirmation email to notify them that their helpdesk ticket has been received and is currently being reviewed by the helpdesk team. Automatically send an email to customers when a ticket reaches a specific stage in a helpdesk team by setting this template on that stage."
+msgstr "Envoyez un courriel de confirmation aux clients pour les informer que leur billet d'assistance a été reçu et est en cours d'examen par l'équipe d'assistance. Envoyez automatiquement un courriel aux clients lorsqu'un billet atteint une étape spécifique dans une équipe d'assistance en définissant un modèle sur cette étape."
+
+#. module: helpdesk
+#: model:mail.template,description:helpdesk.solved_ticket_request_email_template
+msgid "Set this template on a project's stage to automate email when tasks reach stages"
+msgstr "Définir ce modèle sur une étape de projet pour automatiquement envoyer un courriel lorsque la tâche atteint cette étape"
+
+#. module: helpdesk
+#: model:ir.actions.act_window,name:helpdesk.portal_share_action
+msgid "Share Ticket"
+msgstr "Partager le billet"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__stage_ids
+msgid "Stages the team will use. This team's tickets will only be able to be in these stages."
+msgstr "Étapes que l'équipe utilisera. Les billets de cette équipe seront seulement disponible sur ces étapes."
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_tag_action
+msgid "Tags are perfect for organizing your tickets."
+msgstr "Les étiquettes sont parfaites pour organiser vos billets."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0
+msgid "The auto-close period must be longer than the reminder email delay. Please set a higher inactivity period or a shorter reminder delay."
+msgstr "La période de clôture automatique doit être supérieure au délai du rappel par courriel. Veuillez définir une période d’inactivité plus longue ou un délai de rappel plus court."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_ticket.py:0
+msgid "The customer cannot belong to a different company than the ticket."
+msgstr "Le client ne peut pas appartenir à une société différente de celle du billet."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__alias_model_id
+msgid "The model (Odoo Document Kind) to which this alias corresponds. Any incoming email that does not reply to an existing record will cause the creation of a new record of this model (e.g. a Project Task)"
+msgstr "Le modèle (type de document Odoo) auquel correspond cet alias. Chaque courriel entrant ne correspondant pas à un enregistrement existant entraînera la création d'un nouvel enregistrement de ce modèle (par ex. une tâche d'un projet)"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_team__alias_name
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "Le nom de l'alias, par exemple 'carrières' pour récupérer les courriels de <carrières@example.odoo.com>"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/controllers/portal.py:0
+msgid "The team does not allow ticket closing through portal"
+msgstr "L'équipe n'autorise pas la clôture de billets via le portail"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.portal_helpdesk_ticket
+msgid "There are currently no Tickets for your account."
+msgstr "Il n'y a actuellement aucun billet associé à votre compte."
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_ticket__medium_id
+msgid "This is the method of delivery, e.g. Postcard, Email, or Banner Ad"
+msgstr "Le mode de livraison, par ex. carte postale, courriel ou bannière publicitaire"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_ticket__source_id
+msgid "This is the source of the link, e.g. Search Engine, another domain, or name of email list"
+msgstr "La source du lien, par ex. moteur de recherche, domaine externe ou nom de la liste d'adresses courriel"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_ticket.py:0
+msgid "This ticket was closed %s hours after its SLA deadline."
+msgstr "Ce billet est clôturé %s heures après son échéance SLA."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_ticket.py:0
+msgid "This ticket was successfully closed %s hours before its SLA deadline."
+msgstr "Ce billet est clôturé avec succès %s heures avant son échéance SLA."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.view_helpdesk_stage_delete_confirmation_wizard
+msgid "This will archive the stages and all of the tickets they contain from the following teams:"
+msgstr "Cela va archiver les étapes et tous les billets qu'elles contiennent des équipes suivantes :"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.mail_activity_type_action_config_helpdesk
+msgid "Those represent the different categories of things you have to do (e.g. \"Call\" or \"Send email\")."
+msgstr "Cela représente les différentes catégories de choses que vous devez faire (par exemple \"Appeler\" ou \"Envoyer un courriel\")."
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__ticket_id model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_status__ticket_id model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__ticket_id model:ir.model.fields,field_description:helpdesk.field_rating_rating__ticket_id model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_activity model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_tickets_view_search_base model_terms:ir.ui.view,arch_db:helpdesk.portal_helpdesk_ticket model_terms:ir.ui.view,arch_db:helpdesk.rating_rating_view_form_inherit_helpdesk model_terms:ir.ui.view,arch_db:helpdesk.rating_rating_view_search_inherit_helpdesk model_terms:ir.ui.view,arch_db:helpdesk.rating_rating_view_tree_inherit_helpdesk model_terms:ir.ui.view,arch_db:helpdesk.tickets_followup
+msgid "Ticket"
+msgstr "Billet"
+
+#. module: helpdesk
+#: model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_dashboard model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_analysis_dashboard_action model:ir.model,name:helpdesk.model_helpdesk_ticket_report_analysis model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_pivot_analysis
+msgid "Ticket Analysis"
+msgstr "Analyse des billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__ticket_closed model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__ticket_closed
+msgid "Ticket Closed"
+msgstr "Billet clôturé"
+
+#. module: helpdesk
+#: model:mail.template,subject:helpdesk.solved_ticket_request_email_template
+msgid "Ticket Closed - Reference {{ object.ticket_ref if object.ticket_ref else 15 }}"
+msgstr "Billet fermé - Référence {{ object.ticket_ref if object.ticket_ref else 15 }}"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla__ticket_count
+msgid "Ticket Count"
+msgstr "Nombre de billets"
+
+#. module: helpdesk
+#: model:mail.message.subtype,name:helpdesk.mt_team_ticket_new model:mail.message.subtype,name:helpdesk.mt_ticket_new
+msgid "Ticket Created"
+msgstr "Billet créé"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__create_date model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__create_date
+msgid "Ticket Creation Date"
+msgstr "Date de création du billet"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__sla_deadline
+msgid "Ticket Deadline"
+msgstr "Échéance du billet"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla_report_analysis__ticket_ref model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__ticket_ref model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket_report_analysis__ticket_ref
+msgid "Ticket IDs Sequence"
+msgstr "Séquence des ID des billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__ticket_properties
+msgid "Ticket Properties"
+msgstr "Propriétés des billets"
+
+#. module: helpdesk
+#: model:mail.message.subtype,name:helpdesk.mt_team_ticket_rated model:mail.message.subtype,name:helpdesk.mt_ticket_rated
+msgid "Ticket Rated"
+msgstr "Billet noté"
+
+#. module: helpdesk
+#: model:ir.model,name:helpdesk.model_helpdesk_sla_status
+msgid "Ticket SLA Status"
+msgstr "Statut SLA du billet"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_tag_assignment__tag_id
+msgid "Ticket Tag"
+msgstr "Tag de billet"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.quick_create_ticket_form
+msgid "Ticket Title"
+msgstr "Titre du billet"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/controllers/portal.py:0
+msgid "Ticket closed by the customer"
+msgstr "Billet clôturé par le client"
+
+#. module: helpdesk
+#: model:mail.message.subtype,description:helpdesk.mt_ticket_new
+msgid "Ticket created"
+msgstr "Billet créé"
+
+#. module: helpdesk
+#. odoo-javascript
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_team.py:0 code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0 model:ir.actions.act_window,name:helpdesk.helpdesk_my_ticket_action_no_create model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_sla model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_team model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_action_unassigned model:ir.model.fields,field_description:helpdesk.field_helpdesk_sla__criteria_domain model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__ticket_ids model:ir.model.fields,field_description:helpdesk.field_res_partner__ticket_count model:ir.model.fields,field_description:helpdesk.field_res_users__ticket_count model:ir.ui.menu,name:helpdesk.helpdesk_ticket_menu_main model:portal.entry,name:helpdesk.portal_helpdesk_ticket_entry model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_sla_view_form model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_stage_view_form model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_cohort model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_list_analysis model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_tickets_view_tree model_terms:ir.ui.view,arch_db:helpdesk.portal_helpdesk_ticket model_terms:ir.ui.view,arch_db:helpdesk.portal_my_home_menu_helpdesk
+msgid "Tickets"
+msgstr "Billets"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/components/helpdesk_team_dashboard/helpdesk_team_dashboard.xml:0 model:ir.actions.act_window,name:helpdesk.helpdesk_ticket_analysis_action model:ir.ui.menu,name:helpdesk.helpdesk_ticket_report_menu model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_kanban model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_report_analysis_view_tree model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_report_view_cohort model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_graph_analysis
+msgid "Tickets Analysis"
+msgstr "Analyse des billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_digest_digest__kpi_helpdesk_tickets_closed
+msgid "Tickets Closed"
+msgstr "Billets clôturés"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis_closed model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_tickets_view_search_base
+msgid "Tickets Search"
+msgstr "Recherche de billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,help:helpdesk.field_helpdesk_stage__fold model:ir.model.fields,help:helpdesk.field_helpdesk_ticket__fold
+msgid "Tickets in a folded stage are considered as closed."
+msgstr "Les billets dans une étape repliée sont considérés comme fermés."
+
+#. module: helpdesk
+#: model:digest.tip,name:helpdesk.digest_tip_helpdesk_0
+msgid "Tip: Create tickets from incoming emails"
+msgstr "Astuce : créez des billets à partir de courriels entrants"
+
+#. module: helpdesk
+#: model:digest.tip,name:helpdesk.digest_tip_helpdesk_4
+msgid "Tip: Don't let stalled tickets slip under the radar"
+msgstr "Astuce : Ne laissez pas les billets en attente passer inaperçus"
+
+#. module: helpdesk
+#: model:digest.tip,name:helpdesk.digest_tip_helpdesk_3
+msgid "Tip: Filter your tickets with one click"
+msgstr "Astuce : Filtrez vos billets en un clic"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_my_ticket_action_no_create model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_main_my model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_main_tree model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_team model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_unassigned
+msgid ""
+"To get things done, plan activities and use the ticket status.<br>\n"
+"                Collaborate efficiently by chatting in real-time or via email."
+msgstr ""
+"Pour faire avancer les choses, planifiez des activités et utilisez le statut du billet. <br>\n"
+"Collaborez efficacement en discutant en temps réel ou par courriel."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Track customer satisfaction on tickets"
+msgstr "Suivez la satisfaction client sur les billets"
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_sla_report_analysis_action model_terms:ir.actions.act_window,help:helpdesk.helpdesk_sla_report_analysis_dashboard_action
+msgid "Track the performance of your teams, the success rate of your tickets, and how quickly you reach your service level agreements (SLAs)."
+msgstr "Suivez les performances de vos équipes, le taux de réussite de vos billets et la rapidité avec laquelle vous atteignez vos accords de niveau de service (SLA)."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_team_view_form
+msgid "Track the time spent on tickets"
+msgstr "Suivez le temps passé sur les billets"
+
+#. module: helpdesk
+#: model:ir.module.module,summary:base.module_helpdesk
+msgid "Track, prioritize, and solve customer tickets"
+msgstr "Suivez, priorisez et résolvez les billets des clients"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_stage.py:0
+msgid "Unarchive Tickets"
+msgstr "Désarchiver les billets"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_team__unassigned_tickets model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_ticket_view_search_analysis_closed
+msgid "Unassigned Tickets"
+msgstr "Billets non assignés"
+
+#. module: helpdesk
+#: model:ir.model.fields,field_description:helpdesk.field_helpdesk_ticket__use_coupons
+msgid "Use Coupons"
+msgstr "Utiliser des coupons"
+
+#. module: helpdesk
+#. odoo-javascript
+#: code:addons/helpdesk/static/src/js/tours/helpdesk.js:0
+msgid "Use the chatter to <b>send emails</b> and communicate efficiently with your customers. Add new people to the followers' list to make them aware of the progress of this ticket."
+msgstr "Utilisez le chatter pour <b>envoyer des courriels</b> et communiquer efficacement avec vos clients. Ajoutez de nouvelles personnes à la liste des abonnés pour les tenir au courant de l'avancement de ce billet."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.tickets_followup
+msgid "We hope to have addressed your request satisfactorily. If you no longer need our assistance, please close this ticket. Thank you for your collaboration."
+msgstr "Nous espérons avoir répondu à votre demande de manière satisfaisante. Si vous n'avez plus besoin de notre assistance, veuillez clôturer ce billet. Nous vous remercions de votre collaboration."
+
+#. module: helpdesk
+#: model_terms:helpdesk.team,description:helpdesk.helpdesk_team1 model_terms:helpdesk.team,description:helpdesk.helpdesk_team2 model_terms:helpdesk.team,description:helpdesk.helpdesk_team3
+msgid ""
+"We provide 24/7 support, Monday through Friday. Ticket responses are usually provided within 2 working days.<br>\n"
+"            Support is mainly provided in English. We can also assist in Spanish, French, and Dutch."
+msgstr ""
+"Nous vous assistons 24/7 du lundi au vendredi. Nous répondons généralement aux billets dans les 2 jours ouvrables.<br>\n"
+"  L'assistance est principalement fournie en anglais, mais également en espagnol, en français et en néerlandais."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.view_helpdesk_stage_unarchive_wizard
+msgid "Would you like to unarchive all of the tickets contained in these stages as well?"
+msgstr "Souhaitez-vous également désarchiver tous les billets contenus dans ces étapes ?"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.view_helpdesk_stage_delete_wizard
+msgid "You cannot delete stages containing tickets. You can either archive them or first delete all of their tickets."
+msgstr "Vous ne pouvez pas supprimer des étapes contenant des billets. Vous pouvez soit les archiver, soit d'abord supprimer tous leurs billets."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.view_helpdesk_stage_delete_wizard
+msgid "You cannot delete stages containing tickets. You should first delete all of their tickets."
+msgstr "Vous ne pouvez pas supprimer des étapes contenant des billets. Vous devez d'abord supprimer tous leurs billets."
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/res_partner.py:0
+msgid "You cannot update the company of this partner because it would lead to inconsistency with some of its tickets."
+msgstr "Vous ne pouvez pas modifier la société de ce partenaire, car cela entraînerait une incohérence avec certains de ses billets."
+
+#. module: helpdesk
+#: model_terms:ir.actions.act_window,help:helpdesk.helpdesk_ticket_action_sla
+msgid "You completed all your tickets on time."
+msgstr "Vous avez fini tous vos billets dans les temps."
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.ticket_invitation_follower
+msgid "You have been invited to follow Ticket Document :"
+msgstr "Vous avez été invité à suivre le document billet :"
+
+#. module: helpdesk
+#: model:mail.template,subject:helpdesk.auto_close_reminder_email_template
+msgid "Your support ticket will be closed soon"
+msgstr "Votre billet d'assistance sera bientôt clôturé"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.helpdesk_sla_view_form
+msgid "e.g. Close urgent tickets within 36 hours"
+msgstr "par ex. Clôturer les billets urgents dans les 36 heures"
+
+#. module: helpdesk
+#: model_terms:ir.ui.view,arch_db:helpdesk.ticket_creation
+msgid "has been created from ticket:"
+msgstr "a été créé(e) à partir du billet :"
+
+#. module: helpdesk
+#. odoo-python
+#: code:addons/helpdesk/models/helpdesk_ticket.py:0
+msgid "tickets"
+msgstr "billets"

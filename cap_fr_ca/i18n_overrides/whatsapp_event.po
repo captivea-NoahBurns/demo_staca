@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module whatsapp_event)\n"
+
+#. module: whatsapp_event
+#: model:ir.model,name:whatsapp_event.model_event_type_mail
+msgid "Mail Scheduling on Event Category"
+msgstr "Planification de courriels sur la catégorie d'événement"
+
+#. module: whatsapp_event
+#: model:ir.model,name:whatsapp_event.model_event_mail_registration
+msgid "Registration Mail Scheduler"
+msgstr "Planificateur de courriel d'inscription"

@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_generator_sale)\n"
+
+#. module: website_generator_sale
+#: model_terms:ir.ui.view,arch_db:website_generator_sale.import_products_shop
+msgid "Already have an eCommerce?"
+msgstr "Vous avez déjà un commerce électronique ?"
+
+#. module: website_generator_sale
+#: model:ir.module.module,summary:base.module_website_generator_sale
+msgid "Import products from a pre-existing website"
+msgstr "Importer des produits depuis un site Web existant"
+
+#. module: website_generator_sale
+#. odoo-python
+#: code:addons/website_generator_sale/models/generator.py:0
+msgid "Redirect to %(product_name)s"
+msgstr "Rediriger vers %(product_name)s"
+
+#. module: website_generator_sale
+#: model:ir.module.module,shortdesc:base.module_website_generator_sale
+msgid "Website Generator Sale"
+msgstr "Générateur de site Web - Ventes"
+
+#. module: website_generator_sale
+#: model:ir.model.fields,field_description:website_generator_sale.field_website_generator_request__ecommerce_platform
+msgid "eCommerce Platform of the website to import"
+msgstr "Plateforme commerce électronique du site web à importer"

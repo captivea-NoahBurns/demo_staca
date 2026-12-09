@@ -1,0 +1,37 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_timesheet)\n"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.res_config_settings_view_form
+msgid "Send a periodical email reminder to timesheets approvers that still have timesheets to validate"
+msgstr "Envoyer un rappel périodique par courriel aux approbateurs des feuilles de temps qui ont encore des feuilles de temps à valider"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.res_config_settings_view_form
+msgid "Send a periodical email reminder to timesheets users that still have timesheets to encode"
+msgstr "Envoyer un rappel périodique par courriel aux utilisateurs de feuille de temps qui ont encore des feuilles de temps à encoder"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.view_calendar_account_analytic_line_multi_create
+msgid "e.g. Sending E-mails"
+msgstr "ex. Envoi de courriels"
+
+#. module: hr_timesheet
+#. odoo-javascript
+#: model_terms:ir.actions.act_window,help:hr_timesheet.act_hr_timesheet_line model_terms:ir.actions.act_window,help:hr_timesheet.timesheet_action_all
+msgid "Keep track of your working hours by project every day and bill your customers for that time."
+msgstr "Suivez vos heures de travail par projet chaque jour et facturez ce temps à vos clients."
+
+#. module: hr_timesheet
+#. odoo-javascript
+#: model_terms:ir.actions.act_window,help:hr_timesheet.act_hr_timesheet_line model_terms:ir.actions.act_window,help:hr_timesheet.timesheet_action_all
+msgid "No timesheets found. Let's create one!"
+msgstr "Aucune feuille de temps trouvée. Créons-en une!"

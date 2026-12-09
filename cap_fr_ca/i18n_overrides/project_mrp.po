@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_mrp)\n"
+
+#. module: project_mrp
+#: model:ir.module.module,shortdesc:base.module_project_mrp
+msgid "MRP Project"
+msgstr "Projet MRP"
+
+#. module: project_mrp
+#: model:ir.module.module,summary:base.module_project_mrp
+msgid "Monitor MRP using project"
+msgstr "Suivre la fabrication à l'aide des projets"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_rule
+msgid "Stock Rule"
+msgstr "Règle d'inventaire"

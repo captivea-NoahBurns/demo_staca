@@ -1,0 +1,146 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module appointment)\n"
+
+#. module: appointment
+#: model:ir.actions.server,name:appointment.ir_cron_appointment_send_feedback_emails_ir_actions_server
+msgid "Appointment: Send Feedback Emails"
+msgstr "Rendez-vous : Envoyer des courriels de feedback"
+
+#. module: appointment
+#: model:ir.model.fields,field_description:appointment.field_appointment_type__booked_mail_template_id
+msgid "Booking Email"
+msgstr "Courriel de réservation"
+
+#. module: appointment
+#: model:ir.model.fields,field_description:appointment.field_appointment_type__canceled_mail_template_id
+msgid "Cancellation Email"
+msgstr "Courriel d'annulation"
+
+#. module: appointment
+#. odoo-javascript
+#: code:addons/appointment/static/src/js/tours/appointment_tour.js:0
+msgid "Click on the appointment in your schedule to get an overview of its details."
+msgstr "Cliquez sur le rendez-vous dans votre planification pour obtenir un aperçu de ses détails."
+
+#. module: appointment
+#. odoo-javascript
+#: code:addons/appointment/static/src/components/appointment_type_action_helper/appointment_type_action_helper.xml:0
+msgid "Create a Schedule from scratch or use one of our templates"
+msgstr "Créez une nouvelle planification ou utilisez l'un de nos modèles"
+
+#. module: appointment
+#: model:ir.model,name:appointment.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: appointment
+#: model_terms:ir.ui.view,arch_db:appointment.appointment_form
+msgid "Email*"
+msgstr "Courriel*"
+
+#. module: appointment
+#: model_terms:ir.ui.view,arch_db:appointment.appointment_type_view_form
+msgid "Emails & SMS"
+msgstr "Courriels & texto"
+
+#. module: appointment
+#: model:ir.model.fields,field_description:appointment.field_appointment_type__feedback_mail_template_id
+msgid "Feedback Email"
+msgstr "Courriel de feedback"
+
+#. module: appointment
+#: model_terms:ir.ui.view,arch_db:appointment.appointment_type_view_form
+msgid "If empty, Odoo will not send emails"
+msgstr "Si vide, Odoo n'envoie pas de courriels"
+
+#. module: appointment
+#: model:ir.model.fields,help:appointment.field_appointment_type__booked_mail_template_id
+msgid "If set an email will be sent to the customer when the appointment is booked."
+msgstr "Si activé, un courriel sera envoyé au client lorsque le rendez-vous est réservé."
+
+#. module: appointment
+#: model:ir.model.fields,help:appointment.field_appointment_type__canceled_mail_template_id
+msgid "If set an email will be sent to the customer when the appointment is cancelled."
+msgstr "Si cette option est activée, un courriel sera envoyé au client lorsque le rendez-vous est annulé."
+
+#. module: appointment
+#: model:ir.model.fields,help:appointment.field_appointment_type__feedback_mail_template_id
+msgid "If set, an email will be sent to the customer after the appointment to request some feedback."
+msgstr "Si défini, un courriel sera envoyé au client après le rendez-vous pour demander un feedback."
+
+#. module: appointment
+#. odoo-javascript
+#: code:addons/appointment/static/src/interactions/appointment_form.js:0 code:addons/appointment/static/src/interactions/appointment_validation.js:0
+msgid "Invalid Email"
+msgstr "Courriel invalide"
+
+#. module: appointment
+#: model:mail.template,description:appointment.attendee_invitation_mail_template
+msgid "Invitation email to new attendees of an appointment"
+msgstr "Courriel d'invitation aux nouveaux participants d'un rendez-vous"
+
+#. module: appointment
+#: model:ir.model.fields,help:appointment.field_appointment_type__responsible_id
+msgid ""
+"Manager of this Appointment Type. Can edit schedule, assigned resources or users, and other settings.\n"
+"             In the case of resource appointments, they will be notified on new bookings."
+msgstr ""
+"Responsable de ce type de rendez-vous. Peut modifier la planification, les ressources ou utilisateurs assignés, ainsi que d’autres paramètres.\n"
+"             Dans le cas des rendez-vous avec ressources, il sera notifié des nouvelles réservations."
+
+#. module: appointment
+#: model:ir.model.fields,field_description:appointment.field_calendar_event__require_appointment_feedback_mail
+msgid "Require feedback mail"
+msgstr "Courriel de feedback requis"
+
+#. module: appointment
+#: model:ir.model.fields,field_description:appointment.field_appointment_type__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: appointment
+#. odoo-javascript
+#: code:addons/appointment/static/src/js/tours/appointment_tour.js:0
+msgid "Use <b>Upcoming Meetings</b> to jump straight back into your schedule at the date of the next meeting."
+msgstr "Utilisez <b>Réunions à venir</b> pour revenir directement à votre planification à la date de la prochaine réunion."
+
+#. module: appointment
+#: model:ir.model.fields,help:appointment.field_appointment_type__category
+msgid ""
+"Used to define this appointment type's category.\n"
+"\n"
+"        Can be one of:\n"
+"\n"
+"            - Weekly Schedule: the default category, weekly recurring slots. Accessible from the website\n"
+"\n"
+"            - Date-limited: regular slots limited between 2 datetimes. Accessible from the website\n"
+"\n"
+"            - Flexible Schedule: the user will create and share to another user a custom appointment type with hand-picked time slots\n"
+"\n"
+"            - Calendar Link: the user will create and share to another user an appointment type covering all their time slots"
+msgstr ""
+"Utilisé pour définir la catégorie de ce type de rendez-vous.\n"
+"Peut être l’une des options suivantes :\n"
+"- Planification hebdomadaire : catégorie par défaut, créneaux récurrents hebdomadaires. Accessible depuis le site web\n"
+"- Limité dans le temps : créneaux réguliers limités entre deux dates/heures. Accessible depuis le site web\n"
+"- Planification flexible : l’utilisateur crée et partage avec un autre utilisateur un type de rendez-vous personnalisé avec des créneaux sélectionnés manuellement\n"
+"- Lien de calendrier : l’utilisateur crée et partage avec un autre utilisateur un type de rendez-vous couvrant tous ses créneaux disponibles"
+
+#. module: appointment
+#. odoo-javascript
+#: code:addons/appointment/static/src/js/tours/appointment_tour.js:0
+msgid "Want to create one yourself? <b>Open your schedule</b> to create an appointment."
+msgstr "Vous voulez en créer un vous-même ? <b>Ouvrez votre planification</b> pour créer un rendez-vous."
+
+#. module: appointment
+#: model_terms:ir.ui.view,arch_db:appointment.appointment_leave_view_form
+msgid "e.g. Inventory count and valuation"
+msgstr "par ex. Inventaire et valorisation des inventaires"

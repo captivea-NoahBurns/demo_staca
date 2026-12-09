@@ -1,0 +1,41 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module crm_iap_enrich)\n"
+
+#. module: crm_iap_enrich
+#: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_notfound
+msgid "<span> No company data found based on the email address or email address is one of an email provider. No credit was consumed. </span>"
+msgstr "<span> Aucune donnée trouvée sur l'entreprise à partir de l'adresse courriel ou l'adresse courriel appartient à un fournisseur d'adresses courriel. Aucun crédit n'a été consommé. </span>"
+
+#. module: crm_iap_enrich
+#: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_no_email
+msgid "<span>Enrichment could not be done because the email address does not look valid.</span>"
+msgstr "<span>L'enrichissement n'a pas pu être effectué, car l'adresse courriel ne semble pas valide.</span>"
+
+#. module: crm_iap_enrich
+#: model:ir.module.module,summary:base.module_crm_iap_enrich
+msgid "Enrich Leads/Opportunities using email address domain"
+msgstr "Enrichir les pistes/opportunités à l’aide du domaine de l’adresse courriel"
+
+#. module: crm_iap_enrich
+#: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_no_email model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_notfound
+msgid "Lead Enrichment (based on email address)"
+msgstr "Enrichissement de pistes (basé sur l'adresse courriel)"
+
+#. module: crm_iap_enrich
+#. odoo-python
+#: code:addons/crm_iap_enrich/models/crm_lead.py:0
+msgid "Lead enriched based on email address"
+msgstr "Piste enrichie à partir de l'adresse courriel"
+
+#. module: crm_iap_enrich
+#: model:ir.model.fields,help:crm_iap_enrich.field_crm_lead__iap_enrich_done
+msgid "Whether IAP service for lead enrichment based on email has been performed on this lead."
+msgstr "Si le service IAP pour l'enrichissement des pistes à partir du courriel a été effectué pour cette piste."

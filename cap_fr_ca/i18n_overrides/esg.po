@@ -1,0 +1,169 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module esg)\n"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_esrs_e3
+msgid "<em>e.g. Reduce water withdrawal and consumption</em>"
+msgstr "<em>p. ex. Réduire le débit préautorisé et la consommation d’eau</em>"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_esrs_e3
+msgid "<em>e.g. Total water withdrawal</em>"
+msgstr "<em>p. ex. Débit préautorisé total d’eau</em>"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "<em>e.g. Water withdrawal in high water-stress areas</em>"
+msgstr "<em>p. ex. Débit préautorisé d’eau dans les zones à stress hydrique élevé</em>"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "<em>e.g., Total water withdrawal</em>"
+msgstr "<em>p. ex., Débit préautorisé total d’eau</em>"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "<em>e.g., Water consumption (withdrawal - discharge)</em>"
+msgstr "<em>p. ex., Consommation d’eau (débit préautorisé - rejet)</em>"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_appendix_environmental_a
+msgid ""
+"<strong>Expense module</strong>: Travel-related emissions (e.g., train\n"
+"                        tickets, flights, team-building events)."
+msgstr ""
+"<strong>Module Comptes de dépenses</strong> : Émissions liées aux déplacements (p. ex. billets de train,\n"
+"                        vols, événements de team-building)."
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_esrs_s1
+msgid ""
+"<strong>{{ company_name }}</strong> provides formal channels for\n"
+"                                workers to report concerns, including whistleblowing hotlines,\n"
+"                                email, and direct contact with HR. Remediation processes ensure\n"
+"                                timely follow-up, investigation, and resolution of issues."
+msgstr ""
+"<strong>{{ company_name }}</strong> fournit des canaux formels permettant\n"
+"                                aux travailleurs de signaler des préoccupations, y compris des lignes d’alerte,\n"
+"                                le courriel et le contact direct avec les RH. Les processus de remédiation garantissent\n"
+"                                un suivi, une enquête et une résolution des problèmes dans les délais."
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "B6.1: Water Withdrawal"
+msgstr "B6.1 : Débit préautorisé d’eau"
+
+#. module: esg
+#: model:ir.model.fields,field_description:esg.field_res_config_settings__esg_fiscal_year_date_from
+msgid "Fiscal Year Date From"
+msgstr "Date de début de l’exercice financier"
+
+#. module: esg
+#: model:ir.model.fields,field_description:esg.field_res_config_settings__esg_fiscal_year_date_to
+msgid "Fiscal Year Date To"
+msgstr "Date de fin de l’exercice financier"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "If company operates in shared offices or coworking spaces, water withdrawal can be estimated using occupancy, number of working days, or fixture flow rates when direct measurements are not available."
+msgstr "Si la société opère dans des bureaux partagés ou des espaces de coworking, le débit préautorisé d’eau peut être estimé à l’aide de l’occupation, du nombre de jours travaillés ou des débits des équipements lorsque des mesures directes ne sont pas disponibles."
+
+#. module: esg
+#: model:ir.model.fields,field_description:esg.field_esg_metric_ask_feedback__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: esg
+#. odoo-python
+#: code:addons/esg/wizard/esg_metric_ask_feedback.py:0
+msgid "Missing email"
+msgstr "Courriel manquant"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b8
+msgid "Non-salaried (e.g., interns, trainees)"
+msgstr "Non employé (p. ex., stagiaires, apprentis)"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b8
+msgid "Non-salaried - independent contractors"
+msgstr "Non employé - prestataires indépendants"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b8
+msgid "Non-salaried - temporary staff via external employment agencies"
+msgstr "Non employé - personnel temporaire via des agences d’emploi externes"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_appendix_b
+msgid "Non-salaried workers (interns, trainees) in the reporting year"
+msgstr "Travailleurs non employés (stagiaires, apprentis) pendant l’année de reporting"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_appendix_b
+msgid "Non-salaried workers in the base year"
+msgstr "Travailleurs non employés au cours de l'année de référence"
+
+#. module: esg
+#: model:ir.model.fields,help:esg.field_esg_metric_ask_feedback__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue du partenaire principal sera utilisée. Il s’agit généralement d’une expression placeholder qui fournit la langue appropriée, p. ex. {{ object.partner_id.lang }}."
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "Report only withdrawal, unless consumption is relevant due to production processes."
+msgstr "Déclarez uniquement le débit préautorisé, sauf si la consommation est pertinente en raison des processus de production."
+
+#. module: esg
+#: model:ir.model.fields,field_description:esg.field_esg_action__message_has_sms_error model:ir.model.fields,field_description:esg.field_esg_emission_factor__message_has_sms_error model:ir.model.fields,field_description:esg.field_esg_metric__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: esg
+#: model_terms:ir.ui.view,arch_db:esg.res_config_settings_view_form
+msgid "Select the company whose fiscal year and sustainability information will be used as reference for ESG reporting."
+msgstr "Sélectionnez la société dont l’exercice financier et les informations de durabilité seront utilisés comme référence pour le reporting ESG."
+
+#. module: esg
+#. odoo-python
+#: code:addons/esg/wizard/esg_metric_ask_feedback.py:0
+msgid ""
+"The following partners do not have any email: \n"
+"%s"
+msgstr ""
+"Les partenaires suivants n’ont pas de courriel :\n"
+"%s"
+
+#. module: esg
+#: model:ir.model.fields,help:esg.field_esg_report__company_id
+msgid "This company defines the fiscal year and main company information used for the report. If your group has several companies, choose the one representing the consolidated perimeter."
+msgstr "Cette société définit l’exercice financier et les principales informations de société utilisées pour le rapport. Si votre groupe compte plusieurs sociétés, choisissez celle qui représente le périmètre consolidé."
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_esrs_e3
+msgid "Total water withdrawal"
+msgstr "Débit préautorisé total d’eau"
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_csrd_appendix_environmental_a
+msgid ""
+"Upstream and downstream activities (e.g., supplier withdrawals, product use)\n"
+"                are included when material or when data are available. Sites in high-water-stress\n"
+"                areas are prioritized for detailed reporting."
+msgstr ""
+"Les activités amont et aval (p. ex., débits préautorisés des fournisseurs, utilisation des produits)\n"
+"                sont incluses lorsqu’elles sont matérielles ou lorsque les données sont disponibles. Les sites situés dans des zones à stress hydrique élevé\n"
+"                sont priorisés pour un reporting détaillé."
+
+#. module: esg
+#: model_terms:knowledge.article,template_body:esg.esg_csrd_knowledge_article_template_vsm_b6
+msgid "{{ company_name }} monitors its water use to ensure responsible consumption and compliance with applicable regulations. Water use covers withdrawals from all sources within the organisation's boundaries, including public water supply, groundwater, surface water, or rainwater collected and stored for operational purposes. Water consumption is calculated as the difference between water withdrawals and discharges."
+msgstr "{{ company_name }} suit son utilisation de l’eau afin de garantir une consommation responsable et la conformité aux réglementations applicables. L’utilisation de l’eau couvre les débits préautorisés provenant de toutes les sources au sein du périmètre de l’organisation, y compris l’approvisionnement public en eau, les eaux souterraines, les eaux de surface ou l’eau de pluie collectée et stockée à des fins opérationnelles. La consommation d’eau est calculée comme la différence entre les débits préautorisés et les rejets d’eau."

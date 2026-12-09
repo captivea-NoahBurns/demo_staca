@@ -1,0 +1,151 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module survey)\n"
+
+#. module: survey
+#: model:survey.question,title:survey.survey_feedback_p2
+msgid "About our ecommerce"
+msgstr "À propos de votre commerce électronique"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_invite__emails
+msgid "Additional emails"
+msgstr "Courriels supplémentaires"
+
+#. module: survey
+#: model:ir.model.fields,help:survey.field_survey_survey__certification_mail_template_id
+msgid "Automated email sent to the user when they succeed the certification, containing their certification document."
+msgstr "Courriel automatisé envoyé à l'utilisateur lorsqu'il réussit la certification, il contient son document de certification."
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_invite__can_edit_body
+msgid "Can Edit Body"
+msgstr "Peut modifier le corps du courriel"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_survey__certification_mail_template_id
+msgid "Certified Email Template"
+msgstr "Modèle de courriel de certification"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
+msgid "Compose Email"
+msgstr "Rédiger un courriel"
+
+#. module: survey
+#: model:ir.model,name:survey.model_digest_digest
+msgid "Digest"
+msgstr "Résumé"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_user_input__email model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
+msgid "Email"
+msgstr "Courriel"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_invite__existing_emails
+msgid "Existing emails"
+msgstr "Courriels existants"
+
+#. module: survey
+#: model:ir.model.fields,help:survey.field_survey_question__save_as_email
+msgid "If checked, this option will save the user's answer as its email address."
+msgstr "Si cochée, cette option enregistrera la réponse de l'utilisateur sous son adresse courriel."
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_question__validation_email
+msgid "Input must be an email"
+msgstr "La saisie doit contenir une adresse courriel"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_invite__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: survey
+#: model:ir.model.fields,help:survey.field_survey_invite__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_survey__message_has_sms_error model:ir.model.fields,field_description:survey.field_survey_user_input__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur d'envoi texto"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_question__save_as_email
+msgid "Save as user email"
+msgstr "Enregistrer comme courriel de l'utilisateur"
+
+#. module: survey
+#: model:ir.model.fields,field_description:survey.field_survey_invite__send_email
+msgid "Send Email"
+msgstr "Envoyer un courriel"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
+msgid "Send by Email"
+msgstr "Envoyer par courriel"
+
+#. module: survey
+#. odoo-python
+#: code:addons/survey/wizard/survey_invite.py:0
+msgid "Some emails you just entered are incorrect: %s"
+msgstr "Certaines adresses courriels que vous venez de saisir sont incorrectes : %s"
+
+#. module: survey
+#. odoo-python
+#: code:addons/survey/wizard/survey_invite.py:0
+msgid "The answer deadline should be after the email schedule date."
+msgstr "La date limite de réponse doit être postérieure à la date d’envoi planifiée du courriel."
+
+#. module: survey
+#. odoo-python
+#: code:addons/survey/wizard/survey_invite.py:0
+msgid "The following emails have already received an invite"
+msgstr "Les courriels suivants ont déjà reçu une invitation"
+
+#. module: survey
+#. odoo-python
+#: code:addons/survey/models/survey_question.py:0 code:addons/survey/tests/test_survey.py:0
+msgid "This answer must be an email address"
+msgstr "La réponse doit être une adresse courriel"
+
+#. module: survey
+#. odoo-javascript
+#: code:addons/survey/static/src/interactions/survey_form.js:0
+msgid "This answer must be an email address."
+msgstr "Cette réponse doit être une adresse courriel."
+
+#. module: survey
+#: model_terms:survey.question,description:survey.survey_feedback_p2
+msgid "This section is about our eCommerce experience itself."
+msgstr "Cette section se concentre sur l'expérience autour de notre commerce électronique."
+
+#. module: survey
+#. odoo-python
+#: code:addons/survey/wizard/survey_invite.py:0
+msgid "Unable to post message, please configure the sender's email address."
+msgstr "Impossible de publier le message. Configurez l'adresse courriel de l'expéditeur."
+
+#. module: survey
+#: model:survey.question,title:survey.survey_feedback_p2_q2
+msgid "What do you think about our new eCommerce?"
+msgstr "Que pensez-vous de notre nouveau commerce électronique ?"
+
+#. module: survey
+#: model_terms:ir.actions.act_window,help:survey.action_survey_user_input
+msgid "You can share your links through different means: email, invite shortcut, live presentation, ..."
+msgstr "Vous pouvez partager vos liens par différents moyens : courriel, raccourci d'invitation, présentation en direct, ..."
+
+#. module: survey
+#: model:ir.model.fields,help:survey.field_survey_invite__scheduled_date
+msgid "send emails after that date. This date is considered as being in UTC timezone."
+msgstr "envoyer des courriels après cette date. Cette date est considérée comme étant dans le fuseau horaire UTC."

@@ -1,0 +1,84 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module ai_agentic)\n"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid ""
+"\n"
+"            Create and update persistent automations for actions you should perform later, repeatedly or in response to record event. Use this tool when the user asks you to perform an action or send a reminder at a future time, on a recurring schedule, or when records are created, changed, deleted, messaged, or meet specified conditions.\n"
+"            When creating a new automation, `name`, `description`, `trigger`, `ai_action_prompt` and `explanation` are required.\n"
+"            When editing an existing automation, `automation_id` and `explanation` are required. For the other parameters, only provide the ones that need to be updated.\n"
+"            ## Trigger type\n"
+"            Prefer the time-based triggers (`on_time_created`, `on_time_updated`, `on_time`) over the synchronous ones (`on_create`, `on_create_or_write`): they run shortly after the event instead of during the user's save. \"When a ticket is created, …\" is `on_time_created` with a 1 minute delay; \"whenever a lead is updated, …\" is `on_time_updated`. Use `on_create` / `on_create_or_write` only when the user explicitly asks for an immediate, synchronous action, or for a transition on specific fields that needs `filter_pre_domain`.\n"
+"            ## Trigger examples\n"
+"            - Tag every new ticket (preferred creation trigger): `{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": \"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": \"minutes\"}}}`\n"
+"            - Trigger when the tag \"Bug\" is added on my tasks (a field transition, hence `on_create_or_write`): `{\"trigger\": {\"type\": \"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], \"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", \"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` (if the ID of the user is 3).\n"
+"            - Trigger the day before the expected closing date: `{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": \"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", \"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Trigger on creation if the record is unassigned: `{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": \"[('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, \"unit\": \"minutes\"}}}`\n"
+"            - Trigger on each Monday: `{\"trigger\": {\"type\": \"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": \"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (if next Monday is 2026-08-24)\n"
+"        "
+msgstr ""
+"\n"
+"            Créer et mettre à jour des automatisations persistantes pour les actions que vous devez effectuer plus tard, de manière répétée ou en réponse à un événement sur un enregistrement. Utilisez cet outil lorsque l’utilisateur vous demande d’effectuer une action ou d’envoyer un rappel à un moment futur, selon une planification récurrent, ou lorsque des enregistrements sont créés, modifiés, supprimés, reçoivent un message ou remplissent des conditions spécifiques.  \n"
+"            Lors de la création d’une nouvelle automatisation, `name`, `description`, `trigger`, `ai_action_prompt` et `explanation` sont obligatoires.  \n"
+"            Lors de la modification d’une automatisation existante, `automation_id` et `explanation` sont obligatoires. Pour les autres paramètres, fournissez uniquement ceux qui doivent être mis à jour.  \n"
+"            ## Type de déclencheur  \n"
+"            Préférez les déclencheurs basés sur le temps (`on_time_created`, `on_time_updated`, `on_time`) aux déclencheurs synchrones (`on_create`, `on_create_or_write`) : ils s’exécutent peu après l’événement plutôt que pendant l’enregistrement par l’utilisateur. \"Lorsqu’un billet est créé, …\" correspond à `on_time_created` avec un délai d’une minute ; \"chaque fois qu’une piste est mise à jour, …\" correspond à `on_time_updated`. Utilisez `on_create` / `on_create_or_write` uniquement si l’utilisateur demande explicitement une action immédiate et synchrone, ou une transition sur des champs spécifiques nécessitant `filter_pre_domain`.  \n"
+"            ## Exemples de déclencheurs  \n"
+"            - Étiqueter chaque nouveau billet (déclencheur de création recommandé) : `{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": \"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": \"minutes\"}}}`\n"
+"            - Déclencher lorsque l’étiquette \"Bug\" est ajoutée à mes tâches (une transition de champ, donc `on_create_or_write`) : `{\"trigger\": {\"type\": \"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], \"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", \"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` (si l’ID de l’utilisateur est 3).\n"
+"            - Déclencher la veille de la date de clôture prévue : `{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": \"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", \"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Déclencher à la création si l’enregistrement n’est pas assigné : `{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": \"[('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, \"unit\": \"minutes\"}}}`\n"
+"            - Déclencher chaque lundi : `{\"trigger\": {\"type\": \"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": \"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (si le lundi suivant est le 24/08/2026)\n"
+"            "
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_run_automation
+msgid ""
+"\n"
+"            Runs a time-based automation right now, exactly as its schedule would: spawns an duplicate of the agent that executes the actions instructions in a headless run, and shows the result of it in the chat.\n"
+"            Use it when the user asks to run, test or try an automation now, instead of ever executing the automation's steps yourself in the conversation. Only time-based automations (scheduled actions and time rules) can run on demand; an event-based rule is tested by creating or updating a record that matches its trigger.\n"
+"            After creating a time-based automation, offer the user to run it once by CALLING this tool right away: its confirmation card (\"Run\" / \"Not now\") is the offer. Never ask \"should I run it?\" in your message text instead, that leaves the user without the Run button.\n"
+"        "
+msgstr ""
+"\n"
+"            Exécute immédiatement une automatisation basée sur le temps, exactement comme le ferait sa planification : crée un doublon de l’agent qui exécute les instructions d’action en mode headless, et affiche son résultat dans le clavardage.\n"
+"            Utilisez cet outil lorsque l’utilisateur demande d’exécuter, tester ou essayer une automatisation maintenant, au lieu d’exécuter vous-même les étapes de l’automatisation dans la conversation. Seules les automatisations basées sur le temps (actions planifiées et règles temporelles) peuvent être exécutées à la demande ; une règle basée sur un événement se teste en créant ou en mettant à jour un enregistrement qui correspond à son déclencheur.\n"
+"            Après avoir créé une automatisation basée sur le temps, proposez à l’utilisateur de l’exécuter une fois en APPELANT immédiatement cet outil : sa carte de confirmation (\"Exécuter\" / \"Pas maintenant\") constitue la proposition. Ne demandez jamais \"voulez-vous que je l’exécute ?\" dans le texte de votre message, car cela laisserait l’utilisateur sans bouton Exécuter.\n"
+"            "
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "\"%s\" ran. The full transcript is in its own chat, under the Automation tab."
+msgstr "\"%s\" a été exécuté. La transcription complète se trouve dans son propre clavardage, sous l’onglet Automatisation."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid "Add triggers to let your agent run automatically on a schedule or when key events happen."
+msgstr "Ajoutez des déclencheurs pour permettre à votre agent de s’exécuter automatiquement selon une planification ou lorsque des événements clés se produisent."
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_base_automation__ai_agent_id
+msgid "Agent that runs the AI actions of this automation rule. Its tool calls are auto-confirmed and each run is kept in a chat for inspection."
+msgstr "Agent qui exécute les actions IA de cette règle d’automatisation. Ses appels d’outil sont automatiquement confirmés et chaque exécution est conservée dans un clavardage pour inspection."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Mail Template extra prompt"
+msgstr "Prompt supplémentaire pour le modèle de courriel"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "On a Schedule"
+msgstr "Selon une planification"

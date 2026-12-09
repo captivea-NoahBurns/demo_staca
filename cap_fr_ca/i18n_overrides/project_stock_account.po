@@ -1,0 +1,41 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module project_stock_account)\n"
+
+#. module: project_stock_account
+#. odoo-python
+#: code:addons/project_stock_account/models/stock_move.py:0
+msgid "'%(missing_plan_names)s' analytic plan(s) required on the project '%(project_name)s' linked to the stock picking."
+msgstr "Plan(s) analytique(s) '%(missing_plan_names)s' requis sur le projet '%(project_name)s' lié au transfert d'inventaire."
+
+#. module: project_stock_account
+#: model:ir.module.module,summary:base.module_project_stock_account
+msgid "Handle analytics in Stock pickings with Project"
+msgstr "Gérer l'analytique des transferts d'inventaire avec Projet"
+
+#. module: project_stock_account
+#: model:ir.module.module,shortdesc:base.module_project_stock_account
+msgid "Project Stock Account"
+msgstr "Projet - Comptabilité de l'inventaire"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement d'inventaire"
+
+#. module: project_stock_account
+#: model:ir.model.fields.selection,name:project_stock_account.selection__account_analytic_applicability__business_domain__stock_picking
+msgid "Stock Picking"
+msgstr "Transfert d'inventaire"
+
+#. module: project_stock_account
+#: model:ir.model.fields,help:project_stock_account.field_stock_picking_type__analytic_costs
+msgid "Validating stock pickings will generate analytic entries for the selected project. Products set for re-invoicing will also be billed to the customer."
+msgstr "La validation des transferts d'inventaire génère des écritures analytiques pour le projet sélectionné. Les produits configurés pour être refacturés seront également facturés au client."

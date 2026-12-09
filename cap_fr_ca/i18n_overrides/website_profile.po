@@ -1,0 +1,51 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module website_profile)\n"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
+msgid "<span id=\"email_validated_message\">Congratulations! Your email has just been validated.</span>"
+msgstr "<span id=\"email_validated_message\">Félicitations ! Votre courriel vient d'être validé.</span>"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
+msgid "<u>Correct your email address</u>"
+msgstr "<u>Corriger votre adresse courriel</u>"
+
+#. module: website_profile
+#. odoo-javascript
+#: code:addons/website_profile/static/src/components/profile_dialog/profile_dialog.xml:0
+msgid "Email"
+msgstr "Courriel"
+
+#. module: website_profile
+#: model:mail.template,name:website_profile.validation_email
+msgid "Forum: Email Verification"
+msgstr "Forum : Vérification par courriel"
+
+#. module: website_profile
+#: model:mail.template,description:website_profile.validation_email
+msgid "Sent to forum visitors to confirm their mail address"
+msgstr "Envoyé aux visiteurs du forum pour confirmer leur adresse courriel"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
+msgid "Verification Email sent to"
+msgstr "Courriel de vérification envoyé à"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
+msgid "Your account does not have an email set up. Please set it up on"
+msgstr "Aucun courriel n'a été configuré pour votre compte. Merci de le configurer sur"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
+msgid "to receive a verification email"
+msgstr "pour recevoir un courriel de vérification"

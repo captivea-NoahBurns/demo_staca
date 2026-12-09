@@ -1,0 +1,20 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module timesheet_grid_calendar)\n"
+
+#. module: timesheet_grid_calendar
+#: model:ir.module.module,summary:base.module_timesheet_grid_calendar
+msgid "Add Calendar Events to Timesheets Assistant"
+msgstr "Ajouter les événements du calendrier à l'Assistant Feuilles de temps"
+
+#. module: timesheet_grid_calendar
+#: model:ir.module.module,shortdesc:base.module_timesheet_grid_calendar
+msgid "Timesheets Calendar"
+msgstr "Calendrier des feuilles de temps"

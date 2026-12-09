@@ -1,0 +1,447 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module payment)\n"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.amount_input
+msgid "<small>Amount</small>"
+msgstr "<small>Montant</small>"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid ""
+"<span invisible=\"is_live\" class=\"badge rounded-pill text-bg-warning fs-6\">\n"
+"                            Test Mode\n"
+"                        </span>"
+msgstr ""
+"<span invisible=\"is_live\" class=\"badge rounded-pill text-bg-warning fs-6\">\n"
+"                            Mode test\n"
+"                        </span>"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid ""
+"<strong>Warning:</strong> Creating a payment provider from scratch is not\n"
+"                        supported; please use the <em>Duplicate</em> action instead."
+msgstr ""
+"<strong>Avertissement :</strong> La création d'un fournisseur de paiement à partir de zéro n'est pas\n"
+"                        prise en charge ; veuillez plutôt utiliser l'action <em>Dupliquer</em>."
+
+#. module: payment
+#: model:ir.actions.server,name:payment.action_add_payment_method
+msgid "Add a Payment Method"
+msgstr "Ajouter un mode de paiement"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "All Countries"
+msgstr "Tous les pays"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "All Currencies"
+msgstr "Toutes les devises"
+
+#. module: payment
+#: model:ir.model.fields,help:payment.field_payment_method__allow_amount_selection
+msgid "Allow splitting payments across several payment methods."
+msgstr "Permettre de répartir les paiements entre plusieurs modes de paiement."
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_method__allow_amount_selection
+msgid "Amount Selection"
+msgstr "Sélection du montant"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Are you sure you want to void the authorized transaction? This                                  action can't be undone."
+msgstr "Voulez-vous vraiment annuler la transaction autorisée ? Cette action est irréversible."
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_transaction__child_transaction_count
+msgid "Child Transaction Count"
+msgstr "Nombre de transactions enfants"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_data_form model_terms:ir.ui.view,arch_db:payment.payment_data_list
+msgid "Created On"
+msgstr "Créé le"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_ir_http__display_name model:ir.model.fields,field_description:payment.field_ir_websocket__display_name model:ir.model.fields,field_description:payment.field_payment_capture_wizard__display_name model:ir.model.fields,field_description:payment.field_payment_data__display_name model:ir.model.fields,field_description:payment.field_payment_link_wizard__display_name model:ir.model.fields,field_description:payment.field_payment_method__display_name model:ir.model.fields,field_description:payment.field_payment_provider__display_name model:ir.model.fields,field_description:payment.field_payment_token__display_name model:ir.model.fields,field_description:payment.field_payment_transaction__display_name model:ir.model.fields,field_description:payment.field_portal_entry__display_name model:ir.model.fields,field_description:payment.field_res_company__display_name model:ir.model.fields,field_description:payment.field_res_config_settings__display_name model:ir.model.fields,field_description:payment.field_res_country__display_name model:ir.model.fields,field_description:payment.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_link_wizard__partner_email model:ir.model.fields,field_description:payment.field_payment_transaction__partner_email
+msgid "Email"
+msgstr "Courriel"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_data__error_traceback
+msgid "Error Traceback"
+msgstr "Trace de l'erreur"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Express checkout not supported"
+msgstr "Paiement rapide non pris en charge"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_data__errored
+msgid "Failed"
+msgstr "Échoué"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_ir_http__id model:ir.model.fields,field_description:payment.field_ir_websocket__id model:ir.model.fields,field_description:payment.field_payment_capture_wizard__id model:ir.model.fields,field_description:payment.field_payment_data__id model:ir.model.fields,field_description:payment.field_payment_link_wizard__id model:ir.model.fields,field_description:payment.field_payment_method__id model:ir.model.fields,field_description:payment.field_payment_provider__id model:ir.model.fields,field_description:payment.field_payment_token__id model:ir.model.fields,field_description:payment.field_payment_transaction__id model:ir.model.fields,field_description:payment.field_portal_entry__id model:ir.model.fields,field_description:payment.field_res_company__id model:ir.model.fields,field_description:payment.field_res_config_settings__id model:ir.model.fields,field_description:payment.field_res_country__id model:ir.model.fields,field_description:payment.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment
+#: model:ir.model.fields,help:payment.field_payment_provider__is_live
+msgid "If live mode is disabled, a fake payment is processed through a test payment interface. This mode is advised when setting up the provider."
+msgstr "Si le mode réel est désactivé, un faux paiement est traité au moyen d'une interface de paiement de test. Ce mode est recommandé lors de la configuration du fournisseur."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Incompatible country"
+msgstr "Pays incompatible"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Incompatible currency"
+msgstr "Devise incompatible"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Incompatible website"
+msgstr "Site Web incompatible"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_res_config_settings__installed_provider_id
+msgid "Installed Provider"
+msgstr "Fournisseur installé"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_capture_wizard__write_uid model:ir.model.fields,field_description:payment.field_payment_data__write_uid model:ir.model.fields,field_description:payment.field_payment_link_wizard__write_uid model:ir.model.fields,field_description:payment.field_payment_method__write_uid model:ir.model.fields,field_description:payment.field_payment_provider__write_uid model:ir.model.fields,field_description:payment.field_payment_token__write_uid model:ir.model.fields,field_description:payment.field_payment_transaction__write_uid
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_capture_wizard__write_date model:ir.model.fields,field_description:payment.field_payment_data__write_date model:ir.model.fields,field_description:payment.field_payment_link_wizard__write_date model:ir.model.fields,field_description:payment.field_payment_method__write_date model:ir.model.fields,field_description:payment.field_payment_provider__write_date model:ir.model.fields,field_description:payment.field_payment_token__write_date model:ir.model.fields,field_description:payment.field_payment_transaction__write_date
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__is_live model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
+msgid "Live"
+msgstr "Réel"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__image_128
+msgid "Logo"
+msgstr "Logo"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Manual capture not supported"
+msgstr "Capture manuelle non prise en charge"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "Manually confirmed by the user."
+msgstr "Confirmé manuellement par l'utilisateur."
+
+#. module: payment
+#: model:ir.actions.server,name:payment.action_confirm_payment_transaction
+msgid "Mark as Confirmed"
+msgstr "Marquer comme confirmé"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form model_terms:ir.ui.view,arch_db:payment.payment_token_list model_terms:ir.ui.view,arch_db:payment.payment_transaction_list
+msgid "Method"
+msgstr "Mode"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Minimum or maximum amount exceeded"
+msgstr "Montant minimum ou maximum dépassé"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0 model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Operations"
+msgstr "Opérations"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "Options"
+msgstr "Options"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "Others"
+msgstr "Autres"
+
+#. module: payment
+#: model:payment.provider,name:payment.payment_provider_pay_on_invoice
+msgid "Pay on Invoice"
+msgstr "Payer sur facture"
+
+#. module: payment
+#: model:payment.provider,name:payment.payment_provider_payu
+msgid "PayU"
+msgstr "PayU"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_data__payload
+msgid "Payload"
+msgstr "Données utiles"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_transaction__payment_data_count
+msgid "Payment Data Count"
+msgstr "Nombre de données de paiement"
+
+#. module: payment
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "Moteur de paiement"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_provider.py:0
+msgid "Payment History"
+msgstr "Historique des paiements"
+
+#. module: payment
+#. odoo-javascript
+#: code:addons/payment/static/src/interactions/payment_form.js:0
+msgid "Payment method unavailable"
+msgstr "Mode de paiement non disponible"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Payment method with duplicate code"
+msgstr "Mode de paiement avec un code en double"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "Payment transactions should not be updated directly. Either use _record() to queue payment data for processing, or pass payment_safe_write=True to the context after ensuring that the update can tolerate a rollback."
+msgstr "Les transactions de paiement ne doivent pas être mises à jour directement. Utilisez _record() pour mettre en file d'attente les données de paiement à traiter, ou passez payment_safe_write=True dans le contexte après vous être assuré que la mise à jour peut tolérer une annulation (rollback)."
+
+#. module: payment
+#: model:ir.actions.server,name:payment.post_processing_cron_ir_actions_server
+msgid "Payment: Run Post-processing"
+msgstr "Paiement : exécuter le post-traitement"
+
+#. module: payment
+#: model:ir.actions.server,name:payment.processing_cron_ir_actions_server
+msgid "Payment: Run Processing"
+msgstr "Paiement : exécuter le traitement"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0 model:ir.model.fields,field_description:payment.field_payment_transaction__payment_data_ids model_terms:ir.ui.view,arch_db:payment.payment_data_form model_terms:ir.ui.view,arch_db:payment.payment_data_list model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Pending Updates"
+msgstr "Mises à jour en attente"
+
+#. module: payment
+#: model:ir.model,name:payment.model_payment_data
+msgid "Pending payment data payload to process"
+msgstr "Données utiles de paiement en attente de traitement"
+
+#. module: payment
+#. odoo-javascript
+#: code:addons/payment/static/src/interactions/payment_form.js:0
+msgid "Please choose another payment method."
+msgstr "Veuillez choisir un autre mode de paiement."
+
+#. module: payment
+#: model_terms:payment.provider,pending_msg:payment.payment_provider_transfer
+msgid "Please find the payment details below."
+msgstr "Veuillez trouver les détails du paiement ci-dessous."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Post-processed"
+msgstr "Post-traité"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__primary_payment_method_ids
+msgid "Primary Payment Methods"
+msgstr "Modes de paiement principaux"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__processed_amount
+msgid "Processed Amount"
+msgstr "Montant traité"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "Restrictions"
+msgstr "Restrictions"
+
+#. module: payment
+#: model:payment.provider,name:payment.payment_provider_sepa_direct_debit
+msgid "SEPA Direct Debit"
+msgstr "Débit préautorisé SEPA"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
+msgid "Test"
+msgstr "Test"
+
+#. module: payment
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "Le moteur de paiement utilisé par les modules de fournisseurs de paiement."
+
+#. module: payment
+#: model:ir.model.constraint,message:payment.constraint_payment_method_provider_id_code_uniq
+msgid "The provider already has a payment method with this code."
+msgstr "Le fournisseur a déjà un mode de paiement avec ce code."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "The provider must not be archived to make a request."
+msgstr "Le fournisseur ne doit pas être archivé pour effectuer une demande."
+
+#. module: payment
+#: model:ir.model.fields,help:payment.field_payment_method__provider_id
+msgid "The provider supporting this payment method."
+msgstr "Le fournisseur qui prend en charge ce mode de paiement."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
+msgid ""
+"This partner has no email, which may cause issues with some payment providers.\n"
+"                     Setting an email for this partner is advised."
+msgstr ""
+"Ce partenaire n'a pas de courriel, ce qui pourrait poser problème à certains fournisseurs de paiement. \n"
+"Il est recommandé de configurer un courriel pour ce partenaire."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/controllers/portal.py:0
+msgid "This payment method is not available."
+msgstr "Ce mode de paiement n'est pas disponible."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/controllers/portal.py:0
+msgid "This payment provider is not available."
+msgstr "Ce fournisseur de paiement n'est pas disponible."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form model_terms:ir.ui.view,arch_db:payment.payment_token_list
+msgid "Token"
+msgstr "Jeton"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__token_count
+msgid "Token Count"
+msgstr "Nombre de jetons"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Tokenization not supported"
+msgstr "Tokenisation non prise en charge"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/const.py:0
+msgid "Tokenization without payment no supported"
+msgstr "Tokenisation sans paiement non prise en charge"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "Tokens"
+msgstr "Jetons"
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_provider__transaction_count
+msgid "Transaction Count"
+msgstr "Nombre de transactions"
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
+msgid "Transactions"
+msgstr "Transactions"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_token.py:0
+msgid "You can't unarchive tokens linked to inactive payment methods or archived providers."
+msgstr "Vous ne pouvez pas désarchiver des jetons liés à des modes de paiement inactifs ou à des fournisseurs archivés."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_provider.py:0
+msgid "You cannot delete the payment provider %s; archive or uninstall it instead."
+msgstr "Vous ne pouvez pas supprimer le fournisseur de paiement %s ; archivez-le ou désinstallez-le plutôt."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_status
+msgid ""
+"You should receive an email confirming your payment within a few\n"
+"                                    minutes."
+msgstr ""
+"Vous devriez recevoir un courriel confirmant votre paiement dans quelques\n"
+"                                    minutes."
+
+#. module: payment
+#: model_terms:payment.provider,done_msg:payment.payment_provider_pay_on_invoice
+msgid "Your order is confirmed, you will receive your invoice shortly."
+msgstr "Votre commande est confirmée, vous recevrez votre facture sous peu."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_status
+msgid "Your payment is being processed."
+msgstr "Votre paiement est en cours de traitement."
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "Your payment method has not been saved yet."
+msgstr "Votre mode de paiement n'a pas encore été enregistré."
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_zip
+msgid "Zip Code"
+msgstr "Code postal"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "source_transaction_id"
+msgstr "source_transaction_id"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "transaction_id"
+msgstr "transaction_id"
+
+#. module: payment
+#: model:ir.model,name:payment.model_ir_websocket
+msgid "websocket message handling"
+msgstr "gestion des messages websocket"

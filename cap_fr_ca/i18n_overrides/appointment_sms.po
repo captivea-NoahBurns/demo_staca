@@ -1,0 +1,30 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module appointment_sms)\n"
+
+#. module: appointment_sms
+#: model:ir.module.module,shortdesc:base.module_appointment_sms
+msgid "Appointment SMS"
+msgstr "Texto Rendez-vous"
+
+#. module: appointment_sms
+#: model:ir.module.module,description:base.module_appointment_sms
+msgid "Enable sending appointment reminders via SMS to your clients."
+msgstr "Activer l’envoi de rappels de rendez-vous par texto à vos clients."
+
+#. module: appointment_sms
+#: model:calendar.alarm,name:appointment_sms.calendar_alarm_data_1h_sms
+msgid "SMS Text Message - 1 Hours"
+msgstr "Message Texte texto - 1 Heure"
+
+#. module: appointment_sms
+#: model:ir.module.module,summary:base.module_appointment_sms
+msgid "Use SMS reminders for appointment meetings"
+msgstr "Utiliser des rappels texto pour les réunions de rendez-vous"

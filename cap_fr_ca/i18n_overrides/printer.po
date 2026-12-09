@@ -1,0 +1,15 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module printer)\n"
+
+#. module: printer
+#: model:ir.module.module,summary:base.module_printer
+msgid "Base module to manage external printers (e.g. ePOS, ZPL)"
+msgstr "Module de base pour gérer les imprimantes externes (p. ex. ePOS, ZPL)"

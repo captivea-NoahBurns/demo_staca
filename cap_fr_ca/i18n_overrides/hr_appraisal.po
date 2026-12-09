@@ -1,0 +1,97 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module hr_appraisal)\n"
+
+#. module: hr_appraisal
+#: model:ir.module.module,description:base.module_hr_appraisal
+msgid ""
+"\n"
+"Periodical Employees appraisal\n"
+"==============================\n"
+"\n"
+"By using this application you can maintain the motivational process by doing periodical appraisals of your employees performance. The regular assessment of human resources can benefit your people as well your organization.\n"
+"\n"
+"An appraisal plan can be assigned to each employee. These plans define the frequency and the way you manage your periodic personal appraisal.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Ability to create employee's appraisal(s).\n"
+"* An appraisal can be created by an employee's manager or automatically based on schedule which is defined in the employee form.\n"
+"* The appraisal is done according to a plan in which various surveys can be created. Each survey can be answered by a particular level in the employees hierarchy. The final review and appraisal is done by the manager.\n"
+"* Manager, colleague, collaborator, and employee himself/herself receives email to perform a periodical appraisal.\n"
+"* Every Appraisal Form filled by employees, colleague, collaborator, can be viewed in a PDF form.\n"
+"* Meeting Requests are created manually according to employees appraisals.\n"
+msgstr ""
+"\n"
+"Évaluation périodique des employés\n"
+"==============================\n"
+"\n"
+"Cette application vous permet d'entretenir la motivation de vos employés grâce à des évaluations périodiques de leurs performances. L'évaluation régulière des ressources humaines peut être bénéfique tant pour vos employés que pour votre organisation.\n"
+"\n"
+"Un plan d'évaluation peut être attribué à chaque employé. Ces plans définissent la fréquence et la manière dont vous gérez les évaluations individuelles périodiques.\n"
+"\n"
+"Fonctionnalités principales\n"
+"------------\n"
+"* Possibilité de créer une ou plusieurs évaluations pour un employé.\n"
+"* Une évaluation peut être créée par le responsable d'un employé ou automatiquement selon un calendrier défini dans le formulaire de l'employé.\n"
+"* L'évaluation est réalisée selon un plan dans lequel différents sondages peuvent être créés. Chaque sondage peut être rempli par une personne occupant un niveau particulier dans la hiérarchie des employés. L'examen final et l'évaluation sont effectués par le responsable.\n"
+"* Le responsable, les collègues, les collaborateurs et l'employé lui-même reçoivent un courriel pour effectuer une évaluation périodique.\n"
+"* Chaque formulaire d'évaluation rempli par les employés, les collègues ou les collaborateurs peut être consulté au format PDF.\n"
+"* Les demandes de réunion sont créées manuellement en fonction des évaluations des employés.\n"
+
+#. module: hr_appraisal
+#: model:ir.model.fields,field_description:hr_appraisal.field_res_company__appraisal_confirm_mail_template
+msgid "Appraisal Confirm Mail Template"
+msgstr "Modèle de courriel de confirmation d'évaluation"
+
+#. module: hr_appraisal
+#: model:ir.model.fields,field_description:hr_appraisal.field_request_appraisal__can_edit_body
+msgid "Can Edit Body"
+msgstr "Peut modifier le corps du courriel"
+
+#. module: hr_appraisal
+#: model_terms:ir.ui.view,arch_db:hr_appraisal.request_appraisal_view_form
+msgid "Compose Email"
+msgstr "Rédiger un courriel"
+
+#. module: hr_appraisal
+#: model:ir.model,name:hr_appraisal.model_mail_template
+msgid "Email Template"
+msgstr "Modèle de courriel"
+
+#. module: hr_appraisal
+#: model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal__id model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_campaign_wizard__id model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_goal__id model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_goal_tag__id model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_note__id model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_template__id model:ir.model.fields,field_description:hr_appraisal.field_hr_department__id model:ir.model.fields,field_description:hr_appraisal.field_hr_employee__id model:ir.model.fields,field_description:hr_appraisal.field_hr_employee_departure__id model:ir.model.fields,field_description:hr_appraisal.field_hr_employee_public__id model:ir.model.fields,field_description:hr_appraisal.field_mail_template__id model:ir.model.fields,field_description:hr_appraisal.field_request_appraisal__id model:ir.model.fields,field_description:hr_appraisal.field_res_company__id model:ir.model.fields,field_description:hr_appraisal.field_res_config_settings__id model:ir.model.fields,field_description:hr_appraisal.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_appraisal
+#: model:ir.model.fields,field_description:hr_appraisal.field_request_appraisal__template_id
+msgid "Mail Template"
+msgstr "Modèle de courriel"
+
+#. module: hr_appraisal
+#: model:ir.model.fields,help:hr_appraisal.field_request_appraisal__lang
+msgid "Optional translation language (ISO code) to select when sending out an email. If not set, the main partner's language will be used. This should usually be a placeholder expression that provides the appropriate language, e.g. {{ object.partner_id.lang }}."
+msgstr "Langue de traduction optionnelle (code ISO) à sélectionner lors de l’envoi d’un courriel. Si elle n’est pas définie, la langue principale du partenaire sera utilisée. Il s’agit généralement d’une expression de remplacement indiquant la langue appropriée, par exemple : {{ object.partner_id.lang }}."
+
+#. module: hr_appraisal
+#: model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal__message_has_sms_error model:ir.model.fields,field_description:hr_appraisal.field_hr_appraisal_goal__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erreur de livraison texto"
+
+#. module: hr_appraisal
+#: model:ir.actions.act_window,name:hr_appraisal.action_appraisal_send_by_email
+msgid "Send By Email"
+msgstr "Envoyé par courriel"
+
+#. module: hr_appraisal
+#: model_terms:ir.ui.view,arch_db:hr_appraisal.view_hr_appraisal_form
+msgid "Send by email"
+msgstr "Envoyer par courriel"

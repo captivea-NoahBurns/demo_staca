@@ -1,0 +1,304 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module mass_mailing_themes)\n"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "- 4:30 PM"
+msgstr "- 16 h 30"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "10 Books To Read in"
+msgstr "10 livres à lire en"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"<span class=\"font-weight: bolder\">\n"
+"                        <font style=\"color: rgb(206, 0, 0); font-weight: normal;\">(only 195 tickets left)</font>\n"
+"                    </span>"
+msgstr ""
+"<span class=\"font-weight: bolder\">\n"
+"                        <font style=\"color: rgb(206, 0, 0); font-weight: normal;\">(il ne reste que 195 billets)</font>\n"
+"                    </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<span style=\"font-size: 10px;\">\n"
+"                        <font style=\"color: rgb(112, 157, 225);\">You are receiving this email because you showed an interest in our previous events\n"
+"                        </font>\n"
+"                    </span>"
+msgstr ""
+"<span style=\"font-size: 10px;\">\n"
+"                        <font style=\"color: rgb(112, 157, 225);\">Vous recevez ce courriel parce que vous avez montré de l'intérêt pour nos événements précédents\n"
+"                        </font>\n"
+"                    </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"<span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">8000 Marina Blvd, Suite 300</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">Brisbane, California 94005</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">You received this email from </font></span>"
+msgstr ""
+"<span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">8000 Marina Blvd, Suite 300</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">Brisbane, Californie 94005</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\"><font style=\"color: rgb(183, 191, 199);\">Vous avez reçu ce courriel de</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Action required"
+msgstr "Action requise"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "After having disrupted the ERP market, OpenERP moved far beyond the boundaries of traditional ERP players. The integration of business activities is no longer restricted to sales, accounting, inventory and procurements. In June 2014, we released version 8 with awesome CMS &amp; eCommerce, a Point of Sale, an integrated Business Intelligence engine and much more (3000+ modules)."
+msgstr "Après avoir bouleversé le marché de l'ERP, OpenERP a largement dépassé les limites des acteurs traditionnels de l'ERP. L'intégration des activités commerciales ne se limite plus aux ventes, à la comptabilité, à l'inventaire et aux achats. En juin 2014, nous avons lancé la version 8 avec un CMS & commerce électronique impressionnant, un Point de Vente, un moteur de Business Intelligence intégré et bien plus encore (plus de 3000 modules)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Browse chatrooms"
+msgstr "Parcourir les salons de clavardage"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_updates_template
+msgid "Buy tickets"
+msgstr "Acheter des billets"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Catalog"
+msgstr "Catalogue"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Check the agenda"
+msgstr "Consulter l'horaire"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template
+msgid "Collection launch"
+msgstr "Lancement de collection"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Contact Us"
+msgstr "Nous joindre"
+
+#. module: mass_mailing_themes
+#: model:ir.module.module,summary:base.module_mass_mailing_themes
+msgid "Design gorgeous mails"
+msgstr "Concevez de superbes courriels"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Dining Table"
+msgstr "Table de salle à manger"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Discount Offer"
+msgstr "Offre de rabais"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_updates_template
+msgid "Discover more"
+msgstr "En découvrir plus"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template
+msgid "Discover the full catalog"
+msgstr "Découvrir tout le catalogue"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Event Promotion"
+msgstr "Promotion d'événement"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Event updates"
+msgstr "Mises à jour d'événement"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Gifts"
+msgstr "Cadeaux"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Grab your ticket!"
+msgstr "Procurez-vous votre billet !"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Loft Table"
+msgstr "Table loft"
+
+#. module: mass_mailing_themes
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_themes
+msgid "Mass Mailing Themes"
+msgstr "Thèmes d'envoi massif"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Men"
+msgstr "Hommes"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "Modern smartphones have all the built-in tech equal to a majority of the current professional cameras."
+msgstr "Les téléphones intelligents modernes ont toutes les technologies intégrées égales à la majorité des caméras professionnelles actuelles."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "New"
+msgstr "Nouveautés"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "News"
+msgstr "Nouvelles"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Newsletter"
+msgstr "Infolettre"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Nordic Chair"
+msgstr "Chaise nordique"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Oak Drawer"
+msgstr "Tiroir en chêne"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Our SLA and uptime commitments"
+msgstr "Nos engagements de SLA et de disponibilité"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Our exceptional technology allowed us to move to newer markets (CMS &amp; eCommerce) and propose a product that disrupts existing open source players (Wordpress, Magento, etc). The OpenERP CMS is so good that even top competitors admitted it publicly when we released the beta version."
+msgstr "Notre technologie exceptionnelle nous a permis d'évoluer vers de nouveaux marchés (CMS & commerce électronique) et de proposer un produit qui perturbe les acteurs open source (Wordpress, Magento, etc.). Le CMS d'OpenERP est tellement bon que même les principaux concurrents l'ont admis publiquement lorsque nous avons lancé la version bêta."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Our products"
+msgstr "Nos produits"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Read more"
+msgstr "Lire la suite"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Review now"
+msgstr "Consulter maintenant"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_updates_template
+msgid "Riverside Arena, Brussels"
+msgstr "Riverside Arena, Bruxelles"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "Shop"
+msgstr "Boutique"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Shop Now"
+msgstr "Magasiner maintenant"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Shop now"
+msgstr "Magasiner maintenant"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Special discount"
+msgstr "Rabais spécial"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_updates_template
+msgid "Starlight Hall, Brussels"
+msgstr "Starlight Hall, Bruxelles"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Terms update"
+msgstr "Mise à jour des conditions"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "The future of smartphone video production"
+msgstr "L'avenir de la production vidéo sur téléphone intelligent"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "To continue using"
+msgstr "Pour continuer à utiliser"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "To move forward, we raised 10 million USD in May 2014 in order to boost marketing and sales activities. In order to support our vision, we had to change the name that is not restricted to ERPs functions. We needed a name that allowed us to support our ambitions; build business solutions like CMS, eCommerce, Business Intelligence and, who knows, even sky rockets or driverless cars in the future..."
+msgstr "Pour aller de l'avant, nous avons levé 10 millions de dollars en mai 2014 afin de stimuler les activités de marketing et de vente. Afin de soutenir notre vision, nous avons dû changer le nom qui n'est pas limité aux fonctionnalités des ERP. Nous avions besoin d'un nom qui nous permette de soutenir nos ambitions ; construire des solutions d'entreprise telles que CMS, commerce électronique, Business Intelligence et, qui sait, même des fusées ou des voitures autonomes à l'avenir..."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Training announcement"
+msgstr "Annonce de formation"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Visit"
+msgstr "Visiter"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "What it changes for you"
+msgstr "Ce que ça change pour vous"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "What stays the same"
+msgstr "Ce qui ne change pas"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_terms_update_template
+msgid "What's changing"
+msgstr "Ce qui change"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_catalog_template model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Women"
+msgstr "Femmes"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_updates_template
+msgid "Your event recommendations"
+msgstr "Vos recommandations d'événements"

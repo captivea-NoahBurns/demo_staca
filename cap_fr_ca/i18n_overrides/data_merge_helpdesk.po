@@ -1,0 +1,25 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module data_merge_helpdesk)\n"
+
+#. module: data_merge_helpdesk
+#: model:ir.module.module,description:base.module_data_merge_helpdesk model:ir.module.module,summary:base.module_data_merge_helpdesk
+msgid "Add Merge action in contextual menu of helpdesk ticket model."
+msgstr "Ajoutez une action de fusion dans le menu contextuel du modèle de billet d'assistance."
+
+#. module: data_merge_helpdesk
+#: model:ir.model,website_form_label:data_merge_helpdesk.model_helpdesk_ticket
+msgid "Create a Ticket"
+msgstr "Créer un billet"
+
+#. module: data_merge_helpdesk
+#: model:ir.model,name:data_merge_helpdesk.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Billet d'assistance"

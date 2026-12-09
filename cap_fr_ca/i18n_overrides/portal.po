@@ -1,0 +1,296 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 20.0 / cap_fr_ca\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generated-By: tools/build_overrides.py (module portal)\n"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "\"Authorization\": f\"bearer {mcp_key}\","
+msgstr "\"Authorization\": f\"bearer {mcp_key}\","
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "\"Content-Type\": \"application/json\","
+msgstr "\"Content-Type\": \"application/json\","
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "# Store the API key securely, not in the code."
+msgstr "# Conservez la clé API de façon sécurisée, pas dans le code."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_share.py:0
+msgid "%(model_name)s shared with %(partner_names)s"
+msgstr "%(model_name)s partagé avec %(partner_names)s"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_contact
+msgid "<i class=\"oi m-auto ms-auto me-3\" data-icon=\"mail\" role=\"img\" aria-label=\"Send Message\"/>"
+msgstr "<i class=\"oi m-auto ms-auto me-3\" data-icon=\"mail\" role=\"img\" aria-label=\"Envoyer un message\"/>"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.my_addresses
+msgid "<i class=\"oi me-1\" data-icon=\"add\"/>Add"
+msgstr "<i class=\"oi me-1\" data-icon=\"add\"/>Ajouter"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_contact
+msgid "<span class=\"small text-muted\">Your Contact</span>"
+msgstr "<span class=\"small text-muted\">Votre contact</span>"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.portal_breadcrumbs model_terms:ir.ui.view,arch_db:portal.portal_my_details
+msgid "Account Details"
+msgstr "Détails du compte"
+
+#. module: portal
+#: model:ir.model.fields,help:portal.field_portal_share__note
+msgid "Add extra content to display in the email"
+msgstr "Ajouter du contenu supplémentaire à afficher dans le courriel"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_share.py:0
+msgid "An email invitation has been sent to the selected users."
+msgstr "Une invitation par courriel a été envoyée aux utilisateurs sélectionnés."
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.my_addresses
+msgid "Billing addresses"
+msgstr "Adresses de facturation"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "Changing %(field_description)s is not allowed once document(s) have been issued for your account. Please contact us directly for this operation."
+msgstr "La modification de %(field_description)s n'est pas permise une fois que des documents ont été émis pour votre compte. Veuillez communiquer directement avec nous pour cette opération."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "Changing country is not allowed once document(s) have been issued for your account. Please contact us directly for this operation."
+msgstr "La modification du pays n'est pas permise une fois que des documents ont été émis pour votre compte. Veuillez communiquer directement avec nous pour cette opération."
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_form_fields
+msgid "City..."
+msgstr "Ville..."
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_form_fields
+msgid "Company"
+msgstr "Entreprise"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/interactions/portal_security.js:0
+msgid "Copied to clipboard"
+msgstr "Copié dans le presse-papiers"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/interactions/portal_security.js:0
+msgid "Create Key"
+msgstr "Créer une clé"
+
+#. module: portal
+#: model:ir.module.module,shortdesc:base.module_portal model:ir.module.module,summary:base.module_portal
+msgid "Customer Portal"
+msgstr "Portail client"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.my_addresses
+msgid "Delivery addresses"
+msgstr "Adresses de livraison"
+
+#. module: portal
+#: model:ir.model.fields,field_description:portal.field_portal_wizard_user__email model_terms:ir.ui.view,arch_db:portal.address_form_fields
+msgid "Email"
+msgstr "Courriel"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
+msgid "Email Address already taken by another user"
+msgstr "Adresse courriel déjà prise par un autre utilisateur"
+
+#. module: portal
+#: model:ir.model,name:portal.model_mail_thread
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "Expires"
+msgstr "Expire"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "If you are ordering for an external person, please place your order via the backend. If you wish to change your name or email address, please do so in the account settings or contact your administrator."
+msgstr "Si vous commandez pour une personne externe, placez votre commande via le backend. Si vous voulez modifier votre nom ou adresse courriel, faites les modifications dans les paramètres du compte ou contactez votre administrateur."
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
+msgid "Invalid Email Address"
+msgstr "Adresse courriel invalide"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "Invalid Email! Please enter a valid email address."
+msgstr "Adresse courriel incorrecte ! Veuillez saisir une adresse courriel valable."
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "Key Name — your only way to identify that key"
+msgstr "Nom de la clé : votre seul moyen d'identifier cette clé"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_form_fields
+msgid "Name"
+msgstr "Nom"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
+msgid "Put my email and phone in a block list to make sure I'm never contacted again"
+msgstr "Inscrivez mon courriel et mon numéro de téléphone sur une liste de blocage pour veiller à ne plus jamais me contacter"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
+msgid ""
+"Select which contacts should belong to the portal in the list below.\n"
+"                        The email address of each selected contact must be valid and unique.\n"
+"                        If necessary, you can fix any contact's email address directly in the list."
+msgstr ""
+"Sélectionnez dans la liste ci-dessous les contacts qui doivent faire partie du portail.\n"
+"Les adresses courriels des contacts sélectionnés doivent être correctes et uniques.\n"
+"Si nécessaire, vous pouvez corriger ces adresses directement dans la liste."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_share.py:0
+msgid "Shared successfully"
+msgstr "Partagé avec succès"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "The %(field_description)s is managed on your company account."
+msgstr "Le champ %(field_description)s est géré dans le compte de votre entreprise."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "The %(field_description)s is managed on your main account address."
+msgstr "Le champ %(field_description)s est géré dans l'adresse principale de votre compte."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "The company billing details can only be updated on the company account."
+msgstr "Les coordonnées de facturation de l'entreprise ne peuvent être mises à jour que dans le compte de l'entreprise."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "The company name and VAT number can only be updated on your main account."
+msgstr "Le nom de l'entreprise et le numéro de taxe peuvent uniquement être mis à jour sur votre compte principal."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_wizard.py:0
+msgid "The contact \"%s\" does not have a valid email."
+msgstr "Le contact \"%s\" n'a pas d'adresse courriel valide."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_wizard.py:0
+msgid "The contact \"%s\" has the same email as an existing user"
+msgstr "Le contact \"%s\" a la même adresse courriel qu'un utilisateur existant"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/wizard/portal_wizard.py:0
+msgid "The template \"Portal: new user\" not found for sending email to the portal user."
+msgstr "Le modèle \"Portail : nouvel utilisateur\" introuvable pour l'envoi d'un courriel à l'utilisateur du portail."
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "This key won't be shown again. Please copy it and store it securely. Treat it like a password, it grants full access to your account."
+msgstr "Cette clé ne sera plus affichée. Veuillez la copier et la conserver en lieu sûr. Traitez-la comme un mot de passe : elle donne un accès complet à votre compte."
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
+msgid "This text is included at the end of the email sent to new portal users."
+msgstr "Ce texte figure à la fin du courriel envoyé aux nouveaux utilisateurs du portail."
+
+#. module: portal
+#: model:ir.model.fields,help:portal.field_portal_wizard__welcome_message
+msgid "This text is included in the email sent to new users of the portal."
+msgstr "Ce texte est inclus dans les courriels envoyés aux nouveaux utilisateurs du portail."
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "To login, use the following parameters (Python):"
+msgstr "Pour vous connecter, utilisez les paramètres suivants (Python) :"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "Updating VAT number is not allowed once document(s) have been issued for your account. Please contact us directly for this operation."
+msgstr "La modification du numéro de taxe n'est pas autorisée une fois que des documents ont été émis pour votre compte. Veuillez nous contacter directement pour effectuer cette opération."
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/models/res_country.py:0
+msgid "VAT"
+msgstr "Taxe"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
+msgid "Valid Email Address"
+msgstr "Adresse courriel valide"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "e.g. \"Odoo MCP\""
+msgstr "p. ex. \"Odoo MCP\""
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "headers = {"
+msgstr "headers = {"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "import requests"
+msgstr "import requests"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "mcp_key = os.environ[\"ODOO_MCP_KEY\"]"
+msgstr "mcp_key = os.environ[\"ODOO_MCP_KEY\"]"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "url = \""
+msgstr "url = \""
