@@ -1,0 +1,4 @@
+[submodule "cap-ccq-monthly-report"]
+	path = cap-ccq-monthly-report
+	url = git@github.com:Riss-Group/cap-ccq-monthly-report.git
+	branch = main
